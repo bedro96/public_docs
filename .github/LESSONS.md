@@ -718,3 +718,9 @@ Full story: databricks-vs-fabric/STATUS.md.
 - **Gotcha:** the validator warns on a graph board without `axes` (08-spin is a Bloch circle, intentionally); a graph `expr` uses a safe hand-written parser (no `eval`), so unary minus is written `0-…`.
 - **Gotcha:** `verify_browser.py` takes about 10 min on the 14-step lesson; start it in the background, and rebuild (`node build.mjs`) after any content edit because a test compares the committed HTML to the source.
 - **Limits:** chalk-sound realism and voice naturalness were not judged by ear.
+
+## 2026-12-15 — [SUCCESS PATTERN + FAILURE ROUTE] Korean NVIDIA-humanoid deck with MAI-Image infographics (`docs/nvidia_humanoid/`)
+- **Failure route:** a 768x1344 portrait source center-cropped to the 4.9x5.9 in right panel cut the boxes off at top and bottom. Ask the model for the panel ratio directly (1024x1232) and add "whole diagram inside the frame with 8% margin" to the prompt; the server rounds to 1023x1232.
+- **Pattern:** generate infographics with blank boxes, then write `labels.json` (pixel boxes on the PNG, converted to fractions) via `make_labels.py` so every word is an editable pptx text box; `build.js` draws them over the image. Place labels from the viewed PNGs, not from the prompt.
+- **Gotcha:** pptxgenjs table `lineSpacingMultiple` must be set on each cell to emit `lnSpc`; a table-level option does not.
+- **Gotcha (QA):** rubber-duck caught real errors a render cannot show: reward listed as a policy input (it is a training signal), e-stop check placed after hardware testing, a benchmark Hz quoted without its NVFP4/MAXN conditions, and a stale "N2" name (NVIDIA Research now says GR00T 2). Prefer NVIDIA primary pages over aggregator blogs and put the URLs in the speaker notes.
