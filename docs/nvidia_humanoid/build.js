@@ -112,6 +112,7 @@ function headline(slide, text, kicker) {
     bold: true,
     color: C.greenInk,
     charSpacing: 1,
+    lineSpacingMultiple: 1.2,
   });
   slide.addText(text, {
     x: LEFT.x,
@@ -124,6 +125,7 @@ function headline(slide, text, kicker) {
     bold: true,
     color: C.ink,
     valign: "middle",
+    lineSpacingMultiple: 1.2,
   });
 }
 
@@ -161,14 +163,16 @@ function card(slide, x, y, w, h, title, lines, opts = {}) {
   const runs = [];
   if (title) runs.push({ text: title, options: { bold: true, fontSize: 16, color: C.ink, breakLine: true, paraSpaceAfter: 3 } });
   lines.forEach((t, i) => {
+    const isLink = typeof t === "object";
     runs.push({
-      text: t,
+      text: isLink ? t.text : t,
       options: {
-        fontSize: 13,
-        color: C.ink,
+        fontSize: isLink ? 12 : 13,
+        color: isLink ? "1F5FA8" : C.ink,
         breakLine: i < lines.length - 1,
         paraSpaceAfter: 2,
         bullet: opts.plain ? false : { indent: 14 },
+        ...(isLink ? { hyperlink: { url: t.link, tooltip: t.text } } : {}),
       },
     });
   });
@@ -182,7 +186,7 @@ function cardHeight(title, lines, w, plain) {
   const inner = w - 0.36 - (plain ? 0 : 0.2);
   let h = 0.12;
   if (title) h += lineH(16) * textLines(title, 16, w - 0.36) + 0.04;
-  for (const t of lines) h += lineH(13) * textLines(t, 13, inner) + 0.03;
+  for (const t of lines) h += lineH(13) * textLines(typeof t === "object" ? t.text : t, 13, inner) + 0.03;
   return h + 0.08;
 }
 
@@ -235,6 +239,16 @@ function summary(slide, text, y, h = 0.7) {
     x: LEFT.x + 0.25, y, w: LEFT.w - 0.4, h, margin: 0, fontFace: FONT, fontSize: 14, bold: true,
     color: "FFFFFF", valign: "middle", lineSpacingMultiple: 1.2,
   });
+}
+
+// Dark monospace box for commands and log excerpts (12 pt, line spacing 1.2).
+function codeBox(slide, lines, y, h, { title } = {}) {
+  slide.addShape(pres.shapes.RECTANGLE, { x: LEFT.x, y, w: LEFT.w, h, fill: { color: C.dark }, line: { color: C.dark, width: 0 } });
+  slide.addShape(pres.shapes.RECTANGLE, { x: LEFT.x, y, w: 0.08, h, fill: { color: C.green }, line: { color: C.green, width: 0 } });
+  const runs = [];
+  if (title) runs.push({ text: title, options: { fontFace: FONT, fontSize: 16, bold: true, color: C.green, breakLine: true, paraSpaceAfter: 3 } });
+  lines.forEach((t, i) => runs.push({ text: t, options: { fontFace: "Consolas", fontSize: 12, color: "E8F0DA", breakLine: i < lines.length - 1 } }));
+  slide.addText(runs, { x: LEFT.x + 0.25, y: y + 0.08, w: LEFT.w - 0.4, h: h - 0.16, margin: 0, valign: "middle", lineSpacingMultiple: 1.2 });
 }
 
 function contentSlide({ kicker, title, source, notes, image, alt }) {
@@ -387,6 +401,127 @@ function contentSlide({ kicker, title, source, notes, image, alt }) {
   ], 0.12);
 }
 
+// ---------------------------------------------------------------- 7a Isaac Sim
+{
+  const s = contentSlide({
+    kicker: "ISAAC SIM", title: "Isaac Sim: 로봇이 사는 가상 세계", image: "a1",
+    alt: "로봇 불러오기, 물리 시뮬레이션, 센서, 합성 데이터와 ROS 2 연결의 네 단계 흐름도",
+    source: "Isaac Sim 문서 'What Is Isaac Sim?'(docs.isaacsim.omniverse.nvidia.com), GitHub isaac-sim/IsaacSim, Isaac Sim 요구 사양 6.1",
+    notes: "근거: docs.isaacsim.omniverse.nvidia.com/latest/ ('Import robots and scenes from URDF, MJCF, Onshape CAD, or USD. Simulate with PhysX or Newton, add RTX and physics-based sensors, generate synthetic data, prepare robots for Isaac Lab, and validate robot stacks with ROS 2', 'Isaac Sim is open source'). GitHub: github.com/isaac-sim/IsaacSim (README: 'built on NVIDIA Omniverse', URDF/MJCF/CAD import, GPU-accelerated physics, multi-sensor RTX rendering). 설치 방식(Quick Install·워크스테이션·컨테이너·Python)은 같은 문서의 Getting Started. GPU 요구는 docs.isaacsim.omniverse.nvidia.com/6.1.0/installation/requirements.html: 최소 RTX 4080 16GB, RT 코어 없는 A100/H100 미지원.",
+  });
+  lead(s, "Omniverse 위에 만든 오픈소스 로봇 시뮬레이터예요");
+  cardStack(s, 1.95, [
+    { title: "무엇을 하나요?", lines: ["URDF · MJCF · CAD · USD로 로봇과 장면을 불러와요.", "PhysX 또는 Newton 물리와 RTX 카메라 같은 센서로 움직임을 재현해요."] },
+    { title: "어디에 쓰나요?", lines: ["Replicator로 라벨이 붙은 합성 데이터를 만들어요.", "ROS 2로 로봇 소프트웨어를 실기 전에 검증해요.", "Isaac Lab이 학습할 로봇과 장면을 준비해요."] },
+    { title: "어떻게 시작하나요?", lines: ["Quick Install · 워크스테이션 · Docker · pip 중에서 골라요.", "RT 코어가 있는 GPU가 필요해요. RTX 4080 16GB 이상을 권장해요."], accent: C.amber },
+  ], 0.14);
+}
+
+// ---------------------------------------------------------------- 7b Isaac Lab
+{
+  const s = contentSlide({
+    kicker: "ISAAC LAB", title: "Isaac Lab: 로봇이 연습하는 훈련장", image: "a2",
+    alt: "아래에 Isaac Sim 시뮬레이터, 그 위에 Isaac Lab 학습 프레임워크, 맨 위에 학습된 휴머노이드 정책이 쌓인 구조도",
+    source: "NVIDIA Isaac Lab 개발자 페이지(developer.nvidia.com/isaac/lab), Isaac Lab 문서(isaac-sim.github.io/IsaacLab)",
+    notes: "근거: developer.nvidia.com/isaac/lab ('open-source ... modular framework for training and refining robot policies using reinforcement learning and imitation learning', 'natural successor to Isaac Gym', 'physics engines such as Newton, NVIDIA PhysX, NVIDIA Warp, and MuJoCo' (개발자 페이지 문구). 3.0 백엔드 문서(docs.nvidia.com/isaaclab/3.0/concepts/physics-backends)는 Isaac Sim PhysX, Newton, OvPhysX를 나열하고 Newton이 Warp·MJWarp를 쓴다고 설명하므로 표에는 문서 쪽을 따랐습니다, 'Isaac Sim ... high-fidelity simulation ... In contrast, Isaac Lab is a lightweight, open-source framework built on top of Isaac Sim'). 문서(isaac-sim.github.io/IsaacLab): 'can also run standalone with the Newton physics backend ... without requiring a full Isaac Sim installation'. 표의 '하는 일' 열은 두 페이지의 설명을 한 줄로 줄인 것입니다.",
+  });
+  table(s, [
+    ["역할", "로봇 · 센서 · 장면을 정밀하게 재현하는 시뮬레이터", "그 위에서 로봇 정책을 학습시키는 프레임워크"],
+    ["강점", "높은 충실도의 물리와 사실적인 RTX 렌더링", "GPU로 수천 개 환경을 병렬 실행하는 가벼운 구조"],
+    ["하는 일", "합성 데이터, ROS 2 검증,\n로봇 준비", "강화학습, 모방학습, 모션 플래닝"],
+    ["물리 엔진", "PhysX · Newton", "Isaac Sim PhysX · Newton · OvPhysX\n(Newton은 Warp 기반)"],
+  ], [1.2, 2.9, 2.9], 1.5, ["", "Isaac Sim", "Isaac Lab"], [0.4, 0.95, 0.95, 0.8, 0.65]);
+  summary(s, "Isaac Lab은 Isaac Gym의 후속이에요. Newton 백엔드로는 Isaac Sim 없이 단독으로도 돌 수 있어요.", 5.75, 0.95);
+}
+
+// ---------------------------------------------------------------- 7c RL environment
+{
+  const s = contentSlide({
+    kicker: "ISAAC LAB RL", title: "RL 환경은 이렇게 생겼어요", image: "a3",
+    alt: "정책이 행동을 내면 환경의 휴머노이드가 움직이고, 관측과 보상이 정책으로 돌아오는 강화학습 순환도",
+    source: "Arm Learning Paths 'Train a Humanoid Locomotion Policy with Isaac Lab on DGX Spark', Isaac Lab 문서, NVIDIA 'Getting Started With Isaac Lab' 4장",
+    notes: "근거: learn.arm.com/learning-paths/laptops-and-desktops/dgx_spark_isaac_robotics/4_isaac_rfl/ (환경 ID Isaac-Velocity-Rough-H1-v0, Unitree H1 관절 19개, 거친 지형, Manager-Based, 관측·행동·RL 라이브러리 RSL-RL(PPO), --num_envs 기본 4096, --max_iterations 기본값은 Arm 예시 표에서 1500이지만 H1 PPO 설정과 아래 로그는 3000회입니다). 보상 항목 이름(track_lin_vel_xy_exp, feet_air_time, dof_torques_l2, dof_acc_l2, action_rate_l2, feet_slide, flat_orientation_l2 등)은 같은 페이지의 학습 로그 예시에서 가져왔고, 부호(+/-)는 로그 항목 이름과 일반적인 보상 설계를 따른 요약입니다. 종료 조건 base_contact는 몸통 접촉력 기준이고(Episode_Termination/base_contact), 시간 초과(time_out)도 종료 조건입니다. 토크 페널티(dof_torques_l2) 가중치는 H1 설정에서 0이라 목록에서 뺐습니다. 명령은 Arm 예시(Isaac Lab 2.x 방식)이며 Isaac Lab 3.0에서는 통합 명령으로 바뀌었으니 docs.nvidia.com/isaaclab/isaac-lab/migrating-to-3-0 을 확인하세요. RL 루프 설명: docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-lab/2026-10.0/robot-learning-fundamentals/04-reinforcement-learning.html. 환경 목록은 릴리스마다 바뀔 수 있습니다.",
+  });
+  table(s, [
+    ["과제", "Unitree H1(관절 19개)이 거친 지형에서 속도 명령대로 걷기"],
+    ["관측", "주요 관측: 관절 위치·속도, 몸통 속도, 중력 방향, 속도 명령, 직전 행동(+ 지형 높이 스캔)"],
+    ["행동", "모든 관절의 목표 위치"],
+    ["보상", "속도 추종(+), 발 공중 시간(+), 관절 가속·행동 변화·발 미끄러짐·몸통 기울어짐(-)"],
+    ["종료", "몸통 접촉력이 임계값을 넘으면(넘어짐 신호) 종료, 시간 초과도 종료"],
+  ], [1.1, 5.9], 1.5, ["항목", "Isaac-Velocity-Rough-H1-v0"], [0.4, 0.62, 0.62, 0.45, 0.8, 0.62]);
+  codeBox(s, ["./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py \\", "    --task=Isaac-Velocity-Rough-H1-v0 --headless"], 5.55, 1.25, { title: "학습 시작 명령 (RSL-RL · PPO, Arm 예시 기준)" });
+}
+
+// ---------------------------------------------------------------- 7d RL running
+{
+  const s = contentSlide({
+    kicker: "ISAAC LAB RL", title: "학습이 돌아가는 모습", image: "a4",
+    alt: "수천 개의 휴머노이드가 동시에 걷는 격자에서 경험을 모아 PPO로 정책을 고치고, 다시 격자로 돌려보내는 순환도",
+    source: "Arm Learning Paths 'Train a Humanoid Locomotion Policy with Isaac Lab on DGX Spark'(학습 로그 예시)",
+    notes: "로그는 DGX Spark(Blackwell GB10)에서 학습 초기(반복 15)에 찍힌 예시입니다: Computation 65955 steps/s, Iteration time 1.49s, Mean reward -5.35, Mean episode length 61.42, Episode_Termination/base_contact 1.0 (거의 모두 넘어짐). 같은 페이지는 후반(반복 800~1500)에 거친 지형을 안정적으로 걷고 속도 명령에 반응하며 외란에서 회복한다고 설명합니다. 속도는 GPU·환경 수에 따라 크게 다르므로 소요 시간은 일부러 적지 않았습니다. 4096은 --num_envs 기본값입니다.",
+  });
+  cardStack(s, 1.45, [
+    { title: "한 번의 반복(iteration)", lines: ["수천 개의 H1이 동시에 걸어 보고 경험을 모아요 (기본 4096개).", "모인 경험으로 PPO가 정책을 한 번 고쳐요. 이걸 수백~수천 번 되풀이해요."] },
+    { title: "로그에서 볼 것", lines: ["Mean reward와 Mean episode length가 오르는지", "Episode_Termination/base_contact(넘어짐 신호)가 줄어드는지", "Curriculum/terrain_levels(지형 난이도)가 오르는지"] },
+    { title: "결과 (Arm 예시)", lines: ["후반(반복 800~1500)에는 거친 지형을 걷고 명령에 반응하고 회복했어요. 설정과 시드에 따라 달라요."], accent: C.amber },
+  ], 0.1);
+  codeBox(s, ["Learning iteration 15/3000", "Computation: 65955 steps/s", "Mean reward: -5.35   Mean episode length: 61.42", "Episode_Termination/base_contact: 1.0000   (몸통 접촉 종료)"], 5.55, 1.35, { title: "초기 로그 예시 (DGX Spark, 반복 15)" });
+}
+
+// ---------------------------------------------------------------- 7e learning resources
+{
+  const s = contentSlide({
+    kicker: "LEARN", title: "Isaac Sim · Lab 배우는 곳", image: "a5",
+    alt: "공식 영상, 플레이리스트, 공식 문서, NVIDIA 학습 과정의 네 가지 학습 자료",
+    source: "NVIDIA Omniverse YouTube 채널, Isaac Sim·Isaac Lab 공식 문서, NVIDIA 'Getting Started With Isaac Lab'",
+    notes: "모든 링크는 2026-12-16에 열어 확인했습니다. 영상 제목은 YouTube oEmbed로 확인(채널 NVIDIA Omniverse): 12vqcFywtWQ 'What's New in Isaac Lab | Robotics Office Hours', ybtJxQbj2NE 'NuRec and Isaac Sim | Robotics Office Hours'. 재생목록 PL3jK4xNnlCVcnMqm4Lnqa5Bok4_iP5NsK 'NVIDIA Isaac Lab Office Hours'. 'Complete Tutorial Series'(PLU_rF1cv2oRneZp6fsJ2U2Gsn2jY5F8ve)는 SPARC Lab의 커뮤니티 제작(NVIDIA 공식 아님)이며 #12(휴머노이드 RL 워크플로, 약 8분), #14(커스텀 휴머노이드 과제)가 포함돼 있습니다. #12 직접 링크는 nYtGWwtvnb4(oEmbed로 제목 확인). 영상은 버전이 지나면 화면이 달라질 수 있으니 문서와 함께 보세요.",
+  });
+  cardStack(s, 1.45, [
+    { title: "YouTube · NVIDIA Omniverse 채널", lines: [
+      { text: "What's New in Isaac Lab | Robotics Office Hours", link: "https://www.youtube.com/watch?v=12vqcFywtWQ" },
+      { text: "NuRec and Isaac Sim | Robotics Office Hours", link: "https://www.youtube.com/watch?v=ybtJxQbj2NE" },
+      { text: "재생목록: NVIDIA Isaac Lab Office Hours", link: "https://www.youtube.com/playlist?list=PL3jK4xNnlCVcnMqm4Lnqa5Bok4_iP5NsK" }] },
+    { title: "YouTube · 커뮤니티(SPARC Lab, 비공식)", lines: [
+      { text: "SPARC Lab · Tutorial #12 휴머노이드 RL 워크플로 (약 8분)", link: "https://www.youtube.com/watch?v=nYtGWwtvnb4" },
+      { text: "SPARC Lab · Complete Tutorial Series 재생목록", link: "https://www.youtube.com/playlist?list=PLU_rF1cv2oRneZp6fsJ2U2Gsn2jY5F8ve" }], accent: C.amber },
+    { title: "문서와 강의", lines: [
+      { text: "Isaac Sim 문서 · docs.isaacsim.omniverse.nvidia.com/latest", link: "https://docs.isaacsim.omniverse.nvidia.com/latest/" },
+      { text: "Isaac Lab 문서 · isaac-sim.github.io/IsaacLab", link: "https://isaac-sim.github.io/IsaacLab/" },
+      { text: "NVIDIA Getting Started With Isaac Lab (학습 과정)", link: "https://docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-lab/2026-10.0/index.html" }] },
+  ], 0.14);
+}
+
+// ---------------------------------------------------------------- 7f sim-to-real: why hard
+{
+  const s = contentSlide({
+    kicker: "SIM-TO-REAL", title: "왜 sim-to-real은 어려울까?", image: "a6",
+    alt: "위쪽 시뮬레이션과 아래쪽 현실 사이에 동역학, 관측, 구동·제어, 과제 설정, 소프트웨어의 다섯 가지 차이가 놓인 도식",
+    source: "NVIDIA 'Getting Started With Isaac Lab' 8장 Simulation to Reality, Aljalbout 외 'The Reality Gap in Robotics'(arXiv 2510.20808)",
+    notes: "다섯 가지 분류와 '시뮬레이션 성공은 시험한 조건에서만의 성공' 문장은 docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-lab/2026-10.0/robot-learning-fundamentals/08-simulation-to-reality.html 의 'Locate the Gap'과 Review를 따랐습니다. '휴머노이드가 특히 어려운 이유'는 일반적인 설명으로 저자(작성자)가 정리한 것이며 해당 문서의 문장이 아닙니다. 성능 격차(performance gap)와 현실 격차(reality gap)의 구분도 같은 문서에 있습니다.",
+  });
+  lead(s, "시뮬레이션은 현실의 '근사'일 뿐이에요");
+  cardStack(s, 1.95, [
+    { title: "차이가 생기는 다섯 곳", lines: ["동역학: 질량 · 마찰 · 접촉 · 유연성이 달라요", "관측: 카메라 · 조명 · 센서 잡음 · 지연이 달라요", "구동·제어: 모터 힘 · 백래시 · 제어 지연이 달라요", "과제 설정: 물체 위치 · 형상 · 리셋 오차가 달라요", "소프트웨어: 단위 · 관절 순서 · 제어 주기가 틀려요"] },
+    { title: "휴머노이드는 더 까다로워요 (일반적 설명)", lines: ["두 발로 균형을 잡아서 작은 차이도 넘어짐으로 이어져요.", "넘어지면 하드웨어가 상해서 시행착오를 많이 못 해요."], accent: C.amber },
+    { title: "기억할 점", lines: ["시뮬레이션 성공은 시험한 조건에서만의 성공이에요.", "완벽한 시뮬레이터가 없어도 전이는 가능해요. 차이를 견디면 돼요."], accent: C.amber },
+  ], 0.12);
+}
+
+// ---------------------------------------------------------------- 7g sim-to-real: how to improve
+{
+  const s = contentSlide({
+    kicker: "SIM-TO-REAL", title: "실제 정확도를 높이는 방법", image: "a7",
+    alt: "왼쪽 차이 줄이기와 오른쪽 차이 견디기 두 갈래가 하나로 합쳐져 실기 검증으로 이어지는 도식",
+    source: "NVIDIA 'Getting Started With Isaac Lab' 8장, Isaac Lab 3.0 실기 reach 정책 예제·PhysX↔Newton 정책 전이 문서, arXiv 2510.20808",
+    notes: "근거: 08-simulation-to-reality.html ('Reducing the gap'과 'Overcoming the gap', 시스템 식별·도메인 랜덤화·관측 증강·견고한 정책 설계·적응/미세조정, '인터페이스 오류는 랜덤화로 못 고침', 스크립트 정책을 시뮬과 실기에서 비교). 랜덤화 범위는 그럴듯한 범위로 두고 커리큘럼으로 넓히라는 조언도 같은 문서입니다. 참고 자료: docs.nvidia.com/isaaclab/3.0/resources/sim-2-real-deployment-of-policies-trained-in-isaac-lab/training-a-reach-policy-for-real-robot-deployment (액추에이터·마찰·리셋 랜덤화), docs.nvidia.com/isaaclab/3.0/isaac-lab/transfer-policies-between-phys-x-and-newton. 거치대(gantry) 단계와 다른 시뮬레이터 교차 확인은 실무 권장안으로, 로봇 안전 절차는 제조사 지침을 따르세요.",
+  });
+  cardStack(s, 1.45, [
+    { title: "1  차이 줄이기 (시뮬레이션 쪽)", lines: ["시스템 식별: 실기에서 질량 · 마찰 · 지연 · 모터 응답을 재서 반영해요.", "모터(액추에이터) 모델을 실측으로 보정해요."] },
+    { title: "2  차이 견디기 (정책 쪽)", lines: ["도메인 랜덤화: 마찰 · 질량 · 지연을 그럴듯한 범위에서 바꿔 학습하고, 커리큘럼으로 넓혀요.", "관측 증강 · 특권 정보 빼기 · 관측 이력 · 급한 행동 억제", "실기 데이터로 미세조정도 되지만 느리고 위험할 수 있어요."], accent: C.amber },
+    { title: "3  단계별로 검증하기", lines: ["스크립트 정책으로 시뮬 · 실기의 관측과 행동을 비교해 인터페이스 오류부터 잡아요.", "같은 체크포인트와 인터페이스로 다른 엔진(PhysX ↔ Newton)에서도 걷는지 보고, 실기를 소규모로 시험해요.", "같은 지표(예: 성공률)로 비교해요."] },
+  ], 0.1);
+}
+
 // ---------------------------------------------------------------- 8 deployment
 {
   const s = contentSlide({
@@ -404,7 +539,7 @@ function contentSlide({ kicker, title, source, notes, image, alt }) {
     s.addText(st[1], { x, y: 2.28, w, h: 0.65, margin: 0, align: "center", valign: "top", fontFace: FONT, fontSize: 12, color: "DDE6D0", lineSpacingMultiple: 1.2 });
   });
   cardStack(s, 3.25, [
-    { title: "배포 순서", lines: ["학습된 정책을 TensorRT로 최적화한 뒤 Jetson Thor에 올려요.", "추론에는 VRAM 16GB 이상 GPU가 필요해요 (RTX 4090 · L40 · H100 · Jetson Thor · DGX Spark 등)."] },
+    { title: "배포 순서 (GR00T N1.7 예시)", lines: ["학습된 정책을 TensorRT로 최적화한 뒤 Jetson Thor에 올려요.", "추론에는 VRAM 16GB 이상 GPU가 필요해요 (RTX 4090 · L40 · H100 · Jetson Thor · DGX Spark 등)."] },
     { title: "권장 안전 절차", lines: ["동작 전에 비상정지와 안전 구역부터 확인하고, 시뮬레이션 평가 후 실기를 소규모로 테스트하세요."], accent: C.amber },
   ]);
 }

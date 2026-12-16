@@ -71,5 +71,63 @@ labels = {
     ],
 }
 
+def Ls(k, text, x0, y0, x1, y1, **kw):
+    """Same as L, but the box was read off a preview that was shown k times smaller than 1024 px wide."""
+    return L(text, x0 * k, y0 * k, x1 * k, y1 * k, **kw)
+
+
+K1, K2, K3, K4 = 1.285, 1.359, 1.343, 1.441   # previews of a1..a4 were 796/753/762/710 px wide
+labels.update({
+    "a1": [
+        Ls(K1, "1  불러오기\nURDF · MJCF · CAD · USD", 262, 168, 660, 268, size=13),
+        Ls(K1, "2  시뮬레이션\nPhysX · Newton 물리", 262, 339, 660, 439, size=13),
+        Ls(K1, "3  센서\nRTX 카메라 · 라이다", 262, 510, 660, 610, size=13),
+        Ls(K1, "4  활용\n합성 데이터 · ROS 2 연동", 262, 681, 660, 781, size=13),
+    ],
+    "a2": [
+        Ls(K2, "학습된\n로봇 정책", 15, 175, 262, 245, size=13, align="right"),
+        Ls(K2, "Isaac Lab\n학습 프레임워크", 15, 360, 240, 430, size=13, align="right"),
+        Ls(K2, "Isaac Sim · 시뮬레이터", 175, 552, 580, 578, size=12, align="center"),
+    ],
+    "a3": [
+        Ls(K3, "정책", 262, 76, 500, 104, size=13, align="center"),
+        Ls(K3, "관측", 53, 268, 145, 296, size=13, align="center"),
+        Ls(K3, "행동", 618, 268, 708, 296, size=13, align="center"),
+        Ls(K3, "환경\nH1 휴머노이드", 545, 560, 758, 640, size=13),
+        Ls(K3, "보상", 490, 750, 680, 790, size=13),
+    ],
+    "a4": [
+        Ls(K4, "병렬 환경\n수천 개", 8, 150, 150, 215, size=12, align="right"),
+        Ls(K4, "경험\n모으기", 8, 395, 205, 465, size=12, align="right"),
+        Ls(K4, "PPO로\n정책 개선", 8, 640, 150, 710, size=12, align="right"),
+    ],
+    "a5": [
+        L("공식 영상", 82, 258, 450, 302, size=14, align="center"),
+        L("재생목록", 575, 258, 942, 302, size=14, align="center"),
+        L("공식 문서", 82, 628, 450, 672, size=14, align="center"),
+        L("학습 과정", 575, 628, 942, 672, size=14, align="center"),
+    ],
+    "a6": [
+        L("시뮬레이션", 480, 48, 840, 88, size=13, align="right"),
+        L("종류", 425, 380, 600, 440, size=12, align="center"),
+        L("동역학", 425, 455, 600, 515, size=12, align="center"),
+        L("관측", 425, 530, 600, 590, size=12, align="center"),
+        L("구동", 425, 605, 600, 665, size=12, align="center"),
+        L("과제", 425, 680, 600, 740, size=12, align="center"),
+        L("소프트웨어", 425, 755, 600, 815, size=12, align="center"),
+        L("현실  실제 로봇", 205, 852, 480, 892, size=13),
+    ],
+    "a7": [
+        L("차이 줄이기\n현실에 맞춤", 255, 195, 470, 290, size=13),
+        L("차이 견디기\n정책을 튼튼하게", 672, 195, 950, 290, size=13),
+        L("시스템 식별\n실측으로 보정", 215, 395, 462, 520, size=12),
+        L("액추에이터\n모델 보정", 228, 612, 462, 735, size=12),
+        L("도메인\n랜덤화", 675, 395, 920, 520, size=12),
+        L("견고한\n정책 설계", 675, 612, 920, 735, size=12),
+        L("실기 검증\n같은 지표로 비교", 232, 880, 445, 1010, size=13),
+    ],
+})
+
+
 OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=2), encoding="utf-8")
 print("wrote", OUT)
