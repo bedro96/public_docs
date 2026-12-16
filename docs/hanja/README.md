@@ -13,7 +13,8 @@ cd hanja
 python3 tools/validate_content.py          # data/content/*.json 검증 (214개, 오류 0건이어야 함)
 python3 tools/gen_strokes.py               # 필순 이미지 (images/strokes)
 python3 tools/gen_images.py                # 표지/간지/부수별 삽화 (MAI-Image-2.6-Flash, 재개 가능)
-cd deck && node build.js                   # ../한자_부수_박살내기_KO_v1.pptx
+cd deck && node build.js                   # ../한자_부수_박살내기_KO_v1.pptx (끝에 fix-portrait.js가 노트 페이지도 세로로 맞춤)
+node fix-portrait.js ../한자_부수_박살내기_KO_v1.pptx   # 이미 만든 pptx만 고칠 때 (여러 번 실행해도 안전)
 ./render.sh ../한자_부수_박살내기_KO_v1.pptx out/img 0   # PDF만 (dpi 0)
 ```
 

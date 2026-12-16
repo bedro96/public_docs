@@ -345,4 +345,9 @@ pptx.author = "Microsoft Korea STU";
 pptx.company = "Microsoft Korea STU";
 pptx.title = "한자 부수 박살내기";
 pages.forEach((p, i) => p.draw(pptx.addSlide(), i + 1));
-pptx.writeFile({ fileName: OUT }).then(() => console.log(`wrote ${OUT}: ${pages.length} pages, ${coveredNos.size}/${totalRad} radicals`));
+// pptxgenjs always writes a landscape notes page; make it portrait too so the deck stays vertical in
+// presentation/notes views (see fix-portrait.js).
+pptx
+  .writeFile({ fileName: OUT })
+  .then((f) => require("./fix-portrait.js").fix(f))
+  .then(() => console.log(`wrote ${OUT}: ${pages.length} pages, ${coveredNos.size}/${totalRad} radicals`));
