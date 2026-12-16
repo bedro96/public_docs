@@ -1,0 +1,703 @@
+[
+  {
+    "no": 94,
+    "char": "犬",
+    "hun_eum": "개 견",
+    "names": "개견, 개사슴록변(犭)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 몸이 날렵하고 꼬리를 말아 올린 개를 옆에서 본 모양이다. 전서를 거치며 선이 단순해져 해서는 大에 점이 붙은 꼴이 되었다.",
+    "variants": [
+      {"form": "犭", "name": "개사슴록변", "where": "왼쪽(변)", "example": "狂"}
+    ],
+    "family": [
+      {"char": "狂", "hun_eum": "미칠 광", "why": "개(犭)가 날뛰듯 미침, 王은 음 요소"},
+      {"char": "猛", "hun_eum": "사나울 맹", "why": "개(犭)처럼 사납게 덤빔, 孟은 음 요소"},
+      {"char": "獨", "hun_eum": "홀로 독", "why": "개(犭)는 무리 짓지 않고 홀로 지낸다는 설"},
+      {"char": "獵", "hun_eum": "사냥 렵", "why": "개(犭)를 앞세운 사냥, 巤은 음 요소"},
+      {"char": "獄", "hun_eum": "옥 옥", "why": "개 둘이 다투듯 송사가 벌어지는 곳 → 감옥이라는 설"}
+    ],
+    "words": [
+      {"word": "愛犬", "reading": "애견", "meaning": "아끼고 사랑하는 개"},
+      {"word": "猛獸", "reading": "맹수", "meaning": "성질이 사나운 짐승"},
+      {"word": "獨立", "reading": "독립", "meaning": "홀로 섬, 남에게 매이지 않음"},
+      {"word": "犯罪", "reading": "범죄", "meaning": "법을 어긴 잘못된 행위"}
+    ],
+    "tips": [
+      "이렇게 연상해 보자: 犬은 大(큰 대)에 점 하나 — 큰 몸 위로 쫑긋 솟은 귀 하나가 개다.",
+      "연상: 왼쪽에 犭이 붙으면 짐승·사나움·사냥 뜻을 먼저 떠올리자 — 狂·猛·獵·獄."
+    ],
+    "confusable": [
+      {"char": "太", "diff": "점이 오른쪽 위면 犬, 아래 가운데면 太, 점이 없으면 大"}
+    ],
+    "expand": "교육용 1800자 중 13자. 犭이 보이면 짐승·사냥·사나움: 狼·猿·狐·狩 같은 3,000자 글자가 풀린다",
+    "scene": "A lean dog seen in profile, standing alert with ears up, mouth slightly open and tail curled upward, on a simple grassy field"
+  },
+  {
+    "no": 93,
+    "char": "牛",
+    "hun_eum": "소 우",
+    "names": "소우(변), 소우변(牜)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 소의 머리를 정면에서 본 모양으로, 양쪽으로 굽어 솟은 뿔이 가장 눈에 띈다. 이 뿔과 얼굴이 단순해져 해서의 네 획이 되었다.",
+    "variants": [
+      {"form": "牜", "name": "소우변", "where": "왼쪽(변)", "example": "物"}
+    ],
+    "family": [
+      {"char": "牧", "hun_eum": "칠 목", "why": "소(牜)를 막대 든 손(攵)으로 몰아 기름"},
+      {"char": "物", "hun_eum": "물건 물", "why": "소(牜)+勿(음): 본뜻은 얼룩소, 뒤에 '물건'"},
+      {"char": "特", "hun_eum": "특별할 특", "why": "소(牜)+寺(음): 본뜻은 수소 → 뛰어나다"},
+      {"char": "牽", "hun_eum": "끌 견", "why": "소(牛)를 줄(冖)에 매어 끎, 玄은 음 요소"}
+    ],
+    "words": [
+      {"word": "牛乳", "reading": "우유", "meaning": "소의 젖"},
+      {"word": "牧場", "reading": "목장", "meaning": "가축을 놓아 기르는 곳"},
+      {"word": "特別", "reading": "특별", "meaning": "보통과 다르게 두드러짐"},
+      {"word": "牽引", "reading": "견인", "meaning": "끌어당김, 끌고 감"}
+    ],
+    "tips": [
+      "연상: 소를 앞에서 보면 뿔이 양옆으로 나온다 — 牛 윗부분의 ノ와 가로획이 뿔이다.",
+      "연상: 변이 되면 아래 가로획이 오른쪽 위로 치켜 올라가 牜 — 牧·物·特은 소·가축 계열."
+    ],
+    "confusable": [
+      {"char": "羊", "diff": "羊은 위에 丷가 있고 가로획이 셋, 牛는 ノ 하나에 가로획 둘"}
+    ],
+    "expand": "교육용 1800자엔 5자뿐이나 牜은 소·제물의 표지 — 牲·犧(희생), 牢(우리 뢰)로 이어진다",
+    "scene": "A head-on view of an ox with two wide horns curving outward, calm face and broad muzzle, plain background"
+  },
+  {
+    "no": 123,
+    "char": "羊",
+    "hun_eum": "양 양",
+    "names": "양양, 양머리",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 아래로 굽은 두 뿔과 가는 얼굴을 정면에서 그린 양의 머리다. 양은 순하고 제물로 쓰여 美·善·義·祥처럼 좋은 뜻의 글자에 들어간다.",
+    "variants": [],
+    "family": [
+      {"char": "美", "hun_eum": "아름다울 미", "why": "큰(大) 양이 보기 좋아 '아름답다'가 됐다는 설"},
+      {"char": "群", "hun_eum": "무리 군", "why": "양은 무리 짓는 짐승, 君(음)과 합쳐 '무리'"},
+      {"char": "義", "hun_eum": "옳을 의", "why": "제물 羊과 의식 도구 我: 바른 도리라는 설"},
+      {"char": "善", "hun_eum": "착할 선", "why": "羊(길한 것)에 말(口)이 더해져 착하다는 설"},
+      {"char": "養", "hun_eum": "기를 양", "why": "먹을 것에 羊(음)을 더해 '기르다'"}
+    ],
+    "words": [
+      {"word": "羊毛", "reading": "양모", "meaning": "양의 털, 모직의 원료"},
+      {"word": "美術", "reading": "미술", "meaning": "아름다움을 표현하는 예술"},
+      {"word": "群衆", "reading": "군중", "meaning": "한곳에 모인 많은 사람"},
+      {"word": "正義", "reading": "정의", "meaning": "올바른 도리"}
+    ],
+    "tips": [
+      "이렇게 연상해 보자: 羊의 윗부분 丷는 휜 뿔, 아래 가로획은 몸통 — 양은 '순하고 좋은 것'.",
+      "美·義·養 위에 얹힌 羊은 아래 세로획이 빠진 꼴. 羊이 보이면 좋음·옳음·착함부터 의심하자."
+    ],
+    "confusable": [
+      {"char": "牛", "diff": "윗머리가 丷로 갈라져 있으면 양, ノ 하나로 곧으면 소"}
+    ],
+    "expand": "교육용 1800자엔 4자뿐이나 美·善·義·養·祥·羞처럼 羊이 위에 얹힌 글자가 3,000자까지 이어진다",
+    "scene": "A sheep seen from the front with two thick horns curling down on either side of a gentle face, standing in a quiet meadow"
+  },
+  {
+    "no": 152,
+    "char": "豕",
+    "hun_eum": "돼지 시",
+    "names": "돼지시(밑)",
+    "usage": "limited",
+    "usage_note": "豕 단독은 드물고 家·豚·逐 등 글자 속에 쓰임",
+    "formation": "상형",
+    "origin": "갑골문은 머리를 숙이고 배가 불룩하며 꼬리가 짧은 돼지의 옆모습이다. 해서에서는 머리·배·다리가 몇 개의 획으로 압축되었다.",
+    "variants": [],
+    "family": [
+      {"char": "家", "hun_eum": "집 가", "why": "지붕(宀) 아래 돼지(豕): 돼지를 기르던 집이라는 설"},
+      {"char": "豚", "hun_eum": "돼지 돈", "why": "고기(月)+豕: 제사에 바치던 새끼 돼지"},
+      {"char": "豪", "hun_eum": "호걸 호", "why": "털 억센 돼지 뜻에서 '호걸'로, 高(생략)는 음"},
+      {"char": "逐", "hun_eum": "쫓을 축", "why": "달아나는 돼지(豕)를 쫓아감(辶) → 쫓다"}
+    ],
+    "words": [
+      {"word": "豚肉", "reading": "돈육", "meaning": "돼지고기"},
+      {"word": "豪傑", "reading": "호걸", "meaning": "기개 있고 뛰어난 사람"},
+      {"word": "家庭", "reading": "가정", "meaning": "한집안을 이루는 가족의 생활 터전"},
+      {"word": "逐出", "reading": "축출", "meaning": "쫓아냄"}
+    ],
+    "tips": [
+      "연상: 宀 아래 豕가 있으면 家 — 집에서 돼지를 치던 시절을 떠올리면 '집 가'가 쉽다.",
+      "象·豫는 豕부에 실려 있으나 豕가 들어 있진 않다. 豕가 든 글자는 家·豚·豪·逐이다."
+    ],
+    "confusable": [
+      {"char": "豸", "diff": "豕는 살진 가축 돼지, 豸는 등을 낮춘 날렵한 맹수(豹·貓)"}
+    ],
+    "expand": "교육용 1800자 중 豕부는 豚·象·豪·豫 4자. 家·逐에도 豕가 들어 있어 함께 읽으면 활용이 넓다",
+    "scene": "A plump pig seen in profile with a round belly, short curly tail and lowered head, standing on soft ground"
+  },
+  {
+    "no": 153,
+    "char": "豸",
+    "hun_eum": "해태 치",
+    "names": "갖은돼지시변",
+    "usage": "limited",
+    "usage_note": "단독으로 쓰이지 않고 豹·貓·貌 같은 글자에만 남음",
+    "formation": "상형",
+    "origin": "입을 벌리고 등을 낮춰 먹잇감을 노리는 맹수의 옆모습이라고 설문해자는 풀이한다. 豹·貓·貂처럼 날렵한 육식 짐승 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "貌", "hun_eum": "모양 모", "why": "皃(얼굴 모양)에 豸를 더함, 豸는 음이라는 설"},
+      {"char": "豹", "hun_eum": "표범 표", "why": "豸(맹수)+勺(음): 얼룩무늬 맹수 표범"},
+      {"char": "貓", "hun_eum": "고양이 묘", "why": "豸(맹수)+苗(음): 작은 맹수 고양이"},
+      {"char": "豺", "hun_eum": "승냥이 시", "why": "豸(맹수)+才(음): 이리 닮은 승냥이"}
+    ],
+    "words": [
+      {"word": "外貌", "reading": "외모", "meaning": "겉으로 드러난 모습"},
+      {"word": "美貌", "reading": "미모", "meaning": "아름다운 얼굴 모습"},
+      {"word": "豹變", "reading": "표변", "meaning": "표범 무늬처럼 확 달라짐"},
+      {"word": "豺狼", "reading": "시랑", "meaning": "승냥이와 이리, 포악한 자"}
+    ],
+    "tips": [
+      "연상: 豸는 먹잇감을 노리는 맹수 — 豹·豺·貂는 날렵한 육식 짐승 이름 묶음으로 외우자.",
+      "연상: 貓는 豸에 苗(묘)가 붙어 소리가 그대로 '묘' — 음 요소를 읽으면 이름이 나온다."
+    ],
+    "confusable": [
+      {"char": "豕", "diff": "豕는 집돼지, 豸는 야생 맹수 — 豚·家와 豹·貌의 부수가 다르다"}
+    ],
+    "expand": "교육용 1800자엔 貌 하나. 3,000자에선 豹·貂·豺·貓 같은 맹수 이름이 豸+음으로 읽힌다",
+    "scene": "A sleek leopard crouching low with its back arched and mouth open, stalking prey through short grass"
+  },
+  {
+    "no": 198,
+    "char": "鹿",
+    "hun_eum": "사슴 록",
+    "names": "사슴록(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 가지 진 큰 뿔과 긴 다리를 가진 사슴(수컷)의 옆모습이다. 해서에서는 뿔·머리가 위쪽, 몸통과 다리가 아래쪽 획으로 굳어졌다.",
+    "variants": [],
+    "family": [
+      {"char": "麗", "hun_eum": "고울 려", "why": "나란한 뿔(丽)을 단 사슴(鹿)처럼 곱다는 설"},
+      {"char": "塵", "hun_eum": "티끌 진", "why": "사슴(鹿) 떼가 달리며 흙(土)을 일으킴 → 티끌"},
+      {"char": "慶", "hun_eum": "경사 경", "why": "사슴 가죽(鹿 생략) 예물로 축하한다는 설"},
+      {"char": "麓", "hun_eum": "산기슭 록", "why": "숲(林)이 뜻, 鹿은 음: 산자락의 숲 → 기슭"},
+      {"char": "麒", "hun_eum": "기린 기", "why": "鹿+其(음): 상상 속 상서로운 짐승 麒麟의 앞 글자"}
+    ],
+    "words": [
+      {"word": "鹿茸", "reading": "녹용", "meaning": "사슴의 새로 돋은 뿔, 보약재"},
+      {"word": "華麗", "reading": "화려", "meaning": "빛나고 아름다움"},
+      {"word": "粉塵", "reading": "분진", "meaning": "공기 중에 떠다니는 가루 먼지"},
+      {"word": "慶祝", "reading": "경축", "meaning": "경사를 기뻐하며 축하함"}
+    ],
+    "tips": [
+      "연상: 사슴이 달려 흙(土)을 날리면 塵, 숲(林) 가장자리에 서면 麓 — 鹿이 놓인 자리로 뜻을 읽자.",
+      "소리 규칙: 鹿은 '록'이지만 단어 첫머리에선 두음법칙으로 '녹용'. 麗도 麗人(여인)처럼 '려→여'."
+    ],
+    "confusable": [
+      {"char": "麻", "diff": "麻(삼 마)는 广 밑에 木이 둘(林), 鹿은 广 밑에 比 비슷한 두 다리"}
+    ],
+    "expand": "교육용 1800자 중 鹿 부수는 2자뿐이나 慶(생략형)·塵·麓·麒·麟까지 사슴 계열이 이어진다",
+    "scene": "A stag standing in profile with large branching antlers and slender legs, in a quiet forest clearing at dawn"
+  },
+  {
+    "no": 187,
+    "char": "馬",
+    "hun_eum": "말 마",
+    "names": "말마(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 긴 얼굴·갈기·네 다리·꼬리를 세로로 세워 그린 말이다. 해서 馬는 위쪽이 머리와 갈기, 아래 네 점(灬)이 다리를 나타낸다.",
+    "variants": [],
+    "family": [
+      {"char": "騎", "hun_eum": "말 탈 기", "why": "말(馬)에 올라탐, 奇(기)는 음 요소"},
+      {"char": "驚", "hun_eum": "놀랄 경", "why": "말(馬)이 놀라 날뜀 → 놀람, 敬은 음 요소"},
+      {"char": "驛", "hun_eum": "역 역", "why": "말(馬)을 갈아타던 역참, 睪은 음 요소"},
+      {"char": "驅", "hun_eum": "몰 구", "why": "말(馬)을 몰아 달림, 區는 음 요소"},
+      {"char": "騷", "hun_eum": "떠들 소", "why": "말(馬)이 날뛰어 소란, 蚤는 음 요소"}
+    ],
+    "words": [
+      {"word": "競馬", "reading": "경마", "meaning": "말을 달려 승부를 겨루는 일"},
+      {"word": "騎士", "reading": "기사", "meaning": "말을 탄 무사"},
+      {"word": "驛舍", "reading": "역사", "meaning": "역으로 쓰는 건물"},
+      {"word": "驚異", "reading": "경이", "meaning": "놀랍고 신기한 일"}
+    ],
+    "tips": [
+      "연상: 馬 아래 네 점(灬)은 불이 아니라 말발굽 — 달리는 네 다리를 점으로 찍었다고 보자.",
+      "연상: 騎(기)는 馬+奇(기) — 말을 타 보니 신기(奇)하다. 오른쪽 음만 읽어도 절반은 푼다."
+    ],
+    "confusable": [
+      {"char": "鳥", "diff": "鳥는 머리가 白처럼 눈 칸이 있는 꼴, 馬는 가로획이 갈기처럼 늘어선 꼴"}
+    ],
+    "expand": "교육용 1800자 중 馬 계열 8자. 駐·駕·驕·駿·騙처럼 馬+음 글자가 3,000자에 두루 퍼져 있다",
+    "scene": "A horse galloping in profile with a flowing mane and long tail, all four legs extended, across an open plain"
+  },
+  {
+    "no": 208,
+    "char": "鼠",
+    "hun_eum": "쥐 서",
+    "names": "쥐서",
+    "usage": "limited",
+    "usage_note": "쥐 등 작은 짐승 이름 글자와 성어에 한정",
+    "formation": "상형",
+    "origin": "굴에 사는 작은 짐승을 본뜬 상형. 이빨 드러난 머리(臼 꼴)와 긴 꼬리를 그렸다고 설문해자는 풀이한다.",
+    "variants": [],
+    "family": [
+      {"char": "鼬", "hun_eum": "족제비 유", "why": "鼠+由(음): 쥐를 잡아먹는 족제비"},
+      {"char": "鼴", "hun_eum": "두더지 언", "why": "鼠+匽(음): 땅속에 굴 파는 두더지"},
+      {"char": "鼯", "hun_eum": "날다람쥐 오", "why": "鼠+吾(음): 날개막으로 나는 날다람쥐"}
+    ],
+    "words": [
+      {"word": "窮鼠", "reading": "궁서", "meaning": "궁지에 몰린 쥐"},
+      {"word": "鼠蹊部", "reading": "서혜부", "meaning": "다리와 아랫배 사이, 사타구니"}
+    ],
+    "tips": [
+      "연상: 臼 같은 머리에 앞니가 툭 튀어나온 쥐, 아래로 길게 늘어진 획은 꼬리라고 외워 보자."
+    ],
+    "confusable": [
+      {"char": "鼻", "diff": "鼻는 위가 自(코 모양), 鼠는 위가 臼 꼴(이빨 드러난 머리)"}
+    ],
+    "expand": "교육용 1800자에 없는 부수. 鼠로 窮鼠·鼠蹊를 읽고, 鼬·鼴 같은 짐승 이름은 鼠+음으로 푼다",
+    "scene": "A small rat seen from the side with prominent front teeth, rounded back and a long thin tail, sniffing beside a burrow hole"
+  },
+  {
+    "no": 141,
+    "char": "虍",
+    "hun_eum": "범의 문채 호",
+    "names": "범호엄, 범호밑",
+    "usage": "limited",
+    "usage_note": "虍 단독은 안 쓰고 虎·處·虛·號의 윗부분에 쓰임",
+    "formation": "상형",
+    "origin": "갑골문 虎는 입 벌린 호랑이 머리와 줄무늬를 세로로 그린 꼴이다. 虍는 그 윗부분만 따서 부수로 쓰며, 아래에 儿이 붙으면 虎가 된다.",
+    "variants": [],
+    "family": [
+      {"char": "虎", "hun_eum": "범 호", "why": "虍(머리·무늬)+儿(다리 꼴): 호랑이 전체 모양"},
+      {"char": "處", "hun_eum": "곳 처", "why": "걸음(夂) 멈추고 안석(几)에 앉음, 虍는 음"},
+      {"char": "虛", "hun_eum": "빌 허", "why": "본뜻 큰 언덕(丘) → 텅 빈 터, 虍는 음 요소"},
+      {"char": "號", "hun_eum": "이름 호", "why": "부르짖는 소리+虎: 범 울음처럼 크게 부름"},
+      {"char": "虐", "hun_eum": "모질 학", "why": "범(虍)이 발톱으로 사람을 해침 → 모질다는 설"}
+    ],
+    "words": [
+      {"word": "虛榮", "reading": "허영", "meaning": "겉만 번지르르한 영광을 좇음"},
+      {"word": "處理", "reading": "처리", "meaning": "일을 정리해 마무름"},
+      {"word": "虐待", "reading": "학대", "meaning": "몹시 괴롭히고 못살게 굶"},
+      {"word": "信號", "reading": "신호", "meaning": "약속된 표시로 뜻을 전함"}
+    ],
+    "tips": [
+      "연상: 虍는 호랑이의 이마와 줄무늬. 글자 머리에 얹혀 있으면 범(虎) 가족이라고 외우자.",
+      "소리 힌트: 號(호)·虛(허)는 虍·虎가 소리를 맡아 ㅎ으로 시작한다. 處(처)는 예외."
+    ],
+    "confusable": [
+      {"char": "虎", "diff": "虎는 虍 아래에 儿(다리)이 붙은 낱글자, 虍는 그 윗부분만 따로 부르는 부수 이름"}
+    ],
+    "expand": "교육용 1800자 중 4자(虎·處·虛·號). 虐·虜(포로 로)처럼 머리에 얹혀 뜻·소리를 돕는 글자도 있다",
+    "scene": "A tiger in profile crouching with bold stripes on its forehead and body, mouth open showing fangs, among tall grass"
+  },
+  {
+    "no": 148,
+    "char": "角",
+    "hun_eum": "뿔 각",
+    "names": "뿔각(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문·금문은 끝이 뾰족하고 몸통에 결이 있는 속 빈 짐승 뿔을 그렸다. 해서의 윗부분 ⺈은 뿔끝, 아래 用 꼴은 뿔의 결로 볼 수 있다.",
+    "variants": [],
+    "family": [
+      {"char": "解", "hun_eum": "풀 해", "why": "칼(刀)로 소(牛)의 뿔(角)을 떼어냄 → 가르다·풀다"},
+      {"char": "觸", "hun_eum": "닿을 촉", "why": "뿔(角)로 들이받아 닿음, 蜀은 음 요소"},
+      {"char": "衡", "hun_eum": "저울대 형", "why": "소 뿔(角)에 가로 댄 나무 → 저울대라는 설"},
+      {"char": "觴", "hun_eum": "잔 상", "why": "뿔(角)로 만든 술잔, 昜은 음 요소"}
+    ],
+    "words": [
+      {"word": "角度", "reading": "각도", "meaning": "두 선이 벌어진 정도"},
+      {"word": "解決", "reading": "해결", "meaning": "얽힌 일을 풀어 끝맺음"},
+      {"word": "接觸", "reading": "접촉", "meaning": "서로 맞닿음"},
+      {"word": "均衡", "reading": "균형", "meaning": "한쪽으로 기울지 않고 고름"}
+    ],
+    "tips": [
+      "연상: 解 = 刀 + 牛 + 角. 칼로 소 뿔을 떼어 내는 장면을 그려 보면 '풀다·나누다'가 남는다.",
+      "角은 뿔 끝 → 모서리 → 각도로 뜻이 번졌다. 三角·直角처럼 '각'이면 뾰족한 끝을 떠올리자."
+    ],
+    "confusable": [
+      {"char": "用", "diff": "角 아랫부분은 用과 같지만 맨 위에 뿔끝 ⺈이 얹혀 있다"}
+    ],
+    "expand": "교육용 1800자엔 角·解·觸 3자. 衡·觴·觚(술잔 고)처럼 角이 든 글자가 3,000자에서 이어진다",
+    "scene": "A single hollow animal horn, curved and tapering to a sharp tip with fine ridges along its surface, lying on a plain surface"
+  },
+  {
+    "no": 114,
+    "char": "禸",
+    "hun_eum": "짐승 발자국 유",
+    "names": "짐승발자국유",
+    "usage": "archaic",
+    "usage_note": "단독으로 안 쓰이고 禽·萬·禹 속에만 남음",
+    "formation": "상형",
+    "origin": "짐승의 발과 발자국을 본뜬 상형이라고 설문해자는 풀이한다. 지금은 禽·萬·禹 같은 글자의 한 부분으로만 남았다.",
+    "variants": [],
+    "family": [
+      {"char": "禽", "hun_eum": "새 금", "why": "짐승 발(禸 꼴)+今(음): 잡은 짐승, 특히 날짐승"},
+      {"char": "萬", "hun_eum": "일만 만", "why": "본래 전갈 그림, 아래 禸 꼴은 꼬리·발이라는 설"},
+      {"char": "禹", "hun_eum": "임금 우", "why": "설문해자는 벌레 모양 상형이라 하며 禸을 따른다 함"}
+    ],
+    "words": [
+      {"word": "禽獸", "reading": "금수", "meaning": "날짐승과 길짐승"},
+      {"word": "家禽", "reading": "가금", "meaning": "집에서 기르는 닭·오리 등"}
+    ],
+    "tips": [
+      "연상: 禽은 위의 人이 아래 짐승 발자국(禸 꼴)을 쫓는 모양 — 사냥꾼이 발자국을 따라가 잡는다."
+    ],
+    "confusable": [
+      {"char": "內", "diff": "內는 冂 안에 入, 禸는 冂 안에 厶 — 들어가면 內, 발자국이면 禸"}
+    ],
+    "expand": "교육용 1800자엔 禽·萬뿐. 禸는 단독으로 안 쓰고 禽·禹·萬의 아랫부분에 흔적만 남는다",
+    "scene": "Large animal paw prints pressed into soft mud, each with four toes and a rounded pad, trailing across the ground"
+  },
+  {
+    "no": 165,
+    "char": "釆",
+    "hun_eum": "분별할 변",
+    "names": "분별할변",
+    "usage": "archaic",
+    "usage_note": "단독으론 안 쓰고 番·釋·悉 속에만 남음",
+    "formation": "상형",
+    "origin": "짐승 발톱 자국이 갈라져 찍힌 모양에서 '나누어 가린다'는 뜻이 나왔다고 설문해자는 풀이한다.",
+    "variants": [],
+    "family": [
+      {"char": "番", "hun_eum": "차례 번", "why": "釆(발톱)+田(발바닥): 본뜻 짐승 발, 뒤에 '차례'"},
+      {"char": "釋", "hun_eum": "풀 석", "why": "釆(가름)+睪(음): 하나하나 가려 풀어냄"},
+      {"char": "悉", "hun_eum": "다 실", "why": "마음(心)으로 낱낱이 가려(釆) 다 앎 → 다"}
+    ],
+    "words": [
+      {"word": "番號", "reading": "번호", "meaning": "차례를 나타내는 숫자"},
+      {"word": "解釋", "reading": "해석", "meaning": "뜻을 풀어 밝힘"}
+    ],
+    "tips": [
+      "연상: 米 위에 ノ가 얹힌 꼴이 釆 — 쌀알이 아니라 짐승 발톱이 갈라진 자국이라 외우자."
+    ],
+    "confusable": [
+      {"char": "米", "diff": "釆는 米 위에 ノ 한 획이 더 얹힌 꼴, 米는 점 둘(丷)이 맨 위"}
+    ],
+    "expand": "교육용 1800자엔 釋 하나. 番·審(살필 심)·悉처럼 글자 윗부분에 숨은 釆을 찾으면 뜻이 이어진다",
+    "scene": "A row of animal claw prints with splayed toes pressed into damp soil, seen from above"
+  },
+  {
+    "no": 196,
+    "char": "鳥",
+    "hun_eum": "새 조",
+    "names": "새조(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 부리와 머리깃, 몸통, 날개, 긴 꼬리를 갖춘 새의 옆모습이다. 해서 鳥에서 머리 속 가로획은 눈, 아래 네 점(灬)은 꼬리와 발이 변한 것이다.",
+    "variants": [],
+    "family": [
+      {"char": "鳴", "hun_eum": "울 명", "why": "새(鳥)가 입(口)으로 욺 → 울다, 소리 내다"},
+      {"char": "鳳", "hun_eum": "봉황 봉", "why": "鳥+凡(음): 상상 속 상서로운 새 봉황"},
+      {"char": "鶴", "hun_eum": "학 학", "why": "鳥+隺(음): 목과 다리가 긴 새, 두루미"},
+      {"char": "鷄", "hun_eum": "닭 계", "why": "鳥+奚(음): 새벽을 알리는 새, 닭"},
+      {"char": "鴻", "hun_eum": "기러기 홍", "why": "鳥+江(음): 크고 멀리 나는 기러기"}
+    ],
+    "words": [
+      {"word": "一石二鳥", "reading": "일석이조", "meaning": "한 가지 일로 두 가지 이득"},
+      {"word": "悲鳴", "reading": "비명", "meaning": "놀라거나 위급할 때 지르는 소리"},
+      {"word": "鶴首苦待", "reading": "학수고대", "meaning": "학처럼 목을 빼고 몹시 기다림"},
+      {"word": "鳥瞰圖", "reading": "조감도", "meaning": "높은 곳에서 내려다본 그림"}
+    ],
+    "tips": [
+      "연상: 鳥 속의 가로획 하나는 새의 눈. 이 눈을 지우면 까마귀 烏 — 온몸이 검어 눈이 안 보인다.",
+      "鳥가 변으로 붙으면 새 이름이고 나머지가 음: 鶴은 隺(학)과 소리가 같다. 오른쪽부터 읽어 보자."
+    ],
+    "confusable": [
+      {"char": "烏", "diff": "烏(까마귀 오)는 鳥에서 눈 획 하나가 빠진 꼴 — 검어서 눈이 안 보인다고 외움"}
+    ],
+    "expand": "교육용 1800자 중 6자. 3,000자에선 鴨(오리)·鷗(갈매기)·鷹(매)·鵲(까치) 같은 새 이름이 鳥+음 구조",
+    "scene": "A long-tailed bird perched on a branch in profile with its beak open and wings folded, against a pale sky"
+  },
+  {
+    "no": 172,
+    "char": "隹",
+    "hun_eum": "새 추",
+    "names": "새추(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 鳥처럼 새를 옆에서 그린 모양이다. 설문해자는 꼬리 짧은 새를 隹, 긴 새를 鳥로 나누지만 본래 한 글자에서 갈라졌다는 설이 있다.",
+    "variants": [],
+    "family": [
+      {"char": "集", "hun_eum": "모을 집", "why": "새(隹)가 나무(木) 위에 모여 앉음 → 모이다"},
+      {"char": "雙", "hun_eum": "쌍 쌍", "why": "새 두 마리(雔)를 손(又)에 쥠 → 둘, 짝"},
+      {"char": "雄", "hun_eum": "수컷 웅", "why": "隹+厷(음): 새의 수컷 → 수컷, 뛰어남"},
+      {"char": "雜", "hun_eum": "섞일 잡", "why": "옷(衣)에 여러 빛을 모아(集) 지음 → 섞임"},
+      {"char": "難", "hun_eum": "어려울 난", "why": "본래 새 이름 글자를 빌려 쓴 '어렵다'라는 설"}
+    ],
+    "words": [
+      {"word": "集中", "reading": "집중", "meaning": "한곳으로 모음"},
+      {"word": "雙方", "reading": "쌍방", "meaning": "서로 맞선 양쪽"},
+      {"word": "英雄", "reading": "영웅", "meaning": "재능과 용기가 뛰어난 사람"},
+      {"word": "複雜", "reading": "복잡", "meaning": "여러 가지가 얽히고 섞임"}
+    ],
+    "tips": [
+      "이렇게 연상해 보자: 木 위에 隹가 앉으면 集, 隹 둘을 손(又)에 쥐면 雙 — 그림 그대로 읽힌다.",
+      "雖·離·難은 새 이름 글자를 빌려 쓴 것이라는 설이 있어, 隹가 있어도 새 뜻이 아닐 수 있다."
+    ],
+    "confusable": [
+      {"char": "鳥", "diff": "鳥(11획)는 꼬리 긴 새, 隹(8획)는 꼬리 짧은 새 — 설문해자의 구분"}
+    ],
+    "expand": "교육용 1800자 중 9자(集·雙·雄·難…). 雀(참새)·雉(꿩)·隼(매)처럼 짧은꼬리 새 이름도 隹+음",
+    "scene": "A small plump bird with a short tail perched on a bare branch in profile, round body and tiny pointed beak"
+  },
+  {
+    "no": 124,
+    "char": "羽",
+    "hun_eum": "깃 우",
+    "names": "깃우(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문·금문은 새의 날개깃 두 장을 나란히 그린 모양이다. 해서 羽도 깃 둘이 짝을 이룬 꼴로, '깃털·날개'를 뜻한다.",
+    "variants": [],
+    "family": [
+      {"char": "習", "hun_eum": "익힐 습", "why": "어린 새가 날개(羽)를 거듭 퍼덕여 나는 법을 익힘"},
+      {"char": "翼", "hun_eum": "날개 익", "why": "羽+異(음): 새의 날개 → 돕다"},
+      {"char": "翁", "hun_eum": "늙은이 옹", "why": "公(음)+羽: 본뜻 목덜미 털 → 늙은이"},
+      {"char": "翔", "hun_eum": "날 상", "why": "羊(음)+羽: 날개를 펴고 빙빙 남"},
+      {"char": "翠", "hun_eum": "물총새 취", "why": "羽+卒(음): 푸른 깃의 물총새 → 비췻빛"}
+    ],
+    "words": [
+      {"word": "羽化", "reading": "우화", "meaning": "번데기가 날개 돋아 성충이 됨"},
+      {"word": "學習", "reading": "학습", "meaning": "배워서 익힘"},
+      {"word": "左翼", "reading": "좌익", "meaning": "왼쪽 날개, 진보적 세력"},
+      {"word": "習慣", "reading": "습관", "meaning": "되풀이로 몸에 밴 행동"}
+    ],
+    "tips": [
+      "연상: 習은 羽 아래 白 — 해(日)가 뜨는 날마다 날갯짓을 거듭하면 몸에 밴다고 외워 보자.",
+      "羽가 든 글자는 대체로 날개·날다 쪽 뜻이고, 習·翼·翔은 나머지 부분이 음이나 보조 뜻을 맡는다."
+    ],
+    "confusable": [
+      {"char": "弱", "diff": "弱은 弓 둘에 점이 붙은 꼴, 羽는 곧은 깃 둘 — 활처럼 휘면 弱"}
+    ],
+    "expand": "교육용 1800자 중 4자. 翔·翠·翰(깃붓)·翌(다음날)처럼 羽가 뜻이나 소리를 돕는 글자로 이어진다",
+    "scene": "Two long, finely barbed bird feathers lying side by side, each with a visible central shaft, on a plain surface"
+  },
+  {
+    "no": 183,
+    "char": "飛",
+    "hun_eum": "날 비",
+    "names": "날비",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "전서는 목을 곧게 들고 두 날개를 활짝 펼쳐 나는 새의 모습이다(설문해자). 해서 飛에서도 가운데 몸통 양쪽으로 날개 획이 뻗는다.",
+    "variants": [],
+    "family": [
+      {"char": "飛", "hun_eum": "날 비", "why": "목 들고 날개 편 새의 모습 전체를 본뜬 글자"},
+      {"char": "飜", "hun_eum": "뒤칠 번", "why": "飛+番(음): 날개를 뒤집어 날다 → 뒤집다·번역"},
+      {"char": "騛", "hun_eum": "말 빠를 비", "why": "馬+飛: 나는 듯 달리는 말 (3,000자 밖 희귀자)"},
+      {"char": "榌", "hun_eum": "사다리 비", "why": "木+飛(음): 나무 사다리 (3,000자 밖 희귀자)"}
+    ],
+    "words": [
+      {"word": "飛行", "reading": "비행", "meaning": "공중을 날아다님"},
+      {"word": "飛躍", "reading": "비약", "meaning": "높이 뛰어오름, 급격한 발전"},
+      {"word": "飜譯", "reading": "번역", "meaning": "한 말을 다른 말로 옮김"},
+      {"word": "雄飛", "reading": "웅비", "meaning": "기운차게 날아오름, 크게 활약함"}
+    ],
+    "tips": [
+      "연상: 非의 두 줄은 飛의 서로 등진 두 날개 — 非가 飛에서 나왔다는 설이 있다.",
+      "소리 힌트: 非를 가진 글자는 대체로 '비·배'로 읽힌다 — 悲·扉(비), 排·輩(배). 罪(죄)는 예외."
+    ],
+    "confusable": [
+      {"char": "翻", "diff": "翻은 羽+番, 飜은 飛+番인 같은 뜻의 이체자. 교육용 한자는 飜을 쓴다"}
+    ],
+    "expand": "교육용 1800자엔 飛·飜 둘. 飛에서 나왔다는 설의 非를 알면 悲·扉·排·輩·罪까지 묶어 읽힌다",
+    "scene": "A bird soaring through the sky with both wings stretched wide and head stretched forward, seen from below against drifting clouds"
+  },
+  {
+    "no": 195,
+    "char": "魚",
+    "hun_eum": "물고기 어",
+    "names": "물고기어(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 머리, 비늘 덮인 몸통, 꼬리지느러미를 갖춘 물고기를 세로로 그렸다. 해서 魚는 위의 ク가 머리, 가운데 田이 몸통, 아래 灬가 꼬리를 나타낸다.",
+    "variants": [],
+    "family": [
+      {"char": "漁", "hun_eum": "고기 잡을 어", "why": "물(氵)에서 물고기(魚)를 잡음 → 고기잡이"},
+      {"char": "鮮", "hun_eum": "고울 선", "why": "魚+羊(음): 본뜻 생선 이름 → 싱싱함·고움"},
+      {"char": "鯨", "hun_eum": "고래 경", "why": "魚+京(음): 바다의 큰 짐승 고래"},
+      {"char": "鯉", "hun_eum": "잉어 리", "why": "魚+里(음): 민물 물고기 잉어"},
+      {"char": "鱗", "hun_eum": "비늘 린", "why": "魚+粦(음): 물고기의 비늘"}
+    ],
+    "words": [
+      {"word": "魚類", "reading": "어류", "meaning": "물고기의 무리"},
+      {"word": "漁業", "reading": "어업", "meaning": "물고기를 잡거나 기르는 일"},
+      {"word": "新鮮", "reading": "신선", "meaning": "새롭고 싱싱함"},
+      {"word": "捕鯨", "reading": "포경", "meaning": "고래를 잡음"}
+    ],
+    "tips": [
+      "연상: 魚 = 머리(ク) + 비늘 몸통(田) + 꼬리(灬). 세 덩어리로 끊어 그림처럼 외우자.",
+      "연상: 鮮은 魚+羊 — 싱싱한 생선과 양고기라 '신선하다'로 외우자(본래 羊은 음이라는 설)."
+    ],
+    "confusable": [
+      {"char": "漁", "diff": "魚(어)는 물고기, 漁(어)는 氵이 붙어 '고기 잡다' — 음이 같아 뜻으로 구별"}
+    ],
+    "expand": "교육용 1800자엔 魚·鮮뿐. 3,000자에선 鯨·鯉·鱗·鮫(상어) 등 魚+음의 물고기 이름으로 확장된다",
+    "scene": "A single fish in profile with a rounded head, scaled body and a forked tail fin, swimming through clear water"
+  },
+  {
+    "no": 142,
+    "char": "虫",
+    "hun_eum": "벌레 훼",
+    "names": "벌레훼변, 벌레충변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 머리를 쳐든 뱀(살모사)을 그린 꼴로 본래 '훼(虺)'였다는 설이 있다. 虫 셋을 겹친 蟲(충)이 벌레의 총칭이라 곤충·뱀 글자에 두루 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "蛇", "hun_eum": "뱀 사", "why": "虫(뱀)+它: 它가 본래 뱀 그림, 뜻을 더해 蛇"},
+      {"char": "蜂", "hun_eum": "벌 봉", "why": "虫+夆(음): 침으로 쏘는 벌"},
+      {"char": "蜜", "hun_eum": "꿀 밀", "why": "벌(虫)이 모은 꿀, 宓은 음 요소"},
+      {"char": "蝶", "hun_eum": "나비 접", "why": "虫+枼(음): 잎처럼 얇은 날개의 나비"},
+      {"char": "螢", "hun_eum": "반딧불 형", "why": "熒(빛날 형)의 생략+虫: 빛을 내는 반딧불이"}
+    ],
+    "words": [
+      {"word": "昆蟲", "reading": "곤충", "meaning": "머리·가슴·배로 나뉜 작은 벌레"},
+      {"word": "蛇足", "reading": "사족", "meaning": "쓸데없이 덧붙인 것"},
+      {"word": "螢雪之功", "reading": "형설지공", "meaning": "고생하며 공부한 보람"},
+      {"word": "蜜月", "reading": "밀월", "meaning": "갓 결혼한 신혼 기간"}
+    ],
+    "tips": [
+      "연상: 虫은 몸을 사린 뱀 한 마리. 곤충·뱀·조개처럼 작고 꿈틀대는 것의 이름엔 虫이 변으로 붙는다.",
+      "연상: 虫 하나는 뱀 '훼', 셋은 蟲 '충'(벌레 떼). 원래 따로 쓰던 두 글자였다는 설이 있다."
+    ],
+    "confusable": [
+      {"char": "蟲", "diff": "虫은 한 마리(본래 뱀 훼), 蟲은 虫이 셋 — 벌레 떼를 뜻하는 충"}
+    ],
+    "expand": "교육용 1800자 중 6자. 蛙(개구리)·蚊(모기)·蟻(개미)·蠶(누에)·蟹(게) 등 3,000자의 벌레·뱀 이름으로 확장된다",
+    "scene": "A coiled viper with its head raised in a small arch, resting on dry ground with its tail curled"
+  },
+  {
+    "no": 205,
+    "char": "黽",
+    "hun_eum": "맹꽁이 맹",
+    "names": "맹꽁이맹",
+    "usage": "archaic",
+    "usage_note": "개구리·자라 이름 글자에만 남은 희귀 부수",
+    "formation": "상형",
+    "origin": "배가 불룩한 개구리·맹꽁이가 다리를 벌린 모양을 본뜬 상형(설문해자). 자라·악어 이름 글자에도 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "鼈", "hun_eum": "자라 별", "why": "黽(물가 동물)+敝(음): 민물 자라"},
+      {"char": "黿", "hun_eum": "큰 자라 원", "why": "黽(물가 동물)+元(음): 몸집이 큰 자라"},
+      {"char": "鼉", "hun_eum": "악어 타", "why": "黽(물가 동물)+單(음): 악어류"}
+    ],
+    "words": [
+      {"word": "黽勉", "reading": "민면", "meaning": "힘써 노력함"},
+      {"word": "鼈甲", "reading": "별갑", "meaning": "자라 등딱지, 약재로 씀"}
+    ],
+    "tips": [
+      "연상: 黽은 개구리(양서류)를 위에서 본 그림. 자라·악어 글자에도 붙은 건 모두 물가 동물이라서라는 설이 있다."
+    ],
+    "confusable": [
+      {"char": "鼠", "diff": "鼠는 위가 臼 꼴(이빨), 黽은 위가 네모진 몸통 — 둘 다 13획이라 헷갈림"}
+    ],
+    "expand": "교육용 1800자엔 없다. 黽勉(힘쓸 민)과 鼈·黿·鼉 같은 자라·악어 이름만 알면 충분하다",
+    "scene": "A frog seen from above with a round belly, splayed legs and bulging eyes, sitting at the edge of a pond"
+  },
+  {
+    "no": 213,
+    "char": "龜",
+    "hun_eum": "거북 귀",
+    "names": "거북귀",
+    "usage": "limited",
+    "usage_note": "龜鑑·龜裂 등에 쓰이나 龜부 글자는 龝·龞 정도",
+    "formation": "상형",
+    "origin": "갑골문은 머리·등딱지·네 다리·꼬리를 갖춘 거북을 옆에서 본 모양이다. 해서 龜는 갈라진 등딱지 무늬까지 그려 획이 많다.",
+    "variants": [],
+    "family": [
+      {"char": "龜", "hun_eum": "거북 귀", "why": "등딱지·머리·꼬리를 갖춘 거북 전체의 모양"},
+      {"char": "龝", "hun_eum": "가을 추", "why": "禾+龜: 秋의 옛 글자(籀文)라는 설"},
+      {"char": "龞", "hun_eum": "자라 별", "why": "敝(음)+龜: 鼈(자라 별)과 같은 글자"},
+      {"char": "鬮", "hun_eum": "제비 구", "why": "鬥(투)로 감싼 속에 龜(음): 제비 뽑기"}
+    ],
+    "words": [
+      {"word": "龜鑑", "reading": "귀감", "meaning": "본받을 만한 본보기"},
+      {"word": "龜裂", "reading": "균열", "meaning": "거북 등처럼 갈라져 터짐"},
+      {"word": "龜甲", "reading": "귀갑", "meaning": "거북의 등딱지"}
+    ],
+    "tips": [
+      "연상: 등딱지 금처럼 갈라지면 龜裂(균열). 龜는 '귀(거북)·균(터지다)·구(땅 이름)'로 읽는다.",
+      "龜를 음으로 쓴 글자(龝·鬮)는 희귀자뿐이라, 龜는 낱말 단위로 익히는 편이 빠르다."
+    ],
+    "confusable": [
+      {"char": "黽", "diff": "黽은 개구리(양서류), 龜는 등딱지 무늬가 있는 거북 — 뜻으로 먼저 구분"}
+    ],
+    "expand": "교육용 1800자엔 龜 하나. 龜鑑·龜裂·龜甲은 낱말로, 龝·龞은 秋·鼈의 이체자로 알아 두자",
+    "scene": "A tortoise seen from the side with a domed patterned shell, a small head stretched forward, four sturdy legs and a short tail"
+  },
+  {
+    "no": 212,
+    "char": "龍",
+    "hun_eum": "용 룡",
+    "names": "용룡",
+    "usage": "limited",
+    "usage_note": "龍부는 龍·龔·龕 정도, 籠·寵 등엔 음 요소로 쓰임",
+    "formation": "상형",
+    "origin": "갑골문은 뿔 달린 큰 머리와 큰 입, 구불구불 긴 몸을 가진 상상 속 동물이다. 해서 龍은 머리·몸·비늘과 꼬리의 선이 얽혀 획수가 많다.",
+    "variants": [],
+    "family": [
+      {"char": "籠", "hun_eum": "대바구니 롱", "why": "竹(대)+龍(음): 대로 엮은 바구니·새장"},
+      {"char": "襲", "hun_eum": "엄습할 습", "why": "衣+龍 계열 음: 옷을 껴입듯 덮쳐 엄습함"},
+      {"char": "寵", "hun_eum": "사랑할 총", "why": "宀(집)+龍(음): 집 안에서 높이 받드는 사랑"},
+      {"char": "聾", "hun_eum": "귀먹을 롱", "why": "耳(귀)+龍(음): 귀가 막힘 → 귀먹다"}
+    ],
+    "words": [
+      {"word": "恐龍", "reading": "공룡", "meaning": "중생대에 번성한 파충류의 한 무리"},
+      {"word": "龍宮", "reading": "용궁", "meaning": "바닷속 용왕의 궁전"},
+      {"word": "襲擊", "reading": "습격", "meaning": "갑자기 덮쳐 침"},
+      {"word": "寵愛", "reading": "총애", "meaning": "특별히 귀여워함"}
+    ],
+    "tips": [
+      "소리 힌트: 龍(룡)을 음으로 쓴 글자는 대체로 ㅇ 받침 소리 — 籠·聾(롱), 寵(총). 襲(습)만 예외.",
+      "연상: 龍은 왼쪽의 立+月, 오른쪽 덩어리로 끊어 보면 획이 많아도 덜 헷갈린다."
+    ],
+    "confusable": [
+      {"char": "籠", "diff": "龍에 竹이 붙으면 籠(바구니), 耳가 붙으면 聾(귀먹다) — 부수로 뜻을 가림"}
+    ],
+    "expand": "교육용 1800자엔 龍 하나. 龍부에는 龕(감실 감)도 있고, 籠·寵·聾 등은 龍을 음으로 쓴다",
+    "scene": "A long serpentine dragon with two horns and a flowing mane, scaled body coiling through clouds, mouth open"
+  },
+  {
+    "no": 194,
+    "char": "鬼",
+    "hun_eum": "귀신 귀",
+    "names": "귀신귀(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "갑골문은 사람(儿) 위에 괴상하게 큰 머리를 얹은 모양으로, 죽은 이의 혼이나 가면 쓴 제사 모습이라는 설이 있다. 아래 厶는 사악한 기운이라고 설문해자는 풀이한다.",
+    "variants": [],
+    "family": [
+      {"char": "魂", "hun_eum": "넋 혼", "why": "鬼+云(음): 사람 몸속의 양(陽)의 기운, 넋"},
+      {"char": "魔", "hun_eum": "마귀 마", "why": "鬼+麻(음): 불교의 악귀 魔羅를 옮겨 만든 글자"},
+      {"char": "魅", "hun_eum": "매혹할 매", "why": "鬼+未(음): 사람을 홀리는 도깨비 → 매혹"},
+      {"char": "醜", "hun_eum": "추할 추", "why": "酉(음)+鬼: 귀신처럼 흉한 모습 → 추하다"}
+    ],
+    "words": [
+      {"word": "鬼神", "reading": "귀신", "meaning": "죽은 사람의 혼, 초자연적 존재"},
+      {"word": "靈魂", "reading": "영혼", "meaning": "몸과 따로 있다고 보는 정신"},
+      {"word": "魔術", "reading": "마술", "meaning": "신기한 재주로 보이게 하는 속임"},
+      {"word": "魅力", "reading": "매력", "meaning": "사람 마음을 끄는 힘"}
+    ],
+    "tips": [
+      "이렇게 연상해 보자: 큰 머리에 몸이 달린 존재 — 鬼가 변이면 넋·귀신·괴이함 쪽 글자.",
+      "소리 힌트: 魂·魔·魅는 鬼가 뜻을, 云(운)·麻(마)·未(미)가 소리를 맡아 '혼·마·매'로 읽힌다."
+    ],
+    "confusable": [
+      {"char": "魄", "diff": "魂은 云(구름)=하늘로 오르는 넋, 魄은 白(흰 뼈)=땅에 남는 넋(연상)"}
+    ],
+    "expand": "교육용 1800자엔 鬼·魂 둘. 魄·魔·魅·魁(으뜸)·醜 등 鬼+음 글자가 3,000자에서 이어진다",
+    "scene": "A hooded figure with an oversized round head and hollow eyes standing alone at night among drifting mist, faint lantern glow"
+  }
+]

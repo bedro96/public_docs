@@ -1,0 +1,1096 @@
+[
+  {
+    "no": 64,
+    "char": "手",
+    "hun_eum": "손 수",
+    "names": "손수(발)·재방변(扌)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "다섯 손가락과 손목을 펼친 손 모양을 본뜬 상형자. 전서의 갈라진 손가락이 해서에서는 가로획과 갈고리 있는 세로획으로 굳어졌다.",
+    "variants": [
+      {"form": "扌", "name": "재방변", "where": "왼쪽(변)", "example": "打"},
+      {"form": "手", "name": "손수", "where": "아래쪽(발)", "example": "拳"}
+    ],
+    "family": [
+      {"char": "打", "hun_eum": "칠 타", "why": "손(扌)으로 침, 丁(정)은 소리 부분"},
+      {"char": "持", "hun_eum": "가질 지", "why": "손(扌)으로 쥐고 있음, 寺(사)는 소리 부분"},
+      {"char": "投", "hun_eum": "던질 투", "why": "손(扌)으로 던짐, 殳는 소리·뜻 부분이라는 설"},
+      {"char": "招", "hun_eum": "부를 초", "why": "손(扌)짓으로 부름, 召(소)는 소리·뜻 부분"},
+      {"char": "拳", "hun_eum": "주먹 권", "why": "손(手)을 말아 쥔 주먹, 윗부분은 소리"}
+    ],
+    "words": [
+      {"word": "拍手", "reading": "박수", "meaning": "손뼉을 침"},
+      {"word": "選手", "reading": "선수", "meaning": "경기에 나가도록 뽑힌 사람"},
+      {"word": "手術", "reading": "수술", "meaning": "몸을 째고 병을 고치는 치료"},
+      {"word": "投票", "reading": "투표", "meaning": "선거에서 표를 던져 넣음"}
+    ],
+    "tips": [
+      "재방변(扌) 글자는 '손으로 하는 동작'이 뜻이다. 打·投·拾·押·抱…, 동사라고 먼저 짐작하자.",
+      "연상: 扌은 '재주 재(才)'와 닮았으니 '재주 좋은 손'이라 외우면 이름(재방변)도 같이 남는다."
+    ],
+    "confusable": [
+      {"char": "木", "diff": "扌은 세로 끝이 갈고리로 꺾이고, 木변은 세로가 곧게 내려와 아래가 갈라진다"}
+    ],
+    "expand": "교육용 1800자 중 66자가 手(扌) 계열 — 打·持·指·擧 등 손동작 글자를 읽는다.",
+    "scene": "A single open human hand with five spread fingers and the wrist, raised against a plain background"
+  },
+  {
+    "no": 29,
+    "char": "又",
+    "hun_eum": "또 우",
+    "names": "또우·오른손우",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "오른손을 옆에서 본 상형자. 손가락은 셋만 그렸는데, 설문해자는 다섯을 다 그리지 않고 '많음'을 뜻하는 셋으로 줄인 것이라 풀이한다.",
+    "variants": [],
+    "family": [
+      {"char": "友", "hun_eum": "벗 우", "why": "又 둘, 두 손을 맞잡은 벗"},
+      {"char": "取", "hun_eum": "가질 취", "why": "귀(耳)를 손(又)으로 쥠, 전리품에서 왔다는 설"},
+      {"char": "受", "hun_eum": "받을 수", "why": "두 손(爫·又) 사이로 물건을 주고받음"},
+      {"char": "及", "hun_eum": "미칠 급", "why": "앞사람(人)을 뒤에서 손(又)으로 붙잡음"},
+      {"char": "叔", "hun_eum": "아재비 숙", "why": "손(又)이 뜻, 尗(숙)이 소리, 본뜻은 줍다"}
+    ],
+    "words": [
+      {"word": "友情", "reading": "우정", "meaning": "벗 사이의 정"},
+      {"word": "取得", "reading": "취득", "meaning": "권리나 물건을 얻어 가짐"},
+      {"word": "受賞", "reading": "수상", "meaning": "상을 받음"},
+      {"word": "叔父", "reading": "숙부", "meaning": "아버지의 남동생"}
+    ],
+    "tips": [
+      "'또 우'의 '또'는 빌려 온 뜻(가차)이고 본뜻은 오른손이다. 友·取·受에서 '손'을 찾아 읽자.",
+      "연상: 又 둘이 만나면 友. 又에 점 하나를 찍으면 손가락이 엇갈린 叉(갈래 차)가 된다고 이어 외우자."
+    ],
+    "confusable": [
+      {"char": "寸", "diff": "寸은 又 아래에 손목 마디를 가리키는 점이 있고, 又에는 점이 없다"}
+    ],
+    "expand": "교육용 1800자 중 8자(友·取·受·反·及 등)에 又가 손으로 들어 있다.",
+    "scene": "A right hand seen from the side with three fingers extended and the forearm, plain background"
+  },
+  {
+    "no": 41,
+    "char": "寸",
+    "hun_eum": "마디 촌",
+    "names": "마디촌",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "지사",
+    "origin": "손(又) 아래, 손목에서 한 치쯤 떨어진 맥 짚는 자리를 점으로 가리킨 지사자. 거기서 길이 단위 '치(마디)'가 나왔고, 손의 일·법도의 뜻도 낳았다.",
+    "variants": [],
+    "family": [
+      {"char": "寺", "hun_eum": "절 사", "why": "寸(손·법도)이 뜻, 之가 소리, 본래 관청"},
+      {"char": "封", "hun_eum": "봉할 봉", "why": "흙(土)을 손(寸)으로 북돋아 경계를 지음"},
+      {"char": "射", "hun_eum": "쏠 사", "why": "활 쏘는 손이 身+寸 꼴로 바뀌었다는 설"},
+      {"char": "尊", "hun_eum": "높을 존", "why": "술병(酋)을 손(寸)으로 받들어 올림"},
+      {"char": "導", "hun_eum": "인도할 도", "why": "길(道)을 손(寸)으로 이끎"}
+    ],
+    "words": [
+      {"word": "寸劇", "reading": "촌극", "meaning": "짧고 간단한 연극"},
+      {"word": "三寸", "reading": "삼촌", "meaning": "아버지의 형제"},
+      {"word": "尊重", "reading": "존중", "meaning": "높이어 귀하게 여김"},
+      {"word": "寺院", "reading": "사원", "meaning": "절"}
+    ],
+    "tips": [
+      "寸은 '손의 일'과 '헤아림'을 담는다. 寺·封·射·尊·導·對·將 속에서 손이 무엇을 하는지 찾아보자.",
+      "연상: 한 치(寸)는 엄지손가락 너비쯤. 又 밑의 점은 '손목에서 손가락 하나 폭'이라 외우자."
+    ],
+    "confusable": [
+      {"char": "才", "diff": "寸은 오른쪽 아래에 점(丶)이, 才는 왼쪽 아래로 삐침(丿)이 있다"}
+    ],
+    "expand": "교육용 1800자 중 10자(寺·封·射·尊·導 등)가 寸 계열이다. 寸이 보이면 손 동작·법도를 의심하자.",
+    "scene": "A friendly doctor's gentle fingertip resting on a patient's sleeve-covered wrist to feel the pulse, calm clinic, plain background"
+  },
+  {
+    "no": 87,
+    "char": "爪",
+    "hun_eum": "손톱 조",
+    "names": "손톱조(머리)·爫",
+    "usage": "limited",
+    "usage_note": "단독으로는 爪牙 정도, 주로 爫 꼴의 부품",
+    "formation": "상형",
+    "origin": "위에서 아래로 움켜쥐려 내미는 손을 그린 상형자. 쥐는 손가락에서 '손톱·발톱'의 뜻이 나왔고, 글자 위쪽에서는 爫 꼴로 쓰인다.",
+    "variants": [
+      {"form": "爫", "name": "손톱조머리", "where": "위쪽(머리)", "example": "爭"}
+    ],
+    "family": [
+      {"char": "爭", "hun_eum": "다툴 쟁", "why": "두 손이 한 물건을 서로 잡아당김"},
+      {"char": "爲", "hun_eum": "할 위", "why": "손(爫)으로 코끼리를 부려 일을 시킴(갑골)"},
+      {"char": "受", "hun_eum": "받을 수", "why": "위의 손(爫)이 아래 손(又)에게 건넴"},
+      {"char": "採", "hun_eum": "캘 채", "why": "손(爫)으로 나무(木)의 열매를 땀(采)"},
+      {"char": "乳", "hun_eum": "젖 유", "why": "손(爪)으로 아이(子)를 안고 젖을 먹임"}
+    ],
+    "words": [
+      {"word": "戰爭", "reading": "전쟁", "meaning": "나라끼리 무력으로 싸움"},
+      {"word": "行爲", "reading": "행위", "meaning": "사람이 하는 짓"},
+      {"word": "採用", "reading": "채용", "meaning": "사람이나 의견을 골라 씀"},
+      {"word": "爪牙", "reading": "조아", "meaning": "손톱과 어금니, 앞잡이"}
+    ],
+    "tips": [
+      "爫가 머리에 얹히면 '위에서 손을 뻗는 동작'이다: 爭·爲·受·採. 아래 부분이 손에 잡힌 대상이다.",
+      "연상: 爫는 '손톱 달린 갈고리 손'. 爭에서는 갈고리 손 둘이 한 막대를 서로 끌어당기는 그림이다."
+    ],
+    "confusable": [
+      {"char": "瓜", "diff": "瓜(오이 과)는 덩굴 안쪽에 ム처럼 열매가 달렸고, 爪는 속이 비어 손가락뿐이다"}
+    ],
+    "expand": "爭·爲·受·採·乳에서 爫는 손. 교육용 1800자 직속은 3자뿐이나 널리 숨어 있다.",
+    "scene": "A hand reaching downward from above with curved fingers, about to grasp something, plain background"
+  },
+  {
+    "no": 65,
+    "char": "支",
+    "hun_eum": "가를 지",
+    "names": "지탱할지·지(支)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "손(又)에 대나무 가지(个)를 든 모양의 회의자. 줄기에서 갈라진 가지가 몸을 받치는 데서 '가지·갈라지다·지탱하다'의 뜻이 나왔다.",
+    "variants": [],
+    "family": [
+      {"char": "枝", "hun_eum": "가지 지", "why": "나무(木)에서 갈라져 나온 가지"},
+      {"char": "技", "hun_eum": "재주 기", "why": "손(扌)으로 부리는 재주, 支는 소리 부분"},
+      {"char": "肢", "hun_eum": "팔다리 지", "why": "몸(月)에서 가지처럼 갈라진 사지"},
+      {"char": "岐", "hun_eum": "갈림길 기", "why": "산(山)길이 가지(支)처럼 갈라짐"}
+    ],
+    "words": [
+      {"word": "支出", "reading": "지출", "meaning": "돈을 써서 내보냄"},
+      {"word": "支援", "reading": "지원", "meaning": "물질이나 행동으로 도움"},
+      {"word": "支店", "reading": "지점", "meaning": "본점에서 갈라져 나온 점포"},
+      {"word": "支配", "reading": "지배", "meaning": "남을 뜻대로 다스림"}
+    ],
+    "tips": [
+      "支가 소리 부분이면 '지·기'로 읽힌다: 枝·肢는 지, 技·岐·妓는 기. 오른쪽 支만 보고 음을 짐작하자.",
+      "연상: 十(가지)+又(손), 손에 쥔 가지 하나가 '지탱'과 '갈라짐'을 모두 뜻한다고 묶어 외우자."
+    ],
+    "confusable": [
+      {"char": "攴", "diff": "支는 十+又(가지를 든 손), 攴은 卜+又(막대로 치는 손)"}
+    ],
+    "expand": "교육용 1800자엔 支 1자뿐이지만, 枝·技·肢·岐·妓처럼 支를 소리로 쓴 글자가 많다.",
+    "scene": "A hand holding a single slender bamboo twig with a few leaves, plain background"
+  },
+  {
+    "no": 66,
+    "char": "攴",
+    "hun_eum": "칠 복",
+    "names": "칠복·등글월문(攵)",
+    "usage": "limited",
+    "usage_note": "단독 글자는 거의 안 쓰이고 攵 꼴로 쓰임",
+    "formation": "회의",
+    "origin": "손(又)에 작은 막대(卜)를 쥐고 톡톡 치는 모양의 회의자. 그래서 때리다·시키다·다스리다 같은 '손으로 가하는 동작'을 뜻하며, 변에서는 攵으로 쓴다.",
+    "variants": [
+      {"form": "攵", "name": "등글월문", "where": "오른쪽(방)", "example": "改"}
+    ],
+    "family": [
+      {"char": "改", "hun_eum": "고칠 개", "why": "회초리(攵)로 쳐서 바로잡음, 己는 소리"},
+      {"char": "政", "hun_eum": "정사 정", "why": "바르게(正) 하도록 攵, 이끌어 다스림"},
+      {"char": "敎", "hun_eum": "가르칠 교", "why": "아이(子)에게 회초리(攵)로 본받게(爻) 함"},
+      {"char": "敗", "hun_eum": "패할 패", "why": "조개(貝)를 쳐서 깨뜨림, 무너짐"},
+      {"char": "放", "hun_eum": "놓을 방", "why": "쳐서 내쫓음에서 놓아줌으로, 方은 소리"}
+    ],
+    "words": [
+      {"word": "改善", "reading": "개선", "meaning": "나쁜 점을 고쳐 좋게 함"},
+      {"word": "政治", "reading": "정치", "meaning": "나라를 다스리는 일"},
+      {"word": "敎育", "reading": "교육", "meaning": "가르쳐 기름"},
+      {"word": "放送", "reading": "방송", "meaning": "전파로 소식·프로그램을 내보냄"}
+    ],
+    "tips": [
+      "攵이 오른쪽에 오면 '손으로 가하는 동작·행위'다: 改·攻·救·敗·放. 뜻이 동사면 攵을 의심하자.",
+      "연상: 攵을 '회초리 든 선생님'으로 보자. 敎(가르침)·政(바로잡는 다스림)이 한 장면으로 묶인다."
+    ],
+    "confusable": [
+      {"char": "支", "diff": "攴은 위가 卜(작은 막대), 支는 위가 十(가지). 위쪽 모양을 먼저 보자"}
+    ],
+    "expand": "교육용 1800자 중 19자가 攴(攵) 계열 — 改·政·敎·救·敗 등 행위와 다스림의 글자.",
+    "scene": "A hand gripping a short stick, raised to strike downward, plain background"
+  },
+  {
+    "no": 79,
+    "char": "殳",
+    "hun_eum": "몽둥이 수",
+    "names": "몽둥이수·갓은회목수",
+    "usage": "limited",
+    "usage_note": "단독 글자로는 안 쓰고 投·殺·段 등 부품으로 남음",
+    "formation": "회의",
+    "origin": "손(又)에 자루 긴 무기(几 꼴)를 쥔 모양이다. 설문해자는 대나무를 겹쳐 만든 긴 몽둥이로 보며, '치다·부수다·시키다'의 뜻으로 확장된다.",
+    "variants": [],
+    "family": [
+      {"char": "殺", "hun_eum": "죽일 살", "why": "殳(치다)가 뜻, 왼쪽 부분이 소리"},
+      {"char": "毁", "hun_eum": "헐 훼", "why": "흙(土) 쌓은 것을 몽둥이(殳)로 쳐서 헒"},
+      {"char": "段", "hun_eum": "층계 단", "why": "殳로 돌을 두드려 쪼갬이 본뜻이라는 설"},
+      {"char": "投", "hun_eum": "던질 투", "why": "손(扌)으로 던짐, 殳는 소리·뜻 부분이라는 설"},
+      {"char": "役", "hun_eum": "부릴 역", "why": "길(彳)에서 몽둥이(殳)로 일을 시킴"}
+    ],
+    "words": [
+      {"word": "殺害", "reading": "살해", "meaning": "남을 죽임"},
+      {"word": "毁損", "reading": "훼손", "meaning": "헐어서 못 쓰게 함"},
+      {"word": "段階", "reading": "단계", "meaning": "일이 되어 가는 차례의 한 토막"},
+      {"word": "兵役", "reading": "병역", "meaning": "일정 기간 군에서 복무함"}
+    ],
+    "tips": [
+      "殳 가족은 거친 동작이다: 殺·毁·投·役·設. 뜻이 '치다·죽이다·헐다·시키다'면 몽둥이 든 손(殳)부터 의심하자.",
+      "연상: 几(안석)+又(손)을 '긴 막대를 든 손'으로 읽으면 몽둥이 그림이 바로 보인다."
+    ],
+    "confusable": [
+      {"char": "攴", "diff": "攴은 卜+又(작은 막대로 톡톡), 殳는 几+又(긴 무기로 세게). 도구가 다르다"}
+    ],
+    "expand": "교육용 1800자엔 殳 직속 4자(殺·毁·段·殿)뿐이나, 投·役·設 안에도 殳가 있다.",
+    "scene": "A hand firmly gripping a long wooden club with a heavy knob, raised overhead, plain background"
+  },
+  {
+    "no": 55,
+    "char": "廾",
+    "hun_eum": "받들 공",
+    "names": "스물입발·밑스물입",
+    "usage": "limited",
+    "usage_note": "단독 글자 아님. 兵·共·具 등 글자 아래 부품",
+    "formation": "회의",
+    "origin": "왼손과 오른손 둘을 나란히 그려 두 손을 맞잡아 받드는 모양을 나타냈다. 글자 아래쪽에 붙어 '두 손으로 받들거나 다룸'의 뜻을 보탠다.",
+    "variants": [
+      {"form": "廾", "name": "스물입발", "where": "아래(받침)", "example": "弄"}
+    ],
+    "family": [
+      {"char": "弄", "hun_eum": "희롱할 롱", "why": "두 손(廾)으로 옥(玉)을 만지작거림"},
+      {"char": "兵", "hun_eum": "군사 병", "why": "두 손(廾)으로 도끼(斤)를 든 군사"},
+      {"char": "共", "hun_eum": "함께 공", "why": "두 손(廾)으로 물건을 함께 받든다는 설"},
+      {"char": "具", "hun_eum": "갖출 구", "why": "두 손(廾)으로 솥(鼎→貝)을 받쳐 갖춤"},
+      {"char": "戒", "hun_eum": "경계할 계", "why": "두 손(廾)에 창(戈)을 들고 경계함"}
+    ],
+    "words": [
+      {"word": "共同", "reading": "공동", "meaning": "여럿이 함께 함"},
+      {"word": "具體", "reading": "구체", "meaning": "뚜렷한 모양을 갖춤"},
+      {"word": "兵士", "reading": "병사", "meaning": "군대의 사병"},
+      {"word": "弄談", "reading": "농담", "meaning": "장난으로 하는 말"}
+    ],
+    "tips": [
+      "廾 위에 물건이 얹히면 '두 손으로 받드는 장면'이다. 兵(도끼)·具(솥)·戒(창)·弄(옥)처럼 위 글자가 받든 대상이다.",
+      "연상: 兵·共·具 아래의 八 비슷한 두 획은 두 손(廾)이 줄어든 흔적이다. 한 가족으로 묶어 외우자."
+    ],
+    "confusable": [
+      {"char": "廿", "diff": "廿(스물 입)은 가로획이 둘인 4획, 廾는 가로획이 하나인 3획"}
+    ],
+    "expand": "교육용 1800자 직속은 弄·弊뿐이나 兵·共·具·戒·異 아래에 廾가 숨어 있다.",
+    "scene": "Two hands held side by side, palms upward, lifting a small bronze bowl together, plain background"
+  },
+  {
+    "no": 129,
+    "char": "聿",
+    "hun_eum": "붓 율",
+    "names": "붓율",
+    "usage": "archaic",
+    "usage_note": "붓을 뜻하던 옛 글자. 筆이 대신함",
+    "formation": "상형",
+    "origin": "손으로 붓대를 쥔 모양을 본뜬 상형자. 훗날 대나무(竹)를 붙인 筆이 붓을 뜻하게 되고, 聿은 글쓰기와 관련된 글자의 부품으로 남는다.",
+    "variants": [
+      {"form": "肀", "name": "이체자", "where": "肅에서 보임", "example": "肅"}
+    ],
+    "family": [
+      {"char": "筆", "hun_eum": "붓 필", "why": "대(竹)로 만든 붓(聿)"},
+      {"char": "書", "hun_eum": "글 서", "why": "붓(聿)으로 씀, 者(자)는 소리 부분"},
+      {"char": "畫", "hun_eum": "그림 화", "why": "붓(聿)으로 밭(田)의 경계를 그음"}
+    ],
+    "words": [
+      {"word": "筆記", "reading": "필기", "meaning": "글씨로 적어 둠"},
+      {"word": "書藝", "reading": "서예", "meaning": "붓글씨를 쓰는 예술"}
+    ],
+    "tips": [
+      "연상: 書(쓰다)·畫(그리다)·筆(붓)에 聿가 숨어 있다. '붓 들고 쓰고 그리는 글자 셋'으로 묶어 외우자."
+    ],
+    "confusable": [],
+    "expand": "筆·書·畫·律 등에 聿가 남아 글쓰기와 법도(律) 계열 글자를 읽게 해 준다.",
+    "scene": "A hand holding a brush pen upright, its soft bristles at the tip, plain background"
+  },
+  {
+    "no": 134,
+    "char": "臼",
+    "hun_eum": "절구 구",
+    "names": "절구구",
+    "usage": "limited",
+    "usage_note": "단독 글자로는 臼齒·脫臼 등에서만 쓰임",
+    "formation": "상형",
+    "origin": "곡식을 찧는 절구를 옆에서 본 상형자. 우묵하게 패인 모양에서 '구덩이' 같은 움푹한 것의 뜻이 번졌고, 소리 '구'로도 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "舊", "hun_eum": "옛 구", "why": "臼(구)는 소리 부분, 위는 새(萑)"},
+      {"char": "陷", "hun_eum": "빠질 함", "why": "사람(人)이 구덩이(臼)에 빠짐(臽)"},
+      {"char": "舅", "hun_eum": "외삼촌 구", "why": "男+臼, 臼(구)는 소리 부분"},
+      {"char": "稻", "hun_eum": "벼 도", "why": "벼(禾)+舀, 절구(臼)에서 곡식을 퍼냄"}
+    ],
+    "words": [
+      {"word": "臼齒", "reading": "구치", "meaning": "어금니"},
+      {"word": "脫臼", "reading": "탈구", "meaning": "뼈마디가 제자리에서 빠짐"},
+      {"word": "親舊", "reading": "친구", "meaning": "오래 가깝게 사귄 사람"},
+      {"word": "陷落", "reading": "함락", "meaning": "적에게 무너져 넘어감"}
+    ],
+    "tips": [
+      "연상: 臼는 입 벌린 절구통. 사람(人)이 그 구멍에 빠지면 陷이니 '구덩이'로 외우자.",
+      "舊·舅·臼는 모두 '구'로 읽힌다. 臼가 소리 부분이면 음을 '구'로 짐작하자."
+    ],
+    "confusable": [
+      {"char": "興", "diff": "與·興의 臼꼴은 절구가 아니라 마주 든 네 손(옥편 편의상 臼부)"}
+    ],
+    "expand": "교육용 1800자엔 與·興·舊 3자. 舊·舅는 臼가 소리, 陷은 구덩이 뜻으로 쓰인다.",
+    "scene": "A round stone mortar with a wooden pestle standing in it, filled with grain, plain background"
+  },
+  {
+    "no": 19,
+    "char": "力",
+    "hun_eum": "힘 력",
+    "names": "힘력",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "팔의 근육과 힘줄을 그린 상형자라는 설명이 있고, 땅을 가는 쟁기(耒) 모양이라는 설도 있다. 어느 쪽이든 힘써 일한다는 뜻으로 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "功", "hun_eum": "공 공", "why": "힘(力)들여 이룬 일(工), 工은 소리·뜻"},
+      {"char": "加", "hun_eum": "더할 가", "why": "힘(力)에 말(口)을 보태 응원함"},
+      {"char": "助", "hun_eum": "도울 조", "why": "힘(力)을 보탬, 且(조)는 소리 부분"},
+      {"char": "勇", "hun_eum": "날랠 용", "why": "힘(力)이 솟구침, 甬(용)은 소리 부분"},
+      {"char": "動", "hun_eum": "움직일 동", "why": "무거운(重) 것을 힘(力)으로 움직임"}
+    ],
+    "words": [
+      {"word": "努力", "reading": "노력", "meaning": "힘을 다해 애씀"},
+      {"word": "勞動", "reading": "노동", "meaning": "몸이나 머리를 써서 일함"},
+      {"word": "勝利", "reading": "승리", "meaning": "싸움이나 경기에서 이김"},
+      {"word": "能力", "reading": "능력", "meaning": "일을 해내는 힘"}
+    ],
+    "tips": [
+      "力이 오른쪽·아래에 오면 '힘쓰다·돕다·움직이다'다: 助·勉·勸·動·勞. 뜻을 읽으면 力 계열이 한눈에 묶인다.",
+      "연상: 力은 팔에 불끈 솟은 알통. 오른쪽에 붙은 力은 '그 힘을 보태는 팔'이라고 외우자."
+    ],
+    "confusable": [
+      {"char": "刀", "diff": "力은 삐침이 위 가로획을 뚫고 올라가고, 刀는 삐침이 가로획 아래에서 시작한다"}
+    ],
+    "expand": "교육용 1800자 중 17자가 力 계열 — 功·加·助·勇·動·勝·勉 등 힘과 일의 글자.",
+    "scene": "A bare flexed arm with a clearly bulging bicep muscle, plain background"
+  },
+  {
+    "no": 58,
+    "char": "彐",
+    "hun_eum": "돼지머리 계",
+    "names": "튼가로왈·돼지머리계",
+    "usage": "archaic",
+    "usage_note": "독립 글자 아님. 婦·歸·雪 등 일부에만 남음",
+    "formation": "상형",
+    "origin": "돼지 머리(彑)를 본뜬 글자라는 설명이 있으나, 婦·雪·歸 속의 彐는 빗자루를 쥔 손(又)이 변한 꼴로 본다.",
+    "variants": [],
+    "family": [
+      {"char": "婦", "hun_eum": "며느리 부", "why": "여자(女)가 빗자루(帚)를 든 모양"},
+      {"char": "歸", "hun_eum": "돌아갈 귀", "why": "시집가다에서 돌아가다로, 帚가 들었다는 설"},
+      {"char": "雪", "hun_eum": "눈 설", "why": "비(雨)처럼 내려 쓸어 낼 눈, 彗(비)의 생략"}
+    ],
+    "words": [
+      {"word": "婦人", "reading": "부인", "meaning": "결혼한 여자"},
+      {"word": "歸國", "reading": "귀국", "meaning": "자기 나라로 돌아옴"}
+    ],
+    "tips": [
+      "연상: 彐는 '빗자루 든 손'. 婦(여자+빗자루)·掃(손으로 쓸다)·雪(쓸어 낼 눈)을 한 가족으로 묶어 외우자."
+    ],
+    "confusable": [],
+    "expand": "교육용 1800자 직속은 없으나 婦·歸·雪·掃에서 빗자루 든 손으로 남아 쓸다 계열을 읽게 한다.",
+    "scene": "A wild boar head in profile with a long snout and a curved tusk, plain background"
+  },
+  {
+    "no": 157,
+    "char": "足",
+    "hun_eum": "발 족",
+    "names": "발족(변)·⻊",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "무릎을 뜻하는 둥근 口 아래에 발(止)을 이은 상형자. 무릎부터 발끝까지 다리 한 짝을 그려 '발·다리'를 뜻한다.",
+    "variants": [
+      {"form": "⻊", "name": "발족변", "where": "왼쪽(변)", "example": "路"}
+    ],
+    "family": [
+      {"char": "路", "hun_eum": "길 로", "why": "발(⻊)로 각각(各) 다니는 길, 各은 소리"},
+      {"char": "跳", "hun_eum": "뛸 도", "why": "발(⻊)로 뛰어오름, 兆(조)는 소리 부분"},
+      {"char": "踏", "hun_eum": "밟을 답", "why": "발(⻊)로 밟음, 沓(답)은 소리 부분"},
+      {"char": "跡", "hun_eum": "자취 적", "why": "발(⻊)이 남긴 자국, 亦(역)은 소리 부분"},
+      {"char": "躍", "hun_eum": "뛸 약", "why": "발(⻊)로 껑충 뜀, 翟(적)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "滿足", "reading": "만족", "meaning": "모자람 없이 흐뭇함"},
+      {"word": "道路", "reading": "도로", "meaning": "사람과 차가 다니는 길"},
+      {"word": "跳躍", "reading": "도약", "meaning": "몸을 날려 뛰어오름"},
+      {"word": "足跡", "reading": "족적", "meaning": "발자국"}
+    ],
+    "tips": [
+      "⻊변 글자는 '발 동작'이다: 跳·踏·躍·跪·跌. 오른쪽(兆·沓·翟)이 소리, 왼쪽 ⻊이 뜻이다.",
+      "연상: 足 위의 口를 '무릎뼈'로 보면 무릎→정강이→발(止)로 이어진 다리 한 짝이 그림처럼 보인다."
+    ],
+    "confusable": [
+      {"char": "疋", "diff": "疋은 윗부분에 口(무릎)가 없다. 口가 있으면 足, 없으면 疋"}
+    ],
+    "expand": "교육용 1800자 중 8자가 足 계열 — 路·跳·踏·跡·躍 등 걷고 뛰는 발의 글자.",
+    "scene": "A bare human leg from the knee down to the foot, in mid-step, plain background"
+  },
+  {
+    "no": 103,
+    "char": "疋",
+    "hun_eum": "발 소·짝 필",
+    "names": "필·발소(변)",
+    "usage": "archaic",
+    "usage_note": "단독 글자로 거의 안 쓰이고 疏·疑 등에 남음",
+    "formation": "상형",
+    "origin": "종아리와 발(止)을 합친 모양으로 足의 윗부분을 줄인 꼴이라 한다. 匹과 통용되어 '짝·필'로도 읽는다.",
+    "variants": [],
+    "family": [
+      {"char": "疏", "hun_eum": "소통할 소", "why": "발(疋)이 막힘없이 나아가듯 트인다는 설"},
+      {"char": "疑", "hun_eum": "의심할 의", "why": "갈 곳 몰라 서성이는 걸음(疋)이라는 설"},
+      {"char": "楚", "hun_eum": "초나라 초", "why": "나무(林)+疋, 疋(소)는 소리 부분"}
+    ],
+    "words": [
+      {"word": "疏通", "reading": "소통", "meaning": "막힘없이 서로 통함"},
+      {"word": "疑問", "reading": "의문", "meaning": "의심스러운 문제"}
+    ],
+    "tips": [
+      "연상: 疏·楚에서는 疋를 소리로 읽고, 疑에서는 '서성이는 걸음'으로 읽어 보자."
+    ],
+    "confusable": [
+      {"char": "匹", "diff": "匹(짝 필)과 통용되나 짝·필을 셀 때는 匹이 보통이다"}
+    ],
+    "expand": "교육용 1800자엔 疏·疑 2자. 楚·胥 등 확장 글자에서 발 또는 소리 부분으로 만난다.",
+    "scene": "A bare lower leg showing the calf and foot seen from the side, plain background"
+  },
+  {
+    "no": 77,
+    "char": "止",
+    "hun_eum": "그칠 지",
+    "names": "그칠지",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "발가락과 발바닥을 그린 발 모양의 상형자. 걷던 발이 멈추는 데서 '그치다'가 되었고, 正·步·歷 같은 글자에서는 본래의 '발'이 살아 있다.",
+    "variants": [],
+    "family": [
+      {"char": "正", "hun_eum": "바를 정", "why": "목표(一)를 향해 곧게 걸어가는 발(止)"},
+      {"char": "步", "hun_eum": "걸음 보", "why": "앞뒤 두 발자국이 이어져 걷는 모양"},
+      {"char": "武", "hun_eum": "굳셀 무", "why": "창(戈)을 들고 걸어 나아가는 군사"},
+      {"char": "歷", "hun_eum": "지날 력", "why": "발(止)로 차례차례 지나옴, 厤은 소리"},
+      {"char": "此", "hun_eum": "이 차", "why": "사람(匕)이 발(止)을 멈춘 바로 이곳"}
+    ],
+    "words": [
+      {"word": "禁止", "reading": "금지", "meaning": "하지 못하게 막음"},
+      {"word": "步行", "reading": "보행", "meaning": "걸어서 감"},
+      {"word": "歷史", "reading": "역사", "meaning": "지나온 일의 기록"},
+      {"word": "武器", "reading": "무기", "meaning": "싸움에 쓰는 도구"}
+    ],
+    "tips": [
+      "止는 '발'이다. 멈추면 그치다(止), 앞으로 내딛으면 正·步·武·歷. 걷는 일이 담긴 글자는 止부터 찾자.",
+      "연상: 步 아랫부분 少 모양을 '뒤집은 止'로 보면 두 발이 앞뒤로 나가는 걸음이 보인다."
+    ],
+    "confusable": [
+      {"char": "足", "diff": "足은 위에 口(무릎)가 얹혀 다리 전체, 止는 발 하나만 가리킨다"}
+    ],
+    "expand": "교육용 1800자 중 8자가 止 계열 — 正·步·武·歷·歸 등 걸음과 멈춤의 글자.",
+    "scene": "A single bare human foot seen from above with five toes, planted flat on the ground, plain background"
+  },
+  {
+    "no": 34,
+    "char": "夂",
+    "hun_eum": "뒤져 올 치",
+    "names": "뒤져올치",
+    "usage": "archaic",
+    "usage_note": "단독 글자 아님. 各·降·處 등 일부 글자에 남음",
+    "formation": "상형",
+    "origin": "止를 뒤집은 꼴로, 발가락이 아래를 향한 발이다. 아래로 내딛거나 뒤따라 닿는 발을 뜻하며 各·降·處 등 글자의 일부로만 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "各", "hun_eum": "각각 각", "why": "입구(口)에 하나씩 도착하는 발(夂)"},
+      {"char": "降", "hun_eum": "내릴 강", "why": "언덕(阝)에서 두 발(夅)이 내려옴"},
+      {"char": "處", "hun_eum": "곳 처", "why": "발(夂)이 걸상(几)에 멈춰 머무는 곳"}
+    ],
+    "words": [
+      {"word": "各自", "reading": "각자", "meaning": "저마다 따로따로"},
+      {"word": "處理", "reading": "처리", "meaning": "일을 다루어 마무리함"}
+    ],
+    "tips": [
+      "연상: 夂는 '위에서 내려와 닿는 발'. 各은 발이 하나씩 제자리(口)에 닿으니 '각각'으로 외우자."
+    ],
+    "confusable": [
+      {"char": "攵", "diff": "攵(등글월문)은 4획 '치다', 夂는 3획 '발'. 획 수와 뜻으로 가른다"}
+    ],
+    "expand": "교육용 1800자 직속 글자는 없다. 各·降·處에서 '내려오는 발'로 만난다.",
+    "scene": "A bare foot stepping downward from above, toes pointing to the ground, plain background"
+  },
+  {
+    "no": 35,
+    "char": "夊",
+    "hun_eum": "천천히 걸을 쇠",
+    "names": "천천히걸을쇠",
+    "usage": "archaic",
+    "usage_note": "단독 글자 아님. 夏·愛·麥 아래에 남음",
+    "formation": "상형",
+    "origin": "두 정강이를 끌며 느릿느릿 걷는 모양이라 한다. 夂와 쌍둥이 글자로, 夏·愛 같은 글자 아래에 걷는 발로 남아 있다.",
+    "variants": [],
+    "family": [
+      {"char": "夏", "hun_eum": "여름 하", "why": "머리(頁)·두 손(臼)·두 발(夊)의 큰 사람"},
+      {"char": "愛", "hun_eum": "사랑 애", "why": "설문은 夊를 걷는 모양, 㤅를 소리로 봄"},
+      {"char": "麥", "hun_eum": "보리 맥", "why": "來(보리)+夊, 보리를 발로 밟는다는 설"}
+    ],
+    "words": [
+      {"word": "夏至", "reading": "하지", "meaning": "낮이 가장 긴 절기"},
+      {"word": "愛情", "reading": "애정", "meaning": "사랑하는 마음"}
+    ],
+    "tips": [
+      "연상: 夏 아래의 夊를 '더워서 발을 질질 끄는 여름'으로 외우자. 夏·愛·麥 아래에 숨어 있다."
+    ],
+    "confusable": [
+      {"char": "夂", "diff": "夂(뒤져 올 치)와 쌍둥이. 夂는 各·降에, 夊는 夏·愛 아래에 쓰여 자리로 구별"}
+    ],
+    "expand": "교육용 1800자엔 夏 1자만 직속. 愛·麥의 아랫부분에서도 夊를 만난다.",
+    "scene": "A tired person's bare foot dragging slowly along a dusty path, leaving a faint trail, plain background"
+  },
+  {
+    "no": 136,
+    "char": "舛",
+    "hun_eum": "어그러질 천",
+    "names": "어그러질천",
+    "usage": "archaic",
+    "usage_note": "독립 글자로 안 쓰임. 舞·桀·乘에 일부 남음",
+    "formation": "회의",
+    "origin": "두 발이 서로 반대 방향을 향한 모양이라 '어그러지다'를 뜻한다. 발놀림이 큰 舞에도 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "舞", "hun_eum": "춤출 무", "why": "소매 단 사람(無)이 두 발(舛)로 춤춤"},
+      {"char": "桀", "hun_eum": "홰 걸", "why": "나무(木) 위에 두 발(舛)로 올라섬"},
+      {"char": "乘", "hun_eum": "탈 승", "why": "나무 위에 올라선 모양, 아래가 舛 꼴이라는 설"}
+    ],
+    "words": [
+      {"word": "舞臺", "reading": "무대", "meaning": "공연을 하는 단"},
+      {"word": "舞踊", "reading": "무용", "meaning": "몸짓으로 표현하는 예술"}
+    ],
+    "tips": [
+      "연상: 舞는 無 아래에 舛, 두 발이 좌우로 어긋나게 스텝을 밟는 춤사위로 외우자."
+    ],
+    "confusable": [],
+    "expand": "교육용 1800자엔 舞 1자. 桀·乘에서는 '나무 위에 선 두 발'로 만난다.",
+    "scene": "Two bare feet pointing in opposite directions, set apart as in a dance step, plain background"
+  },
+  {
+    "no": 105,
+    "char": "癶",
+    "hun_eum": "등질 발",
+    "names": "필발머리",
+    "usage": "limited",
+    "usage_note": "단독 글자 아님. 登·發 등 일부 글자의 윗부분",
+    "formation": "회의",
+    "origin": "止(발)를 좌우로 벌려 놓은 꼴로, 두 발을 벌리고 내딛는 모양이라 한다. 登에서는 '오르는 발', 發에서는 소리 부분의 일부로 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "登", "hun_eum": "오를 등", "why": "두 발(癶)로 제기(豆) 같은 발판에 올라섬"},
+      {"char": "發", "hun_eum": "필 발", "why": "활(弓)을 쏘아 보냄, 위의 癶·殳는 소리"},
+      {"char": "燈", "hun_eum": "등잔 등", "why": "불(火)+登, 登(등)은 소리 부분"},
+      {"char": "證", "hun_eum": "증거 증", "why": "말(言)+登, 登이 소리 부분"}
+    ],
+    "words": [
+      {"word": "登山", "reading": "등산", "meaning": "산에 오름"},
+      {"word": "出發", "reading": "출발", "meaning": "길을 떠나 나섬"},
+      {"word": "證明", "reading": "증명", "meaning": "근거를 들어 밝힘"}
+    ],
+    "tips": [
+      "登·發은 첫머리 癶 때문에 '오르고 떠나는 발'이다. 燈·證은 登이 소리라 음이 '등·증'으로 따라온다.",
+      "연상: 癶는 두 발을 'ハ'자로 벌리고 선 모양. 登(오름)·發(출발)은 두 발이 힘차게 나가는 장면이다."
+    ],
+    "confusable": [
+      {"char": "夂", "diff": "癶는 두 발이 벌어진 5획, 夂는 한 발이 내려오는 3획이다"}
+    ],
+    "expand": "교육용 1800자 직속은 癸·登·發. 登·發이 소리인 燈·證·撥·潑 등으로 이어진다.",
+    "scene": "Two bare feet planted apart in a wide stride, stepping up onto a low stone platform, plain background"
+  },
+  {
+    "no": 60,
+    "char": "彳",
+    "hun_eum": "조금 걸을 척",
+    "names": "두인변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "네거리를 그린 行의 왼쪽 절반만 따온 글자. 길 위를 조금씩 걷는 모양이라 '가다·길'과 관련된 글자의 변이 된다.",
+    "variants": [],
+    "family": [
+      {"char": "往", "hun_eum": "갈 왕", "why": "길(彳)로 감, 오른쪽 主 꼴은 소리 부분"},
+      {"char": "待", "hun_eum": "기다릴 대", "why": "길(彳)에서 머물러 기다림, 寺는 소리"},
+      {"char": "後", "hun_eum": "뒤 후", "why": "길(彳)에서 실(幺)에 발(夊)이 걸려 처짐"},
+      {"char": "得", "hun_eum": "얻을 득", "why": "길(彳)에서 재물(貝)을 손(寸)으로 얻음"},
+      {"char": "從", "hun_eum": "좇을 종", "why": "길(彳)에서 앞사람을 뒤따라감"}
+    ],
+    "words": [
+      {"word": "往來", "reading": "왕래", "meaning": "오고 감"},
+      {"word": "期待", "reading": "기대", "meaning": "일이 이루어지기를 바람"},
+      {"word": "得失", "reading": "득실", "meaning": "얻음과 잃음"},
+      {"word": "道德", "reading": "도덕", "meaning": "사람이 지킬 바른 도리"}
+    ],
+    "tips": [
+      "彳 가족은 '길 위의 일'이다: 往·待·從·徒·徑·徐. 뜻이 걷다·가다·행위면 彳, 오른쪽이 소리일 때가 많다.",
+      "연상: 行을 반으로 쪼개면 왼쪽이 彳. 네거리 길의 왼쪽 반쪽을 걷는 중이라고 떠올리자."
+    ],
+    "confusable": [
+      {"char": "亻", "diff": "亻(사람인변)은 삐침 하나(2획), 彳은 삐침이 둘(3획). 사람이면 亻, 길이면 彳"}
+    ],
+    "expand": "교육용 1800자 중 19자가 彳 계열 — 往·待·後·得·從·德 등 길과 행위의 글자.",
+    "scene": "A single dirt path leading away, with a traveler's footsteps pressed along it, seen from above, plain background"
+  },
+  {
+    "no": 54,
+    "char": "廴",
+    "hun_eum": "길게 걸을 인",
+    "names": "민책받침",
+    "usage": "limited",
+    "usage_note": "단독 글자 아님. 延·廷·建 등 일부 글자에만",
+    "formation": "회의",
+    "origin": "彳의 아랫획을 길게 끌어 늘인 꼴로, 길을 오래 이어 걷는다는 뜻이라는 설이 있다. 글자의 왼쪽 아래를 받쳐 '늘이다·길게 가다'를 더한다.",
+    "variants": [],
+    "family": [
+      {"char": "延", "hun_eum": "늘일 연", "why": "길게 걸어(廴) 늘어남, 늘이다·미루다"},
+      {"char": "廷", "hun_eum": "조정 정", "why": "廴이 뜻, 壬(정)이 소리, 임금 앞뜰"},
+      {"char": "建", "hun_eum": "세울 건", "why": "붓(聿)으로 법도를 적어 조정에 세움"},
+      {"char": "誕", "hun_eum": "태어날 탄", "why": "말(言)을 늘어놓음, 延(연)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "延期", "reading": "연기", "meaning": "정한 기한을 뒤로 늘림"},
+      {"word": "建設", "reading": "건설", "meaning": "건물·시설을 새로 세움"},
+      {"word": "朝廷", "reading": "조정", "meaning": "임금이 나랏일을 보는 곳"},
+      {"word": "誕生", "reading": "탄생", "meaning": "사람이 태어남"}
+    ],
+    "tips": [
+      "廴 직속 글자는 延·廷·建뿐이다. 이 셋의 음 '연·정·건'을 묶어 외우면 廴 계열이 정리된다.",
+      "연상: 辶에서 점을 뺀 것이 廴. '이정표(점) 없이 길게 늘어난 길'로 기억하자."
+    ],
+    "confusable": [
+      {"char": "辵", "diff": "辶(책받침)은 위에 점이 있고, 廴(민책받침)은 점이 없다"}
+    ],
+    "expand": "교육용 1800자엔 延·廷·建 3자. 延에서 誕, 廷에서 庭, 建에서 健까지 이어진다.",
+    "scene": "A long straight road extending far into the distance across a flat plain, seen from above, plain background"
+  },
+  {
+    "no": 162,
+    "char": "辵",
+    "hun_eum": "쉬엄쉬엄 갈 착",
+    "names": "책받침(辶)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "길(彳)과 발(止)을 합쳐 길을 걸어가는 모습을 나타낸 회의자. 해서에서는 길과 발이 한 줄로 이어진 辶 꼴이 되어 글자의 왼쪽·아래를 감싼다.",
+    "variants": [
+      {"form": "辶", "name": "책받침", "where": "왼쪽·아래를 두름", "example": "道"},
+      {"form": "⻍", "name": "두 점 책받침", "where": "옛 정자 꼴", "example": "近"}
+    ],
+    "family": [
+      {"char": "道", "hun_eum": "길 도", "why": "가는(辶) 길, 首(머리)는 방향·소리 부분"},
+      {"char": "通", "hun_eum": "통할 통", "why": "길(辶)을 따라 막힘없이 감, 甬은 소리"},
+      {"char": "進", "hun_eum": "나아갈 진", "why": "새(隹)가 앞으로만 나아가듯 걸어감(辶)"},
+      {"char": "運", "hun_eum": "옮길 운", "why": "움직여 옮김(辶), 軍(군)은 소리 부분"},
+      {"char": "遠", "hun_eum": "멀 원", "why": "멀리 걸어감(辶), 袁(원)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "交通", "reading": "교통", "meaning": "오가는 길과 수단"},
+      {"word": "運動", "reading": "운동", "meaning": "몸을 움직이는 일"},
+      {"word": "進路", "reading": "진로", "meaning": "앞으로 나아갈 길"},
+      {"word": "遠近", "reading": "원근", "meaning": "멀고 가까움"}
+    ],
+    "tips": [
+      "책받침 글자는 '가다·이동·길'이다: 道·通·送·逃·退·遊. 뜻이 움직임이면 辶를 먼저 찾고, 감싸인 부분이 소리다.",
+      "연상: 辶는 글자 왼쪽 아래를 감싸는 '길'. 進은 새(隹)가 길을 나아가는 그림으로 그려 보자."
+    ],
+    "confusable": [
+      {"char": "廴", "diff": "廴(민책받침)은 점이 없고 延·廷·建 셋뿐, 辶는 점이 있고 46자나 된다"}
+    ],
+    "expand": "교육용 1800자 중 46자가 辵(辶) 계열 — 道·通·進·運·遠 등 가고 오는 글자.",
+    "scene": "A traveler walking along a winding country road seen from behind, with footprints trailing behind, plain background"
+  },
+  {
+    "no": 144,
+    "char": "行",
+    "hun_eum": "다닐 행",
+    "names": "다닐행(가운데)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "네거리를 위에서 본 모양을 그린 상형자. 사방으로 뚫린 길에서 '길·가다·다니다'의 뜻이 나왔다. 銀行의 行은 '점포·상점'이라는 뜻으로 쓰인 것이다.",
+    "variants": [
+      {"form": "彳+亍", "name": "갈라진 行", "where": "가운데에 글자를 낌", "example": "街"}
+    ],
+    "family": [
+      {"char": "街", "hun_eum": "거리 가", "why": "네거리(行)의 큰길, 圭(규)는 소리 부분"},
+      {"char": "術", "hun_eum": "재주 술", "why": "길(行)에서 쓰는 방법, 朮(출)은 소리"},
+      {"char": "衛", "hun_eum": "지킬 위", "why": "네거리(行)를 에워싸(韋) 지킴"},
+      {"char": "衝", "hun_eum": "찌를 충", "why": "큰길(行)에서 부딪침, 重(중)은 소리 부분"},
+      {"char": "衡", "hun_eum": "저울대 형", "why": "行(형)이 소리, 가로 댄 큰 저울대"}
+    ],
+    "words": [
+      {"word": "旅行", "reading": "여행", "meaning": "집을 떠나 다른 곳을 다님"},
+      {"word": "銀行", "reading": "은행", "meaning": "돈을 맡기고 빌려 주는 곳"},
+      {"word": "衛星", "reading": "위성", "meaning": "행성 둘레를 도는 천체"},
+      {"word": "美術", "reading": "미술", "meaning": "그림·조각 등 아름다움의 예술"}
+    ],
+    "tips": [
+      "行에는 '행(旅行)'과 '항(行列 항렬)' 두 음이 있다. 銀行의 行은 '점포'를 뜻하는 '행'이다.",
+      "연상: 네거리 한가운데 圭가 서면 街, 韋가 에워싸면 衛. 가운데 낀 글자가 뜻과 소리를 알려 준다."
+    ],
+    "confusable": [
+      {"char": "彳", "diff": "彳(두인변)은 行의 왼쪽 반쪽. 오른쪽 반쪽 없이 왼쪽에만 붙으면 彳 부수"}
+    ],
+    "expand": "교육용 1800자 중 行 포함 6자가 行 계열 — 街·術·衛·衝·衡. 가운데 낀 글자가 소리.",
+    "scene": "A crossroads where two dirt roads cross at right angles, seen from above, plain background"
+  },
+  {
+    "no": 156,
+    "char": "走",
+    "hun_eum": "달릴 주",
+    "names": "달릴주(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "팔을 흔드는 사람(夭 꼴)과 발(止)을 합친 회의자. 팔을 휘두르며 내닫는 모습에서 '달리다'가 되었고, 변으로는 달려 나아감을 더한다.",
+    "variants": [],
+    "family": [
+      {"char": "起", "hun_eum": "일어날 기", "why": "달리듯(走) 몸을 일으킴, 己(기)는 소리"},
+      {"char": "超", "hun_eum": "뛰어넘을 초", "why": "달려서(走) 넘음, 召(소)는 소리 부분"},
+      {"char": "越", "hun_eum": "넘을 월", "why": "달려서(走) 넘어감, 戉(월)은 소리 부분"},
+      {"char": "趣", "hun_eum": "달릴 취", "why": "달려가(走) 향함, 取(취)는 소리 부분"},
+      {"char": "赴", "hun_eum": "다다를 부", "why": "달려가(走) 이름, 卜(복)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "競走", "reading": "경주", "meaning": "달리기로 빠르기를 겨룸"},
+      {"word": "起立", "reading": "기립", "meaning": "일어나 섬"},
+      {"word": "超過", "reading": "초과", "meaning": "일정한 한도를 넘음"},
+      {"word": "趣味", "reading": "취미", "meaning": "즐기려고 하는 일"}
+    ],
+    "tips": [
+      "走는 '내달려 나아가는' 글자의 부수다: 起·超·越·趣·赴. 오른쪽 己·召·戉·取·卜이 소리라 음을 읽을 수 있다.",
+      "연상: 走는 土(땅) 아래 발이 이어진 꼴. '땅을 박차고 앞으로 내딛는 발'로 외우자."
+    ],
+    "confusable": [
+      {"char": "足", "diff": "足은 발 동작(跳·踏), 走는 달려 넘고 일어서는 뜻(超·越·起)이다"}
+    ],
+    "expand": "교육용 1800자 중 6자가 走 계열 — 起·超·越·趣·赴. 달려서 넘고 나아가는 글자.",
+    "scene": "A runner mid-sprint with arms pumping and one foot off the ground, side view, plain background"
+  },
+  {
+    "no": 61,
+    "char": "心",
+    "hun_eum": "마음 심",
+    "names": "마음심(밑)·심방변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "심장을 본뜬 상형자. 갑골·금문에는 심장과 굵은 핏줄이 보이고, 전서를 거쳐 해서의 점 셋과 갈고리 꼴이 되었다. 옛사람은 마음이 심장에 있다고 여겼다.",
+    "variants": [
+      {"form": "忄", "name": "심방변", "where": "왼쪽(변)", "example": "情"},
+      {"form": "⺗", "name": "마음심밑", "where": "아래(발)", "example": "恭"}
+    ],
+    "family": [
+      {"char": "思", "hun_eum": "생각 사", "why": "머리(田)와 마음(心)으로 곰곰이 생각함"},
+      {"char": "志", "hun_eum": "뜻 지", "why": "마음(心)이 향해 가는 곳, 之(지)는 소리 부분"},
+      {"char": "忠", "hun_eum": "충성 충", "why": "마음(心)의 한가운데(中)를 곧게 바침, 中은 소리"},
+      {"char": "情", "hun_eum": "뜻 정", "why": "마음(忄)의 움직임, 靑(청)은 소리 부분"},
+      {"char": "急", "hun_eum": "급할 급", "why": "마음(心)이 다급함, 及(급)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "感情", "reading": "감정", "meaning": "느끼어 일어나는 마음"},
+      {"word": "意志", "reading": "의지", "meaning": "무엇을 이루려는 굳은 마음"},
+      {"word": "忠告", "reading": "충고", "meaning": "진심으로 타이르는 말"},
+      {"word": "緊急", "reading": "긴급", "meaning": "매우 급하고 중요함"}
+    ],
+    "tips": [
+      "마음·감정·생각을 나타내면 心 계열이다. 왼쪽이면 忄, 아래면 心·⺗: 情·性·思·志·感·恭이 그렇다.",
+      "연상: 忄는 心을 세워 좁힌 꼴로, 점 둘이 세로 선 양옆에서 콩콩 뛰는 심장 박동처럼 보인다."
+    ],
+    "confusable": [
+      {"char": "必", "diff": "必은 부수는 心이지만 어원은 마음과 무관하다는 설. 부수 분류와 어원은 별개"}
+    ],
+    "expand": "교육용 1800자 중 76자가 心(忄) 계열 — 感·思·意·情·念 등 마음과 감정의 글자.",
+    "scene": "A human heart with chambers and thick blood vessels, drawn like an anatomical illustration, plain background"
+  },
+  {
+    "no": 130,
+    "char": "肉",
+    "hun_eum": "고기 육",
+    "names": "고기육·육달월",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "저민 고깃덩이의 결을 그린 상형자. 둘레는 살덩이, 안쪽의 줄은 근육결이다. 변이나 아래에서는 月 꼴이 되어 몸·살과 관련된 글자를 이룬다.",
+    "variants": [
+      {"form": "月", "name": "육달월", "where": "왼쪽·아래(몸 부위)", "example": "肝"}
+    ],
+    "family": [
+      {"char": "肝", "hun_eum": "간 간", "why": "몸(月)의 장기 간, 干(간)은 소리 부분"},
+      {"char": "胸", "hun_eum": "가슴 흉", "why": "몸(月)의 가슴, 匈(흉)은 소리 부분"},
+      {"char": "腸", "hun_eum": "창자 장", "why": "몸(月)의 창자, 昜(양)에서 온 소리 부분"},
+      {"char": "背", "hun_eum": "등 배", "why": "몸(月)의 등쪽, 北(배)은 등진 두 사람이자 소리"},
+      {"char": "育", "hun_eum": "기를 육", "why": "갓 난 아이를 몸(月)처럼 길러 냄"}
+    ],
+    "words": [
+      {"word": "筋肉", "reading": "근육", "meaning": "몸을 움직이는 살"},
+      {"word": "肉食", "reading": "육식", "meaning": "고기를 먹음"},
+      {"word": "內臟", "reading": "내장", "meaning": "몸속의 여러 장기"},
+      {"word": "肺炎", "reading": "폐렴", "meaning": "허파에 생긴 염증"}
+    ],
+    "tips": [
+      "왼쪽 月은 대개 육달월(肉): 肝·腸·胸·肥. 단 朦·朧처럼 달(月)인 글자도 있으니 뜻을 확인하자.",
+      "연상: 肉은 안쪽 두 줄(人 꼴)이 근육결, 육달월 月은 가로획 둘이 그 결을 줄인 것이라 외우자."
+    ],
+    "confusable": [
+      {"char": "月", "diff": "몸·살 뜻이면 육달월, 시간·빛 뜻(期·朗)이면 달 月이다. 뜻으로 구별"}
+    ],
+    "expand": "교육용 1800자 중 25자가 肉(月) 계열 — 肝·肺·腸·脈·胃 등 몸속과 살의 글자.",
+    "scene": "A thick slab of raw meat with visible muscle grain and a thin fat edge, plain background"
+  },
+  {
+    "no": 188,
+    "char": "骨",
+    "hun_eum": "뼈 골",
+    "names": "뼈골",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "관절 마디가 맞물린 뼈를 그린 윗부분(冎)에 살점(月, 肉)을 더한 회의자. 살 속에 든 뼈를 나타내며 '뼈·골격·몸'을 뜻한다.",
+    "variants": [],
+    "family": [
+      {"char": "體", "hun_eum": "몸 체", "why": "뼈(骨)로 이루어진 몸, 豊(례)는 소리 부분"},
+      {"char": "髓", "hun_eum": "골수 수", "why": "뼈(骨) 속의 골수, 隨(수)는 소리 부분"},
+      {"char": "骸", "hun_eum": "뼈 해", "why": "뼈(骨)만 남은 몸, 亥(해)는 소리 부분"},
+      {"char": "滑", "hun_eum": "미끄러울 활", "why": "물(氵)기에 미끄러움, 骨(골)이 소리 부분"}
+    ],
+    "words": [
+      {"word": "骨格", "reading": "골격", "meaning": "몸을 이루는 뼈대"},
+      {"word": "骨折", "reading": "골절", "meaning": "뼈가 부러짐"},
+      {"word": "體育", "reading": "체육", "meaning": "몸을 길러 건강하게 함"},
+      {"word": "骸骨", "reading": "해골", "meaning": "살이 썩고 남은 뼈"}
+    ],
+    "tips": [
+      "骨 글자는 뼈·몸이다. 體·髓·骸는 오른쪽이 소리지만, 滑은 거꾸로 骨이 소리 부분이다.",
+      "연상: 윗부분 冎는 관절 달린 뼈, 아래 月(肉)은 살. '살 속에 붙은 뼈'로 한 글자를 외우자."
+    ],
+    "confusable": [
+      {"char": "咼", "diff": "咼(입 비뚤어질 괘)는 冎 아래에 口, 骨은 아래가 月(肉). 禍·過에서 만난다"}
+    ],
+    "expand": "교육용 1800자 중 2자만 骨 계열(骨·體). 髓·骸·滑 등 3,000자 확장 글자로 이어진다.",
+    "scene": "A long bone with rounded knobbed ends like a leg bone, lying on plain ground, plain background"
+  },
+  {
+    "no": 143,
+    "char": "血",
+    "hun_eum": "피 혈",
+    "names": "피혈",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "지사",
+    "origin": "제사 그릇(皿)에 피가 담겼음을 점 하나로 표시한 지사자. 갑골문에는 그릇 속에 핏방울이 보인다. 제사에 짐승의 피를 바친 데서 '피'가 되었다.",
+    "variants": [],
+    "family": [
+      {"char": "盟", "hun_eum": "맹세 맹", "why": "설문의 옛 꼴은 明+血, 짐승 피를 입에 발라 맹세"},
+      {"char": "恤", "hun_eum": "불쌍할 휼", "why": "마음(忄)으로 걱정함, 血(혈)이 소리 부분"},
+      {"char": "衄", "hun_eum": "코피 뉵", "why": "코에서 나는 피(血), 丑(축)은 소리 부분"},
+      {"char": "衊", "hun_eum": "더럽힐 멸", "why": "피(血)로 더럽힘, 蔑(멸)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "血液", "reading": "혈액", "meaning": "몸속을 도는 피"},
+      {"word": "出血", "reading": "출혈", "meaning": "피가 몸 밖으로 나옴"},
+      {"word": "獻血", "reading": "헌혈", "meaning": "남을 위해 피를 내어 줌"},
+      {"word": "血壓", "reading": "혈압", "meaning": "피가 혈관을 미는 힘"}
+    ],
+    "tips": [
+      "血 글자는 피 뜻(衄·衊)이 많고, 恤처럼 血이 소리만 맡기도 한다. 뜻에 피가 있으면 血을 찾자.",
+      "연상: 皿(그릇) 위의 삐침(丿) 한 방울이 제사 그릇에 고인 짐승 피. 그릇+피 한 방울로 외우자."
+    ],
+    "confusable": [
+      {"char": "衆", "diff": "衆 윗부분의 血 꼴은 옛 日이 변한 것이라는 설이라 피와는 무관"}
+    ],
+    "expand": "교육용 1800자 중 2자만 血 계열(血·衆). 衄·衊·盟에서 피의 뜻을 넓히자.",
+    "scene": "A shallow ritual bowl holding a single drop of red liquid, plain background"
+  },
+  {
+    "no": 107,
+    "char": "皮",
+    "hun_eum": "가죽 피",
+    "names": "가죽피",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "손(又)으로 짐승의 가죽을 벗겨 내는 모양을 그린 회의자라 한다. 털이 붙은 날가죽이라 '껍질·거죽·겉'을 뜻한다.",
+    "variants": [],
+    "family": [
+      {"char": "波", "hun_eum": "물결 파", "why": "물(氵)의 겉 주름이 물결, 皮(피)는 소리 부분"},
+      {"char": "被", "hun_eum": "입을 피", "why": "옷(衤)으로 몸의 거죽을 덮음, 皮는 소리"},
+      {"char": "破", "hun_eum": "깨뜨릴 파", "why": "돌(石)이 갈라짐, 皮(파)는 소리 부분"},
+      {"char": "疲", "hun_eum": "피곤할 피", "why": "병(疒)처럼 지침, 皮는 소리 부분"},
+      {"char": "彼", "hun_eum": "저 피", "why": "길(彳)에서 저쪽을 가리킴, 皮는 소리 부분"}
+    ],
+    "words": [
+      {"word": "皮膚", "reading": "피부", "meaning": "몸을 덮은 살갗"},
+      {"word": "毛皮", "reading": "모피", "meaning": "털이 붙은 짐승 가죽"},
+      {"word": "脫皮", "reading": "탈피", "meaning": "허물이나 껍질을 벗음"}
+    ],
+    "tips": [
+      "皮는 소리 부분으로 가장 많이 쓰인다. 波·破·疲·被·彼를 '피·파'로 묶어 읽으면 음이 따라온다.",
+      "연상: 한쪽 끝을 손(又)으로 쥐고 벗겨 내는 날가죽. '털 붙은 거죽을 손으로 벗긴다'고 외우자."
+    ],
+    "confusable": [
+      {"char": "革", "diff": "皮는 털 붙은 날가죽·겉, 革은 털을 뜯고 다듬은 가죽(신·가방)"}
+    ],
+    "expand": "교육용 1800자엔 皮 1자뿐. 皮가 소리인 波·被·破·疲·彼·頗 등 '피·파' 가족으로 이어진다.",
+    "scene": "A tanned leather hide stretched on a wooden drying frame in a traditional craftsman's yard, plain background"
+  },
+  {
+    "no": 177,
+    "char": "革",
+    "hun_eum": "가죽 혁",
+    "names": "가죽혁",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "짐승 가죽을 펼친 모양을 본뜬 상형자라는 설이 있다. 머리·몸통·꼬리가 이어진 가죽에서 털을 뜯고 다듬은 가죽을 가리켜 皮와 구별된다.",
+    "variants": [],
+    "family": [
+      {"char": "靴", "hun_eum": "신 화", "why": "가죽(革)으로 만든 신, 化(화)는 소리 부분"},
+      {"char": "鞭", "hun_eum": "채찍 편", "why": "가죽(革)으로 만든 채찍, 便(편)은 소리 부분"},
+      {"char": "鞍", "hun_eum": "안장 안", "why": "말에 얹은 가죽(革) 자리, 安(안)은 소리 부분"},
+      {"char": "鞠", "hun_eum": "공 국", "why": "가죽(革)으로 만든 공, 匊(국)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "革命", "reading": "혁명", "meaning": "체제를 근본부터 바꿈"},
+      {"word": "改革", "reading": "개혁", "meaning": "묵은 제도를 새롭게 고침"},
+      {"word": "變革", "reading": "변혁", "meaning": "급격히 바꾸어 새롭게 함"},
+      {"word": "皮革", "reading": "피혁", "meaning": "가공한 짐승 가죽"}
+    ],
+    "tips": [
+      "革 글자는 가죽 제품과 말 장구다: 靴·鞭·鞍·鞠. 오른쪽이 소리라 음을 읽을 수 있다.",
+      "革命·改革의 '고치다'는 날가죽을 무두질해 완전히 바꾸는 데서 나왔다는 설명이 있다."
+    ],
+    "confusable": [
+      {"char": "皮", "diff": "革은 가공한 가죽 제품, 皮는 몸을 덮은 거죽·껍질. 靴·鞭은 革, 波·破는 皮 소리"}
+    ],
+    "expand": "교육용 1800자엔 革 1자뿐. 靴·鞭·鞍·鞠 등 3,000자 확장 글자에서 가죽 제품을 만난다.",
+    "scene": "A tanned animal hide laid out flat, showing the outline of head, four legs and tail, plain background"
+  },
+  {
+    "no": 178,
+    "char": "韋",
+    "hun_eum": "가죽 위",
+    "names": "다룬가죽위",
+    "usage": "archaic",
+    "usage_note": "가죽 뜻은 革이 대신함. 韓·圍·違·偉에 소리로 남음",
+    "formation": "회의",
+    "origin": "성(囗)을 두 발(舛)이 빙 도는 모양으로 '에워싸다'가 본뜻이다. 가죽의 뜻은 소리만 빌린 가차라 한다.",
+    "variants": [],
+    "family": [
+      {"char": "圍", "hun_eum": "에워쌀 위", "why": "울타리(囗)로 둘러쌈, 韋(위)는 뜻과 소리 부분"},
+      {"char": "違", "hun_eum": "어긋날 위", "why": "가다(辶) 서로 어긋나 돎, 韋는 소리 부분"},
+      {"char": "偉", "hun_eum": "클 위", "why": "사람(亻)이 남달리 큼, 韋(위)는 소리 부분"}
+    ],
+    "words": [
+      {"word": "範圍", "reading": "범위", "meaning": "한정된 둘레의 한계"},
+      {"word": "違反", "reading": "위반", "meaning": "법·약속을 어김"}
+    ],
+    "tips": [
+      "연상: 韋는 '위'로 읽는 소리 부분. 圍·違·偉·衛·緯 모두 '위'로 읽는다고 한 덩어리로 외우자."
+    ],
+    "confusable": [
+      {"char": "革", "diff": "革은 가죽 펼친 상형, 韋는 에워싸 도는 발. 韋의 가죽 뜻은 가차"}
+    ],
+    "expand": "교육용 1800자엔 韓 1자뿐. 圍·違·偉·衛·緯 등 '위' 소리 가족의 중심 글자이다.",
+    "scene": "Two bare feet circling around a small walled enclosure, seen from above, plain background"
+  },
+  {
+    "no": 82,
+    "char": "毛",
+    "hun_eum": "털 모",
+    "names": "털모",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "짐승의 털이나 새 깃털을 본뜬 상형자. 가운데 줄기에서 갈라진 가지가 털 한 가닥을 그렸고, 털로 만든 물건이나 털 달린 부위를 나타낸다.",
+    "variants": [],
+    "family": [
+      {"char": "毫", "hun_eum": "터럭 호", "why": "가는 털(毛), 高(고)의 줄임이 소리 부분"},
+      {"char": "尾", "hun_eum": "꼬리 미", "why": "몸(尸)에 털(毛)이 달린 꼬리"},
+      {"char": "毯", "hun_eum": "담요 담", "why": "털(毛)로 짠 깔개, 炎(염)은 소리 부분"},
+      {"char": "氈", "hun_eum": "모전 전", "why": "털(毛)을 다져 만든 천, 亶(단)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "毛髮", "reading": "모발", "meaning": "머리털과 몸의 털"},
+      {"word": "毛布", "reading": "모포", "meaning": "털로 짠 담요"},
+      {"word": "尾行", "reading": "미행", "meaning": "몰래 뒤를 따라감"},
+      {"word": "不毛", "reading": "불모", "meaning": "땅이 거칠어 아무것도 안 남"}
+    ],
+    "tips": [
+      "毛는 털과 털로 만든 물건이다. 尾·毯·氈은 털의 모양·쓰임을, 毫는 털끝의 작음을 말해 준다.",
+      "연상: 毛는 줄기에서 가지가 뻗은 깃털 한 가닥. 위 삐침이 털끝, 아래 갈고리가 말린 털끝이다."
+    ],
+    "confusable": [
+      {"char": "手", "diff": "毛는 마지막 획이 오른쪽으로 굽고, 手는 아래로 내려 왼쪽 갈고리가 된다"}
+    ],
+    "expand": "교육용 1800자 중 2자만 毛 계열(毛·毫). 尾·毯·氈 등 털로 만든 3,000자 확장 글자로 넓힌다.",
+    "scene": "A single bird feather with a central shaft and fine barbs, plain background"
+  },
+  {
+    "no": 104,
+    "char": "疒",
+    "hun_eum": "병들어 기댈 녁",
+    "names": "병질엄",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "침상(爿)에 사람이 누워 땀을 흘리는 모양이라는 설이 있다. 해서에서는 广 꼴에 점이 더해져, 병과 증세를 뜻하는 글자의 윗부분이 된다.",
+    "variants": [],
+    "family": [
+      {"char": "病", "hun_eum": "병 병", "why": "병(疒)이 몸에 듦, 丙(병)은 소리 부분"},
+      {"char": "疾", "hun_eum": "병 질", "why": "병(疒)이 화살(矢)처럼 빠름, 矢는 소리라는 설"},
+      {"char": "症", "hun_eum": "증세 증", "why": "병(疒)의 겉 증세, 正(정)이 소리 부분"},
+      {"char": "痛", "hun_eum": "아플 통", "why": "병(疒)으로 아픔, 甬(용)에서 온 소리 부분"},
+      {"char": "疫", "hun_eum": "전염병 역", "why": "병(疒)이 번짐, 殳는 役의 줄어든 소리 부분"}
+    ],
+    "words": [
+      {"word": "病院", "reading": "병원", "meaning": "아픈 사람을 치료하는 곳"},
+      {"word": "症狀", "reading": "증상", "meaning": "병을 앓는 겉모양과 상태"},
+      {"word": "痛症", "reading": "통증", "meaning": "아픈 증세"},
+      {"word": "免疫", "reading": "면역", "meaning": "병을 막는 몸의 저항력"}
+    ],
+    "tips": [
+      "疒 글자는 병·아픔·증세다: 病·疾·症·痛·疫·疲·痕. 안쪽 丙·正·甬·殳(役의 줄어든 성부)가 소리다.",
+      "연상: 疒는 병상(爿)에 기대 누운 사람. 점 둘이 흐르는 땀방울이라 외우면 병 글자 윗머리로 남는다."
+    ],
+    "confusable": [
+      {"char": "广", "diff": "疒은 广에 점 둘이 더해진 꼴이다. 점이 없고 지붕만 있으면 집(广)이다"}
+    ],
+    "expand": "교육용 1800자 중 6자가 疒 계열 — 病·疾·症·痛·疫·疲 등 병과 증세의 글자.",
+    "scene": "A sick person lying on a plain bed under a blanket, side view, pale and weary, plain background"
+  },
+  {
+    "no": 78,
+    "char": "歹",
+    "hun_eum": "뼈 앙상할 알",
+    "names": "죽을사변",
+    "usage": "limited",
+    "usage_note": "단독 글자 아님. 死·殘·殃 등 죽음 글자의 변",
+    "formation": "상형",
+    "origin": "살을 발라낸 뼈 조각의 모양을 본뜬 상형자라 한다. 죽음·해침·남은 것과 관련된 글자의 변이 되어 '죽을사변'이라 부른다.",
+    "variants": [],
+    "family": [
+      {"char": "死", "hun_eum": "죽을 사", "why": "뼈(歹) 곁에 사람(匕)이 있는 모습, 죽음"},
+      {"char": "殘", "hun_eum": "남을 잔", "why": "뼈(歹)가 부서져 남음, 戔(잔)은 소리 부분"},
+      {"char": "殃", "hun_eum": "재앙 앙", "why": "죽음(歹)을 부르는 재앙, 央(앙)은 소리 부분"},
+      {"char": "殉", "hun_eum": "따라 죽을 순", "why": "죽음(歹)을 따라감, 旬(순)은 소리 부분"},
+      {"char": "殊", "hun_eum": "다를 수", "why": "죽임(歹)에서 갈라져 다르다는 뜻, 朱(주)는 소리"}
+    ],
+    "words": [
+      {"word": "死亡", "reading": "사망", "meaning": "사람이 죽음"},
+      {"word": "殘額", "reading": "잔액", "meaning": "쓰고 남은 돈의 액수"},
+      {"word": "特殊", "reading": "특수", "meaning": "보통과 특별히 다름"},
+      {"word": "殉職", "reading": "순직", "meaning": "직무를 다하다가 죽음"}
+    ],
+    "tips": [
+      "歹 변 글자는 죽음·해침·남음이다: 死·殘·殃·殉·殆·殊. 좋은 뜻이 드물다고 기억해 두자.",
+      "연상: 歹는 夕에 一을 얹은 꼴. 해 진 뒤(夕) 말라 남은 뼈 한 조각으로 외우자."
+    ],
+    "confusable": [
+      {"char": "夕", "diff": "夕(저녁 석)은 위에 一이 없다. 위에 一이 얹히면 歹, 죽음 계열이다"}
+    ],
+    "expand": "교육용 1800자 중 6자가 歹 계열 — 死·殘·殃·殉·殊·殆 등 죽음과 남음의 글자.",
+    "scene": "A bleached fragment of bone with a jagged broken edge lying on dry ground, plain background"
+  }
+]

@@ -1,0 +1,395 @@
+skip scene_r009
+ok   scene_r010 (13s)
+ok   scene_r037 (11s)
+ok   scene_r043 (12s)
+ok   scene_r044 (12s)
+MAI-Image rate limited; server asked us to wait 11.67s
+ok   scene_r039 (24s)
+MAI-Image rate limited; server asked us to wait 17.51s
+ok   scene_r038 (30s)
+MAI-Image rate limited; server asked us to wait 17.61s
+ok   scene_r125 (31s)
+MAI-Image rate limited; server asked us to wait 17.12s
+ok   scene_r088 (31s)
+MAI-Image rate limited; server asked us to wait 16.26s
+ok   scene_r081 (30s)
+MAI-Image rate limited; server asked us to wait 16.72s
+ok   scene_r021 (29s)
+MAI-Image rate limited; server asked us to wait 17.72s
+ok   scene_r020 (31s)
+MAI-Image rate limited; server asked us to wait 16.62s
+ok   scene_r026 (29s)
+MAI-Image rate limited; server asked us to wait 17.48s
+ok   scene_r158 (30s)
+MAI-Image rate limited; server asked us to wait 17.45s
+ok   scene_r033 (30s)
+MAI-Image rate limited; server asked us to wait 16.87s
+ok   scene_r117 (30s)
+MAI-Image rate limited; server asked us to wait 17.43s
+ok   scene_r181 (31s)
+MAI-Image rate limited; server asked us to wait 16.48s
+ok   scene_r185 (29s)
+MAI-Image rate limited; server asked us to wait 17.50s
+ok   scene_r190 (32s)
+MAI-Image rate limited; server asked us to wait 15.81s
+ok   scene_r176 (29s)
+MAI-Image rate limited; server asked us to wait 16.99s
+ok   scene_r109 (31s)
+MAI-Image rate limited; server asked us to wait 15.95s
+ok   scene_r128 (29s)
+MAI-Image rate limited; server asked us to wait 17.06s
+ok   scene_r030 (31s)
+MAI-Image rate limited; server asked us to wait 16.25s
+ok   scene_r209 (29s)
+MAI-Image rate limited; server asked us to wait 17.18s
+ok   scene_r135 (30s)
+MAI-Image rate limited; server asked us to wait 17.45s
+ok   scene_r211 (31s)
+MAI-Image rate limited; server asked us to wait 16.73s
+ok   scene_r092 (30s)
+MAI-Image rate limited; server asked us to wait 16.75s
+ok   scene_r132 (29s)
+MAI-Image rate limited; server asked us to wait 17.67s
+ok   scene_r131 (31s)
+MAI-Image rate limited; server asked us to wait 16.21s
+ok   scene_r147 (29s)
+MAI-Image rate limited; server asked us to wait 17.57s
+ok   scene_r076 (30s)
+MAI-Image rate limited; server asked us to wait 17.64s
+ok   scene_r126 (31s)
+MAI-Image rate limited; server asked us to wait 16.75s
+ok   scene_r059 (29s)
+MAI-Image rate limited; server asked us to wait 17.52s
+ok   scene_r064 (30s)
+MAI-Image rate limited; server asked us to wait 17.46s
+ok   scene_r029 (29s)
+MAI-Image rate limited; server asked us to wait 18.05s
+FAIL scene_r041: MAIImageError: HTTP 400 [content_safety_violation]: Output content violated safety policies. Violation categories: self-harm.
+MAI-Image rate limited; server asked us to wait 18.31s
+ok   scene_r087 (30s)
+MAI-Image rate limited; server asked us to wait 17.91s
+ok   scene_r065 (31s)
+MAI-Image rate limited; server asked us to wait 16.86s
+ok   scene_r066 (31s)
+MAI-Image rate limited; server asked us to wait 16.05s
+ok   scene_r079 (29s)
+MAI-Image rate limited; server asked us to wait 17.49s
+ok   scene_r055 (30s)
+MAI-Image rate limited; server asked us to wait 17.08s
+ok   scene_r129 (29s)
+MAI-Image rate limited; server asked us to wait 18.00s
+ok   scene_r134 (31s)
+MAI-Image rate limited; server asked us to wait 16.82s
+ok   scene_r019 (30s)
+MAI-Image rate limited; server asked us to wait 16.48s
+ok   scene_r058 (29s)
+MAI-Image rate limited; server asked us to wait 17.49s
+ok   scene_r157 (32s)
+MAI-Image rate limited; server asked us to wait 15.68s
+ok   scene_r103 (28s)
+MAI-Image rate limited; server asked us to wait 17.28s
+ok   scene_r077 (29s)
+MAI-Image rate limited; server asked us to wait 17.97s
+ok   scene_r034 (30s)
+MAI-Image rate limited; server asked us to wait 17.98s
+ok   scene_r035 (31s)
+MAI-Image rate limited; server asked us to wait 17.09s
+ok   scene_r136 (30s)
+MAI-Image rate limited; server asked us to wait 17.48s
+ok   scene_r105 (30s)
+MAI-Image rate limited; server asked us to wait 17.36s
+ok   scene_r060 (34s)
+MAI-Image rate limited; server asked us to wait 12.92s
+ok   scene_r054 (26s)
+MAI-Image rate limited; server asked us to wait 17.13s
+ok   scene_r162 (30s)
+MAI-Image rate limited; server asked us to wait 17.36s
+ok   scene_r144 (29s)
+MAI-Image rate limited; server asked us to wait 18.27s
+ok   scene_r156 (31s)
+MAI-Image rate limited; server asked us to wait 16.79s
+ok   scene_r061 (32s)
+MAI-Image rate limited; server asked us to wait 15.26s
+ok   scene_r130 (28s)
+MAI-Image rate limited; server asked us to wait 16.94s
+ok   scene_r188 (29s)
+MAI-Image rate limited; server asked us to wait 17.57s
+ok   scene_r143 (30s)
+MAI-Image rate limited; server asked us to wait 17.81s
+FAIL scene_r107: MAIImageError: HTTP 400 [content_safety_violation]: Output content violated safety policies. Violation categories: violence.
+MAI-Image rate limited; server asked us to wait 17.50s
+ok   scene_r177 (30s)
+MAI-Image rate limited; server asked us to wait 17.28s
+ok   scene_r178 (30s)
+MAI-Image rate limited; server asked us to wait 17.47s
+ok   scene_r082 (30s)
+MAI-Image rate limited; server asked us to wait 17.51s
+ok   scene_r104 (30s)
+MAI-Image rate limited; server asked us to wait 17.40s
+ok   scene_r078 (30s)
+MAI-Image rate limited; server asked us to wait 17.29s
+ok   scene_r072 (30s)
+MAI-Image rate limited; server asked us to wait 17.29s
+ok   scene_r074 (30s)
+MAI-Image rate limited; server asked us to wait 17.07s
+ok   scene_r036 (30s)
+MAI-Image rate limited; server asked us to wait 17.25s
+ok   scene_r084 (31s)
+MAI-Image rate limited; server asked us to wait 16.26s
+ok   scene_r173 (29s)
+MAI-Image rate limited; server asked us to wait 17.59s
+ok   scene_r182 (30s)
+skip scene_r085
+MAI-Image rate limited; server asked us to wait 17.57s
+ok   scene_r086 (30s)
+MAI-Image rate limited; server asked us to wait 17.35s
+ok   scene_r015 (30s)
+MAI-Image rate limited; server asked us to wait 16.92s
+ok   scene_r047 (30s)
+MAI-Image rate limited; server asked us to wait 17.35s
+ok   scene_r032 (30s)
+MAI-Image rate limited; server asked us to wait 17.73s
+ok   scene_r112 (38s)
+MAI-Image rate limited; server asked us to wait 9.51s
+ok   scene_r167 (23s)
+MAI-Image rate limited; server asked us to wait 16.88s
+ok   scene_r096 (30s)
+MAI-Image rate limited; server asked us to wait 17.28s
+ok   scene_r046 (30s)
+MAI-Image rate limited; server asked us to wait 17.37s
+ok   scene_r170 (30s)
+MAI-Image rate limited; server asked us to wait 17.34s
+ok   scene_r163 (30s)
+MAI-Image rate limited; server asked us to wait 17.12s
+ok   scene_r150 (31s)
+MAI-Image rate limited; server asked us to wait 16.46s
+ok   scene_r027 (30s)
+MAI-Image rate limited; server asked us to wait 16.32s
+ok   scene_r102 (30s)
+MAI-Image rate limited; server asked us to wait 16.62s
+ok   scene_r166 (29s)
+MAI-Image rate limited; server asked us to wait 17.66s
+ok   scene_r116 (32s)
+MAI-Image rate limited; server asked us to wait 16.08s
+ok   scene_r094 (29s)
+MAI-Image rate limited; server asked us to wait 17.11s
+ok   scene_r093 (29s)
+MAI-Image rate limited; server asked us to wait 17.75s
+ok   scene_r123 (31s)
+MAI-Image rate limited; server asked us to wait 17.20s
+ok   scene_r152 (29s)
+MAI-Image rate limited; server asked us to wait 17.83s
+ok   scene_r153 (32s)
+MAI-Image rate limited; server asked us to wait 16.07s
+ok   scene_r198 (29s)
+MAI-Image rate limited; server asked us to wait 17.22s
+ok   scene_r187 (30s)
+MAI-Image rate limited; server asked us to wait 16.85s
+ok   scene_r208 (30s)
+MAI-Image rate limited; server asked us to wait 16.73s
+ok   scene_r141 (30s)
+MAI-Image rate limited; server asked us to wait 16.37s
+ok   scene_r148 (29s)
+MAI-Image rate limited; server asked us to wait 17.10s
+ok   scene_r114 (30s)
+MAI-Image rate limited; server asked us to wait 16.81s
+ok   scene_r165 (30s)
+MAI-Image rate limited; server asked us to wait 17.19s
+ok   scene_r196 (30s)
+MAI-Image rate limited; server asked us to wait 16.97s
+ok   scene_r172 (29s)
+MAI-Image rate limited; server asked us to wait 17.46s
+ok   scene_r124 (31s)
+MAI-Image rate limited; server asked us to wait 16.66s
+ok   scene_r183 (30s)
+MAI-Image rate limited; server asked us to wait 17.04s
+ok   scene_r195 (29s)
+MAI-Image rate limited; server asked us to wait 17.86s
+ok   scene_r142 (31s)
+MAI-Image rate limited; server asked us to wait 16.81s
+ok   scene_r205 (29s)
+MAI-Image rate limited; server asked us to wait 17.48s
+ok   scene_r213 (30s)
+MAI-Image rate limited; server asked us to wait 17.90s
+ok   scene_r212 (31s)
+MAI-Image rate limited; server asked us to wait 16.46s
+ok   scene_r194 (29s)
+MAI-Image rate limited; server asked us to wait 17.57s
+ok   scene_r075 (31s)
+MAI-Image rate limited; server asked us to wait 16.68s
+ok   scene_r140 (31s)
+MAI-Image rate limited; server asked us to wait 15.99s
+ok   scene_r118 (29s)
+MAI-Image rate limited; server asked us to wait 17.14s
+ok   scene_r045 (30s)
+MAI-Image rate limited; server asked us to wait 16.64s
+ok   scene_r100 (30s)
+MAI-Image rate limited; server asked us to wait 16.80s
+ok   scene_r097 (30s)
+MAI-Image rate limited; server asked us to wait 17.21s
+ok   scene_r179 (30s)
+MAI-Image rate limited; server asked us to wait 17.66s
+ok   scene_r200 (31s)
+MAI-Image rate limited; server asked us to wait 16.70s
+ok   scene_r115 (30s)
+MAI-Image rate limited; server asked us to wait 16.72s
+ok   scene_r119 (30s)
+MAI-Image rate limited; server asked us to wait 16.44s
+ok   scene_r199 (29s)
+MAI-Image rate limited; server asked us to wait 16.98s
+ok   scene_r202 (30s)
+MAI-Image rate limited; server asked us to wait 16.87s
+ok   scene_r151 (30s)
+MAI-Image rate limited; server asked us to wait 16.97s
+ok   scene_r184 (30s)
+MAI-Image rate limited; server asked us to wait 16.91s
+ok   scene_r197 (30s)
+MAI-Image rate limited; server asked us to wait 16.99s
+ok   scene_r186 (30s)
+MAI-Image rate limited; server asked us to wait 17.32s
+ok   scene_r164 (29s)
+MAI-Image rate limited; server asked us to wait 17.81s
+ok   scene_r192 (30s)
+MAI-Image rate limited; server asked us to wait 17.60s
+ok   scene_r099 (30s)
+MAI-Image rate limited; server asked us to wait 18.00s
+ok   scene_r040 (31s)
+MAI-Image rate limited; server asked us to wait 16.74s
+ok   scene_r053 (29s)
+MAI-Image rate limited; server asked us to wait 17.41s
+ok   scene_r063 (30s)
+MAI-Image rate limited; server asked us to wait 17.04s
+ok   scene_r169 (30s)
+MAI-Image rate limited; server asked us to wait 17.17s
+ok   scene_r031 (31s)
+MAI-Image rate limited; server asked us to wait 15.98s
+ok   scene_r189 (29s)
+MAI-Image rate limited; server asked us to wait 17.14s
+ok   scene_r013 (29s)
+MAI-Image rate limited; server asked us to wait 17.70s
+ok   scene_r014 (30s)
+MAI-Image rate limited; server asked us to wait 17.51s
+ok   scene_r017 (30s)
+MAI-Image rate limited; server asked us to wait 17.74s
+ok   scene_r022 (31s)
+MAI-Image rate limited; server asked us to wait 17.12s
+ok   scene_r023 (29s)
+MAI-Image rate limited; server asked us to wait 17.96s
+ok   scene_r018 (31s)
+MAI-Image rate limited; server asked us to wait 16.84s
+ok   scene_r062 (30s)
+MAI-Image rate limited; server asked us to wait 17.01s
+ok   scene_r057 (30s)
+MAI-Image rate limited; server asked us to wait 17.23s
+ok   scene_r111 (30s)
+MAI-Image rate limited; server asked us to wait 17.70s
+ok   scene_r110 (30s)
+MAI-Image rate limited; server asked us to wait 17.44s
+ok   scene_r069 (30s)
+MAI-Image rate limited; server asked us to wait 17.68s
+ok   scene_r068 (31s)
+MAI-Image rate limited; server asked us to wait 16.84s
+ok   scene_r048 (30s)
+MAI-Image rate limited; server asked us to wait 17.10s
+ok   scene_r049 (31s)
+MAI-Image rate limited; server asked us to wait 16.51s
+ok   scene_r051 (29s)
+MAI-Image rate limited; server asked us to wait 17.20s
+ok   scene_r056 (30s)
+MAI-Image rate limited; server asked us to wait 17.07s
+ok   scene_r016 (29s)
+MAI-Image rate limited; server asked us to wait 17.76s
+ok   scene_r127 (31s)
+MAI-Image rate limited; server asked us to wait 16.32s
+ok   scene_r145 (30s)
+MAI-Image rate limited; server asked us to wait 16.61s
+ok   scene_r146 (28s)
+MAI-Image rate limited; server asked us to wait 18.13s
+ok   scene_r050 (30s)
+MAI-Image rate limited; server asked us to wait 18.03s
+ok   scene_r120 (30s)
+MAI-Image rate limited; server asked us to wait 17.66s
+ok   scene_r095 (31s)
+MAI-Image rate limited; server asked us to wait 16.59s
+ok   scene_r052 (29s)
+MAI-Image rate limited; server asked us to wait 17.35s
+ok   scene_r204 (30s)
+MAI-Image rate limited; server asked us to wait 17.13s
+ok   scene_r108 (29s)
+MAI-Image rate limited; server asked us to wait 17.83s
+ok   scene_r121 (30s)
+MAI-Image rate limited; server asked us to wait 17.66s
+ok   scene_r206 (30s)
+MAI-Image rate limited; server asked us to wait 17.88s
+ok   scene_r193 (31s)
+MAI-Image rate limited; server asked us to wait 16.51s
+ok   scene_r159 (30s)
+MAI-Image rate limited; server asked us to wait 16.81s
+ok   scene_r137 (29s)
+MAI-Image rate limited; server asked us to wait 17.75s
+ok   scene_r207 (31s)
+MAI-Image rate limited; server asked us to wait 16.61s
+ok   scene_r214 (29s)
+MAI-Image rate limited; server asked us to wait 17.58s
+ok   scene_r098 (31s)
+MAI-Image rate limited; server asked us to wait 16.94s
+ok   scene_r101 (30s)
+MAI-Image rate limited; server asked us to wait 17.27s
+ok   scene_r091 (32s)
+MAI-Image rate limited; server asked us to wait 15.65s
+ok   scene_r090 (28s)
+MAI-Image rate limited; server asked us to wait 17.38s
+ok   scene_r113 (30s)
+MAI-Image rate limited; server asked us to wait 17.41s
+ok   scene_r154 (30s)
+MAI-Image rate limited; server asked us to wait 17.85s
+ok   scene_r122 (31s)
+MAI-Image rate limited; server asked us to wait 17.21s
+ok   scene_r174 (30s)
+MAI-Image rate limited; server asked us to wait 17.06s
+ok   scene_r155 (30s)
+MAI-Image rate limited; server asked us to wait 16.90s
+ok   scene_r201 (30s)
+MAI-Image rate limited; server asked us to wait 17.30s
+ok   scene_r203 (31s)
+MAI-Image rate limited; server asked us to wait 16.65s
+ok   scene_r106 (30s)
+MAI-Image rate limited; server asked us to wait 16.39s
+ok   scene_r139 (29s)
+MAI-Image rate limited; server asked us to wait 16.95s
+ok   scene_r005 (30s)
+MAI-Image rate limited; server asked us to wait 17.40s
+ok   scene_r011 (31s)
+MAI-Image rate limited; server asked us to wait 16.78s
+ok   scene_r025 (30s)
+MAI-Image rate limited; server asked us to wait 16.63s
+ok   scene_r028 (29s)
+MAI-Image rate limited; server asked us to wait 17.19s
+ok   scene_r042 (29s)
+MAI-Image rate limited; server asked us to wait 17.87s
+ok   scene_r067 (31s)
+MAI-Image rate limited; server asked us to wait 17.27s
+ok   scene_r070 (30s)
+MAI-Image rate limited; server asked us to wait 17.58s
+ok   scene_r083 (31s)
+MAI-Image rate limited; server asked us to wait 16.95s
+ok   scene_r175 (30s)
+MAI-Image rate limited; server asked us to wait 17.17s
+ok   scene_r089 (29s)
+MAI-Image rate limited; server asked us to wait 17.91s
+ok   scene_r138 (31s)
+MAI-Image rate limited; server asked us to wait 17.23s
+ok   scene_r171 (31s)
+MAI-Image rate limited; server asked us to wait 16.62s
+ok   scene_r133 (29s)
+MAI-Image rate limited; server asked us to wait 17.26s
+ok   scene_r168 (30s)
+MAI-Image rate limited; server asked us to wait 16.88s
+ok   scene_r160 (29s)
+MAI-Image rate limited; server asked us to wait 17.70s
+ok   scene_r161 (30s)
+MAI-Image rate limited; server asked us to wait 17.59s
+ok   scene_r191 (31s)
+MAI-Image rate limited; server asked us to wait 16.80s
+ok   scene_r210 (31s)
+generated=196 failed=2

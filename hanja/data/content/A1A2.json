@@ -1,0 +1,912 @@
+[
+  {
+    "no": 9, "char": "人", "hun_eum": "사람 인", "names": "사람인(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 人은 허리를 숙이고 팔을 아래로 늘어뜨린 사람의 옆모습이다. 정면을 그린 大와 달리 '옆'에서 본 모습이라 단 두 획으로 끝난다.",
+    "variants": [{"form": "亻", "name": "사람인변", "where": "왼쪽(변)", "example": "休"}],
+    "family": [
+      {"char": "休", "hun_eum": "쉴 휴", "why": "사람(亻)이 나무(木)에 기대어 쉼"},
+      {"char": "信", "hun_eum": "믿을 신", "why": "사람(亻)의 말(言)은 믿을 만해야 함"},
+      {"char": "仙", "hun_eum": "신선 선", "why": "사람(亻)이 산(山)에 들어가 사는 신선"},
+      {"char": "住", "hun_eum": "살 주", "why": "亻이 뜻, 主(주)가 소리 — 머물러 삶"},
+      {"char": "他", "hun_eum": "다를 타", "why": "亻이 뜻, 也(야)가 소리 — 남, 다른 사람"}
+    ],
+    "words": [
+      {"word": "人間", "reading": "인간", "meaning": "사람, 사람이 사는 세상"},
+      {"word": "人口", "reading": "인구", "meaning": "한 지역에 사는 사람의 수"},
+      {"word": "人生", "reading": "인생", "meaning": "사람이 세상을 사는 동안"},
+      {"word": "人氣", "reading": "인기", "meaning": "사람들에게 쏠리는 좋은 평판"}
+    ],
+    "tips": [
+      "연상: 亻은 걸어가는 사람의 옆모습 그대로. 변에 亻이 붙으면 사람의 행동·성질·신분 이야기로 짐작한다.",
+      "연상: 亻+木=休(쉼), 亻+言=信(믿음). 오른쪽 짝만 풀어도 뜻이 저절로 나오는 글자가 많다."
+    ],
+    "confusable": [{"char": "入", "diff": "人은 오른획이 왼획 중간에서 시작하고, 入은 왼획이 오른획 중간에서 시작한다"}],
+    "expand": "교육용 1800자 중 88자가 人 계열(休·信·傳·億). 왼쪽 亻이 보이면 사람의 행위·신분·성질 글자",
+    "scene": "A person seen from the side, standing slightly bent forward with one arm hanging down, plain background"
+  },
+  {
+    "no": 10, "char": "儿", "hun_eum": "어진사람 인", "names": "어진사람인(발)", "usage": "limited", "usage_note": "독립 글자로는 안 쓰고 아래쪽 '다리' 부품", "formation": "상형",
+    "origin": "人을 다리 쪽 위주로 쓴 모양이다. 글자 아래쪽에 와서 '사람 몸'을 맡고, 위에 얹힌 부분(머리·불·입 등)이 그 사람의 특징을 알려 준다.",
+    "variants": [],
+    "family": [
+      {"char": "元", "hun_eum": "으뜸 원", "why": "사람(儿)의 머리를 강조해 '처음·으뜸'을 뜻함"},
+      {"char": "兄", "hun_eum": "형 형", "why": "큰 입(口)을 가진 사람(儿), 이끄는 맏이"},
+      {"char": "先", "hun_eum": "먼저 선", "why": "발(止 변형)이 사람(儿)보다 앞서 감"},
+      {"char": "光", "hun_eum": "빛 광", "why": "사람(儿) 머리 위에 불(火)을 든 모습"},
+      {"char": "兒", "hun_eum": "아이 아", "why": "정수리가 덜 굳은 어린아이(儿)를 그림"}
+    ],
+    "words": [
+      {"word": "兄弟", "reading": "형제", "meaning": "형과 아우"},
+      {"word": "先生", "reading": "선생", "meaning": "먼저 난 사람, 가르치는 사람"},
+      {"word": "光明", "reading": "광명", "meaning": "밝고 환한 빛"},
+      {"word": "兒童", "reading": "아동", "meaning": "나이가 어린 아이"}
+    ],
+    "tips": [
+      "연상: 儿 위에 올라탄 것부터 읽자. 元(머리)·光(불)·先(발)·兄(입)·兒(숫구멍) — 사람 위의 특징이 뜻이다.",
+      "주의: 兆(조짐 조)는 儿 모양이지만 거북 등껍데기 갈라진 금을 그린 것이라 사람과 무관하다."
+    ],
+    "confusable": [{"char": "几", "diff": "儿는 두 다리, 几(안석 궤)는 오른쪽이 가로로 꺾여 올라간 작은 책상"}],
+    "expand": "교육용 1800자엔 9자(元·兄·先·光·兒). 儿 위에 얹힌 것 + 사람의 몸 = 뜻으로 읽힌다",
+    "scene": "A pair of human legs striding side by side in profile, standing on plain ground"
+  },
+  {
+    "no": 37, "char": "大", "hun_eum": "큰 대", "names": "큰대", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 大는 팔다리를 활짝 벌리고 정면으로 선 사람의 모습이다. 사람이 크게 선 모양에서 '크다'가 되었다는 설이 있고, 설문해자는 '사람도 크다'고 풀었다.",
+    "variants": [],
+    "family": [
+      {"char": "天", "hun_eum": "하늘 천", "why": "사람(大) 머리 위에 一을 얹어 하늘을 나타냄"},
+      {"char": "夫", "hun_eum": "지아비 부", "why": "상투 비녀(一)를 꽂은 성인 남자(大)"},
+      {"char": "太", "hun_eum": "클 태", "why": "大에 점을 더해 '더 크다'를 강조"},
+      {"char": "夷", "hun_eum": "오랑캐 이", "why": "활(弓)을 멘 사람(大) — 동쪽 사람을 일컬음"},
+      {"char": "奇", "hun_eum": "기이할 기", "why": "大와 可의 결합, 남다르게 큰 것이라는 풀이"}
+    ],
+    "words": [
+      {"word": "大學", "reading": "대학", "meaning": "고등 교육을 하는 학교"},
+      {"word": "天地", "reading": "천지", "meaning": "하늘과 땅, 온 세상"},
+      {"word": "夫婦", "reading": "부부", "meaning": "남편과 아내"},
+      {"word": "太陽", "reading": "태양", "meaning": "태양계의 중심이 되는 해"}
+    ],
+    "tips": [
+      "연상: 大는 '이만큼!' 하고 팔을 벌린 사람. 머리 위에 一을 얹으면 天(하늘), 상투를 꽂으면 夫(어른).",
+      "大 아래에 점이 붙는 위치로 太(아래 가운데)와 犬(오른쪽 위)을 가른다. 점 하나가 뜻을 바꾼다."
+    ],
+    "confusable": [{"char": "犬", "diff": "大에 점이 없고, 太는 아래 가운데, 犬은 오른쪽 위에 점이 찍힌다"}],
+    "expand": "교육용 1800자 중 17자(天·夫·奇·奪·奮). 팔 벌린 사람 모양이라 '크다·사람'이 숨은 글자를 읽는다",
+    "scene": "A person standing facing front with arms and legs spread wide in a star shape, plain background"
+  },
+  {
+    "no": 43, "char": "尢", "hun_eum": "절름발이 왕", "names": "절름발이왕", "usage": "archaic", "usage_note": "독립 글자로 안 쓰이고 尤·就에만 남음", "formation": "상형",
+    "origin": "설문해자는 사람(大)의 한쪽 정강이가 굽은 모양을 본뜬 글자라고 풀었다. 다리가 휜 사람, 곧 절름발이를 가리킨다.",
+    "variants": [],
+    "family": [
+      {"char": "尤", "hun_eum": "더욱 우", "why": "분류상 尢 아래에 있으나 본래는 乙+又 꼴이라는 설"},
+      {"char": "就", "hun_eum": "나아갈 취", "why": "높은 곳(京)에 尤가 더해 '나아가 이룸'이라는 풀이"}
+    ],
+    "words": [
+      {"word": "就業", "reading": "취업", "meaning": "일자리를 얻어 일을 시작함"},
+      {"word": "成就", "reading": "성취", "meaning": "목적한 바를 이룸"}
+    ],
+    "tips": [
+      "연상: 就는 '높은 곳(京)으로 다가감' — 就業·成就·就任이 모두 목표 쪽으로 나아가는 말이다."
+    ],
+    "confusable": [],
+    "expand": "교육용 1800자엔 尤·就뿐. 就가 소리인 蹴(찰 축) 같은 글자에서 가끔 만난다",
+    "scene": "A person standing with one leg bent sharply at the knee, seen from the front, plain background"
+  },
+  {
+    "no": 44, "char": "尸", "hun_eum": "주검 시", "names": "주검시(엄)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 尸는 무릎을 굽히고 앉은(또는 누운) 사람의 옆모습이다. 뜻은 '주검'이지만 글자 속에서는 사람의 몸이나 지붕 얹은 집을 나타내는 부품으로 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "居", "hun_eum": "살 거", "why": "사람(尸)이 자리 잡고 앉아 삶, 古는 소리"},
+      {"char": "屋", "hun_eum": "집 옥", "why": "尸는 지붕, 至는 소리 — 이르러 머무는 집"},
+      {"char": "尾", "hun_eum": "꼬리 미", "why": "사람(尸) 엉덩이 뒤에 털(毛)이 달린 꼴"},
+      {"char": "層", "hun_eum": "층 층", "why": "尸는 집, 曾이 소리 — 겹쳐 올린 집의 층"},
+      {"char": "履", "hun_eum": "밟을 리", "why": "사람(尸)이 걸어(彳夂) 신(舟 모양)을 신음"}
+    ],
+    "words": [
+      {"word": "居住", "reading": "거주", "meaning": "일정한 곳에 머물러 삶"},
+      {"word": "屋上", "reading": "옥상", "meaning": "건물의 맨 위층 지붕 위"},
+      {"word": "尾行", "reading": "미행", "meaning": "몰래 뒤를 따라감"},
+      {"word": "階層", "reading": "계층", "meaning": "사회적 지위에 따른 층"}
+    ],
+    "tips": [
+      "연상: 尸를 '시체'보다 '엎드려 앉은 몸·지붕 얹은 집'으로 보면 居·屋·尾·層이 모두 몸과 집으로 풀린다.",
+      "尸는 위에 얹혀 아래 부분을 '덮는' 모양이다. 아래 짝(古·至·毛·曾)이 소리나 구체적 뜻을 알려 준다."
+    ],
+    "confusable": [{"char": "戶", "diff": "戶(지게 호)는 윗부분에 가로획과 삐침이 더 있어 문짝 모양이다"}],
+    "expand": "교육용 1800자 중 12자(居·屋·局·展·層·屬). 尸는 사람 몸이나 지붕·집 구실을 한다",
+    "scene": "A person seated on the ground with bent knees, seen in profile, calm pose"
+  },
+  {
+    "no": 39, "char": "子", "hun_eum": "아들 자", "names": "아들자", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 子는 머리가 크고 두 팔을 벌린 어린아이의 모습이다. 아이에서 '아들'로, 다시 남자에 대한 존칭('공자'·'맹자')으로 뜻이 넓어졌다.",
+    "variants": [],
+    "family": [
+      {"char": "孝", "hun_eum": "효도 효", "why": "늙은이(耂)를 자식(子)이 업어 받드는 모습"},
+      {"char": "字", "hun_eum": "글자 자", "why": "집(宀) 안에서 아이(子)가 태어나듯 글자가 불어남"},
+      {"char": "孫", "hun_eum": "손자 손", "why": "자식(子)에 이어지는(系) 후손"},
+      {"char": "學", "hun_eum": "배울 학", "why": "집(冖) 안에서 아이(子)가 두 손으로 배움"},
+      {"char": "孤", "hun_eum": "외로울 고", "why": "아이(子)가 부모를 잃음, 瓜는 소리"}
+    ],
+    "words": [
+      {"word": "子女", "reading": "자녀", "meaning": "아들과 딸"},
+      {"word": "孝道", "reading": "효도", "meaning": "부모를 잘 섬기는 도리"},
+      {"word": "孫子", "reading": "손자", "meaning": "아들의 아들(딸의 아들은 外孫)"},
+      {"word": "學問", "reading": "학문", "meaning": "배우고 익히는 일"}
+    ],
+    "tips": [
+      "연상: 子는 이마가 큰 아이가 두 팔을 번쩍 든 모습. 字·孝·孫·學 모두 '아이·자식·후손' 이야기로 풀린다.",
+      "연상: 孝 = 老를 줄인 耂 + 子. '노인을 받쳐 든 자식'을 그림 한 장으로 떠올리면 잊지 않는다."
+    ],
+    "confusable": [{"char": "了", "diff": "子는 가로획(팔)이 있고, 了(마칠 료)는 가로획 없이 위에서 한 번 꺾임"}],
+    "expand": "교육용 1800자 중 11자(孝·字·孫·學·孤). 자식·후손·가르침·어린 시절 글자를 묶는다",
+    "scene": "A small child with a big head and both arms raised in joy, standing on plain ground"
+  },
+  {
+    "no": 38, "char": "女", "hun_eum": "계집 녀", "names": "계집녀(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 女는 무릎을 꿇고 두 손을 앞으로 모은 여성의 옆모습이다. 공손히 앉은 자세를 그렸고, 그래서 여성·혼인·친족과 관련한 글자의 뜻 부수가 되었다.",
+    "variants": [],
+    "family": [
+      {"char": "好", "hun_eum": "좋을 호", "why": "여자(女)가 아이(子)를 안은 모습, 좋다·아낀다"},
+      {"char": "姓", "hun_eum": "성 성", "why": "여자(女)가 낳은(生) 겨레 — 모계 씨족의 흔적"},
+      {"char": "妻", "hun_eum": "아내 처", "why": "여인(女)이 머리를 손(又)으로 매만진다는 풀이"},
+      {"char": "婦", "hun_eum": "며느리 부", "why": "빗자루(帚)를 든 여자(女), 집안일 하는 아내"},
+      {"char": "媒", "hun_eum": "중매 매", "why": "女가 뜻, 某(모)가 소리 — 혼인을 맺어 줌"}
+    ],
+    "words": [
+      {"word": "女性", "reading": "여성", "meaning": "성별이 여자인 사람"},
+      {"word": "婦人", "reading": "부인", "meaning": "결혼한 여자"},
+      {"word": "姓名", "reading": "성명", "meaning": "성과 이름"},
+      {"word": "好感", "reading": "호감", "meaning": "좋게 느끼는 마음"}
+    ],
+    "tips": [
+      "연상: 女는 무릎 꿇고 손을 모은 사람. 왼쪽에 女가 붙으면 '여성·혼인·친족'(妹·姑·婚·嫁)이 열쇠가 된다.",
+      "주의: 妄·妨·嫌·姦처럼 나쁜 뜻 글자도 많다. 옛 사회의 시선이 담겨 있으니 뜻보다 소리로 묶어 외워도 된다."
+    ],
+    "confusable": [{"char": "母", "diff": "女에 젖을 뜻하는 점 둘을 찍으면 母, 아이에게 젖 먹이는 어머니"}],
+    "expand": "교육용 1800자 중 29자(好·姓·婚·嫌). 여성·혼인·친족 호칭 글자를 한꺼번에 읽는다",
+    "scene": "A woman kneeling gracefully with her hands folded in front of her chest, in profile, plain background"
+  },
+  {
+    "no": 125, "char": "老", "hun_eum": "늙을 로", "names": "늙을로(엄)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 老는 머리털이 긴 노인이 지팡이를 짚고 선 옆모습이다. 윗부분 耂가 '늙은이'를 뜻하는 부품으로 남아 考·孝·耆 같은 글자 위에 얹힌다.",
+    "variants": [{"form": "耂", "name": "늙을로엄", "where": "위쪽(엄)", "example": "考"}],
+    "family": [
+      {"char": "考", "hun_eum": "생각할 고", "why": "耂가 뜻, 丂(교)가 소리 — 오래 헤아려 살핌"},
+      {"char": "孝", "hun_eum": "효도 효", "why": "늙은이(耂)를 자식(子)이 받들어 모심"},
+      {"char": "壽", "hun_eum": "목숨 수", "why": "옛 꼴엔 耂가 있었다는 설, 지금 꼴엔 없음"},
+      {"char": "耆", "hun_eum": "늙을 기", "why": "耂가 뜻, 旨(지)가 소리 — 예순 넘은 노인"}
+    ],
+    "words": [
+      {"word": "老人", "reading": "노인", "meaning": "나이가 많은 사람"},
+      {"word": "老化", "reading": "노화", "meaning": "나이 들며 기능이 약해짐"},
+      {"word": "參考", "reading": "참고", "meaning": "살펴 도움으로 삼음"},
+      {"word": "長壽", "reading": "장수", "meaning": "오래 삶"}
+    ],
+    "tips": [
+      "연상: 耂를 '지팡이 짚은 할아버지'로 보자. 아래에 子가 받쳐 주면 孝, 丂(교)가 붙으면 考가 된다.",
+      "주의: 者(놈 자)의 耂는 老가 아니라 다른 부품이 변한 모양이라는 설이 있어, 늙음과 무관하게 따로 외운다."
+    ],
+    "confusable": [{"char": "考", "diff": "考(생각할 고)와 孝(효도 효)는 아래가 丂면 考, 子면 孝"}],
+    "expand": "교육용 1800자엔 老·考·者 3자. 孝·耆·耄처럼 耂가 얹힌 '노인' 계열로 이어진다",
+    "scene": "An elderly person with long hair and a bent back, leaning on a wooden walking stick, profile view"
+  },
+  {
+    "no": 88, "char": "父", "hun_eum": "아비 부", "names": "아비부", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 父는 손(又)에 돌도끼 같은 막대(丨)를 쥔 모양이다. 가족을 이끌고 일하는 어른, 곧 아버지를 뜻한다. 설문해자는 '회초리를 든 가장'이라 풀었다.",
+    "variants": [],
+    "family": [
+      {"char": "斧", "hun_eum": "도끼 부", "why": "斤(도끼)이 뜻, 父(부)가 소리"},
+      {"char": "釜", "hun_eum": "가마 부", "why": "솥을 뜻하는 글자에 父가 소리로 들어감"},
+      {"char": "爺", "hun_eum": "아비 야", "why": "父가 뜻, 耶(야)가 소리 — 아버지, 어르신"},
+      {"char": "爸", "hun_eum": "아비 파", "why": "父가 뜻, 巴(파)가 소리 — 아빠"}
+    ],
+    "words": [
+      {"word": "父母", "reading": "부모", "meaning": "아버지와 어머니"},
+      {"word": "父親", "reading": "부친", "meaning": "아버지를 높여 이르는 말"},
+      {"word": "祖父", "reading": "조부", "meaning": "할아버지"},
+      {"word": "家父長", "reading": "가부장", "meaning": "한 집안의 우두머리 어른"}
+    ],
+    "tips": [
+      "연상: 도끼를 쥔 손은 가족을 먹여 살리는 어른의 힘. 斧(도끼 부)에 父가 들어 있는 것이 단서가 된다.",
+      "斧·釜는 둘 다 '부'. 父가 소리 구실을 하는 글자는 父 하나만 알면 읽을 수 있다."
+    ],
+    "confusable": [{"char": "夫", "diff": "夫(지아비 부)는 大 위에 一, 父는 八 아래에 乂. 소리가 같아 더 헷갈린다"}],
+    "expand": "교육용 1800자엔 父 하나뿐. 斧·釜(소리 부)와 爺·爸처럼 아버지 뜻을 이은 글자로 확장",
+    "scene": "A strong hand gripping a stone axe upright, shown close up against a plain background"
+  },
+  {
+    "no": 81, "char": "比", "hun_eum": "견줄 비", "names": "견줄비", "usage": "modern", "usage_note": "", "formation": "회의",
+    "origin": "갑골문 比는 두 사람이 같은 방향으로 나란히 선 모습이다(匕는 사람의 옆모습). 나란히 놓고 '견주다', 가까이 붙어 '친하다'는 뜻이 나왔다.",
+    "variants": [],
+    "family": [
+      {"char": "批", "hun_eum": "비평할 비", "why": "손(扌)으로 견주어(比) 따져 침, 比는 소리"},
+      {"char": "皆", "hun_eum": "다 개", "why": "나란한(比) 이들이 입 모아(白) 다 함께"},
+      {"char": "昆", "hun_eum": "맏 곤", "why": "해(日) 아래 나란한(比) 형제라는 설"},
+      {"char": "庇", "hun_eum": "덮을 비", "why": "집(广) 아래 붙어 덮어 줌, 比는 소리"},
+      {"char": "妣", "hun_eum": "죽은 어미 비", "why": "女가 뜻, 比(비)가 소리 — 돌아가신 어머니"}
+    ],
+    "words": [
+      {"word": "比較", "reading": "비교", "meaning": "견주어 서로 차이를 봄"},
+      {"word": "比例", "reading": "비례", "meaning": "일정한 비율의 관계"},
+      {"word": "對比", "reading": "대비", "meaning": "두 가지를 맞대어 견줌"},
+      {"word": "比喩", "reading": "비유", "meaning": "다른 것에 빗대어 설명함"}
+    ],
+    "tips": [
+      "연상: 두 사람이 어깨를 맞대고 키를 '견주는' 그림. 두 사람(匕)이 같은 방향을 보는지 확인하자.",
+      "批·庇·妣·琵는 모두 소리가 '비'. 比가 소리 구실을 하니 比만 알면 네 글자를 한꺼번에 읽는다."
+    ],
+    "confusable": [{"char": "北", "diff": "北은 두 사람이 등을 돌린 모양, 比는 같은 방향으로 나란히 선 모양"}],
+    "expand": "교육용 1800자엔 比 하나. 批·庇·妣·琵처럼 比가 소리인 글자와 昆·皆로 확장된다",
+    "scene": "Two people standing side by side facing the same direction, shoulder to shoulder, plain background"
+  },
+  {
+    "no": 21, "char": "匕", "hun_eum": "비수 비", "names": "비수비", "usage": "limited", "usage_note": "숟가락 뜻은 사라지고 化·北의 부품으로 남음", "formation": "상형",
+    "origin": "갑골문 匕는 숟가락(또는 국자)을 본뜬 글자라고 한다. 모양이 人을 뒤집은 꼴이라 化·北에서는 '거꾸로 선 사람' 부품으로도 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "化", "hun_eum": "될 화", "why": "선 사람(亻)과 뒤집힌 사람(匕), 모습이 바뀜"},
+      {"char": "北", "hun_eum": "북녘 북", "why": "두 사람이 등지고 선 모양, 달아남(배)"},
+      {"char": "旨", "hun_eum": "맛있을 지", "why": "숟가락(匕)으로 맛(日)을 보는 모습"},
+      {"char": "匙", "hun_eum": "숟가락 시", "why": "匕가 뜻, 是(시)가 소리 — 숟가락"},
+      {"char": "花", "hun_eum": "꽃 화", "why": "풀(艹)이 피어 모습이 바뀐(化) 꽃"}
+    ],
+    "words": [
+      {"word": "變化", "reading": "변화", "meaning": "모양이나 성질이 달라짐"},
+      {"word": "化學", "reading": "화학", "meaning": "물질의 성질과 변화를 다루는 학문"},
+      {"word": "敗北", "reading": "패배", "meaning": "싸움이나 경쟁에서 짐"},
+      {"word": "匕首", "reading": "비수", "meaning": "날카로운 짧은 칼"}
+    ],
+    "tips": [
+      "연상: 匕는 人을 뒤집은 모양. 선 사람(亻) 옆에 뒤집힌 사람(匕)을 두면 化 — 사람이 뒤집히니 '변한다'.",
+      "연상: 北은 두 사람이 등을 돌린 모양. 등지고 달아난다(배)에서, 해를 등진 쪽 '북녘(북)'이 된다."
+    ],
+    "confusable": [{"char": "七", "diff": "七은 첫 획이 가로획(一), 匕는 첫 획이 왼쪽으로 삐친다"}],
+    "expand": "교육용 1800자엔 化·北뿐. 化가 소리인 花·貨·靴와 숟가락 뜻의 旨·匙로 이어진다",
+    "scene": "A simple small spoon with a short curved handle resting on a plain table"
+  },
+  {
+    "no": 20, "char": "勹", "hun_eum": "쌀 포", "names": "쌀포(몸)", "usage": "limited", "usage_note": "단독 글자가 아니라 包 계열 부품", "formation": "상형",
+    "origin": "설문해자는 사람이 몸을 굽혀 무언가를 감싸 안은 모양이라 풀었다. 그래서 '싸다'의 뜻이고, 안에 든 것(巳·手·肉)을 에워싼 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "包", "hun_eum": "쌀 포", "why": "勹 안에 태아(巳)가 든 모습, 감싸 품음"},
+      {"char": "胞", "hun_eum": "세포 포", "why": "태(包)를 싸는 살(月), 包는 소리 겸 뜻"},
+      {"char": "抱", "hun_eum": "안을 포", "why": "손(扌)으로 감싸(包) 안음"},
+      {"char": "匍", "hun_eum": "길 포", "why": "勹가 뜻, 甫(보)가 소리 — 몸을 굽혀 기어감"},
+      {"char": "匈", "hun_eum": "오랑캐 흉", "why": "勹가 뜻, 凶(흉)이 소리 — 가슴의 본글자"}
+    ],
+    "words": [
+      {"word": "包裝", "reading": "포장", "meaning": "물건을 싸서 꾸림"},
+      {"word": "包含", "reading": "포함", "meaning": "함께 안에 넣음"},
+      {"word": "細胞", "reading": "세포", "meaning": "생물의 몸을 이루는 기본 단위"},
+      {"word": "抱擁", "reading": "포옹", "meaning": "품에 껴안음"}
+    ],
+    "tips": [
+      "연상: 勹는 허리를 굽혀 무언가를 품에 안은 사람의 옆모습. 안에 든 것(巳·手·肉)이 무엇인지 보면 뜻이 풀린다.",
+      "주의: 勿(말 물)은 勹 모양이지만 깃발이 날리는 모양이라 '싸다'와 무관하다. 예외로 따로 외운다."
+    ],
+    "confusable": [{"char": "勺", "diff": "勺(구기 작)은 勹 안에 점이 하나 — 국자에 뭔가 담긴 모양"}],
+    "expand": "교육용 1800자엔 勿·包. 包를 소리·뜻으로 쓴 胞·抱·砲·飽·泡 계열이 훨씬 많다",
+    "scene": "A person bending forward with both arms curled around a round bundle held against the chest, seen from the side"
+  },
+  {
+    "no": 26, "char": "卩", "hun_eum": "병부 절", "names": "병부절(변)", "usage": "limited", "usage_note": "단독 글자가 아니라 글자 속 '꿇어앉은 사람'", "formation": "상형",
+    "origin": "갑골문 卩은 무릎을 꿇고 앉은 사람의 옆모습이라는 풀이가 일반적이다(설문해자는 '부절'로 풀었다). 글자 오른쪽에 붙어 '앉다·누르다·굽히다'를 나타낸다.",
+    "variants": [],
+    "family": [
+      {"char": "印", "hun_eum": "도장 인", "why": "손(爪)이 사람(卩)을 눌러 꿇림 → 눌러 찍음"},
+      {"char": "卽", "hun_eum": "곧 즉", "why": "밥그릇(皀) 앞에 나아가 앉은 사람(卩)"},
+      {"char": "危", "hun_eum": "위태할 위", "why": "벼랑(厂) 위에서 몸을 낮춘 사람 → 위태로움"},
+      {"char": "卿", "hun_eum": "벼슬 경", "why": "음식을 두고 마주 앉은 두 사람, 뒤에 벼슬 이름"},
+      {"char": "卷", "hun_eum": "책 권", "why": "무릎을 굽혀 몸을 마는 꼴에서 '말다'가 나왔다는 설"}
+    ],
+    "words": [
+      {"word": "印象", "reading": "인상", "meaning": "마음에 남는 느낌"},
+      {"word": "危險", "reading": "위험", "meaning": "해를 입을 우려가 있음"},
+      {"word": "卽時", "reading": "즉시", "meaning": "그 자리에서 바로"},
+      {"word": "壓卷", "reading": "압권", "meaning": "여럿 중 가장 뛰어난 것"}
+    ],
+    "tips": [
+      "연상: 卩는 무릎 꿇은 사람. 印은 손이 사람을 누르고, 卽은 밥 앞에 앉은 사람 — 卩 옆의 짝이 이야기를 완성한다.",
+      "서 있는 사람(亻), 꿇어앉은 사람(卩), 쭈그려 앉은 사람(尸)을 세 자세로 비교하며 외우면 덜 헷갈린다."
+    ],
+    "confusable": [{"char": "阝", "diff": "阝(우부방·좌부변)은 3획으로 두 번 굽고, 卩는 2획으로 한 번 굽는다"}],
+    "expand": "교육용 1800자 중 8자(印·卽·危·卷·卿…). 꿇어앉은 사람이 숨은 글자를 읽는 열쇠",
+    "scene": "A person kneeling with knees bent and hands resting on the lap, seen from the side, calm"
+  },
+  {
+    "no": 158, "char": "身", "hun_eum": "몸 신", "names": "몸신(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 身은 사람의 옆모습에서 배 부분을 불룩하게 강조한 모양이다. 임신한 몸을 그렸다는 설이 있으며, 뒤에 '몸 전체'를 뜻하게 되었다.",
+    "variants": [],
+    "family": [
+      {"char": "躬", "hun_eum": "몸 궁", "why": "身이 뜻, 弓(궁)이 소리 — 몸소 직접"},
+      {"char": "軀", "hun_eum": "몸 구", "why": "身이 뜻, 區(구)가 소리 — 몸집"},
+      {"char": "窮", "hun_eum": "다할 궁", "why": "穴이 뜻, 躬이 소리 — 구석에 몰려 다함"},
+      {"char": "殷", "hun_eum": "성할 은", "why": "身을 뒤집은 꼴과 殳(치다)로 이뤄졌다는 풀이"}
+    ],
+    "words": [
+      {"word": "身體", "reading": "신체", "meaning": "사람의 몸 전체"},
+      {"word": "身分", "reading": "신분", "meaning": "사회에서의 지위나 자격"},
+      {"word": "獨身", "reading": "독신", "meaning": "배우자 없이 혼자 사는 사람"},
+      {"word": "出身", "reading": "출신", "meaning": "어떤 곳이나 학교를 거쳐 나옴"}
+    ],
+    "tips": [
+      "연상: 身은 배가 볼록한 사람의 옆모습. 가운데 가로획 부분을 '불룩한 배'로 떠올리면 몸통 글자로 기억된다.",
+      "身·體·軀·躬은 모두 훈이 '몸'. 躬은 '몸소(스스로 직접)', 軀는 '몸집'으로 결을 나눠 외운다."
+    ],
+    "confusable": [{"char": "射", "diff": "射(쏠 사)의 身은 활·화살이 변한 모양이라는 설이 유력해 몸과 무관"}],
+    "expand": "교육용 1800자엔 身 하나뿐. 躬·軀 같은 몸 뜻 글자와, 躬이 소리인 窮(다할 궁)으로 이어진다",
+    "scene": "A person in side profile with a visibly round belly, standing upright, calm expression"
+  },
+  {
+    "no": 80, "char": "毋", "hun_eum": "말 무", "names": "말무", "usage": "limited", "usage_note": "毋 자체는 문어체 금지어, 母·每·毒에 남음", "formation": "기타",
+    "origin": "毋는 母에서 갈라졌다는 설이 있다(母의 젖점 둘이 가로획 하나로 바뀐 꼴). 지금은 母와 별개의 글자이며, '~하지 마라'는 금지의 뜻으로 빌려(가차) 쓴다.",
+    "variants": [],
+    "family": [
+      {"char": "母", "hun_eum": "어미 모", "why": "女에 젖 두 점을 더해 젖 먹이는 어머니"},
+      {"char": "每", "hun_eum": "매양 매", "why": "屮(풀)이 뜻, 母가 소리 — 풀이 무성함에서 '매양'"},
+      {"char": "海", "hun_eum": "바다 해", "why": "氵가 뜻, 每(매)가 소리 — 만물을 낳는 바다"},
+      {"char": "悔", "hun_eum": "뉘우칠 회", "why": "心이 뜻, 每가 소리 — 마음에 거듭 남음"},
+      {"char": "梅", "hun_eum": "매화 매", "why": "木이 뜻, 每(매)가 소리 — 매화나무"}
+    ],
+    "words": [
+      {"word": "母國", "reading": "모국", "meaning": "자기가 태어난 나라"},
+      {"word": "母親", "reading": "모친", "meaning": "어머니를 높여 이르는 말"},
+      {"word": "每日", "reading": "매일", "meaning": "날마다"},
+      {"word": "毒素", "reading": "독소", "meaning": "몸에 해로운 물질"}
+    ],
+    "tips": [
+      "연상: 母의 젖점 둘이 막대 하나로 바뀐 꼴이라는 설. 막대로 '막는다'고 보면 '~하지 마라(말 무)'로 외워진다.",
+      "每·海·悔·梅는 모두 每가 소리. 母 한 글자가 '모·매·해·회' 소리 가족을 푸는 열쇠다."
+    ],
+    "confusable": [{"char": "母", "diff": "母는 안에 점이 둘, 毋는 점 대신 가로획 하나가 꿰뚫는다"}],
+    "expand": "교육용 1800자엔 母·每·毒 3자. 每가 소리인 海·悔·梅·敏·侮 같은 글자를 읽는다",
+    "scene": ""
+  },
+  {
+    "no": 33, "char": "士", "hun_eum": "선비 사", "names": "선비사", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "금문 士는 날이 아래로 향한 큰 도끼 모양(王과 같은 계통)이라는 설이 유력하다. 도끼를 쥔 남자·무사에서 '선비'로 뜻이 넓어졌다. 설문은 十+一로 풀었다.",
+    "variants": [],
+    "family": [
+      {"char": "仕", "hun_eum": "벼슬할 사", "why": "사람(亻)이 일(士)에 나섬, 士는 소리 겸 뜻"},
+      {"char": "壯", "hun_eum": "장할 장", "why": "士가 뜻, 爿(장)이 소리 — 건장한 사내"},
+      {"char": "壻", "hun_eum": "사위 서", "why": "士가 뜻, 胥(서)가 소리 — 사내 식구, 사위"},
+      {"char": "吉", "hun_eum": "길할 길", "why": "선비(士)의 말(口)은 길하다는 풀이"},
+      {"char": "結", "hun_eum": "맺을 결", "why": "糸가 뜻, 吉(길)이 소리 — 실을 단단히 맺음"}
+    ],
+    "words": [
+      {"word": "兵士", "reading": "병사", "meaning": "군대에서 싸우는 군인"},
+      {"word": "紳士", "reading": "신사", "meaning": "점잖고 예의 바른 남자"},
+      {"word": "博士", "reading": "박사", "meaning": "학문에서 가장 높은 학위"},
+      {"word": "士氣", "reading": "사기", "meaning": "의욕과 기세"}
+    ],
+    "tips": [
+      "연상: 도끼를 든 단단한 어른이 士. 壯(장할 장)·壻(사위 서)는 '사내'에 가까운 글자로 묶어 둔다.",
+      "연상: 설문의 풀이대로 '열(十)을 하나(一)로 꿰는 사람'이라 외워도 좋다. 어원은 도끼 설이 유력하다."
+    ],
+    "confusable": [{"char": "土", "diff": "士(선비)는 위 가로획이 길고, 土(흙)는 아래 가로획이 길다"}],
+    "expand": "교육용 1800자엔 士·壬·壯·壽 4자. 仕·壻·吉로 '남자·벼슬·선비' 계열을 확장한다",
+    "scene": "A large broad-bladed axe standing upright with its edge facing down, resting on the ground, plain background"
+  },
+  {
+    "no": 117, "char": "立", "hun_eum": "설 립", "names": "설립(변)", "usage": "modern", "usage_note": "", "formation": "회의",
+    "origin": "갑골문 立은 사람(大)이 땅(一) 위에 두 발을 딛고 선 모양이다. '서다'가 본뜻이고, 여기서 '세우다·정하다·곧'으로 뜻이 넓어졌다.",
+    "variants": [],
+    "family": [
+      {"char": "位", "hun_eum": "자리 위", "why": "사람(亻)이 서(立) 있는 자리"},
+      {"char": "竝", "hun_eum": "아우를 병", "why": "두 사람(立 둘)이 나란히 선 모습"},
+      {"char": "端", "hun_eum": "끝 단", "why": "立이 뜻, 耑(단)이 소리 — 바르게 선 끝"},
+      {"char": "泣", "hun_eum": "울 읍", "why": "氵가 뜻, 立이 소리 — 눈물을 흘림"},
+      {"char": "粒", "hun_eum": "낟알 립", "why": "米가 뜻, 立(립)이 소리 — 쌀 알갱이"}
+    ],
+    "words": [
+      {"word": "獨立", "reading": "독립", "meaning": "남에게 기대지 않고 홀로 섬"},
+      {"word": "立場", "reading": "입장", "meaning": "처해 있는 처지"},
+      {"word": "設立", "reading": "설립", "meaning": "기관 따위를 새로 세움"},
+      {"word": "立春", "reading": "입춘", "meaning": "봄이 시작되는 절기"}
+    ],
+    "tips": [
+      "연상: 立 아래의 가로획은 땅바닥. 사람이 땅을 딛고 '딱' 서 있는 그림으로 기억하자.",
+      "人(옆모습)·大(정면)·立(땅 위에 선 모습): 사람을 그린 세 글자를 세트로 비교해 외운다."
+    ],
+    "confusable": [{"char": "辛", "diff": "辛(매울 신)은 7획으로, 立 아래에 十이 더 붙어 획이 많다"}],
+    "expand": "교육용 1800자 중 5자(立·竝·童·端·競). 位·泣·粒·笠처럼 立이 소리(립·읍)인 글자도 읽힌다",
+    "scene": "A person standing firmly upright on a flat ground line with feet together, front view, plain background"
+  },
+  {
+    "no": 181, "char": "頁", "hun_eum": "머리 혈", "names": "머리혈(방)", "usage": "limited", "usage_note": "단독으로는 거의 안 쓰고 오른쪽 부품으로 쓰임", "formation": "상형",
+    "origin": "갑골문 頁는 사람(儿) 몸 위에 눈과 머리털을 크게 그린 '머리'의 모습이다. 그래서 머리·얼굴·목 부위와 머리로 하는 일(생각·태도)을 나타내는 글자의 오른쪽에 붙는다.",
+    "variants": [],
+    "family": [
+      {"char": "頭", "hun_eum": "머리 두", "why": "頁가 뜻, 豆(두)가 소리 — 머리"},
+      {"char": "額", "hun_eum": "이마 액", "why": "頁가 뜻, 客(객)이 소리 — 이마"},
+      {"char": "順", "hun_eum": "순할 순", "why": "頁가 뜻, 川(천)이 소리 — 머리 숙여 따름"},
+      {"char": "領", "hun_eum": "거느릴 령", "why": "頁가 뜻, 令(령)이 소리 — 목, 우두머리"},
+      {"char": "題", "hun_eum": "제목 제", "why": "頁가 뜻, 是(시)가 소리 — 이마, 제목"}
+    ],
+    "words": [
+      {"word": "頭腦", "reading": "두뇌", "meaning": "머리, 생각하는 힘"},
+      {"word": "題目", "reading": "제목", "meaning": "글이나 작품의 이름"},
+      {"word": "順序", "reading": "순서", "meaning": "정해진 차례"},
+      {"word": "領土", "reading": "영토", "meaning": "한 나라가 다스리는 땅"}
+    ],
+    "tips": [
+      "연상: 頁는 큰 머리를 얹은 사람. 오른쪽에 頁가 보이면 머리·얼굴 부위나 머리로 하는 일이 열쇠다.",
+      "頁 글자는 두 갈래: 머리 부위(頭·額·頂·顔)와 머리로 하는 일(順·願·顧·題·領)로 나눠 묶어 외우자."
+    ],
+    "confusable": [{"char": "貝", "diff": "頁는 貝(조개) 위에 一과 丿가 더 얹혀 있다. 頁는 머리, 貝는 재물"}],
+    "expand": "교육용 1800자 중 17자(頭·額·順·領·題·願). 오른쪽 頁는 머리·얼굴·머리로 하는 일을 알려 준다",
+    "scene": "A large human head with hair, eyes and nose in front view, set above a small simple body, plain background"
+  },
+  {
+    "no": 185, "char": "首", "hun_eum": "머리 수", "names": "머리수", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 首는 머리카락이 난 머리를 옆에서 본 모양이다(눈이 크게 그려졌다). 몸의 맨 위라는 데서 '우두머리·첫째·시작'으로 뜻이 넓어졌다.",
+    "variants": [],
+    "family": [
+      {"char": "道", "hun_eum": "길 도", "why": "머리(首)가 향해 걸어가는(辶) 길"},
+      {"char": "導", "hun_eum": "이끌 도", "why": "길(道)에서 손(寸)으로 이끎"},
+      {"char": "馗", "hun_eum": "길 규", "why": "九(사방으로 통함)+首, 여러 갈래로 통한 큰길"},
+      {"char": "馘", "hun_eum": "벨 괵", "why": "首가 뜻, 或(혹)이 소리 — 벤 적의 머리"}
+    ],
+    "words": [
+      {"word": "首都", "reading": "수도", "meaning": "한 나라의 중심이 되는 도시"},
+      {"word": "首長", "reading": "수장", "meaning": "한 집단의 우두머리"},
+      {"word": "首席", "reading": "수석", "meaning": "맨 윗자리, 으뜸 등급"},
+      {"word": "元首", "reading": "원수", "meaning": "나라를 대표하는 우두머리"}
+    ],
+    "tips": [
+      "연상: 首의 윗점 丷은 머리카락, 아래 自 모양은 얼굴. 머리는 맨 위니까 '첫째·우두머리'로 이어진다.",
+      "연상: 道는 머리(首)가 가는 길(辶), 導는 그 길을 손(寸)으로 이끎. 縣의 県은 거꾸로 선 머리라는 설이 있다."
+    ],
+    "confusable": [{"char": "自", "diff": "自(스스로 자)는 코 모양 하나, 首는 그 위에 丷와 一이 더 얹힌다"}],
+    "expand": "교육용 1800자엔 首 하나. 道·導·馗처럼 '머리→길·이끌다'로 뜻이 이어진다",
+    "scene": "A head seen from the side with a tuft of hair standing up on top and one large eye, plain background"
+  },
+  {
+    "no": 190, "char": "髟", "hun_eum": "머리 늘어질 표", "names": "터럭발(머리)", "usage": "limited", "usage_note": "머리털 관련 글자에만 쓰임", "formation": "회의",
+    "origin": "長(길 장)과 彡(결·털)이 합쳐진 글자로, 길게 늘어진 머리털을 뜻한다. 머리털·수염과 관련된 글자의 위쪽에 얹힌다.",
+    "variants": [],
+    "family": [
+      {"char": "髮", "hun_eum": "터럭 발", "why": "髟가 뜻, 犮(발)이 소리 — 머리털"},
+      {"char": "鬚", "hun_eum": "수염 수", "why": "髟가 뜻, 須(수)가 소리 — 턱수염"},
+      {"char": "鬢", "hun_eum": "살쩍 빈", "why": "髟가 뜻, 賓(빈)이 소리 — 귀밑털"},
+      {"char": "髻", "hun_eum": "상투 계", "why": "髟가 뜻, 吉(길)이 소리 — 틀어 올린 머리"},
+      {"char": "鬣", "hun_eum": "갈기 렵", "why": "髟가 뜻, 巤(렵)이 소리 — 말·사자의 갈기"}
+    ],
+    "words": [
+      {"word": "毛髮", "reading": "모발", "meaning": "머리털과 몸에 난 털"},
+      {"word": "白髮", "reading": "백발", "meaning": "하얗게 센 머리털"},
+      {"word": "理髮", "reading": "이발", "meaning": "머리털을 깎아 다듬음"},
+      {"word": "危機一髮", "reading": "위기일발", "meaning": "아주 위태로운 순간"}
+    ],
+    "tips": [
+      "연상: 髟는 길게(長) 드리운 결(彡). 머리 위에 髟가 얹혀 있으면 머리털·수염 이야기라고 짐작하면 된다.",
+      "鬚의 오른쪽 須는 頁(얼굴)+彡(털)로 본래 '수염'이다. 須와 鬚를 한 쌍으로 묶어 외우자."
+    ],
+    "confusable": [{"char": "彡", "diff": "彡는 털·무늬를 나타내는 세 줄, 髟는 長 아래 彡가 붙은 머리털 전용 부수"}],
+    "expand": "교육용 1800자엔 髮 하나. 鬚(수염)·鬢(살쩍)·髻(상투)처럼 머리털에 한정된 글자 위에 놓인다",
+    "scene": "A person with very long flowing hair falling down past the shoulders, seen from behind"
+  },
+  {
+    "no": 176, "char": "面", "hun_eum": "낯 면", "names": "낯면", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 面은 얼굴 윤곽 안에 눈(目)을 크게 그린 모양이다. 눈이 얼굴의 중심이라고 본 것이다. 얼굴에서 '겉면·방향·장면'으로 뜻이 퍼졌다.",
+    "variants": [],
+    "family": [
+      {"char": "麵", "hun_eum": "국수 면", "why": "麥이 뜻, 面(면)이 소리 — 밀가루 국수"},
+      {"char": "緬", "hun_eum": "가는 실 면", "why": "糸가 뜻, 面이 소리 — 가는 실, 아득함"},
+      {"char": "湎", "hun_eum": "빠질 면", "why": "氵가 뜻, 面이 소리 — 술에 빠짐"},
+      {"char": "靨", "hun_eum": "보조개 엽", "why": "面이 뜻, 厭(엽)이 소리 — 얼굴의 보조개"}
+    ],
+    "words": [
+      {"word": "面接", "reading": "면접", "meaning": "직접 만나서 보는 시험"},
+      {"word": "場面", "reading": "장면", "meaning": "일이 벌어지는 광경"},
+      {"word": "表面", "reading": "표면", "meaning": "겉으로 드러난 면"},
+      {"word": "假面", "reading": "가면", "meaning": "얼굴을 가리는 탈"}
+    ],
+    "tips": [
+      "연상: 面은 얼굴 윤곽(冂) 안에 눈을 박은 정면 얼굴. 얼굴이 겉으로 드러난 쪽이라 表面·方面처럼 '겉면·방향'이 된다.",
+      "麵(국수)·緬·湎은 모두 소리가 '면'. 이 글자들에서 面은 뜻이 아니라 소리 부분이다."
+    ],
+    "confusable": [{"char": "頁", "diff": "頁는 아래에 八(다리) 모양이 붙고, 面은 윤곽 안에 눈만 든 얼굴"}],
+    "expand": "교육용 1800자엔 面 하나. 麵(국수)·緬·湎처럼 面이 소리(면)인 글자로 이어진다",
+    "scene": "A front-facing human face outline with one prominent eye and a nose, soft plain background"
+  },
+  {
+    "no": 109, "char": "目", "hun_eum": "눈 목", "names": "눈목(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 目은 눈동자가 있는 눈을 옆으로 그린 모양이다. 글자를 세워 쓰면서 지금의 目이 되었다. 보는 일과 눈의 상태를 나타내는 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "看", "hun_eum": "볼 간", "why": "손(手)을 눈(目) 위에 얹고 바라봄"},
+      {"char": "相", "hun_eum": "서로 상", "why": "나무(木)를 눈(目)으로 살핌 → 살펴봄"},
+      {"char": "盲", "hun_eum": "소경 맹", "why": "눈(目)이 망함(亡) → 앞을 못 봄"},
+      {"char": "眠", "hun_eum": "잘 면", "why": "目이 뜻, 民(민)이 소리 — 눈을 감고 잠"},
+      {"char": "直", "hun_eum": "곧을 직", "why": "눈(目) 위에 곧은 선을 얹은 꼴이라는 설 — 곧음"}
+    ],
+    "words": [
+      {"word": "目的", "reading": "목적", "meaning": "이루려고 하는 일이나 방향"},
+      {"word": "注目", "reading": "주목", "meaning": "눈여겨 살핌"},
+      {"word": "看護", "reading": "간호", "meaning": "환자를 보살핌"},
+      {"word": "直線", "reading": "직선", "meaning": "곧은 줄"}
+    ],
+    "tips": [
+      "연상: 目을 옆으로 눕히면 눈동자가 있는 눈 모양이다. 변·아래에 目가 붙은 글자는 '보다·눈 상태'가 열쇠다.",
+      "目 글자는 두 갈래: 보는 행동(看·相·督·省)과 눈의 상태(盲·眠·睡)로 나눠 묶어 외우자."
+    ],
+    "confusable": [{"char": "日", "diff": "日(해)은 안쪽 가로획이 하나, 目(눈)은 둘이고 더 세로로 길다"}],
+    "expand": "교육용 1800자 중 15자(相·看·眼·眠·盲…). 目 글자는 '보기'와 '눈 상태' 두 갈래로 갈린다",
+    "scene": "A single human eye drawn from the front with iris, pupil and a few eyelashes, plain background"
+  },
+  {
+    "no": 128, "char": "耳", "hun_eum": "귀 이", "names": "귀이(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 耳는 귀의 바깥 윤곽과 안쪽 주름을 본뜬 모양이다. 귀와 듣는 일, 들어서 얻은 소리·직분과 관련된 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "聞", "hun_eum": "들을 문", "why": "耳가 뜻, 門(문)이 소리 — 귀로 들음"},
+      {"char": "聽", "hun_eum": "들을 청", "why": "耳가 중심, 惪(덕)이 붙은 꼴 — 귀 기울여 들음"},
+      {"char": "聲", "hun_eum": "소리 성", "why": "경쇠(殸)를 치는 소리를 귀(耳)로 들음"},
+      {"char": "聖", "hun_eum": "성인 성", "why": "耳·口에 두루 통달한 사람이라는 풀이"},
+      {"char": "職", "hun_eum": "직분 직", "why": "耳가 뜻, 戠(시)이 소리 — 듣고 기억해 맡은 일"}
+    ],
+    "words": [
+      {"word": "耳目", "reading": "이목", "meaning": "귀와 눈, 남들의 주의"},
+      {"word": "新聞", "reading": "신문", "meaning": "새 소식을 알리는 인쇄물"},
+      {"word": "聽覺", "reading": "청각", "meaning": "소리를 느끼는 감각"},
+      {"word": "職業", "reading": "직업", "meaning": "생계를 위해 하는 일"}
+    ],
+    "tips": [
+      "연상: 耳를 귀 모양 그대로 보면 큰 윤곽에 안쪽 주름이다. 聞·聽·聲·聖·職은 모두 '귀로 들은 것' 이야기다.",
+      "聞·聽·聲·聖·職은 '듣다→소리→성인→직분'으로 이어진다. 듣고 기억한 일을 맡은 것이 職이다."
+    ],
+    "confusable": [{"char": "取", "diff": "取(취할 취)는 耳 옆에 又(손)가 붙음 — 적의 귀를 손으로 잡은 모습"}],
+    "expand": "교육용 1800자 중 10자(聞·聽·聲·聖·職…). 耳 계열은 듣기·소리·직분 글자로 이어진다",
+    "scene": "A human ear shown from the side with the outer rim and inner folds clearly visible, plain background"
+  },
+  {
+    "no": 30, "char": "口", "hun_eum": "입 구", "names": "입구(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 口는 벌린 입의 모양이다. 말하기·소리·먹기·맛과 관련된 글자에 두루 쓰이고, 때로는 그릇이나 구멍·출입구를 나타내는 부품이 되기도 한다.",
+    "variants": [],
+    "family": [
+      {"char": "名", "hun_eum": "이름 명", "why": "밤(夕)엔 안 보여 입(口)으로 이름을 밝힘"},
+      {"char": "君", "hun_eum": "임금 군", "why": "尹(다스림)+口(명령) — 입으로 다스리는 임금"},
+      {"char": "吹", "hun_eum": "불 취", "why": "입(口)을 벌린 사람(欠)처럼 숨을 내뿜음"},
+      {"char": "呼", "hun_eum": "부를 호", "why": "口가 뜻, 乎(호)가 소리 — 소리쳐 부름"},
+      {"char": "味", "hun_eum": "맛 미", "why": "口가 뜻, 未(미)가 소리 — 입으로 맛봄"}
+    ],
+    "words": [
+      {"word": "人口", "reading": "인구", "meaning": "한 지역에 사는 사람의 수"},
+      {"word": "出口", "reading": "출구", "meaning": "밖으로 나가는 곳"},
+      {"word": "食口", "reading": "식구", "meaning": "한집에서 함께 먹고 사는 사람"},
+      {"word": "口語", "reading": "구어", "meaning": "입으로 하는 말"}
+    ],
+    "tips": [
+      "연상: 口는 말·소리·맛이 드나드는 구멍. 변에 口가 붙으면 呼·味·唱·吸처럼 소리·맛·먹기를 먼저 떠올린다.",
+      "주의: 口가 '입'이 아닐 때도 있다. 向은 집의 창(口)이고, 合은 뚜껑과 그릇이라는 설이 있다."
+    ],
+    "confusable": [{"char": "囗", "diff": "囗(큰입구몸)은 國·園처럼 글자를 사방으로 에워싸고, 口는 작게 들어앉는다"}],
+    "expand": "교육용 1800자 중 52자(名·君·呼·味·唱…). 입으로 하는 말·소리·맛·먹기 글자를 한꺼번에 푼다",
+    "scene": "A wide open human mouth seen from the front with rounded lips and a hint of the tongue, plain background"
+  },
+  {
+    "no": 209, "char": "鼻", "hun_eum": "코 비", "names": "코비", "usage": "modern", "usage_note": "", "formation": "형성",
+    "origin": "본래 코는 自로 그렸다. 自가 '스스로'로 뜻이 옮겨 가자, 소리 요소 畀(비)를 덧붙여 코를 뜻하는 鼻를 만들었다.",
+    "variants": [],
+    "family": [
+      {"char": "鼾", "hun_eum": "코 골 한", "why": "鼻가 뜻, 干(간)이 소리 — 코 고는 소리"},
+      {"char": "鼽", "hun_eum": "코 막힐 구", "why": "鼻가 뜻, 九(구)가 소리 — 코가 막힘"},
+      {"char": "齆", "hun_eum": "코 막힐 옹", "why": "鼻가 뜻, 邕(옹)이 소리 — 코맹맹이"},
+      {"char": "齁", "hun_eum": "코 골 후", "why": "鼻가 뜻, 句(구)가 소리 — 코 고는 소리"}
+    ],
+    "words": [
+      {"word": "鼻音", "reading": "비음", "meaning": "코로 내는 소리"},
+      {"word": "鼻炎", "reading": "비염", "meaning": "코 점막에 생긴 염증"},
+      {"word": "鼻祖", "reading": "비조", "meaning": "어떤 일을 처음 시작한 사람"},
+      {"word": "耳鼻", "reading": "이비", "meaning": "귀와 코"}
+    ],
+    "tips": [
+      "연상: 코를 가리켜 '나'라 하던 습관에서 自가 '스스로'가 됐다는 설. 코는 自+畀(소리)인 鼻로 쓴다.",
+      "自·臭·息 속의 自는 모두 코. 鼻는 그 자리를 이어받은 글자라 '코에서 나오는 것'(냄새·숨)과 한 묶음이다."
+    ],
+    "confusable": [{"char": "自", "diff": "自는 코 모양 하나, 鼻는 自 아래에 田·丌 모양의 소리 부분 畀가 붙는다"}],
+    "expand": "교육용 1800자엔 鼻 하나. 코 글자의 뿌리 自(臭·息)와 鼾·鼽처럼 코 상태를 읽는다",
+    "scene": "A human nose in simple side view with the bridge and nostril clearly visible, plain background"
+  },
+  {
+    "no": 135, "char": "舌", "hun_eum": "혀 설", "names": "혀설", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 舌은 입에서 갈라진 끝을 내민 혀의 모양이라는 설이 있다(침 방울을 더한 것도 있다). 설문해자는 干과 口의 결합으로 풀이했다.",
+    "variants": [],
+    "family": [
+      {"char": "話", "hun_eum": "말씀 화", "why": "言이 뜻, 舌이 소리 부분이라는 설 — 말"},
+      {"char": "甜", "hun_eum": "달 첨", "why": "혀(舌)가 단(甘) 맛을 알아봄"},
+      {"char": "舐", "hun_eum": "핥을 지", "why": "舌이 뜻, 氏(씨)가 소리 — 혀로 핥음"},
+      {"char": "舔", "hun_eum": "핥을 첨", "why": "舌이 뜻, 忝(첨)이 소리 — 혀로 핥음"}
+    ],
+    "words": [
+      {"word": "舌戰", "reading": "설전", "meaning": "말로 벌이는 다툼"},
+      {"word": "毒舌", "reading": "독설", "meaning": "남을 해치는 모진 말"},
+      {"word": "口舌", "reading": "구설", "meaning": "시비하거나 헐뜯는 말"},
+      {"word": "筆舌", "reading": "필설", "meaning": "글과 말"}
+    ],
+    "tips": [
+      "연상: 舌 아래의 口는 입, 위쪽은 쑥 나온 혀. 혀로 맛보고(甜) 핥는(舐·舔) 글자로 묶어 외운다.",
+      "주의: 話·活·括의 舌은 '혀'가 아니라 소리 부분이라는 풀이가 있다. 舌을 혀로만 읽지 말자."
+    ],
+    "confusable": [{"char": "古", "diff": "古(옛 고)는 十+口, 舌은 千+口 — 위에 삐침 하나 차이"}],
+    "expand": "교육용 1800자엔 舌·舍 둘. 甜·舐·舔처럼 혀로 맛보고 핥는 글자와, 소리 역할의 話로 이어진다",
+    "scene": "A tongue sticking out of an open mouth, drawn in simple clear lines, plain background"
+  },
+  {
+    "no": 211, "char": "齒", "hun_eum": "이 치", "names": "이치(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 齒는 벌린 입 속의 이빨을 그린 상형자다. 뒤에 소리를 나타내는 止(지)를 얹어 지금의 형태가 되었다. 이·나이와 관련된 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "齡", "hun_eum": "나이 령", "why": "齒가 뜻, 令(령)이 소리 — 나이"},
+      {"char": "齲", "hun_eum": "충치 우", "why": "齒가 뜻, 禹(우)가 소리 — 벌레 먹은 이"},
+      {"char": "齦", "hun_eum": "잇몸 은", "why": "齒가 뜻, 艮(간)이 소리 — 잇몸"},
+      {"char": "齟", "hun_eum": "어긋날 저", "why": "齒가 뜻, 且(저)가 소리 — 위아래 이가 안 맞음"},
+      {"char": "齬", "hun_eum": "어긋날 어", "why": "齒가 뜻, 吾(오)가 소리 — 이가 어긋남"}
+    ],
+    "words": [
+      {"word": "齒科", "reading": "치과", "meaning": "이를 치료하는 의학 분야"},
+      {"word": "齒牙", "reading": "치아", "meaning": "사람의 이"},
+      {"word": "年齡", "reading": "연령", "meaning": "나이"},
+      {"word": "齟齬", "reading": "저어", "meaning": "서로 맞지 않고 어긋남"}
+    ],
+    "tips": [
+      "연상: 齒의 아래 네모는 입, 그 안의 작은 칸들은 위아래 이빨. 맨 위의 止는 '치' 소리를 알려 준다.",
+      "年齡(나이 령)에 齒가 든 것은 말·소의 이빨로 나이를 짐작하던 데서 왔다는 설이 있다."
+    ],
+    "confusable": [{"char": "牙", "diff": "齒는 입 안 이 전체(止가 얹힘), 牙는 어금니 등을 가리키는 4획 글자"}],
+    "expand": "교육용 1800자엔 齒 하나. 齡(나이)·齟齬(어긋남)처럼 이와 관련된 글자로 한정된다",
+    "scene": "A row of upper and lower teeth in a wide open mouth, seen from the front, simple clean shapes"
+  },
+  {
+    "no": 92, "char": "牙", "hun_eum": "어금니 아", "names": "어금니아", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "牙는 위아래 어금니가 서로 어긋나 맞물린 모양을 본뜬 글자다(설문해자는 '壯齒', 튼튼한 이로 풀이). 어금니·송곳니·상아처럼 단단하고 뾰족한 것에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "芽", "hun_eum": "싹 아", "why": "艹가 뜻, 牙(아)가 소리 — 풀의 싹"},
+      {"char": "雅", "hun_eum": "맑을 아", "why": "隹가 뜻, 牙(아)가 소리 — 본래 새 이름, 뒤에 바를 아"},
+      {"char": "邪", "hun_eum": "간사할 사", "why": "邑이 뜻, 牙가 소리 — 본래 땅 이름, 뒤에 간사함"},
+      {"char": "訝", "hun_eum": "의심할 아", "why": "言이 뜻, 牙(아)가 소리 — 말로 의아해함"},
+      {"char": "鴉", "hun_eum": "까마귀 아", "why": "鳥가 뜻, 牙(아)가 소리 — 까마귀 울음소리"}
+    ],
+    "words": [
+      {"word": "象牙", "reading": "상아", "meaning": "코끼리의 엄니"},
+      {"word": "牙城", "reading": "아성", "meaning": "으뜸가는 근거지"},
+      {"word": "毒牙", "reading": "독아", "meaning": "독을 뿜는 이빨"},
+      {"word": "齒牙", "reading": "치아", "meaning": "사람의 이"}
+    ],
+    "tips": [
+      "연상: 牙는 위아래 이가 엇갈려 맞물린 모양. 안쪽에서 힘껏 씹는 어금니라고 그림으로 기억한다.",
+      "연상: 芽(싹)는 풀(艹)이 어금니처럼 삐죽 솟은 모양으로 외운다. 이때 牙는 소리 '아' 구실이다."
+    ],
+    "confusable": [{"char": "齒", "diff": "牙는 어금니 한 쌍의 꼴, 齒는 입 안 이 전체에 止가 얹힌 글자"}],
+    "expand": "교육용 1800자엔 牙 하나. 芽·雅·邪처럼 牙가 소리(아·사)로 쓰인 글자로 이어진다",
+    "scene": "Two large interlocking molar teeth, one from above and one from below, with a curved ivory tusk beside them, plain background"
+  },
+  {
+    "no": 132, "char": "自", "hun_eum": "스스로 자", "names": "스스로자", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 自는 코를 정면에서 본 모양이다. 사람들이 '나'를 가리킬 때 코를 가리킨 데서 '스스로·자기'의 뜻이 되었다는 설이 있다. 코의 본뜻은 뒤에 鼻가 이어받았다.",
+    "variants": [],
+    "family": [
+      {"char": "臭", "hun_eum": "냄새 취", "why": "개(犬)가 코(自)로 냄새를 맡음"},
+      {"char": "息", "hun_eum": "숨 쉴 식", "why": "코(自)와 가슴(心)에서 나오는 숨"},
+      {"char": "鼻", "hun_eum": "코 비", "why": "自가 뜻, 畀(비)가 소리 — 코"},
+      {"char": "嗅", "hun_eum": "맡을 후", "why": "口가 뜻, 臭가 소리 — 냄새를 맡음"}
+    ],
+    "words": [
+      {"word": "自然", "reading": "자연", "meaning": "저절로 이루어진 그대로의 것"},
+      {"word": "自由", "reading": "자유", "meaning": "남에게 얽매이지 않음"},
+      {"word": "自信", "reading": "자신", "meaning": "스스로 믿는 마음"},
+      {"word": "自己", "reading": "자기", "meaning": "그 사람 자신"}
+    ],
+    "tips": [
+      "연상: 자기를 가리킬 때 손가락으로 코를 짚는 모습을 떠올리면 自=코=나=스스로가 한 줄로 이어진다.",
+      "臭·息·鼻·嗅 속의 自는 '스스로'가 아니라 코다. 코에서 나오는 냄새·숨과 한 묶음으로 외우자."
+    ],
+    "confusable": [{"char": "白", "diff": "白(흰 백)은 안쪽 가로획이 하나, 自는 둘이어서 目 모양이 된다"}],
+    "expand": "교육용 1800자엔 自·臭 둘. 息·鼻·嗅처럼 코에서 나오는 냄새와 숨 글자로 이어진다",
+    "scene": "A person pointing a finger at their own nose, front view, simple clean illustration, plain background"
+  },
+  {
+    "no": 131, "char": "臣", "hun_eum": "신하 신", "names": "신하신", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "갑골문 臣은 세로로 뜬 눈을 그린 모양이다. 임금 앞에서 고개를 숙이면 눈이 세로로 보인다는 데서 '굽혀 섬기는 사람, 신하'가 되었다는 풀이가 있다.",
+    "variants": [],
+    "family": [
+      {"char": "臥", "hun_eum": "누울 와", "why": "사람(人)이 눈(臣)을 내리고 엎드려 쉼"},
+      {"char": "臨", "hun_eum": "임할 림", "why": "몸 굽혀(臥) 물건(品)을 내려다본다는 풀이"},
+      {"char": "監", "hun_eum": "볼 감", "why": "그릇(皿) 속 물에 얼굴을 비춰 본다는 설"},
+      {"char": "堅", "hun_eum": "굳을 견", "why": "土가 뜻, 臤(견)이 소리 — 굳은 땅"},
+      {"char": "賢", "hun_eum": "어질 현", "why": "貝가 뜻, 臤(견)이 소리 — 재주 많은 사람"}
+    ],
+    "words": [
+      {"word": "忠臣", "reading": "충신", "meaning": "나라에 충성하는 신하"},
+      {"word": "臨時", "reading": "임시", "meaning": "그때 잠깐 하는 일"},
+      {"word": "監督", "reading": "감독", "meaning": "살피며 이끌어 나감"},
+      {"word": "賢明", "reading": "현명", "meaning": "어질고 슬기로움"}
+    ],
+    "tips": [
+      "연상: 臣은 고개를 숙이고 위를 올려다보는 눈. 눈이 세로로 서 있어 '섬기는 사람'이라고 기억한다.",
+      "堅·賢·緊은 臣+又인 臤(견) 전체가 소리 부분이다. 臣만 떼어 '신'으로 읽지 않는다."
+    ],
+    "confusable": [{"char": "目", "diff": "臣은 한가운데가 세로로 갈린 꼴, 目은 가로 획 둘로 닫힌 꼴"}],
+    "expand": "교육용 1800자엔 臣·臥·臨 셋. 監·堅·賢·緊처럼 臣이 든 '살피다·굳다' 계열이 3,000자로 이어진다",
+    "scene": "A courtier bowing his head deeply with his eyes looking upward toward a throne, simple illustration, plain background"
+  },
+  {
+    "no": 147, "char": "見", "hun_eum": "볼 견", "names": "볼견", "usage": "modern", "usage_note": "", "formation": "회의",
+    "origin": "갑골문 見은 눈(目)을 크게 그린 사람(儿)의 모습이다. 눈이 사람 몸 위에서 강조되어 '보다'를 뜻한다. 다른 글자의 오른쪽에 붙어 보는 일을 나타낸다.",
+    "variants": [],
+    "family": [
+      {"char": "觀", "hun_eum": "볼 관", "why": "見이 뜻, 雚(관)이 소리 — 자세히 살펴봄"},
+      {"char": "覽", "hun_eum": "볼 람", "why": "見이 뜻, 監(감)이 변한 소리 — 두루 내려다봄"},
+      {"char": "覺", "hun_eum": "깨달을 각", "why": "배워서(學의 생략) 보고(見) 깨우침"},
+      {"char": "親", "hun_eum": "친할 친", "why": "見이 뜻, 亲(친)이 소리 — 가까이서 봄"},
+      {"char": "規", "hun_eum": "법 규", "why": "사내(夫)가 보고(見) 따를 법이라는 풀이"}
+    ],
+    "words": [
+      {"word": "見學", "reading": "견학", "meaning": "직접 보고 배움"},
+      {"word": "意見", "reading": "의견", "meaning": "마음에 품은 생각"},
+      {"word": "發見", "reading": "발견", "meaning": "처음으로 찾아냄"},
+      {"word": "親舊", "reading": "친구", "meaning": "오래 가깝게 지낸 벗"}
+    ],
+    "tips": [
+      "연상: 見은 눈(目)이 몸(儿) 앞으로 불쑥 나온 사람. 눈이 앞장서니 '본다'고 외운다.",
+      "연상: 視(똑바로)·觀(자세히)·覽(두루)처럼 見이 붙은 글자는 '어떻게 보나'가 짝을 이룬다."
+    ],
+    "confusable": [{"char": "貝", "diff": "見은 目 아래 儿(사람 다리), 貝는 目 아래 八(조개 다리)"}],
+    "expand": "교육용 1800자 중 6자(見·規·親·覺·覽·觀). 見이 붙으면 '보고 알다' 쪽 뜻이다",
+    "scene": "A standing person with one oversized eye on the head, looking straight ahead, simple pictogram style, plain background"
+  },
+  {
+    "no": 149, "char": "言", "hun_eum": "말씀 언", "names": "말씀언(변)", "usage": "modern", "usage_note": "", "formation": "지사",
+    "origin": "言은 입(口) 위에 말을 나타내는 선을 얹어 '말'을 뜻한다고 본다. 갑골문 쪽에서는 辛(칼 모양)과 口가 합쳐진 꼴이라는 설이 있어 풀이가 갈린다.",
+    "variants": [{"form": "訁", "name": "말씀언변", "where": "왼쪽(변)", "example": "計"}],
+    "family": [
+      {"char": "計", "hun_eum": "셀 계", "why": "말(言)로 열(十)까지 세어 헤아림"},
+      {"char": "記", "hun_eum": "기록할 기", "why": "言이 뜻, 己(기)가 소리 — 말을 적어 둠"},
+      {"char": "詩", "hun_eum": "시 시", "why": "言이 뜻, 寺(시)가 소리 — 마음을 말로 읊음"},
+      {"char": "認", "hun_eum": "알 인", "why": "言이 뜻, 忍(인)이 소리 — 말로 알아봄"},
+      {"char": "說", "hun_eum": "말씀 설", "why": "言이 뜻, 兌(태)가 변한 소리 — 풀어서 말함"}
+    ],
+    "words": [
+      {"word": "言語", "reading": "언어", "meaning": "말과 글, 의사소통의 수단"},
+      {"word": "發言", "reading": "발언", "meaning": "말을 꺼냄"},
+      {"word": "言論", "reading": "언론", "meaning": "말이나 글로 의견을 펼침"},
+      {"word": "無言", "reading": "무언", "meaning": "말이 없음"}
+    ],
+    "tips": [
+      "연상: 言을 변(訁)으로 줄여 쓰면 입에서 말이 나가는 모양이다. 왼쪽에 보이면 '말·글·헤아림'을 떠올린다.",
+      "言 계열은 '말하다(說·話)→적다(記·誌)→따지다·세다(論·計)'로 나눠 묶어 외우자."
+    ],
+    "confusable": [{"char": "音", "diff": "言은 口 위에 가로획이 셋(亠·二), 音은 日 꼴 위에 立이 얹힘"}],
+    "expand": "교육용 1800자 중 60자(計·記·詩·認·說…). 말·글·헤아림 계열을 한꺼번에 푼다",
+    "scene": ""
+  },
+  {
+    "no": 180, "char": "音", "hun_eum": "소리 음", "names": "소리음", "usage": "modern", "usage_note": "", "formation": "지사",
+    "origin": "音은 言(말)의 입 속에 가로획(一)을 더해 '말이 되기 전의 소리'를 나타낸다. 설문해자도 言에 一을 품은 글자로 풀이했다. 노래·음악·소리와 관련된 글자에 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "韻", "hun_eum": "운 운", "why": "音이 뜻, 員(원)이 소리 — 소리의 울림"},
+      {"char": "響", "hun_eum": "울릴 향", "why": "音이 뜻, 鄕(향)이 소리 — 소리가 울림"},
+      {"char": "章", "hun_eum": "글 장", "why": "音+十, 곡이 한 번 끝남 → 한 장"},
+      {"char": "竟", "hun_eum": "마침내 경", "why": "音+儿, 곡이 끝남 → 마침내"},
+      {"char": "意", "hun_eum": "뜻 의", "why": "마음(心)에서 나오는 소리(音) → 뜻"}
+    ],
+    "words": [
+      {"word": "音樂", "reading": "음악", "meaning": "소리를 어울려 짓는 예술"},
+      {"word": "發音", "reading": "발음", "meaning": "말소리를 내는 일"},
+      {"word": "騷音", "reading": "소음", "meaning": "시끄러운 소리"},
+      {"word": "福音", "reading": "복음", "meaning": "기쁜 소식"}
+    ],
+    "tips": [
+      "연상: 音은 言에서 말뜻은 빼고 '소리'만 남긴 글자다. 입 속의 한 점(一)이 소리의 알맹이.",
+      "연상: 章은 音+十(곡이 한 번 끝남), 竟은 音+儿(곡이 끝남 → 마침내)로 '곡의 끝'이 열쇠다."
+    ],
+    "confusable": [{"char": "言", "diff": "音은 日 꼴 위에 立, 言은 口 위에 가로획 셋. 音=소리, 言=말"}],
+    "expand": "교육용 1800자엔 音·竟·章·韻·響 5자. 暗·闇·意처럼 音이 소리나 뜻인 글자로 이어진다",
+    "scene": ""
+  },
+  {
+    "no": 76, "char": "欠", "hun_eum": "하품 흠", "names": "하품흠(방)", "usage": "limited", "usage_note": "입 벌려 하는 동작의 글자에 쓰임", "formation": "상형",
+    "origin": "갑골문 欠은 사람이 입을 크게 벌리고 하품하거나 숨을 내쉬는 옆모습이다. 그래서 노래·웃음·한숨·마시기·욕심 같은 입의 동작을 나타내는 글자에 붙는다.",
+    "variants": [],
+    "family": [
+      {"char": "歌", "hun_eum": "노래 가", "why": "欠이 뜻, 哥(가)가 소리 — 입 벌려 노래함"},
+      {"char": "歡", "hun_eum": "기뻐할 환", "why": "欠이 뜻, 雚(관)이 소리 — 입 벌려 기뻐함"},
+      {"char": "欲", "hun_eum": "하고자 할 욕", "why": "欠이 뜻, 谷(곡)이 소리 — 입 벌려 바람"},
+      {"char": "歎", "hun_eum": "탄식할 탄", "why": "欠이 뜻, 難의 생략이 소리 — 한숨 쉼"},
+      {"char": "欺", "hun_eum": "속일 기", "why": "欠이 뜻, 其(기)가 소리 — 말로 속임"}
+    ],
+    "words": [
+      {"word": "歌手", "reading": "가수", "meaning": "노래를 직업으로 하는 사람"},
+      {"word": "歡迎", "reading": "환영", "meaning": "기쁘게 맞이함"},
+      {"word": "欲望", "reading": "욕망", "meaning": "무엇을 가지려는 마음"},
+      {"word": "歎息", "reading": "탄식", "meaning": "한숨 쉬며 한탄함"}
+    ],
+    "tips": [
+      "연상: 欠은 입을 크게 벌린 사람. 노래(歌)·웃음(歡)·한숨(歎)처럼 입이 벌어지는 일에 쓰인다.",
+      "주의: 欠席(결석)의 欠(결)은 缺(이지러질 결)의 속자로 쓰인 것으로, 하품 흠과 뜻이 다르다."
+    ],
+    "confusable": [{"char": "次", "diff": "次는 欠 왼쪽에 冫이 붙은 글자. 欠은 부수일 때 오른쪽에 놓인다"}],
+    "expand": "교육용 1800자 중 6자(次·欲·欺·歌·歎·歡). 입을 벌리는 동작과 감정으로 이어 읽는다",
+    "scene": "A person with a wide open mouth, head tilted back, as if yawning or singing, side view, plain background"
+  },
+  {
+    "no": 126, "char": "而", "hun_eum": "말 이을 이", "names": "말이을이", "usage": "limited", "usage_note": "접속어와 耐·需 등 몇 글자에만 쓰임", "formation": "상형",
+    "origin": "갑골문 而는 턱 아래로 늘어진 수염을 그린 것이라는 설이 있다. 뒤에 '그리고·그러나'를 뜻하는 접속어로 빌려 쓰여, 본뜻은 須(수염 수) 같은 글자가 이어받았다.",
+    "variants": [],
+    "family": [
+      {"char": "耐", "hun_eum": "견딜 내", "why": "수염을 깎는 벌(寸)을 참는다는 설 — 견딤"},
+      {"char": "需", "hun_eum": "쓰일 수", "why": "雨+而, 비를 맞으며 기다림 → 필요함"},
+      {"char": "儒", "hun_eum": "선비 유", "why": "人이 뜻, 需(수)가 소리 — 선비"},
+      {"char": "濡", "hun_eum": "젖을 유", "why": "氵가 뜻, 需(수)가 소리 — 물에 젖음"}
+    ],
+    "words": [
+      {"word": "形而上學", "reading": "형이상학", "meaning": "눈에 보이지 않는 것을 탐구하는 학문"},
+      {"word": "忍耐", "reading": "인내", "meaning": "참고 견딤"},
+      {"word": "耐震", "reading": "내진", "meaning": "지진을 견딤"},
+      {"word": "需要", "reading": "수요", "meaning": "물건을 사려는 요구"}
+    ],
+    "tips": [
+      "연상: 而는 턱에 늘어진 수염. 耐는 그 수염을 깎는 벌(寸)을 견디는 모습이라고 외운다.",
+      "외우기: 而는 한문에서 '그리고·…하여'로 이어 주는 말. 學而時習之(학이시습지)로 함께 외운다."
+    ],
+    "confusable": [{"char": "面", "diff": "而는 一 아래 冂에 세로 줄이 걸린 꼴, 面은 안에 囗(눈)가 든 꼴"}],
+    "expand": "교육용 1800자엔 而·耐 둘. 需·儒·濡처럼 而가 든 '기다림·부드러움' 계열로 이어진다",
+    "scene": "A long beard hanging down from a chin, drawn in simple clean lines, plain background"
+  },
+  {
+    "no": 59, "char": "彡", "hun_eum": "터럭 삼", "names": "터럭삼(방)", "usage": "limited", "usage_note": "꾸밈·무늬 뜻의 오른쪽 부품으로만 쓰임", "formation": "상형",
+    "origin": "彡는 머리털이 곱게 드리운 모양이나 빛이 비스듬히 번지는 모양을 세 줄로 나타낸 것이다. 그래서 터럭·빛깔·무늬·그림자 같은 겉으로 드러난 꾸밈과 관련된다.",
+    "variants": [],
+    "family": [
+      {"char": "形", "hun_eum": "모양 형", "why": "彡가 뜻, 开(견)이 소리 — 겉모양"},
+      {"char": "彩", "hun_eum": "채색 채", "why": "彡가 뜻, 采(채)가 소리 — 고운 빛깔"},
+      {"char": "影", "hun_eum": "그림자 영", "why": "彡가 뜻, 景(경)이 소리 — 빛이 만든 그림자"},
+      {"char": "修", "hun_eum": "닦을 수", "why": "彡가 뜻, 攸(유)가 소리 — 꾸며 다듬음"},
+      {"char": "彫", "hun_eum": "새길 조", "why": "彡가 뜻, 周(주)가 소리 — 무늬를 새김"}
+    ],
+    "words": [
+      {"word": "形態", "reading": "형태", "meaning": "겉으로 드러난 모양"},
+      {"word": "色彩", "reading": "색채", "meaning": "빛깔과 그 어울림"},
+      {"word": "影響", "reading": "영향", "meaning": "다른 것에 미치는 작용"},
+      {"word": "彫刻", "reading": "조각", "meaning": "재료에 모양을 새기는 일"}
+    ],
+    "tips": [
+      "연상: 彡는 머리털이 늘어지거나 빛이 비스듬히 번지는 세 줄. 形·彩·影 모두 '겉에 드러난 모습'이다.",
+      "彡가 오른쪽에 붙은 글자는 대개 彡가 뜻, 왼쪽이 소리다. 形(开)·彩(采)·影(景)·彫(周)로 확인한다."
+    ],
+    "confusable": [{"char": "三", "diff": "三은 가로 세 줄, 彡는 오른쪽 아래로 비스듬히 기운 세 줄"}],
+    "expand": "교육용 1800자 중 3자(形·彩·影). 修·彫·彥처럼 彡가 얹힌 '꾸밈·모양' 계열로 이어진다",
+    "scene": "Three soft parallel strands of long hair flowing diagonally down from a head, plain background"
+  },
+  {
+    "no": 73, "char": "曰", "hun_eum": "가로 왈", "names": "가로왈", "usage": "limited", "usage_note": "한문 인용 '~왈'과 몇 글자에만 보임", "formation": "지사",
+    "origin": "曰은 입(口) 위에 짧은 가로획을 얹어 '입에서 말이 나옴'을 나타낸다. 설문해자는 입에서 기운이 나오는 모양이라고 풀이했다. 한문에서는 '~가 말하기를'로 쓰인다.",
+    "variants": [],
+    "family": [
+      {"char": "曷", "hun_eum": "어찌 갈", "why": "曰(말)이 뜻, 匃(갈)이 소리 — 어찌, 무엇"},
+      {"char": "渴", "hun_eum": "목마를 갈", "why": "氵가 뜻, 曷(갈)이 소리 — 물이 마름"},
+      {"char": "謁", "hun_eum": "뵐 알", "why": "言이 뜻, 曷이 소리 — 말씀드려 뵘"},
+      {"char": "喝", "hun_eum": "꾸짖을 갈", "why": "口가 뜻, 曷(갈)이 소리 — 큰소리로 꾸짖음"},
+      {"char": "書", "hun_eum": "글 서", "why": "붓(聿) 아래 曰은 者가 줄어든 꼴이라는 설"}
+    ],
+    "words": [
+      {"word": "曰可曰否", "reading": "왈가왈부", "meaning": "옳다 그르다 말함"},
+      {"word": "子曰", "reading": "자왈", "meaning": "공자가 말씀하시기를"},
+      {"word": "渴望", "reading": "갈망", "meaning": "애타게 바람"},
+      {"word": "謁見", "reading": "알현", "meaning": "높은 분을 찾아뵘"}
+    ],
+    "tips": [
+      "연상: 曰은 입(口) 위로 말이 올라오는 모양. 한문에서 '子曰(자왈)'처럼 말을 인용할 때 쓴다.",
+      "曷(갈) 소리 묶음: 渴·喝·褐은 '갈', 謁은 '알'로 읽는다. 曷이 오른쪽 부품이면 소리로 읽자."
+    ],
+    "confusable": [{"char": "日", "diff": "曰(가로 왈)은 가로로 넓고, 日(날 일)은 세로로 길다"}],
+    "expand": "교육용 1800자 중 7자(曰·曲·更·書·曾·替·會). 曷 소리 묶음(渴·謁·喝)으로 읽기가 넓어진다",
+    "scene": ""
+  }
+]

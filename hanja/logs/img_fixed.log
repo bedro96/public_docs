@@ -1,0 +1,13 @@
+ok   cover (14s)
+ok   ending (13s)
+ok   div_A (13s)
+ok   div_B (12s)
+MAI-Image rate limited; server asked us to wait 8.88s
+ok   div_C (23s)
+MAI-Image rate limited; server asked us to wait 16.17s
+ok   div_D (29s)
+MAI-Image rate limited; server asked us to wait 17.56s
+ok   div_E (31s)
+MAI-Image rate limited; server asked us to wait 16.18s
+ok   div_F (30s)
+generated=8 failed=0
