@@ -1,0 +1,59 @@
+[
+  {
+    "no": 9, "char": "人", "hun_eum": "사람 인", "names": "사람인(변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "옆에서 본 사람이 약간 몸을 굽히고 서 있는 모습을 그린 글자다. 오른쪽으로 뻗은 획은 팔, 왼쪽으로 뻗은 획은 다리로 본다. 사람과 관련된 글자 대부분에 들어간다.",
+    "variants": [{ "form": "亻", "name": "사람인변", "where": "왼쪽(변)", "example": "休" }],
+    "family": [
+      { "char": "休", "hun_eum": "쉴 휴", "why": "사람(人)이 나무(木)에 기대 쉼" },
+      { "char": "仁", "hun_eum": "어질 인", "why": "사람(人) 둘(二)이 서로 아끼는 마음" },
+      { "char": "信", "hun_eum": "믿을 신", "why": "사람(人)의 말(言)은 믿음이 바탕" },
+      { "char": "作", "hun_eum": "지을 작", "why": "사람(人)이 갑자기 일으켜 만듦" },
+      { "char": "他", "hun_eum": "다를 타", "why": "나 아닌 다른 사람(人)" }
+    ],
+    "words": [
+      { "word": "休息", "reading": "휴식", "meaning": "하던 일을 멈추고 쉼" },
+      { "word": "信用", "reading": "신용", "meaning": "믿고 맡길 수 있는 정도" },
+      { "word": "作品", "reading": "작품", "meaning": "만들어 낸 물건이나 예술 결과" }
+    ],
+    "tips": ["이렇게 연상해 보자: 人은 두 다리로 선 사람. 왼쪽에 서서 줄어든 亻은 '옆에 선 사람'이다.", "사람과 관계된 글자(말·마음·일)는 亻이 왼쪽에 붙는다고 먼저 의심하자."],
+    "confusable": [{ "char": "入", "diff": "人은 두 다리가 벌어져 서 있고, 入은 안으로 파고드는 모양" }],
+    "expand": "교육용 1800자 중 88자가 人 계열. 休·信·作·他처럼 사람과 관련된 글자가 많다.",
+    "scene": "A simple standing person seen from the side, leaning slightly, arms and legs clearly drawn, plain background"
+  },
+  {
+    "no": 85, "char": "水", "hun_eum": "물 수", "names": "물수(삼수변)", "usage": "modern", "usage_note": "", "formation": "상형",
+    "origin": "흐르는 물줄기가 가운데에서 갈라져 튀는 모습이다. 가운데 세로획이 물줄기이고 좌우의 획은 물방울이나 물결이다. 물이나 액체와 관련된 글자의 뜻 부분이 된다.",
+    "variants": [{ "form": "氵", "name": "삼수변", "where": "왼쪽(변)", "example": "海" }, { "form": "氺", "name": "물수발", "where": "아래(발)", "example": "泰" }],
+    "family": [
+      { "char": "海", "hun_eum": "바다 해", "why": "물(氵)이 어머니(每)처럼 모인 곳" },
+      { "char": "河", "hun_eum": "물 하", "why": "물(氵)이 흐르는 큰 강" },
+      { "char": "漢", "hun_eum": "한수 한", "why": "중국 한수(漢水)라는 강 이름" },
+      { "char": "油", "hun_eum": "기름 유", "why": "물(氵)처럼 흐르는 기름" },
+      { "char": "洋", "hun_eum": "큰 바다 양", "why": "물(氵)이 양 떼처럼 넓게 펼쳐짐" }
+    ],
+    "words": [
+      { "word": "海洋", "reading": "해양", "meaning": "넓고 큰 바다" },
+      { "word": "石油", "reading": "석유", "meaning": "땅속에서 나는 기름" },
+      { "word": "漢字", "reading": "한자", "meaning": "중국에서 만든 글자" },
+      { "word": "河川", "reading": "하천", "meaning": "강과 시내" }
+    ],
+    "tips": ["이렇게 연상해 보자: 氵의 점 세 개는 튀는 물방울 세 개. 왼쪽에 점 세 개가 보이면 '물과 관련된 글자'라고 읽자.", "물의 상태(강·바다·기름·눈물)를 나열해 가족을 한 줄로 묶어 두면 잊지 않는다."],
+    "confusable": [{ "char": "永", "diff": "水는 물줄기, 永는 길게 이어지는 물이라 점이 위에 하나 더 붙는다" }],
+    "expand": "교육용 1800자 중 91자가 水 계열이다. 海·河·油·洋처럼 물과 관련된 글자가 대부분.",
+    "scene": "A mountain stream splashing over rocks, water flowing in the middle and droplets spraying left and right"
+  },
+  {
+    "no": 59, "char": "彡", "hun_eum": "터럭 삼", "names": "터럭삼(삐친석삼)", "usage": "limited", "usage_note": "글자 오른쪽에서 꾸밈을 나타내는 부수로만 쓰인다", "formation": "상형",
+    "origin": "머리카락이나 수염, 빛줄기가 길게 늘어진 모습을 세 획으로 나타낸 글자다.",
+    "variants": [],
+    "family": [
+      { "char": "形", "hun_eum": "모양 형", "why": "무늬(彡)로 겉모양을 나타냄" },
+      { "char": "影", "hun_eum": "그림자 영", "why": "빛(彡)이 만든 그림자" }
+    ],
+    "words": [{ "word": "形態", "reading": "형태", "meaning": "겉으로 드러난 모양" }, { "word": "影響", "reading": "영향", "meaning": "다른 것에 미치는 작용" }],
+    "tips": ["이렇게 연상해 보자: 彡는 글자 옆에 붙은 '반짝이'. 꾸밈·모양과 관련된 글자임을 알려 준다."],
+    "confusable": [],
+    "expand": "교육용 1800자 중 형·영 등 여러 글자에서 '꾸밈·모양'을 나타낸다.",
+    "scene": ""
+  }
+]
