@@ -1,0 +1,8 @@
+{
+  "name": "hanja-radicals-deck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "한자 부수 박살내기 - portrait (9:16) phone-friendly pptx builder",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}

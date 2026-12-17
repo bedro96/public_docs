@@ -1,0 +1,684 @@
+[
+{
+  "no": 145,
+  "char": "衣",
+  "hun_eum": "옷 의",
+  "names": "옷의(변)·衤 옷의변",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "갑골문은 깃을 여민 윗옷을 앞에서 본 모양(상형)이다. 해서에서는 위의 亠(깃)과 아래 人이 겹친 꼴로 굳었다. 설문해자는 윗옷을 衣, 아래옷을 裳이라 구분했다.",
+  "variants": [
+    {"form": "衤", "name": "옷의변", "where": "왼쪽(변)", "example": "補"}
+  ],
+  "family": [
+    {"char": "初", "hun_eum": "처음 초", "why": "衣+刀: 옷감을 처음 마름질하는 데서 '처음'"},
+    {"char": "表", "hun_eum": "겉 표", "why": "衣+毛: 옛날엔 털옷을 겉에 입어 '겉'"},
+    {"char": "裏", "hun_eum": "속 리", "why": "衣 사이에 里(소리): 옷의 안감 → '속'"},
+    {"char": "補", "hun_eum": "기울 보", "why": "衤+甫(소리): 해진 옷을 깁다 → '돕다'"},
+    {"char": "製", "hun_eum": "지을 제", "why": "制(마르다)+衣: 옷감을 말라 옷을 '짓다'"}
+  ],
+  "words": [
+    {"word": "衣服", "reading": "의복", "meaning": "몸에 걸쳐 입는 옷"},
+    {"word": "衣類", "reading": "의류", "meaning": "옷가지의 종류"},
+    {"word": "表裏", "reading": "표리", "meaning": "겉과 속"},
+    {"word": "製品", "reading": "제품", "meaning": "만들어 낸 물건"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 衣의 윗점은 목깃, 아래로 벌어진 두 갈래는 소매와 옷자락이다.",
+    "裏·衷·哀는 衣가 위아래로 갈라져 가운데 글자를 감싼다. 갈라져도 '옷'이다."
+  ],
+  "confusable": [
+    {"char": "示", "diff": "衤(옷)는 5획, 礻(제사)는 4획으로 한 획 적다. 補·複는 옷, 神·福은 제사"}
+  ],
+  "expand": "衣 계열(교육용 1800자 중 14자): 表·裏·補·裁·製·裝 등 옷의 겉안·짓기·꾸밈 글자.",
+  "scene": "A plain tunic-style garment laid flat, front view, with a crossed collar and two wide sleeves, on a wooden floor"
+},
+{
+  "no": 146,
+  "char": "襾",
+  "hun_eum": "덮을 아",
+  "names": "덮을아(머리)",
+  "usage": "archaic",
+  "usage_note": "독립 글자로 안 쓰고 西·覀 꼴로만 남음",
+  "formation": "회의",
+  "origin": "冂 위에 一을 얹어 '덮다'를 나타냈다는 것이 설문해자의 풀이다. 西와 한 부로 묶여 분류용으로만 남았다.",
+  "variants": [
+    {"form": "覀", "name": "덮을아머리", "where": "위쪽(머리)", "example": "覆"}
+  ],
+  "family": [
+    {"char": "西", "hun_eum": "서녘 서", "why": "새 둥지 그림. 해 질 녘 새가 깃들어 '서쪽'"},
+    {"char": "覆", "hun_eum": "덮을 복", "why": "襾(덮다)+復(소리): 위에서 덮어 씌움"},
+    {"char": "價", "hun_eum": "값 가", "why": "人+賈. 賈 속 襾는 소리라는 설(설문해자)"}
+  ],
+  "words": [
+    {"word": "西洋", "reading": "서양", "meaning": "유럽·미국 등 서쪽 지역"},
+    {"word": "顚覆", "reading": "전복", "meaning": "뒤집어 엎음"}
+  ],
+  "tips": [
+    "要의 위쪽 覀는 두 손이 변한 꼴로 보기도 한다. 모양만 보고 '덮다'로 읽지 말자."
+  ],
+  "confusable": [
+    {"char": "酉", "diff": "西는 새 둥지, 酉(닭 유)는 술독 그림. 꼴이 닮았어도 뜻이 전혀 다르다"}
+  ],
+  "expand": "교육용 1800자 중 3자(西·要·覆)만 이 부. 읽기에는 西·覆·價 정도가 남음.",
+  "scene": "A round clay jar tightly covered with a large cloth lid tied around its neck with a cord, plain background"
+},
+{
+  "no": 50,
+  "char": "巾",
+  "hun_eum": "수건 건",
+  "names": "수건건(변)",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "허리띠에 걸어 늘어뜨린 수건(佩巾)을 본뜬 글자다. 冂 모양의 천이 걸리고 가운데 세로획이 아래로 드리운 꼴로, 천·장막·띠 글자의 뜻 부수가 된다.",
+  "variants": [],
+  "family": [
+    {"char": "布", "hun_eum": "베 포", "why": "巾(천)+父(소리): 실로 짠 베"},
+    {"char": "帳", "hun_eum": "장막 장", "why": "巾+長(소리): 천을 길게 둘러친 휘장"},
+    {"char": "帶", "hun_eum": "띠 대", "why": "허리에 매어 늘어뜨린 띠에 巾을 단 모양"},
+    {"char": "幕", "hun_eum": "장막 막", "why": "巾+莫(소리): 위에서 드리운 천 막"},
+    {"char": "幣", "hun_eum": "화폐 폐", "why": "巾+敝(소리): 폐백(비단)에서 '돈'으로"}
+  ],
+  "words": [
+    {"word": "分布", "reading": "분포", "meaning": "여기저기 흩어져 퍼짐"},
+    {"word": "開幕", "reading": "개막", "meaning": "막을 열어 시작함"},
+    {"word": "熱帶", "reading": "열대", "meaning": "일 년 내내 더운 지대"},
+    {"word": "貨幣", "reading": "화폐", "meaning": "물건 값을 치르는 돈"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 빨랫줄(丨)에 널려 아래로 처진 수건 한 장이 巾이다.",
+    "巾이 보이면 '천'부터 떠올리자. 布·帳·幕·帶는 모두 천으로 만든 물건이다."
+  ],
+  "confusable": [
+    {"char": "張", "diff": "帳은 巾(천)+長, 張은 弓(활)+長. 소리가 같아 천이냐 활이냐로 구별"}
+  ],
+  "expand": "巾 계열(교육용 1800자 중 13자): 布·帳·幕·帶·席·幣 등 천과 천 도구 글자.",
+  "scene": "A square white cloth towel hung over a wooden peg, its folded top edge visible, plain background"
+},
+{
+  "no": 120,
+  "char": "糸",
+  "hun_eum": "가는 실 멱",
+  "names": "실사(변)·가는실멱",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "꼬아 묶은 실타래를 본뜬 글자다. 위의 幺는 꼰 실, 아래 小 모양은 늘어진 실 끝으로 본다. 실뿐 아니라 이음·맺음·직물·색 글자의 뜻 부수가 된다.",
+  "variants": [
+    {"form": "糹", "name": "실사변", "where": "왼쪽(변)", "example": "紅"}
+  ],
+  "family": [
+    {"char": "結", "hun_eum": "맺을 결", "why": "糸+吉(소리): 실을 묶어 매듭을 지음"},
+    {"char": "線", "hun_eum": "줄 선", "why": "糸+泉(소리): 실처럼 가늘게 이어진 줄"},
+    {"char": "紙", "hun_eum": "종이 지", "why": "糸+氏(소리): 섬유를 풀어 떠낸 종이"},
+    {"char": "終", "hun_eum": "마칠 종", "why": "糸+冬(소리): 실 끝을 맺음 → 끝나다"},
+    {"char": "經", "hun_eum": "지날 경", "why": "糸+巠(소리): 베틀 세로 날실→지나다·경전"}
+  ],
+  "words": [
+    {"word": "結果", "reading": "결과", "meaning": "일이 끝나 나온 결말"},
+    {"word": "約束", "reading": "약속", "meaning": "서로 지키기로 정함"},
+    {"word": "經濟", "reading": "경제", "meaning": "물건을 만들고 쓰는 활동"},
+    {"word": "紙幣", "reading": "지폐", "meaning": "종이로 만든 돈"}
+  ],
+  "tips": [
+    "糸를 幺(꼰 실)+小(늘어진 끝)로 나눠 쓰면 쉽다. 糸는 실·잇기·짜기 계열이다.",
+    "紅·綠·紫·純 등 색·질감 글자에 糸가 많다. 옛 비단 염색을 떠올려 연상해 보자."
+  ],
+  "confusable": [
+    {"char": "系", "diff": "糸 위에 삐침(丿) 한 획을 얹으면 系(이을 계). 糸 단독은 '실'이다"}
+  ],
+  "expand": "糸 계열(교육용 1800자 중 48자): 結·線·紙·經·續·總 등 실·이음·짜기·색 글자.",
+  "scene": "A twisted skein of fine silk thread with loose ends hanging down, resting on a small wooden spool, plain background"
+},
+{
+  "no": 95,
+  "char": "玄",
+  "hun_eum": "검을 현",
+  "names": "검을현",
+  "usage": "limited",
+  "usage_note": "玄關·幽玄 같은 낱말과 소리 요소에 남음",
+  "formation": "회의",
+  "origin": "幺(실타래)에 亠(덮개)를 씌운 꼴이다. 실을 염료에 담가 어둡게 물들이는 데서 '검다·아득하다'가 되었다는 설이 있다.",
+  "variants": [],
+  "family": [
+    {"char": "弦", "hun_eum": "활시위 현", "why": "弓+玄(소리): 활에 거는 줄"},
+    {"char": "絃", "hun_eum": "줄 현", "why": "糸+玄(소리): 현악기의 줄"},
+    {"char": "眩", "hun_eum": "아찔할 현", "why": "目+玄(소리): 눈앞이 아득해 어지러움"},
+    {"char": "舷", "hun_eum": "뱃전 현", "why": "舟+玄(소리): 배의 가장자리"}
+  ],
+  "words": [
+    {"word": "玄關", "reading": "현관", "meaning": "집으로 드는 입구"},
+    {"word": "玄米", "reading": "현미", "meaning": "겉겨만 벗긴 쌀"},
+    {"word": "幽玄", "reading": "유현", "meaning": "그윽하고 깊어 헤아리기 어려움"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 亠(덮개) 밑에 幺(실)이 숨어 어둡고 깊다.",
+    "弦·絃·眩·舷은 모두 '현'. 玄이 소리라서 뜻 부수(弓·糸·目·舟)만 바뀐다."
+  ],
+  "confusable": [
+    {"char": "幺", "diff": "幺 위에 亠을 얹으면 玄. 幺는 '작다·어리다', 玄은 '검다·깊다'"}
+  ],
+  "expand": "교육용 1800자 중 3자뿐. 소리 요소로 絃·弦·眩·舷 등 '현'을 읽는다.",
+  "scene": "A skein of thread being dipped into a clay vat of dark indigo dye, dripping, plain background"
+},
+{
+  "no": 52,
+  "char": "幺",
+  "hun_eum": "작을 요",
+  "names": "작을요",
+  "usage": "limited",
+  "usage_note": "독립 글자로 거의 안 쓰고 幼·幽·幾에 남음",
+  "formation": "상형",
+  "origin": "가는 실을 한 번 꼰 실타래를 본뜬 글자다. 실이 가늘다는 데서 '작다·어리다·희미하다'가 나왔다. 설문해자는 갓 난 아이의 모양이라 풀었다.",
+  "variants": [],
+  "family": [
+    {"char": "幼", "hun_eum": "어릴 유", "why": "幺(작다)+力: 힘이 작은 어린아이"},
+    {"char": "幽", "hun_eum": "그윽할 유", "why": "山+幺幺: 산속 희미하고 깊숙한 곳"},
+    {"char": "幾", "hun_eum": "몇 기", "why": "幺幺+戍: 작은 낌새를 지켜봄 → 기미·몇"},
+    {"char": "機", "hun_eum": "틀 기", "why": "木+幾(소리): 작은 부품이 맞물린 틀"}
+  ],
+  "words": [
+    {"word": "幼兒", "reading": "유아", "meaning": "어린아이"},
+    {"word": "幽靈", "reading": "유령", "meaning": "죽은 이의 혼령"},
+    {"word": "機會", "reading": "기회", "meaning": "알맞은 때나 경우"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 糸에서 실 끝을 떼면 아직 덜 자란 실 幺, 곧 작고 어리다.",
+    "幽·幾처럼 幺가 둘이면 아주 작고 희미하다는 뜻이 더 강해진다."
+  ],
+  "confusable": [
+    {"char": "糸", "diff": "糸는 幺 아래 小(실 끝)가 붙은 긴 실, 幺는 짧고 작은 실타래다"}
+  ],
+  "expand": "교육용 1800자 중 3자(幼·幽·幾). 幾를 소리로 한 機·畿·磯도 읽는다.",
+  "scene": "A tiny twisted skein of fine thread, very small, lying on a plain linen cloth"
+},
+{
+  "no": 204,
+  "char": "黹",
+  "hun_eum": "바느질할 치",
+  "names": "바느질할치",
+  "usage": "dead",
+  "usage_note": "수놓기 뜻 글자. 黼·黻 외엔 현대 글에 없음",
+  "formation": "회의",
+  "origin": "바늘과 실로 천에 무늬를 수놓은 것을 나타낸다(설문해자). 지금은 옛 예복의 수 글자 黼·黻에만 남았다.",
+  "variants": [],
+  "family": [
+    {"char": "黼", "hun_eum": "수 보", "why": "黹+甫(소리): 예복에 놓던 수 무늬"},
+    {"char": "黻", "hun_eum": "수 불", "why": "黹+犮(소리): 예복에 놓던 수 무늬"}
+  ],
+  "words": [
+    {"word": "黼黻", "reading": "보불", "meaning": "예복에 놓은 수 무늬"},
+    {"word": "刺繡", "reading": "자수", "meaning": "바늘로 천에 수를 놓음"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 黹는 '수놓을 치'. 黼·黻처럼 임금의 예복 무늬 글자에만 나온다."
+  ],
+  "confusable": [],
+  "expand": "상용 한자에는 없다. 黼·黻 같은 옛 예복 글자에서나 만난다.",
+  "scene": "A neat piece of cloth with fine embroidered patterns being stitched by a needle and thread, plain background"
+},
+{
+  "no": 108,
+  "char": "皿",
+  "hun_eum": "그릇 명",
+  "names": "그릇명(밑)",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "굽(받침)이 달린 넓은 그릇을 옆에서 본 모양(상형)이다. 갑골문·금문에는 아가리와 몸통, 받침이 뚜렷했고 해서에서 직선으로 단순해졌다.",
+  "variants": [],
+  "family": [
+    {"char": "益", "hun_eum": "더할 익", "why": "그릇(皿) 위로 물이 넘쳐 불어남 → 더하다"},
+    {"char": "盛", "hun_eum": "성할 성", "why": "皿+成(소리): 그릇에 가득 담아 풍성함"},
+    {"char": "盟", "hun_eum": "맹세 맹", "why": "皿+明(소리): 희생의 피를 그릇에 담아 맹세"},
+    {"char": "監", "hun_eum": "볼 감", "why": "사람이 그릇의 물에 얼굴을 비춰 봄"},
+    {"char": "盜", "hun_eum": "도둑 도", "why": "次(침 흘림)+皿: 남의 음식 그릇을 탐냄"}
+  ],
+  "words": [
+    {"word": "利益", "reading": "이익", "meaning": "도움이 되는 이로움"},
+    {"word": "同盟", "reading": "동맹", "meaning": "서로 돕기로 맺은 약속"},
+    {"word": "監視", "reading": "감시", "meaning": "잘못 없는지 살펴봄"},
+    {"word": "盛況", "reading": "성황", "meaning": "행사 따위가 성하게 이루어짐"}
+  ],
+  "tips": [
+    "皿은 대개 글자 맨 아래(발)에 놓인다. 益·盛·盟·盤은 '위 글자+그릇'으로 읽자.",
+    "이렇게 연상해 보자: 皿에 담긴 것이 물이면 益(넘침), 피면 盟(맹세), 음식이면 盜(탐냄)."
+  ],
+  "confusable": [
+    {"char": "血", "diff": "皿 위에 한 획(점)을 얹으면 血. 그릇에 담긴 피에서 '피 혈'이 되었다"}
+  ],
+  "expand": "皿 계열(교육용 1800자 중 7자): 益·盛·盟·監·盜·盡·盤 등 그릇과 그 안의 것을 다룬 글자.",
+  "scene": "A wide shallow ceramic bowl standing on a short round foot, seen from the side, empty, on a plain table"
+},
+{
+  "no": 121,
+  "char": "缶",
+  "hun_eum": "장군 부",
+  "names": "장군부",
+  "usage": "archaic",
+  "usage_note": "한국에선 독립 글자로 거의 안 씀. 缺 등에 남음",
+  "formation": "상형",
+  "origin": "배가 불룩한 질그릇(장군)을 본뜬 글자다. 방망이(午)로 흙을 다져 그릇을 빚는 모습이라는 설도 있다.",
+  "variants": [],
+  "family": [
+    {"char": "缺", "hun_eum": "이지러질 결", "why": "缶+夬(소리): 그릇이 깨져 이가 빠짐"},
+    {"char": "罐", "hun_eum": "두레박 관", "why": "缶+雚(소리): 물·음식을 담는 통"}
+  ],
+  "words": [
+    {"word": "缺席", "reading": "결석", "meaning": "나가야 할 자리에 안 나옴"},
+    {"word": "缺點", "reading": "결점", "meaning": "모자라거나 잘못된 점"}
+  ],
+  "tips": [
+    "缺은 '그릇(缶)이 이지러진(夬) 것'. 缺席·缺點 모두 '있어야 할 곳이 빈다'로 묶는다."
+  ],
+  "confusable": [],
+  "expand": "교육용 1800자 중 缺 하나뿐. 罐 같은 '그릇·깨짐' 글자가 더 있다.",
+  "scene": "A round-bellied clay jar with a narrow neck and a small mouth, standing on bare ground, plain background"
+},
+{
+  "no": 206,
+  "char": "鼎",
+  "hun_eum": "솥 정",
+  "names": "솥정",
+  "usage": "limited",
+  "usage_note": "鼎立·鼎談 같은 낱말에만 남음",
+  "formation": "상형",
+  "origin": "두 귀와 세 발이 달린 청동 솥을 본뜬 글자다. 음식을 삶는 그릇이자 제사와 왕권을 상징하는 보물이었다.",
+  "variants": [],
+  "family": [
+    {"char": "鼐", "hun_eum": "큰 솥 내", "why": "鼎+乃(소리): 큰 솥을 가리킴"},
+    {"char": "鼒", "hun_eum": "솥 자", "why": "鼎+才(소리): 아가리가 작은 솥"}
+  ],
+  "words": [
+    {"word": "鼎立", "reading": "정립", "meaning": "세 세력이 맞서 있음"},
+    {"word": "鼎談", "reading": "정담", "meaning": "세 사람이 마주 앉아 하는 이야기"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 則·具·貞의 貝는 옛 글자의 鼎이 변한 꼴이라는 설이 있다."
+  ],
+  "confusable": [
+    {"char": "貝", "diff": "鼎 아랫부분은 세 발이 벌어진 꼴이고, 貝는 짧은 두 획 다리다"}
+  ],
+  "expand": "지금 꼴에 鼎이 든 글자는 鼐·鼒처럼 드물다. 則·具·貞·員 속 貝는 옛 鼎이라는 설이 있다.",
+  "scene": "An ancient bronze ritual cauldron with two upright ring handles and three sturdy legs, plain background"
+},
+{
+  "no": 193,
+  "char": "鬲",
+  "hun_eum": "솥 력",
+  "names": "솥력(격)",
+  "usage": "archaic",
+  "usage_note": "독립 글자로 안 쓰고 融·隔 속에 남음",
+  "formation": "상형",
+  "origin": "다리 셋이 불룩 굽은 속 빈 삼족 솥을 본뜬 글자다. 아래에서 불을 때 다리 속으로 열기가 모여 음식을 삶았다.",
+  "variants": [],
+  "family": [
+    {"char": "融", "hun_eum": "녹을 융", "why": "鬲+蟲 생략(소리): 솥의 김이 올라 녹아 퍼짐"},
+    {"char": "隔", "hun_eum": "사이 뜰 격", "why": "阜(언덕)+鬲(소리): 언덕으로 사이를 막음"},
+    {"char": "獻", "hun_eum": "드릴 헌", "why": "鬳(鬲류 솥)+犬: 솥에 삶은 개고기를 바침"}
+  ],
+  "words": [
+    {"word": "融合", "reading": "융합", "meaning": "서로 녹아 하나가 됨"},
+    {"word": "隔離", "reading": "격리", "meaning": "따로 떼어 놓음"}
+  ],
+  "tips": [
+    "隔은 阜(담)에 鬲(소리)를 더한 글자다. 鬲의 소리 '격'을 그대로 읽으면 된다."
+  ],
+  "confusable": [
+    {"char": "鼎", "diff": "鬲은 속 빈 굽은 발, 鼎은 두 귀와 곧은 발이 달린 솥이다"}
+  ],
+  "expand": "1800자 중 鬲部 글자는 없다. 隔·獻은 1800자에 있으나 다른 부수에 속하고 鬲이 든다.",
+  "scene": "An ancient round-bellied cooking cauldron with three bulging hollow legs, steam rising from the top, plain background"
+},
+{
+  "no": 159,
+  "char": "車",
+  "hun_eum": "수레 거/차",
+  "names": "수레거(변)",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "갑골문은 두 바퀴와 굴대, 끌채, 멍에를 갖춘 수레를 위에서 본 모양(상형)이다. 해서에서는 위아래 가로획이 바퀴, 가운데 네모가 수레 몸체로 남았다.",
+  "variants": [],
+  "family": [
+    {"char": "軍", "hun_eum": "군사 군", "why": "冖+車: 전차(車)로 둘러 진을 친 군대"},
+    {"char": "輪", "hun_eum": "바퀴 륜", "why": "車+侖(소리): 수레의 둥근 바퀴"},
+    {"char": "輸", "hun_eum": "보낼 수", "why": "車+兪(소리): 수레에 실어 옮김"},
+    {"char": "轉", "hun_eum": "구를 전", "why": "車+專(소리): 바퀴가 빙글빙글 구름"},
+    {"char": "輕", "hun_eum": "가벼울 경", "why": "車+巠(소리): 가볍게 달리는 전차"}
+  ],
+  "words": [
+    {"word": "自動車", "reading": "자동차", "meaning": "스스로 움직여 가는 수레"},
+    {"word": "列車", "reading": "열차", "meaning": "줄지어 달리는 기차"},
+    {"word": "運輸", "reading": "운수", "meaning": "사람·물건을 실어 나름"},
+    {"word": "軍隊", "reading": "군대", "meaning": "무장한 군인의 집단"}
+  ],
+  "tips": [
+    "車는 '차'와 '거' 두 소리다. 自動車는 자동차, 自轉車·人力車는 자전거·인력거.",
+    "車가 왼쪽에 오면 대부분 '수레·바퀴·옮김' 뜻이다. 輪·輸·轉·載가 모두 그렇다."
+  ],
+  "confusable": [
+    {"char": "申", "diff": "申보다 2획 많다. 申 위아래에 바퀴 가로획이 붙은 꼴이 車다"}
+  ],
+  "expand": "車 계열(교육용 1800자 중 14자): 輪·輸·轉·載·軌·輕·輩 등 수레·바퀴·운반 글자.",
+  "scene": "An ancient two-wheeled wooden chariot with a long central pole and a curved yoke, standing on dry ground, plain background"
+},
+{
+  "no": 137,
+  "char": "舟",
+  "hun_eum": "배 주",
+  "names": "배주(변)",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "통나무배의 옆모습을 본뜬 글자다. 갑골문에는 뱃머리와 선체, 가로 칸막이 널이 보이고, 해서에서 좌우 획과 안쪽 점·획으로 굳었다.",
+  "variants": [],
+  "family": [
+    {"char": "船", "hun_eum": "배 선", "why": "舟+㕣(소리): 사람과 짐을 싣는 큰 배"},
+    {"char": "航", "hun_eum": "건널 항", "why": "舟+亢(소리): 배로 물을 건넘"},
+    {"char": "般", "hun_eum": "가지 반", "why": "舟+殳: 배를 빙 돌림(설문 설) → 일반"},
+    {"char": "艦", "hun_eum": "싸움배 함", "why": "舟+監(소리): 전투용 큰 배, 군함"},
+    {"char": "艇", "hun_eum": "거룻배 정", "why": "舟+廷(소리): 작고 날랜 배"}
+  ],
+  "words": [
+    {"word": "船舶", "reading": "선박", "meaning": "배를 통틀어 이르는 말"},
+    {"word": "航海", "reading": "항해", "meaning": "배로 바다를 건넘"},
+    {"word": "艦隊", "reading": "함대", "meaning": "군함으로 이루어진 부대"},
+    {"word": "一般", "reading": "일반", "meaning": "특별하지 않은 보통"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 舟 안쪽의 점과 획은 배 안에 가로 놓인 널판이다.",
+    "舟가 붙으면 배·물길·건넘 뜻이다. 船·航·艦·艇 모두 '배'와 관련 있다."
+  ],
+  "confusable": [
+    {"char": "月", "diff": "月(달·고기)은 4획, 舟는 6획이다. 舟는 안쪽에 점이 있어 구별된다"}
+  ],
+  "expand": "舟 계열(교육용 1800자 중 4자): 船·航·般 외 艦·艇·舶 등 배와 항해 글자.",
+  "scene": "A small wooden boat seen from the side, with a curved hull, upturned bow and plank seats, floating on calm water"
+},
+{
+  "no": 207,
+  "char": "鼓",
+  "hun_eum": "북 고",
+  "names": "북고",
+  "usage": "limited",
+  "usage_note": "鼓部는 鼓 하나뿐. 북(壴)은 喜·樹에 숨음",
+  "formation": "회의",
+  "origin": "왼쪽 壴는 받침 위에 장식 달린 북을 세운 모양이고, 오른쪽 支는 북채를 쥔 손이다. 손으로 북을 치는 모습을 합친 회의 글자다.",
+  "variants": [],
+  "family": [
+    {"char": "瞽", "hun_eum": "소경 고", "why": "鼓(소리)+目: 눈이 먼 사람 → 소경"},
+    {"char": "鼙", "hun_eum": "마상북 비", "why": "鼓+卑(소리): 말 위에서 치는 작은 북"},
+    {"char": "喜", "hun_eum": "기쁠 희", "why": "[壴 공유] 壴(북)+口: 북 치며 기뻐함"},
+    {"char": "嘉", "hun_eum": "아름다울 가", "why": "[壴 공유] 壴(북)+加(소리): 좋은 일"},
+    {"char": "樹", "hun_eum": "나무 수", "why": "[壴 공유] 尌(壴+寸)+木: 우뚝 세운 나무"}
+  ],
+  "words": [
+    {"word": "鼓舞", "reading": "고무", "meaning": "북 치고 춤추듯 기운을 북돋움"},
+    {"word": "鼓膜", "reading": "고막", "meaning": "소리를 받는 귓속의 얇은 막"},
+    {"word": "鼓吹", "reading": "고취", "meaning": "의견·기운을 북돋워 일으킴"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 壴는 十(장식)을 꽂은 북통이 豆 같은 받침에 놓인 모양이다.",
+    "喜·嘉·樹는 鼓 전체가 아니라 왼쪽 壴(북)만 공유한다. 鼓가 든 글자는 瞽·鼙처럼 드물다."
+  ],
+  "confusable": [
+    {"char": "豆", "diff": "壴는 豆 위에 十 장식이 얹힌 북 모양, 豆는 굽 높은 제기나 콩이다"}
+  ],
+  "expand": "鼓 자체가 든 글자는 드물고, 壴 계열 喜·嘉·樹·彭이 더 흔하다. 彭은 膨의 소리다.",
+  "scene": "A large round wooden drum on a wooden stand with a hand holding a drumstick about to strike it, plain background"
+},
+{
+  "no": 214,
+  "char": "龠",
+  "hun_eum": "피리 약",
+  "names": "피리약",
+  "usage": "dead",
+  "usage_note": "독립 글자로 안 쓰고 鑰·籥 등에 남음",
+  "formation": "상형",
+  "origin": "대롱 여러 개를 엮은 피리를 본뜬 글자다. 설문해자는 品(여러 구멍)과 侖(차례)을 합친 것으로 풀었다.",
+  "variants": [],
+  "family": [
+    {"char": "籥", "hun_eum": "피리 약", "why": "竹+龠(소리): 대로 만든 피리"},
+    {"char": "鑰", "hun_eum": "열쇠 약", "why": "金+龠(소리): 쇠로 만든 자물쇠 열쇠"},
+    {"char": "龢", "hun_eum": "화할 화", "why": "龠+禾(소리): 여러 피리가 어울림. 和의 옛 글자"}
+  ],
+  "words": [
+    {"word": "管樂器", "reading": "관악기", "meaning": "입으로 불어 소리 내는 악기"},
+    {"word": "調和", "reading": "조화", "meaning": "서로 잘 어울림. 龢와 통함"}
+  ],
+  "tips": [
+    "鑰·籥의 '약'은 龠의 소리를 그대로 읽은 것이다. 뜻은 왼쪽 부수(金·竹)가 맡는다."
+  ],
+  "confusable": [],
+  "expand": "교육용 1800자엔 없다. 龠 소리로 籥·鑰을 '약'으로 읽고 龢는 和와 통한다.",
+  "scene": "A bundle of several bamboo pipes of different lengths bound side by side, an ancient pan-pipe, resting on a plain cloth"
+},
+{
+  "no": 98,
+  "char": "瓦",
+  "hun_eum": "기와 와",
+  "names": "기와와",
+  "usage": "limited",
+  "usage_note": "기와·질그릇 글자 몇 개뿐. 瓦解 등 낱말에 쓰임",
+  "formation": "상형",
+  "origin": "구운 질그릇과 기와를 본뜬 글자다. 기와가 서로 맞물려 이어진 꼴로 보기도 한다. 설문해자는 '구운 흙그릇의 총칭'이라 풀었다.",
+  "variants": [],
+  "family": [
+    {"char": "甁", "hun_eum": "병 병", "why": "瓦+并(소리): 물·술을 담는 병"},
+    {"char": "甕", "hun_eum": "독 옹", "why": "瓦+雍(소리): 크고 불룩한 질그릇 독"},
+    {"char": "甑", "hun_eum": "시루 증", "why": "瓦+曾(소리): 쌀을 찌는 질그릇 시루"},
+    {"char": "甄", "hun_eum": "질그릇 견", "why": "瓦+垔(소리): 그릇을 빚어 가림 → 살피다"}
+  ],
+  "words": [
+    {"word": "瓦解", "reading": "와해", "meaning": "기와 깨지듯 무너져 흩어짐"},
+    {"word": "瓦家", "reading": "와가", "meaning": "기와집"},
+    {"word": "靑瓦臺", "reading": "청와대", "meaning": "푸른 기와의 옛 대통령 집무실·관저"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 瓦는 기와 두 장이 어긋나게 맞물린 모양이다.",
+    "瓦가 있으면 '구운 흙그릇'이다. 甁·甕·甑은 모두 瓦+소리 글자다."
+  ],
+  "confusable": [
+    {"char": "瓜", "diff": "瓜(오이 과)는 덩굴 아래 열매가 달린 모양, 瓦는 구운 기와다"}
+  ],
+  "expand": "교육용 1800자엔 瓦 하나뿐. 甁·甕·甑 등 질그릇 글자는 瓦+소리로 읽는다.",
+  "scene": "Several curved clay roof tiles overlapping in neat rows on a roof, seen up close, plain sky behind"
+},
+{
+  "no": 101,
+  "char": "用",
+  "hun_eum": "쓸 용",
+  "names": "쓸용",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "회의",
+  "origin": "설문해자는 卜(점)과 中(맞다)이 합쳐져 '점이 맞아 시행한다'는 뜻이라 풀었다. 갑골문은 손잡이 달린 통(桶)을 본뜬 것이라는 설도 있다.",
+  "variants": [],
+  "family": [
+    {"char": "通", "hun_eum": "통할 통", "why": "辶(길)+甬(소리). 甬은 用에서 나온 소리"},
+    {"char": "痛", "hun_eum": "아플 통", "why": "疒(병)+甬(소리): 몸이 아픈 통증"},
+    {"char": "勇", "hun_eum": "날랠 용", "why": "力+甬(소리): 힘이 솟아 용감함"},
+    {"char": "庸", "hun_eum": "떳떳할 용", "why": "用(쓰다)+庚: 늘 쓰는 것 → 평범함"}
+  ],
+  "words": [
+    {"word": "利用", "reading": "이용", "meaning": "필요한 데 이롭게 씀"},
+    {"word": "費用", "reading": "비용", "meaning": "어떤 일에 드는 돈"},
+    {"word": "用途", "reading": "용도", "meaning": "쓰이는 길이나 곳"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 用은 대나무 통에 세로 막대를 꽂아 두고 '쓰는' 도구 모양이다.",
+    "通·痛·勇·桶은 '통/용' 소리다. 用에서 甬으로, 다시 이 글자들로 소리가 이어진다."
+  ],
+  "confusable": [
+    {"char": "甬", "diff": "用 위에 マ를 얹으면 甬(길 용). 通·痛·勇의 소리 요소가 바로 甬이다"}
+  ],
+  "expand": "교육용 1800자엔 用 하나뿐. 用→甬→通·痛·勇·桶·踊으로 소리가 이어진다.",
+  "scene": "A round wooden bucket with a sturdy vertical handle and rope bands, standing on a plain floor"
+},
+{
+  "no": 91,
+  "char": "片",
+  "hun_eum": "조각 편",
+  "names": "조각편",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "木을 세로로 쪼갠 오른쪽 반쪽을 본뜬 글자다. 왼쪽 반쪽은 爿이며, 그래서 '조각·납작한 것·나무판'의 뜻 부수가 된다.",
+  "variants": [],
+  "family": [
+    {"char": "版", "hun_eum": "판목 판", "why": "片+反(소리): 글자를 새긴 나무판 → 인쇄"},
+    {"char": "牌", "hun_eum": "패 패", "why": "片+卑(소리): 이름·표를 적은 나무 패"},
+    {"char": "牒", "hun_eum": "편지 첩", "why": "片+枼(소리): 글을 적던 얇은 나뭇조각"},
+    {"char": "牘", "hun_eum": "편지 독", "why": "片+賣(소리): 글을 쓰던 나무 서판"}
+  ],
+  "words": [
+    {"word": "片道", "reading": "편도", "meaning": "가는 길 또는 오는 길 한쪽"},
+    {"word": "破片", "reading": "파편", "meaning": "깨어진 조각"},
+    {"word": "版畫", "reading": "판화", "meaning": "판에 새겨 찍은 그림"},
+    {"word": "出版", "reading": "출판", "meaning": "책을 찍어 세상에 내놓음"}
+  ],
+  "tips": [
+    "이렇게 연상해 보자: 木을 쪼개면 오른쪽은 片, 왼쪽은 爿. 片은 '한 장'의 얇은 조각이다.",
+    "版·牌·牒·牘은 모두 글이나 표를 적던 나무판이다. 종이 없던 시절의 기록판을 떠올리자."
+  ],
+  "confusable": [
+    {"char": "爿", "diff": "爿은 木의 왼쪽 반쪽, 片은 오른쪽 반쪽이다. 방향이 서로 반대다"}
+  ],
+  "expand": "교육용 1800자 중 2자(片·版). 牌·牒·牘 등 '나무판에 쓴 글' 글자를 읽는다.",
+  "scene": "A thick wooden log split lengthwise with the right half lying flat as a thin board, an axe beside it, plain background"
+},
+{
+  "no": 90,
+  "char": "爿",
+  "hun_eum": "나뭇조각 장",
+  "names": "장수장변",
+  "usage": "archaic",
+  "usage_note": "독립 글자로 안 쓰고 壯·狀·牆의 소리 요소로 남음",
+  "formation": "상형",
+  "origin": "세운 침상(牀)을 옆으로 눕혀 그린 모양이라는 설이 있다. 木의 왼쪽 반쪽(片의 반대)으로 풀기도 한다.",
+  "variants": [],
+  "family": [
+    {"char": "壯", "hun_eum": "장할 장", "why": "士+爿(소리): 씩씩하고 굳셈"},
+    {"char": "狀", "hun_eum": "형상 상", "why": "犬+爿(소리): 개의 모양 → 형상"},
+    {"char": "牆", "hun_eum": "담 장", "why": "嗇+爿(소리): 곳간을 둘러 쌓은 담"}
+  ],
+  "words": [
+    {"word": "壯觀", "reading": "장관", "meaning": "훌륭하고 굉장한 광경"},
+    {"word": "狀態", "reading": "상태", "meaning": "사물이나 사람이 처한 모양"}
+  ],
+  "tips": [
+    "爿이 소리면 대개 '장·상'이다: 壯·將·牆·狀. 뜻은 곁의 부분이 맡는다."
+  ],
+  "confusable": [
+    {"char": "片", "diff": "片은 오른쪽 반쪽, 爿은 왼쪽 반쪽. 같은 木에서 갈라진 두 조각이다"}
+  ],
+  "expand": "교육용 1800자엔 이 부로 분류된 글자가 없다. 壯·將·狀·牆이 爿을 소리로 가진다.",
+  "scene": "A plain wooden bed frame with a flat sleeping board and four short legs, side view, plain background"
+},
+{
+  "no": 113,
+  "char": "示",
+  "hun_eum": "보일 시",
+  "names": "보일시, 礻 보일시변",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "갑골문은 'T'자 꼴의 제단(신주 받침)을 본뜬 것으로 본다. 제단에서 신이 뜻을 '보인다'는 데서 '보이다'가 되었다. 설문해자는 하늘이 길흉을 드리워 보인다고 풀었다.",
+  "variants": [
+    {"form": "礻", "name": "보일시변", "where": "왼쪽(변)", "example": "福"}
+  ],
+  "family": [
+    {"char": "祭", "hun_eum": "제사 제", "why": "又(손)+肉+示: 손으로 고기를 제단에 올림"},
+    {"char": "神", "hun_eum": "귀신 신", "why": "示+申(소리): 제단에 내리는 신령"},
+    {"char": "福", "hun_eum": "복 복", "why": "示+畐(술병): 제단에 술을 올려 복을 빎"},
+    {"char": "禮", "hun_eum": "예도 례", "why": "示+豊(제기에 담은 제물): 제사 의식이 예의 뿌리"},
+    {"char": "視", "hun_eum": "볼 시", "why": "見(보다)+示(소리): 示가 소리 부수로 쓰임"}
+  ],
+  "words": [
+    {"word": "示威", "reading": "시위", "meaning": "위력을 드러내 보임"},
+    {"word": "祭祀", "reading": "제사", "meaning": "신령이나 조상께 음식을 올림"},
+    {"word": "祝福", "reading": "축복", "meaning": "행복을 빎"},
+    {"word": "禮儀", "reading": "예의", "meaning": "예절에 맞는 몸가짐"}
+  ],
+  "tips": [
+    "礻가 보이면 신·제사·복에 관한 글자다. 神·祖·祝·祈·福·禍 모두 그렇다.",
+    "이렇게 연상해 보자: 福은 술독(畐)을 제단(礻)에 올리는 모양, 정성껏 올린 술에서 복이 온다."
+  ],
+  "confusable": [
+    {"char": "衣", "diff": "示는 5획, 礻는 4획이고 衤(옷)는 5획이다. 옷 글자인지 획수로 확인하자"}
+  ],
+  "expand": "示 계열(교육용 1800자 중 18자): 神·祖·祝·祈·禍·禁 등 제사·신령·길흉 글자.",
+  "scene": "A simple stone altar table in an open courtyard with a small offering bowl and a thin curl of incense smoke rising, morning light"
+},
+{
+  "no": 154,
+  "char": "貝",
+  "hun_eum": "조개 패",
+  "names": "조개패(변)",
+  "usage": "modern",
+  "usage_note": "",
+  "formation": "상형",
+  "origin": "자패(子安貝) 껍데기의 모양을 본뜬 글자다. 고대 중국에서 조개를 돈과 보물로 썼기 때문에 貝가 들어가면 재물·값·거래의 뜻이 된다.",
+  "variants": [],
+  "family": [
+    {"char": "財", "hun_eum": "재물 재", "why": "貝+才(소리): 값나가는 재물"},
+    {"char": "貨", "hun_eum": "재화 화", "why": "化(소리)+貝: 돈으로 바꿀 수 있는 물건"},
+    {"char": "買", "hun_eum": "살 매", "why": "网(그물)+貝: 그물로 재물을 거두듯 삼"},
+    {"char": "貧", "hun_eum": "가난할 빈", "why": "分+貝: 재물이 나뉘어 줄어듦"},
+    {"char": "賞", "hun_eum": "상줄 상", "why": "尙(소리)+貝: 재물을 내려 공을 칭찬함"}
+  ],
+  "words": [
+    {"word": "財産", "reading": "재산", "meaning": "개인·집단이 가진 재물"},
+    {"word": "貿易", "reading": "무역", "meaning": "나라 사이에 물건을 사고팖"},
+    {"word": "貧困", "reading": "빈곤", "meaning": "가난하여 살기 어려움"},
+    {"word": "賞金", "reading": "상금", "meaning": "상으로 주는 돈"}
+  ],
+  "tips": [
+    "買(사다) 위에 士를 얹으면 賣(팔다). 들이면 사고 내보내면 판다고 연상해 보자.",
+    "소리 요소는 財(才)·貯(宁)에선 貝 오른쪽, 貨(化)·賞(尙)에선 위쪽에 놓인다."
+  ],
+  "confusable": [
+    {"char": "見", "diff": "貝는 아래 두 다리가 八처럼 벌어진 조개, 見은 目 아래 사람 다리(儿)가 붙은 '보다'"}
+  ],
+  "expand": "貝 계열(교육용 1800자 중 32자): 財·貨·買·賣·貧·貯·賃 등 재물·값·거래 글자.",
+  "scene": "A single smooth cowrie shell with a toothed slit along its glossy back, resting on pale sand, close-up"
+},
+{
+  "no": 122,
+  "char": "网",
+  "hun_eum": "그물 망",
+  "names": "그물망, 罒 그물망머리",
+  "usage": "limited",
+  "usage_note": "독립 글자는 網이 대신함. 罒 꼴로 남음",
+  "formation": "상형",
+  "origin": "펼친 그물을 본뜬 글자다. 글자 위쪽에 놓일 때 罒처럼 납작하게 눕혀 쓴다. 뒤에 糸를 더한 網이 '그물'을 대신 맡았다.",
+  "variants": [
+    {"form": "罒", "name": "그물망머리", "where": "위쪽(머리)", "example": "罪"}
+  ],
+  "family": [
+    {"char": "罪", "hun_eum": "허물 죄", "why": "罒+非: 본래 고기잡이 그물. 뒤에 '허물'로"},
+    {"char": "罰", "hun_eum": "벌할 벌", "why": "詈(꾸짖다)+刀: 꾸짖고 칼로 벌줌"},
+    {"char": "置", "hun_eum": "둘 치", "why": "罒+直(소리): 그물을 쳐 놓아 둠 → 두다"},
+    {"char": "署", "hun_eum": "관청 서", "why": "罒+者(소리): 그물 치듯 맡은 곳을 나눔"},
+    {"char": "羅", "hun_eum": "벌일 라", "why": "罒+維(새 그물): 그물을 넓게 벌임"}
+  ],
+  "words": [
+    {"word": "犯罪", "reading": "범죄", "meaning": "법을 어기는 나쁜 짓"},
+    {"word": "處罰", "reading": "처벌", "meaning": "죄를 따져 벌을 줌"},
+    {"word": "位置", "reading": "위치", "meaning": "어떤 곳에 자리함"},
+    {"word": "羅列", "reading": "나열", "meaning": "죽 벌여 놓음"}
+  ],
+  "tips": [
+    "罒는 눈 目이 누운 것이 아니다. 그물을 글자 위에 얹으려 납작하게 눕힌 모양이다.",
+    "罪·罰·罷처럼 잘못·처벌 글자에 많다. 법의 그물에 걸린다고 연상해 보자."
+  ],
+  "confusable": [
+    {"char": "皿", "diff": "罒는 글자 위쪽(머리), 皿(그릇)은 글자 아래쪽(받침)에 놓인다"}
+  ],
+  "expand": "罒 계열(교육용 1800자 중 7자): 罪·罰·置·署·羅·罷·罔 등 그물·법·벌 글자.",
+  "scene": "A fisherman's woven fishing net with square mesh spread out between two wooden poles on a beach, plain background"
+}
+]

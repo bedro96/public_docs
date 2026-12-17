@@ -1,0 +1,731 @@
+[
+  {
+    "no": 72,
+    "char": "日",
+    "hun_eum": "날 일",
+    "names": "날일(변·머리)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "둥근 해를 본뜬 글자. 갑골문은 동그라미 속에 점이 있는 모양이다. 점은 흑점이라는 설, 빈 원과 구별하려 찍었다는 설이 있다. 해서체에서 네모꼴이 됐다.",
+    "variants": [],
+    "family": [
+      {"char": "明", "hun_eum": "밝을 명", "why": "해(日)와 달(月)이 함께 비춰 환하게 밝음"},
+      {"char": "早", "hun_eum": "이를 조", "why": "해(日)가 막 떠오르는 이른 아침"},
+      {"char": "時", "hun_eum": "때 시", "why": "해(日)의 움직임으로 나눈 때, 寺(시)는 소리"},
+      {"char": "暖", "hun_eum": "따뜻할 난", "why": "햇볕(日)이 따뜻함, 爰(원)은 소리 부분"},
+      {"char": "暗", "hun_eum": "어두울 암", "why": "해(日)가 가려 어두움, 音(음)이 소리"}
+    ],
+    "words": [
+      {"word": "日記", "reading": "일기", "meaning": "날마다의 일과 생각을 적은 글"},
+      {"word": "日常", "reading": "일상", "meaning": "날마다 되풀이되는 보통의 생활"},
+      {"word": "日程", "reading": "일정", "meaning": "그날 할 일의 순서와 계획"},
+      {"word": "休日", "reading": "휴일", "meaning": "일을 쉬고 노는 날"}
+    ],
+    "tips": [
+      "연상: 日이 보이면 '하루 중 언제, 얼마나 밝은가'를 먼저 떠올리자 — 早·晝·暮·晩·暗",
+      "연상: 旦은 해(日)가 지평선(一) 위로 막 떠오른 모습. 元旦(원단)은 새해 첫 아침"
+    ],
+    "confusable": [
+      {"char": "曰", "diff": "日은 세로로 길쭉한 해, 曰은 가로로 납작한 입 모양(말할 왈)"}
+    ],
+    "expand": "교육용 1800자 중 35자: 明·時·暗·昨·暮… 시간·밝기를 읽는 열쇠",
+    "scene": "A bright round sun with a small dark spot at its center rising above a calm flat horizon"
+  },
+  {
+    "no": 74,
+    "char": "月",
+    "hun_eum": "달 월",
+    "names": "달월(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "이지러진 초승달을 옆에서 본 모양. 갑골문에서는 月과 夕이 거의 같은 꼴로 섞여 쓰이다가, 안쪽에 획을 더한 月이 '달·한 달'을 맡게 되었다.",
+    "variants": [],
+    "family": [
+      {"char": "朝", "hun_eum": "아침 조", "why": "풀 사이로 해가 뜨는데 달이 아직 남은 이른 아침"},
+      {"char": "望", "hun_eum": "바랄 망", "why": "서서 달(月)을 우러러봄 → 바라고 기대함"},
+      {"char": "期", "hun_eum": "기약할 기", "why": "달(月)이 한 바퀴 돌아 정한 기한, 其(기)는 소리"},
+      {"char": "朔", "hun_eum": "초하루 삭", "why": "달(月)이 다시 시작되는 초하루"},
+      {"char": "朗", "hun_eum": "밝을 랑", "why": "달빛(月)이 환하게 밝음, 良(량)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "月給", "reading": "월급", "meaning": "한 달 단위로 받는 급료"},
+      {"word": "六月", "reading": "유월", "meaning": "여섯째 달. 六이 '유'로 읽히는 속음"},
+      {"word": "滿月", "reading": "만월", "meaning": "가득 찬 둥근 달, 보름달"},
+      {"word": "月末", "reading": "월말", "meaning": "그달의 끝 무렵"}
+    ],
+    "tips": [
+      "연상: 月이 있으면 '시간의 흐름(한 달)'을 떠올리자 — 期(기한)·朔(초하루)·朝(아침)",
+      "연상: 肝·腸·脚 같은 몸 글자의 月은 달이 아니라 '고기 肉'(육달월)이다"
+    ],
+    "confusable": [
+      {"char": "夕", "diff": "月은 안쪽에 가로획 둘, 夕은 점 하나뿐인 초승달(저녁)"}
+    ],
+    "expand": "교육용 1800자 중 8자(朝·望·期·朔 등). 朗처럼 달빛·밝음·시간으로 이어진다",
+    "scene": "A slender crescent moon hanging in a deep blue night sky above a quiet hillside, a few faint stars around it"
+  },
+  {
+    "no": 36,
+    "char": "夕",
+    "hun_eum": "저녁 석",
+    "names": "저녁석",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "초승달 月에서 안쪽 획을 줄인 꼴로, 달이 막 뜨는 '저녁'을 뜻한다. 갑골문 시기에는 月과 夕이 서로 섞여 쓰였다.",
+    "variants": [],
+    "family": [
+      {"char": "夜", "hun_eum": "밤 야", "why": "저녁(夕)이 이어지는 밤, 亦(역)은 소리 부분"},
+      {"char": "外", "hun_eum": "바깥 외", "why": "저녁(夕)에 점(卜)치는 건 관례 밖이라는 설"},
+      {"char": "多", "hun_eum": "많을 다", "why": "저녁(夕)이 겹겹 쌓여 많다는 설"},
+      {"char": "夢", "hun_eum": "꿈 몽", "why": "밤(夕)에 잠들어 꾸는 것이 꿈"}
+    ],
+    "words": [
+      {"word": "夕陽", "reading": "석양", "meaning": "저녁 무렵 지는 해"},
+      {"word": "秋夕", "reading": "추석", "meaning": "가을 저녁의 달, 음력 8월 보름"},
+      {"word": "外出", "reading": "외출", "meaning": "집 밖으로 나감"},
+      {"word": "多樣", "reading": "다양", "meaning": "모양·종류가 여러 가지임"}
+    ],
+    "tips": [
+      "연상: 夕陽(석양)→夜(밤)→夢(꿈), 해 진 뒤의 순서대로 한 줄로 외우자",
+      "연상: 多는 夕을 포갠 글자 — 저녁이 겹치면 '많다', 하나면 '저녁'"
+    ],
+    "confusable": [
+      {"char": "歹", "diff": "歹은 夕 위에 가로획이 얹힌 꼴이지만 뜻은 '뼈·죽음'(死·殘)"}
+    ],
+    "expand": "교육용 1800자엔 5자(夜·外·多·夢). 夙(일찍 숙)처럼 이른 시간 글자로도 이어진다",
+    "scene": "A thin crescent moon rising over dark hills at dusk while the last orange glow of the sun fades on the horizon"
+  },
+  {
+    "no": 84,
+    "char": "气",
+    "hun_eum": "기운 기",
+    "names": "기운기엄",
+    "usage": "archaic",
+    "usage_note": "氣의 옛 글자. 지금은 氣·汽·氛 등 속에만 남음",
+    "formation": "상형",
+    "origin": "피어오르는 구름의 기운을 층층이 본뜬 글자. 위아래 획을 굽혀 三과 구별했다. 여기에 米를 더한 것이 氣다.",
+    "variants": [],
+    "family": [
+      {"char": "氣", "hun_eum": "기운 기", "why": "气(김)에 米를 더해 밥 짓는 김→기운이라는 설"},
+      {"char": "汽", "hun_eum": "김 기", "why": "물(氵)이 끓어 오르는 김, 气(기)는 소리·뜻"}
+    ],
+    "words": [
+      {"word": "汽車", "reading": "기차", "meaning": "증기로 가던 열차, 지금은 열차 일반"},
+      {"word": "氣候", "reading": "기후", "meaning": "오랜 기간의 날씨 평균 상태"}
+    ],
+    "tips": [
+      "연상: 氣의 윗부분이 이 글자 — 밥솥(米) 위로 김이 모락모락 오르는 모양으로 기억"
+    ],
+    "confusable": [
+      {"char": "三", "diff": "三은 곧은 가로 세 획, 气는 마지막 획이 꺾여 구름처럼 흐른다"}
+    ],
+    "expand": "교육용 1800자엔 氣 하나. 汽·氛처럼 기체·기운 글자도 气 계열",
+    "scene": "Three thin layered ribbons of vapor drifting upward in the cool air above a still lake"
+  },
+  {
+    "no": 173,
+    "char": "雨",
+    "hun_eum": "비 우",
+    "names": "비우(머리)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "하늘(一)의 구름(冂)에서 빗방울이 떨어지는 모양. 갑골문은 가로획 아래로 물방울이 줄줄 내리는 꼴이었고, 해서체에서 점 넷으로 정리됐다.",
+    "variants": [],
+    "family": [
+      {"char": "雲", "hun_eum": "구름 운", "why": "비(雨)를 품은 구름, 云(운)이 구름 모양이자 소리"},
+      {"char": "雪", "hun_eum": "눈 설", "why": "비(雨)가 얼어 내리는 눈, 彗(혜)는 소리라는 설"},
+      {"char": "電", "hun_eum": "번개 전", "why": "비구름(雨)에서 번쩍이는 번개, 申은 번개 모양"},
+      {"char": "雷", "hun_eum": "우레 뢰", "why": "비구름(雨) 속에서 울리는 우레(천둥)"},
+      {"char": "零", "hun_eum": "떨어질 령", "why": "조금씩 떨어지는 빗방울, 令(령)이 소리"}
+    ],
+    "words": [
+      {"word": "雨傘", "reading": "우산", "meaning": "비를 가리는 도구"},
+      {"word": "暴雨", "reading": "폭우", "meaning": "갑자기 몹시 세게 쏟아지는 비"},
+      {"word": "降雨", "reading": "강우", "meaning": "비가 내림"},
+      {"word": "雷雨", "reading": "뇌우", "meaning": "천둥·번개가 치며 오는 비"}
+    ],
+    "tips": [
+      "연상: 雨 아래 글자는 '하늘에서 내려오는 것' 사전 — 雲·雪·霜·露·霧·電·雷가 한 가족",
+      "연상: 雨 머리는 뜻, 아래는 소리. 霜(相 상)·霧(務 무)·露(路 로)처럼 읽는다"
+    ],
+    "confusable": [
+      {"char": "兩", "diff": "雨는 가운데 세로획 양옆에 빗방울 점, 兩(두 량)은 冂 속에 入 둘"}
+    ],
+    "expand": "교육용 1800자 중 12자: 雲·雪·電·雷·霜·霧·露 — 하늘 날씨 글자 대부분",
+    "scene": "Dark rain clouds over a green field with straight silvery raindrops falling from the cloud to the ground"
+  },
+  {
+    "no": 182,
+    "char": "風",
+    "hun_eum": "바람 풍",
+    "names": "바람풍",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "형성",
+    "origin": "갑골문은 봉황 모양을 빌려 '바람'을 나타냈다는 설이 있다. 뒤에 소리 부분 凡(범)에 虫을 합친 꼴이 됐고, 虫은 '바람이 불면 벌레가 생긴다'는 옛 풀이에서 왔다고 한다.",
+    "variants": [],
+    "family": [
+      {"char": "楓", "hun_eum": "단풍나무 풍", "why": "바람에 잘 흔들리는 나무(木), 風(풍)이 소리"},
+      {"char": "諷", "hun_eum": "풍자할 풍", "why": "은근히 말을 돌려 비꼼, 風(풍)이 소리 부분"},
+      {"char": "颱", "hun_eum": "태풍 태", "why": "큰 바람(風)의 이름, 台(태)는 소리"},
+      {"char": "飄", "hun_eum": "나부낄 표", "why": "바람(風)에 나부낌, 票(표)가 소리"},
+      {"char": "颯", "hun_eum": "바람소리 삽", "why": "바람(風) 소리, 立(립)은 소리 부분"}
+    ],
+    "words": [
+      {"word": "風景", "reading": "풍경", "meaning": "눈에 보이는 자연의 모습"},
+      {"word": "颱風", "reading": "태풍", "meaning": "열대 바다에서 생겨 오는 큰 바람"},
+      {"word": "微風", "reading": "미풍", "meaning": "솔솔 부는 약한 바람"},
+      {"word": "風俗", "reading": "풍속", "meaning": "사회에 퍼진 생활 습관"}
+    ],
+    "tips": [
+      "연상: 凡(돛) 안에 虫이 든 모양 — 돛이 바람을 가득 받아 부푼다고 이렇게 연상",
+      "연상: 風은 '널리 퍼지는 것' — 風俗(풍속)·風氣(풍기)·風刺(풍자)로 뜻이 번진다"
+    ],
+    "confusable": [
+      {"char": "鳳", "diff": "風은 안이 虫(벌레), 鳳은 안이 鳥(새). 갑골문에선 같은 글자였다는 설"}
+    ],
+    "expand": "교육용 1800자엔 風 하나. 3,000자에선 楓·諷(소리), 颱·飄·颯(뜻)으로 넓어진다",
+    "scene": "A strong wind sweeping across a hillside, bending tall grass and a lone tree while leaves swirl in the air"
+  },
+  {
+    "no": 85,
+    "char": "水",
+    "hun_eum": "물 수",
+    "names": "물수(변)·삼수변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "물줄기가 흐르는 모양. 갑골문은 가운데 줄기 양옆으로 물방울이 튀는 꼴이다. 왼쪽 변에 쓰이면 점 셋(氵)으로 줄고, 아래에 오면 氺로 쓴다.",
+    "variants": [
+      {"form": "氵", "name": "삼수변", "where": "왼쪽(변)", "example": "江"},
+      {"form": "氺", "name": "물수발", "where": "글자 아래", "example": "泰"}
+    ],
+    "family": [
+      {"char": "江", "hun_eum": "강 강", "why": "큰 강(氵), 工(공)이 소리 부분"},
+      {"char": "海", "hun_eum": "바다 해", "why": "물(氵)이 모인 큰 바다, 每(매)는 소리"},
+      {"char": "洗", "hun_eum": "씻을 세", "why": "물(氵)로 씻음, 先(선)이 소리"},
+      {"char": "活", "hun_eum": "살 활", "why": "물(氵)이 힘차게 흘러 살아 움직임, 舌은 소리"},
+      {"char": "治", "hun_eum": "다스릴 치", "why": "물(氵)을 다스림(치수), 台(태)는 소리"}
+    ],
+    "words": [
+      {"word": "水道", "reading": "수도", "meaning": "물을 끌어 공급하는 시설"},
+      {"word": "洪水", "reading": "홍수", "meaning": "큰비로 불어난 큰물"},
+      {"word": "水準", "reading": "수준", "meaning": "가치·질의 정도를 재는 기준"},
+      {"word": "水泳", "reading": "수영", "meaning": "물속에서 헤엄치는 운동"}
+    ],
+    "tips": [
+      "연상: 氵 점 셋 = 물방울 셋. 왼쪽에 있으면 '물·액체·흐름'부터 떠올린다",
+      "연상: 氵는 뜻, 오른쪽은 소리. 洋(羊 양)·湖(胡 호)·淸(靑 청)은 소리가 그대로 읽힌다"
+    ],
+    "confusable": [
+      {"char": "氷", "diff": "氷은 水 왼쪽에 점(얼음), 永(길 영)은 맨 위에 점 — 점 자리가 뜻을 가른다"}
+    ],
+    "expand": "교육용 1800자 중 91자(가장 많음): 江·海·流·洗·湖 … 氵 글자는 물·액체·흐름",
+    "scene": "A clear stream tumbling over rocks between green banks, with ripples and small splashes"
+  },
+  {
+    "no": 86,
+    "char": "火",
+    "hun_eum": "불 화",
+    "names": "불화(변)·연화발",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "타오르는 불꽃을 본뜬 글자. 갑골문은 가운데 큰 불길이 솟고 양옆에 불똥이 튀는 모양이다. 글자 아래에 올 때는 점 넷(灬)으로 눕는다.",
+    "variants": [
+      {"form": "灬", "name": "연화발", "where": "글자 아래(발)", "example": "熱"}
+    ],
+    "family": [
+      {"char": "災", "hun_eum": "재앙 재", "why": "물난리(巛)와 불(火)이 겹친 재앙"},
+      {"char": "燈", "hun_eum": "등잔 등", "why": "불(火)을 밝히는 등불, 登(등)은 소리"},
+      {"char": "熱", "hun_eum": "더울 열", "why": "불(灬)의 더운 기운, 埶(예)는 소리"},
+      {"char": "燃", "hun_eum": "탈 연", "why": "불(火)이 붙어 탐, 然(연)이 소리"},
+      {"char": "煙", "hun_eum": "연기 연", "why": "불(火)에서 나는 연기, 垔(인)은 소리"}
+    ],
+    "words": [
+      {"word": "火山", "reading": "화산", "meaning": "땅속 용암이 뿜어 나오는 산"},
+      {"word": "放火", "reading": "방화", "meaning": "일부러 불을 지름"},
+      {"word": "火曜日", "reading": "화요일", "meaning": "월요일 다음 날, 불의 요일"},
+      {"word": "火災", "reading": "화재", "meaning": "불로 입는 재앙"}
+    ],
+    "tips": [
+      "연상: 灬는 장작 밑에서 올라오는 불길 넷 — 熱·然·照·蒸처럼 '데우다·비추다'",
+      "연상: 無·烏·燕의 灬는 불이 아니라 모양이 변한 획이니 불 뜻으로 읽지 말자"
+    ],
+    "confusable": [
+      {"char": "炎", "diff": "炎은 火 둘이 겹친 불꽃(염). 淡·談·痰에서는 炎이 소리라 '담'으로 읽힌다"}
+    ],
+    "expand": "교육용 1800자 중 24자: 熱·燈·燃·煙·燒… 火·灬는 불·열·빛과 연결",
+    "scene": "A crackling campfire with one tall central flame and small sparks flying up on both sides"
+  },
+  {
+    "no": 15,
+    "char": "冫",
+    "hun_eum": "얼음 빙",
+    "names": "이수변",
+    "usage": "limited",
+    "usage_note": "단독으론 안 쓰고 글자의 변으로만 쓰임",
+    "formation": "상형",
+    "origin": "물이 얼어 생긴 결(금)을 본뜬 글자(仌)라고 설명한다. 변으로 쓰이면 점 둘의 冫이 되어, 점 셋 氵(물)보다 한 점이 적은 '얼음·차가움' 표지가 된다.",
+    "variants": [],
+    "family": [
+      {"char": "冬", "hun_eum": "겨울 동", "why": "자전에선 冫부. 끝(夂)에 얼음(冫)이라는 설"},
+      {"char": "冷", "hun_eum": "찰 랭", "why": "얼음(冫)처럼 참, 令(령)은 소리 부분"},
+      {"char": "凍", "hun_eum": "얼 동", "why": "얼음(冫)이 얼어붙음, 東(동)이 소리"},
+      {"char": "凝", "hun_eum": "엉길 응", "why": "물이 얼어(冫) 엉겨 굳음, 疑(의)가 소리"},
+      {"char": "凋", "hun_eum": "시들 조", "why": "찬 기운(冫)에 시들어 떨어짐, 周(주)는 소리"}
+    ],
+    "words": [
+      {"word": "冷凍", "reading": "냉동", "meaning": "얼려서 차갑게 보관함"},
+      {"word": "冬眠", "reading": "동면", "meaning": "겨울잠"},
+      {"word": "凝固", "reading": "응고", "meaning": "액체가 엉겨 굳음"},
+      {"word": "冷靜", "reading": "냉정", "meaning": "감정에 휘둘리지 않고 침착함"}
+    ],
+    "tips": [
+      "연상: 점 셋 氵(물)이 한 점을 잃고 꽁꽁 얼어붙은 것이 冫 — 한 획 차이로 물이 얼음",
+      "연상: 冫은 뜻, 오른쪽은 소리 — 冷(令 령)·凍(東 동)·凝(疑 의)로 짝지어 읽자"
+    ],
+    "confusable": [
+      {"char": "氵", "diff": "氵는 점 셋(물), 冫은 점 둘(얼음). 점 하나 차이로 물과 얼음이 갈린다"}
+    ],
+    "expand": "교육용 1800자엔 4자. 3,000자에선 凋·冶·凌처럼 '차갑다·굳다·녹이다'로 넓어진다",
+    "scene": "Thin cracks spreading across a frozen pond's clear ice, with frost crystals along its edge"
+  },
+  {
+    "no": 47,
+    "char": "巛",
+    "hun_eum": "내 천",
+    "names": "개미허리(내천)",
+    "usage": "limited",
+    "usage_note": "巛은 川의 변형 꼴. 실제로는 川을 씀",
+    "formation": "상형",
+    "origin": "양쪽 기슭 사이로 물이 쭉 흐르는 모습을 본뜬 글자. 지금은 세로 세 획의 川으로 쓰며, 巛은 같은 글자의 다른 꼴이다.",
+    "variants": [
+      {"form": "川", "name": "내천", "where": "일반적으로 쓰는 꼴", "example": "州"}
+    ],
+    "family": [
+      {"char": "川", "hun_eum": "내 천", "why": "기슭 사이로 흐르는 물줄기 그 자체"},
+      {"char": "州", "hun_eum": "고을 주", "why": "물줄기(川) 사이의 모래섬, 뒤에 행정 구역"},
+      {"char": "巡", "hun_eum": "돌 순", "why": "물 흐르듯 두루 걸어(辶) 돌아봄, 川이 소리라는 설"},
+      {"char": "順", "hun_eum": "순할 순", "why": "물 흐름(川)처럼 거스르지 않고 따름"},
+      {"char": "災", "hun_eum": "재앙 재", "why": "범람한 홍수(巛)가 닥친 재앙, 火가 더해짐"}
+    ],
+    "words": [
+      {"word": "河川", "reading": "하천", "meaning": "강과 시내"},
+      {"word": "山川", "reading": "산천", "meaning": "산과 내, 자연"},
+      {"word": "巡察", "reading": "순찰", "meaning": "돌아다니며 살핌"},
+      {"word": "順序", "reading": "순서", "meaning": "정해진 차례"}
+    ],
+    "tips": [
+      "연상: 川은 가운데 획이 짧고 마지막 획이 더 길다 — 세 물줄기가 한 방향으로 흐르는 모양",
+      "연상: 巡 = 辶(가다) + 川(내) — 강물처럼 쉬지 않고 돌며 살피는 순찰"
+    ],
+    "confusable": [
+      {"char": "州", "diff": "州는 川의 세 줄기 사이에 점이 찍혀 있다 — 물 가운데 모래섬"}
+    ],
+    "expand": "교육용 1800자엔 川·州 둘. 巡·順·災처럼 川이 숨은 글자로 넓어진다",
+    "scene": "A wide river flowing straight between two grassy banks, with three clear streaks of current in the water"
+  },
+  {
+    "no": 32,
+    "char": "土",
+    "hun_eum": "흙 토",
+    "names": "흙토(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "땅 위에 솟은 흙무더기를 본뜬 글자. 갑골문은 땅(一) 위에 흙덩이가 놓인 꼴이고, 해서체에서 땅 위로 흙이 솟은 모양이 됐다. 땅의 신을 모신 흙 제단이라는 설도 있다.",
+    "variants": [],
+    "family": [
+      {"char": "地", "hun_eum": "땅 지", "why": "흙(土)으로 이루어진 땅, 也(야)가 소리 부분"},
+      {"char": "城", "hun_eum": "재 성", "why": "흙(土)을 쌓은 성벽, 成(성)이 소리"},
+      {"char": "坐", "hun_eum": "앉을 좌", "why": "땅(土) 위에 두 사람(人人)이 마주 앉음"},
+      {"char": "墓", "hun_eum": "무덤 묘", "why": "흙(土)을 덮은 무덤, 莫(막)이 소리"},
+      {"char": "增", "hun_eum": "더할 증", "why": "흙(土)을 겹쳐 쌓아 늘림, 曾(증)이 소리"}
+    ],
+    "words": [
+      {"word": "土地", "reading": "토지", "meaning": "농사·건축에 쓰는 땅"},
+      {"word": "國土", "reading": "국토", "meaning": "나라의 땅"},
+      {"word": "土壤", "reading": "토양", "meaning": "식물이 자라는 흙"},
+      {"word": "土器", "reading": "토기", "meaning": "흙을 구워 만든 그릇"}
+    ],
+    "tips": [
+      "연상: 土가 변·발에 오면 '땅·터·쌓기' — 城·堂·基·墓는 흙으로 짓고 쌓는 글자들",
+      "연상: 소리 부분 자리는 제각각 — 地(也)·城(成)은 오른쪽, 基(其)·墓(莫)은 위쪽"
+    ],
+    "confusable": [
+      {"char": "士", "diff": "아래 획이 길면 土(땅), 위 획이 길면 士(선비). 땅은 넓게 깔린 쪽이 길다"}
+    ],
+    "expand": "교육용 1800자 중 33자: 地·城·基·墓·壇… 土는 땅·터·쌓기·건축 글자의 뿌리",
+    "scene": "A mound of loose brown soil rising from flat ground, with a tiny green sprout poking out of the top"
+  },
+  {
+    "no": 112,
+    "char": "石",
+    "hun_eum": "돌 석",
+    "names": "돌석(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "벼랑(厂) 아래 떨어져 있는 돌덩이(口)를 그린 글자. 厂은 낭떠러지 비탈, 口는 돌 한 덩이를 뜻한다고 설명한다.",
+    "variants": [],
+    "family": [
+      {"char": "破", "hun_eum": "깨뜨릴 파", "why": "돌(石)이 갈라짐, 皮(피)는 소리 부분"},
+      {"char": "硏", "hun_eum": "갈 연", "why": "돌(石)에 갈아 닦음, 幵(견)이 소리"},
+      {"char": "碑", "hun_eum": "비석 비", "why": "돌(石)에 새겨 세운 비석, 卑(비)는 소리"},
+      {"char": "確", "hun_eum": "굳을 확", "why": "돌(石)처럼 단단함, 隺(각)이 소리"},
+      {"char": "礎", "hun_eum": "주춧돌 초", "why": "기둥 밑에 놓는 돌(石), 楚(초)가 소리"}
+    ],
+    "words": [
+      {"word": "石油", "reading": "석유", "meaning": "땅속에서 나는 기름"},
+      {"word": "化石", "reading": "화석", "meaning": "돌로 변한 옛 생물의 흔적"},
+      {"word": "寶石", "reading": "보석", "meaning": "값비싼 아름다운 돌"},
+      {"word": "石塔", "reading": "석탑", "meaning": "돌로 쌓은 탑"}
+    ],
+    "tips": [
+      "연상: 石이 변·머리면 '돌·단단함·깎다' — 破(깨다)·硏(갈다)·確(굳다)이 한 그룹",
+      "연상: 厂(벼랑) 밑에 口(돌) 하나. 낭떠러지 아래 굴러떨어진 바위 한 덩이를 그리자"
+    ],
+    "confusable": [
+      {"char": "右", "diff": "첫 획이 가로(一)면 石, 삐침(ノ)이면 右. 石은 벼랑+돌, 右는 손+입"}
+    ],
+    "expand": "교육용 1800자 중 9자: 破·硏·碑·確·礎. 碎(부술 쇄)·碩(클 석)도 돌 계열",
+    "scene": "A large grey boulder resting at the foot of a steep rocky cliff, with a few small stones scattered beside it"
+  },
+  {
+    "no": 167,
+    "char": "金",
+    "hun_eum": "쇠 금",
+    "names": "쇠금(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "형성",
+    "origin": "흙(土) 속에 박힌 쇠 알갱이 두 점을 나타내고, 위쪽이 今(금)의 줄임꼴로 소리를 맡았다는 설이 있다. 본래 금·은·구리 같은 금속의 총칭이었다.",
+    "variants": [
+      {"form": "釒", "name": "쇠금변", "where": "왼쪽(변)", "example": "銀"}
+    ],
+    "family": [
+      {"char": "銀", "hun_eum": "은 은", "why": "흰빛 금속(金), 艮(간)은 소리 부분"},
+      {"char": "銅", "hun_eum": "구리 동", "why": "금속(金)인 구리, 同(동)은 소리"},
+      {"char": "鏡", "hun_eum": "거울 경", "why": "금속(金)을 갈아 만든 거울, 竟(경)이 소리"},
+      {"char": "鐘", "hun_eum": "쇠북 종", "why": "쇠(金)로 만든 종, 童(동)은 소리 부분"},
+      {"char": "錢", "hun_eum": "돈 전", "why": "금속(金)으로 만든 돈, 戔(잔)은 소리"}
+    ],
+    "words": [
+      {"word": "金屬", "reading": "금속", "meaning": "쇠붙이"},
+      {"word": "現金", "reading": "현금", "meaning": "지금 가진 돈, 지폐와 동전"},
+      {"word": "黃金", "reading": "황금", "meaning": "누런 빛깔의 귀한 금"},
+      {"word": "金氏", "reading": "김씨", "meaning": "성(姓)으로 읽을 땐 '김'"}
+    ],
+    "tips": [
+      "연상: 지붕 꼴(亼) 아래 土와 점 둘 — 今(지금)과 닮았으니 '지금 막 캔 쇠 알갱이'로 외우자",
+      "연상: 金이 변이면 쇠붙이·도구 — 銀·銅·鋼은 금속 이름, 針·錢·鐘·鏡은 쇠로 만든 물건"
+    ],
+    "confusable": [
+      {"char": "全", "diff": "모양만 보면 金은 지붕 꼴(亼) 아래 土+점 둘, 全은 入 아래 王. 今은 소리 풀이일 뿐"}
+    ],
+    "expand": "교육용 1800자 중 23자: 銀·銅·鐵·鑛·鋼… 金이 보이면 금속·쇠붙이 글자",
+    "scene": "Two small shining metal nuggets glinting in a lump of dark earth, with a few more bright pieces at the surface"
+  },
+  {
+    "no": 96,
+    "char": "玉",
+    "hun_eum": "구슬 옥",
+    "names": "구슬옥변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "옥구슬 세 개를 끈에 꿴 모양이 본래 꼴이다. 글꼴이 王과 같아져, 구별하려 점(丶)을 찍은 것이 지금의 玉이다. 변에서는 王으로 쓴다.",
+    "variants": [
+      {"form": "王", "name": "구슬옥변", "where": "왼쪽(변)", "example": "珠"}
+    ],
+    "family": [
+      {"char": "珠", "hun_eum": "구슬 주", "why": "둥근 구슬(王), 朱(주)는 소리 부분"},
+      {"char": "球", "hun_eum": "공 구", "why": "옥(王)으로 만든 둥근 것, 求(구)는 소리"},
+      {"char": "理", "hun_eum": "다스릴 리", "why": "옥(王)의 결을 다듬음→이치, 里(리)는 소리"},
+      {"char": "現", "hun_eum": "나타날 현", "why": "옥(王)의 빛이 드러남, 見(견)이 소리 부분"},
+      {"char": "班", "hun_eum": "나눌 반", "why": "옥(王)을 칼(刀)로 둘로 나눔"}
+    ],
+    "words": [
+      {"word": "現在", "reading": "현재", "meaning": "지금 이 시간"},
+      {"word": "地球", "reading": "지구", "meaning": "우리가 사는 별"},
+      {"word": "理解", "reading": "이해", "meaning": "뜻이나 사정을 알아들음"},
+      {"word": "班長", "reading": "반장", "meaning": "반을 대표하는 사람"}
+    ],
+    "tips": [
+      "연상: 玉 = 王 + 점. 임금(王)이 구슬 하나(丶)를 손에 쥐고 있으니 점이 있으면 구슬!",
+      "연상: 변의 王은 임금이 아니라 옥. 珠·球·理·現에서 '王 변 = 구슬·옥'으로 읽자"
+    ],
+    "confusable": [
+      {"char": "王", "diff": "점이 있으면 玉(구슬), 없으면 王(임금). 王은 본래 도끼 모양이라는 설이 있다"}
+    ],
+    "expand": "교육용 1800자엔 10자(王 포함): 珠·球·理·現·班… 구슬·옥을 다듬는 뜻에서 뻗음",
+    "scene": "Three round polished green jade beads strung on one thin cord, resting on a soft cloth"
+  },
+  {
+    "no": 46,
+    "char": "山",
+    "hun_eum": "뫼 산",
+    "names": "뫼산(변·머리)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "봉우리가 솟은 산을 본뜬 글자. 갑골문은 뾰족한 봉우리 셋이 나란한 모양이고 가운데가 가장 높다. 해서체에서 세로획 셋과 밑 가로획으로 정리됐다.",
+    "variants": [],
+    "family": [
+      {"char": "岳", "hun_eum": "큰 산 악", "why": "언덕(丘) 위에 산(山)이 솟은 큰 산"},
+      {"char": "島", "hun_eum": "섬 도", "why": "바다 속의 산(山)이 섬, 鳥(조)는 소리"},
+      {"char": "峯", "hun_eum": "봉우리 봉", "why": "산(山)의 뾰족한 끝, 夆(봉)이 소리"},
+      {"char": "崩", "hun_eum": "무너질 붕", "why": "산(山)이 무너짐, 朋(붕)이 소리 부분"},
+      {"char": "嶺", "hun_eum": "고개 령", "why": "산(山)의 고개, 領(령)이 소리"}
+    ],
+    "words": [
+      {"word": "登山", "reading": "등산", "meaning": "산에 오름"},
+      {"word": "山脈", "reading": "산맥", "meaning": "길게 이어진 산줄기"},
+      {"word": "山林", "reading": "산림", "meaning": "산과 숲"},
+      {"word": "江山", "reading": "강산", "meaning": "강과 산, 자연의 경치"}
+    ],
+    "tips": [
+      "연상: 가운데 봉우리가 제일 높고, 밑줄은 땅. 머리·변·발 어디서든 '산·바위'를 뜻한다",
+      "연상: 山이 위에 오면 崇·崩, 아래에 오면 島·岳 — 자리가 달라도 모두 '산'"
+    ],
+    "confusable": [
+      {"char": "凵", "diff": "山에서 가운데 세로획을 빼면 凵(입 벌린 그릇) — 봉우리가 사라진 꼴"}
+    ],
+    "expand": "교육용 1800자엔 9자. 峽(골짜기 협)·崖(낭떠러지 애)·嶼(섬 서) 같은 산지·섬 글자로 넓어진다",
+    "scene": "Three rocky mountain peaks with the middle one tallest, rising from a calm plain under morning haze"
+  },
+  {
+    "no": 170,
+    "char": "阜",
+    "hun_eum": "언덕 부",
+    "names": "언덕부(변)·좌부변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "층층이 흙계단이 난 큰 언덕을 옆에서 본 모양. 왼쪽 변에서는 阝로 줄어 '언덕·계단·높은 곳'을 뜻한다. 오른쪽 阝(邑)와 모양은 같아도 뜻이 다르다.",
+    "variants": [
+      {"form": "阝", "name": "좌부변", "where": "왼쪽(변)", "example": "陽"}
+    ],
+    "family": [
+      {"char": "陽", "hun_eum": "볕 양", "why": "언덕(阝)의 햇볕 드는 쪽, 昜(양)은 소리"},
+      {"char": "陰", "hun_eum": "그늘 음", "why": "언덕(阝)의 그늘진 쪽, 侌(음)은 소리"},
+      {"char": "降", "hun_eum": "내릴 강", "why": "언덕(阝)에서 두 발(夅)이 내려옴"},
+      {"char": "防", "hun_eum": "막을 방", "why": "둑·언덕(阝)으로 막음, 方(방)은 소리"},
+      {"char": "階", "hun_eum": "섬돌 계", "why": "언덕(阝)에 낸 층층의 계단, 皆(개)가 소리"}
+    ],
+    "words": [
+      {"word": "陰陽", "reading": "음양", "meaning": "어둡고 밝은 서로 맞선 두 기운"},
+      {"word": "防止", "reading": "방지", "meaning": "일이 생기지 않게 막음"},
+      {"word": "階段", "reading": "계단", "meaning": "오르내리게 만든 층층의 단"},
+      {"word": "陸地", "reading": "육지", "meaning": "바다가 아닌 땅"}
+    ],
+    "tips": [
+      "연상: '좌부변'은 왼쪽 阝=언덕. 언덕은 오르내리는 곳이라 降(내리다)·階(층계)·陸(뭍)이 따라온다",
+      "연상: 阝가 왼쪽이면 陽·陰·防·降·陣 거의 모두 阜. 오른쪽이면 邑(마을)"
+    ],
+    "confusable": [
+      {"char": "邑", "diff": "같은 阝도 왼쪽(陽·防)이면 阜(언덕), 오른쪽(都·部)이면 邑(마을)"}
+    ],
+    "expand": "교육용 1800자 중 23자(陽·陰·階·防·降…). 좌부변 阝는 언덕·층계·막다 계열",
+    "scene": "A large earthen hill rising in stepped terraces with a narrow dirt stairway climbing its side, seen from the side"
+  },
+  {
+    "no": 163,
+    "char": "邑",
+    "hun_eum": "고을 읍",
+    "names": "고을읍(방)·우부방",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "성벽으로 두른 영역(囗)과 그 아래 꿇어앉은 사람(卩)을 합쳐, 사람이 모여 사는 마을·도읍을 나타냈다. 오른쪽 방에서는 阝로 줄어든다.",
+    "variants": [
+      {"form": "阝", "name": "우부방", "where": "오른쪽(방)", "example": "都"}
+    ],
+    "family": [
+      {"char": "都", "hun_eum": "도읍 도", "why": "사람이 모인 큰 마을(阝), 者(자)는 소리 부분"},
+      {"char": "郡", "hun_eum": "고을 군", "why": "고을(阝)의 행정 구역, 君(군)이 소리"},
+      {"char": "部", "hun_eum": "떼 부", "why": "마을(阝)을 나눈 구역, 咅(부)가 소리"},
+      {"char": "郊", "hun_eum": "들 교", "why": "도읍(阝) 바깥의 들, 交(교)는 소리"},
+      {"char": "郵", "hun_eum": "우편 우", "why": "변방 마을(阝)에 둔 역참, 垂(수)가 소리"}
+    ],
+    "words": [
+      {"word": "都市", "reading": "도시", "meaning": "사람이 많이 모여 사는 큰 마을"},
+      {"word": "郵便", "reading": "우편", "meaning": "편지·물건을 보내는 제도"},
+      {"word": "郊外", "reading": "교외", "meaning": "도시 가까운 바깥 지역"},
+      {"word": "部分", "reading": "부분", "meaning": "전체를 나눈 한 조각"}
+    ],
+    "tips": [
+      "연상: 阝의 이름이 방향을 알려 준다 — 우부방(오른쪽)=마을, 좌부변(왼쪽)=언덕",
+      "연상: 都·郡·部·郵·郊는 모두 행정·구역 글자. 소리는 者·君·咅·垂·交가 알려 준다"
+    ],
+    "confusable": [
+      {"char": "阜", "diff": "오른쪽 阝(都·部)는 邑, 왼쪽 阝(陽·防)는 阜. 모양이 같아 자리로 구별"}
+    ],
+    "expand": "교육용 1800자 중 13자(都·郡·部·郵·鄕). 지명·이웃·고을 글자로 이어진다",
+    "scene": "A small walled village with thatched roofs and one gate, a villager sitting on his heels near the entrance"
+  },
+  {
+    "no": 150,
+    "char": "谷",
+    "hun_eum": "골 곡",
+    "names": "골곡",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "갑골문은 물줄기가 갈라져 나오는 곳(八)과 입구(口)를 합친 모양이다. 산과 산 사이에서 물이 흘러나오는 골짜기를 그렸다고 본다.",
+    "variants": [],
+    "family": [
+      {"char": "浴", "hun_eum": "목욕할 욕", "why": "물(氵)로 씻음, 谷(곡)이 소리 부분"},
+      {"char": "俗", "hun_eum": "풍속 속", "why": "사람(亻)들의 풍속·습관, 谷이 소리"},
+      {"char": "欲", "hun_eum": "하고자 할 욕", "why": "입 벌려(欠) 바라는 마음, 谷이 소리"},
+      {"char": "裕", "hun_eum": "넉넉할 유", "why": "옷(衣)이 넉넉함, 谷이 소리 부분"}
+    ],
+    "words": [
+      {"word": "溪谷", "reading": "계곡", "meaning": "물이 흐르는 산골짜기"},
+      {"word": "峽谷", "reading": "협곡", "meaning": "좁고 깊은 골짜기"},
+      {"word": "進退維谷", "reading": "진퇴유곡", "meaning": "꼼짝 못 할 막다른 처지"}
+    ],
+    "tips": [
+      "연상: 八(갈라진 비탈) 아래 入과 口 — 산 사이로 물이 드나드는 입구가 골짜기",
+      "연상: 浴·俗·欲·裕는 谷이 소리 — 목욕·풍속·욕심·여유로 한 줄에 묶어 외우자"
+    ],
+    "confusable": [
+      {"char": "穴", "diff": "穴은 지붕(宀) 아래 八, 谷은 八 아래 入·口 — 위아래 순서가 다르다"}
+    ],
+    "expand": "교육용 1800자엔 谷 하나. 浴·俗·欲·裕처럼 谷을 소리로 쓴 글자가 큰 가지",
+    "scene": "A narrow green valley between two steep hillsides with a clear stream flowing out of its mouth"
+  },
+  {
+    "no": 27,
+    "char": "厂",
+    "hun_eum": "기슭 엄",
+    "names": "민엄호",
+    "usage": "limited",
+    "usage_note": "단독으론 거의 안 쓰고 글자의 일부로 남음",
+    "formation": "상형",
+    "origin": "깎아지른 벼랑(기슭)을 옆에서 본 모양. 위 가로획은 비탈 위, 삐침은 절벽 면이고, 그 아래 빈 곳은 사람이 깃들 수 있는 굴바위라고 풀이한다.",
+    "variants": [],
+    "family": [
+      {"char": "原", "hun_eum": "근원 원", "why": "벼랑(厂) 아래 샘(泉)이 솟는 근원"},
+      {"char": "厚", "hun_eum": "두터울 후", "why": "벼랑(厂)의 두툼한 비탈에서 '두텁다'로 확장"},
+      {"char": "厄", "hun_eum": "재앙 액", "why": "벼랑(厂) 아래 꿇어앉은 사람(卩)의 곤경이라는 풀이"},
+      {"char": "厭", "hun_eum": "싫을 염", "why": "벼랑(厂) 아래 눌려 싫증 남, 猒(염)이 소리"}
+    ],
+    "words": [
+      {"word": "原因", "reading": "원인", "meaning": "어떤 일이 생긴 까닭"},
+      {"word": "原理", "reading": "원리", "meaning": "근본이 되는 이치"},
+      {"word": "溫厚", "reading": "온후", "meaning": "성품이 따뜻하고 후덕함"},
+      {"word": "厄運", "reading": "액운", "meaning": "불행한 운수"}
+    ],
+    "tips": [
+      "연상: 厂을 '벼랑 아래 비어 있는 곳'으로 보자 — 原은 그 아래 샘, 厄은 그 밑에 웅크린 사람",
+      "연상: 原(근원)에서 源(원천)·願(원할 원)이 갈라진다 — 厂 계열에서 가장 큰 뿌리"
+    ],
+    "confusable": [
+      {"char": "广", "diff": "广은 맨 위에 점(丶)이 있어 지붕 있는 집, 厂은 점이 없는 벼랑"}
+    ],
+    "expand": "교육용 1800자엔 4자(原·厚·厄·厥). 原은 源·願처럼 소리 부분으로도 널리 쓰인다",
+    "scene": "A steep rocky cliff overhang with a shallow hollow beneath it and a small spring trickling from the base"
+  },
+  {
+    "no": 102,
+    "char": "田",
+    "hun_eum": "밭 전",
+    "names": "밭전",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "네모난 밭을 위에서 본 모양. 갑골문은 밭 둘레와 가로세로 두렁이 십(十)자로 나뉜 꼴로, 지금의 田과 거의 같다.",
+    "variants": [],
+    "family": [
+      {"char": "男", "hun_eum": "사내 남", "why": "밭(田)에서 힘(力)써 일하는 사내"},
+      {"char": "界", "hun_eum": "지경 계", "why": "밭(田)과 밭의 경계, 介(개)는 소리"},
+      {"char": "畓", "hun_eum": "논 답", "why": "물(水)을 댄 밭(田), 우리나라에서 만든 글자"},
+      {"char": "略", "hun_eum": "간략할 략", "why": "땅(田)을 경영함이 본뜻, 各(각)은 소리"},
+      {"char": "畿", "hun_eum": "경기 기", "why": "도읍 주위의 땅(田), 幾(기)가 소리 부분"}
+    ],
+    "words": [
+      {"word": "田園", "reading": "전원", "meaning": "논밭과 동산, 시골의 풍경"},
+      {"word": "油田", "reading": "유전", "meaning": "석유가 나오는 땅"},
+      {"word": "田畓", "reading": "전답", "meaning": "밭과 논"},
+      {"word": "世界", "reading": "세계", "meaning": "온 세상, 지구 전체"}
+    ],
+    "tips": [
+      "연상: 田은 밭을 위에서 내려다본 지적도 — 네모 테두리 안에 十자 두렁",
+      "연상: 申(번개)·畏·異의 田은 밭이 아니라 모양만 같다는 설이 있다. 밭 뜻은 男·界·畿·畓"
+    ],
+    "confusable": [
+      {"char": "甲", "diff": "세로획이 아래로 나오면 甲, 위로 나오면 由, 위아래 모두면 申. 田은 안 나온다"}
+    ],
+    "expand": "교육용 1800자 중 17자(男·界·畓·略·畿…). 田은 땅·경계·농사 계열",
+    "scene": "Neat square rice paddies divided by narrow earthen ridges, seen from above, with a few farmers working in them"
+  },
+  {
+    "no": 166,
+    "char": "里",
+    "hun_eum": "마을 리",
+    "names": "마을리",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "밭(田)과 흙(土)을 합쳐, 밭이 있고 땅이 있어 사람이 자리 잡고 사는 마을을 나타냈다. 거리 단위 '리'와 행정 단위 '리'로도 쓴다.",
+    "variants": [],
+    "family": [
+      {"char": "野", "hun_eum": "들 야", "why": "마을(里) 밖에 펼쳐진 들, 予(여)는 소리"},
+      {"char": "理", "hun_eum": "다스릴 리", "why": "옥(玉)의 결을 다듬음, 里(리)는 소리"},
+      {"char": "裏", "hun_eum": "속 리", "why": "옷(衣)의 안쪽, 里(리)가 소리 부분"},
+      {"char": "鯉", "hun_eum": "잉어 리", "why": "잉어(魚), 里(리)가 소리 부분"}
+    ],
+    "words": [
+      {"word": "里長", "reading": "이장", "meaning": "마을 일을 맡아보는 대표"},
+      {"word": "千里", "reading": "천리", "meaning": "아주 먼 거리"},
+      {"word": "里程標", "reading": "이정표", "meaning": "거리를 적어 둔 길가의 표지"}
+    ],
+    "tips": [
+      "연상: 里 = 田 + 土. 밭(田) 위에 땅(土)을 일궈 모여 사는 마을이라고 그림으로 외우자",
+      "연상: 里가 소리일 때 理·裏·鯉·狸는 모두 '리'로 읽는다 — 里 하나로 네 글자"
+    ],
+    "confusable": [
+      {"char": "重", "diff": "重은 里 위에 千 꼴이 얹힌 글자. 重·量의 里는 마을 뜻이 아니다"}
+    ],
+    "expand": "교육용 1800자엔 4자(里·重·野·量). 理·裏·鯉·狸처럼 里를 소리로 쓴 글자로 넓어진다",
+    "scene": "A tiny farming village with a few houses beside square fields and a dirt path under a clear sky"
+  },
+  {
+    "no": 116,
+    "char": "穴",
+    "hun_eum": "구멍 혈",
+    "names": "구멍혈(머리)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "지붕·덮개(宀) 아래 八(파낸 흙이 갈라진 모양)을 합쳐 땅을 파서 만든 움집·구멍을 나타냈다고 풀이한다. 설문해자는 八을 소리로 본다.",
+    "variants": [],
+    "family": [
+      {"char": "空", "hun_eum": "빌 공", "why": "구멍(穴) 속이 텅 빔, 工(공)은 소리"},
+      {"char": "究", "hun_eum": "연구할 구", "why": "구멍(穴) 끝까지 파고듦, 九(구)는 소리"},
+      {"char": "窓", "hun_eum": "창 창", "why": "벽에 뚫은 구멍(穴)이 창이 됨"},
+      {"char": "突", "hun_eum": "갑자기 돌", "why": "구멍(穴)에서 개(犬)가 불쑥 튀어나옴"},
+      {"char": "窮", "hun_eum": "다할 궁", "why": "구멍(穴) 끝에 몸(躬)이 몰려 막다른 곳"}
+    ],
+    "words": [
+      {"word": "空氣", "reading": "공기", "meaning": "지구를 둘러싼 투명한 기체"},
+      {"word": "硏究", "reading": "연구", "meaning": "깊이 따져 사실을 밝힘"},
+      {"word": "窓門", "reading": "창문", "meaning": "벽에 낸 빛·바람이 드는 문"},
+      {"word": "突破", "reading": "돌파", "meaning": "뚫고 나아감"}
+    ],
+    "tips": [
+      "연상: 穴 = 宀 + 八. 지붕 밑에서 八자로 흙을 퍼내 만든 땅굴을 떠올리자",
+      "연상: 空·究·窮·窓·突은 모두 '구멍·속·끝'의 뜻이 穴에서 온다 — 穴 머리는 구멍과 끝까지 파는 동작"
+    ],
+    "confusable": [
+      {"char": "宀", "diff": "穴은 宀 아래에 八이 더 있다. 宀만 있으면 지붕 있는 집, 穴은 땅 속 구멍"}
+    ],
+    "expand": "교육용 1800자엔 7자(空·究·窓·突·窮). 窒(막힐 질)·窄(좁을 착)도 읽힌다",
+    "scene": "A round dark hole dug into a grassy hillside like a burrow, with loose soil piled at its edge"
+  }
+]

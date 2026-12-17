@@ -1,0 +1,602 @@
+[
+  {
+    "no": 75,
+    "char": "木",
+    "hun_eum": "나무 목",
+    "names": "나무목(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "줄기 위로 가지가, 아래로 뿌리가 뻗은 나무 한 그루를 본뜬 글자. 해서에서는 가로획이 가지, 세로획이 줄기, 丿乀이 뿌리로 남았다.",
+    "variants": [
+      {"form": "木", "name": "나무목변", "where": "왼쪽, 끝획이 점으로", "example": "村"}
+    ],
+    "family": [
+      {"char": "林", "hun_eum": "수풀 림", "why": "나무(木)가 둘이면 숲. 뜻을 겹친 회의자"},
+      {"char": "本", "hun_eum": "근본 본", "why": "뿌리 쪽에 一을 찍어 '뿌리·근본'을 가리킨 지사자"},
+      {"char": "松", "hun_eum": "소나무 송", "why": "나무(木) 이름. 公(공)이 소리를 맡는다"},
+      {"char": "橋", "hun_eum": "다리 교", "why": "나무(木)로 놓은 다리. 喬(교)가 소리"},
+      {"char": "機", "hun_eum": "틀 기", "why": "나무(木)로 짠 틀·베틀. 幾(기)가 소리"}
+    ],
+    "words": [
+      {"word": "木材", "reading": "목재", "meaning": "건축·가구에 쓰는 나무 재료"},
+      {"word": "樹木", "reading": "수목", "meaning": "살아 있는 나무 전체"},
+      {"word": "木曜日", "reading": "목요일", "meaning": "수요일 다음, 금요일 앞 요일"},
+      {"word": "木星", "reading": "목성", "meaning": "태양계에서 가장 큰 행성"}
+    ],
+    "tips": [
+      "연상: 木 변이 보이면 '나무 이름이나 나무로 만든 물건'부터 짐작하자(松·桃·板·橋).",
+      "연상: 本은 뿌리 쪽에, 末은 가지 끝에 한 획을 더했다. 획의 위치가 곧 뜻이다."
+    ],
+    "confusable": [
+      {"char": "未", "diff": "末은 윗획이 길어 가지 끝, 未는 아랫획이 길다"}
+    ],
+    "expand": "교육용 1800자 중 木 계열 64자(松·橋·機…). 나무 이름·건축·도구 글자를 木 변으로 짐작한다.",
+    "scene": "A single leafy tree with a sturdy trunk, spreading branches above and visible roots below, plain background"
+  },
+  {
+    "no": 140,
+    "char": "艸",
+    "hun_eum": "풀 초",
+    "names": "초두머리(艹)·풀초",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "땅에서 돋아난 싹 屮을 둘 나란히 놓아 '여러 포기 풀'을 나타냈다. 해서에서 글자 위에 얹을 때는 艹로 줄어 쓰인다.",
+    "variants": [
+      {"form": "艹", "name": "초두머리", "where": "글자 위(머리)", "example": "花"}
+    ],
+    "family": [
+      {"char": "花", "hun_eum": "꽃 화", "why": "풀(艹)이 변해(化) 핀다는 풀이. 化(화)가 소리"},
+      {"char": "菜", "hun_eum": "나물 채", "why": "캐서(采) 먹는 풀(艹). 采(채)가 소리"},
+      {"char": "藥", "hun_eum": "약 약", "why": "병을 고치는 풀(艹). 樂(락)이 소리"},
+      {"char": "茶", "hun_eum": "차 다", "why": "찻잎을 따는 풀(艹). 荼에서 한 획 줄었다는 설"},
+      {"char": "葉", "hun_eum": "잎 엽", "why": "풀·나무(艹)의 잎. 枼(엽)이 소리"}
+    ],
+    "words": [
+      {"word": "草原", "reading": "초원", "meaning": "풀이 넓게 자란 들판"},
+      {"word": "花草", "reading": "화초", "meaning": "꽃이 피는 풀과 화단 식물"},
+      {"word": "野菜", "reading": "야채", "meaning": "밭에서 가꾸는 푸성귀"},
+      {"word": "藥局", "reading": "약국", "meaning": "약을 짓고 파는 곳"}
+    ],
+    "tips": [
+      "연상: 艹는 땅에서 싹 두 포기가 나란히 솟은 그림. 식물 글자의 '지붕'이라 기억하자.",
+      "연상: 艹 머리 글자는 먹고(菜·茶) 꾸미고(花) 고치는(藥) 풀을 먼저 떠올려 보자."
+    ],
+    "confusable": [
+      {"char": "竹", "diff": "⺮은 잎이 아래로 처진 대나무(筆·算), 艹는 싹이 위로 솟은 풀(花·菜)"}
+    ],
+    "expand": "교육용 1800자 중 艹 계열 38자(花·菜·藥…). 식물·약재·음식 글자는 艹로 짐작한다.",
+    "scene": "Two young green grass sprouts rising side by side from dark soil, plain background"
+  },
+  {
+    "no": 118,
+    "char": "竹",
+    "hun_eum": "대 죽",
+    "names": "대죽머리(⺮)·대죽",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "마디 있는 줄기에서 잎이 아래로 늘어진 대나무 두 줄기를 본뜬 글자. 글자 위에 올 때는 ⺮로 줄어 쓰인다.",
+    "variants": [
+      {"form": "⺮", "name": "대죽머리", "where": "글자 위(머리)", "example": "筆"}
+    ],
+    "family": [
+      {"char": "筆", "hun_eum": "붓 필", "why": "대(竹) 자루에 붓을 쥔 손(聿)을 더한 붓"},
+      {"char": "算", "hun_eum": "셈 산", "why": "대(竹)로 만든 산가지로 수를 헤아림"},
+      {"char": "管", "hun_eum": "대롱 관", "why": "대(竹)로 만든 대롱·피리. 官(관)이 소리"},
+      {"char": "節", "hun_eum": "마디 절", "why": "대(竹)의 마디. 卽이 소리를 보탠다"},
+      {"char": "簡", "hun_eum": "대쪽 간", "why": "글을 쓰던 대쪽(竹). 間(간)이 소리"}
+    ],
+    "words": [
+      {"word": "筆記", "reading": "필기", "meaning": "듣거나 읽은 것을 글로 적음"},
+      {"word": "計算", "reading": "계산", "meaning": "수를 헤아려 셈함"},
+      {"word": "簡單", "reading": "간단", "meaning": "복잡하지 않고 단순함"},
+      {"word": "節約", "reading": "절약", "meaning": "아껴서 씀"}
+    ],
+    "tips": [
+      "연상: 종이 전에는 대쪽(簡)에 글을 썼다. 筆·簡·籍·策 모두 대나무 시절의 글 도구다.",
+      "연상: 대나무 제품을 떠올리면 쉽다. 대롱(管)·피리(笛)·젓가락(箸)에 ⺮가 얹힌다."
+    ],
+    "confusable": [
+      {"char": "艸", "diff": "⺮는 아래로 처진 대 잎, 艹는 위로 솟은 풀 싹. 筆은 竹, 花는 艹"}
+    ],
+    "expand": "교육용 1800자 중 竹 계열 18자(筆·算·管…). 대나무 제품·글 도구 글자를 ⺮로 짐작한다.",
+    "scene": "Two bamboo stalks with clear joints and a few slender leaves drooping down, plain background"
+  },
+  {
+    "no": 45,
+    "char": "屮",
+    "hun_eum": "싹날 철",
+    "names": "싹날철",
+    "usage": "archaic",
+    "usage_note": "단독으로는 안 쓰고 艸·屯의 부품으로만 남음",
+    "formation": "상형",
+    "origin": "땅을 뚫고 돋아난 싹을 본뜬 글자. 屮 둘이 艸(풀), 넷이 茻(풀숲)이 된다.",
+    "variants": [],
+    "family": [
+      {"char": "屯", "hun_eum": "진칠 둔", "why": "싹(屮)이 땅을 뚫기 힘든 모양→'진 치다'로 번짐"},
+      {"char": "艸", "hun_eum": "풀 초", "why": "屮 둘이 나란히 놓여 여러 포기의 풀"},
+      {"char": "芻", "hun_eum": "꼴 추", "why": "屮 둘을 勹로 감싼 꼴. 베어 묶은 풀"}
+    ],
+    "words": [
+      {"word": "駐屯", "reading": "주둔", "meaning": "군대가 어느 곳에 머물러 있음"},
+      {"word": "屯田", "reading": "둔전", "meaning": "주둔한 군대가 짓던 농지"}
+    ],
+    "tips": [
+      "연상: 屮 하나는 싹, 둘은 艸(풀), 넷은 茻(풀숲). 싹이 늘수록 풀이 우거진다고 외우자."
+    ],
+    "confusable": [
+      {"char": "出", "diff": "설문은 屮+凵(싹이 나옴)으로 풀지만, 갑골문은 발이 움집을 나서는 꼴이라 본다"}
+    ],
+    "expand": "단독 글자는 드물다. 艸·芻의 부품이자, 屯이 소리인 純·鈍·頓을 읽는 뿌리다.",
+    "scene": "A single small green sprout breaking through dark soil with two tiny leaves, plain background"
+  },
+  {
+    "no": 100,
+    "char": "生",
+    "hun_eum": "날 생",
+    "names": "날생",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "땅 위로 새싹이 돋아 오른 모습을 본뜬 글자. 싹이 '나다'에서 '낳다·살다·날것'으로 뜻이 퍼졌다.",
+    "variants": [],
+    "family": [
+      {"char": "性", "hun_eum": "성품 성", "why": "마음(忄)에 날 때부터(生) 타고난 바탕"},
+      {"char": "姓", "hun_eum": "성씨 성", "why": "여자(女)가 낳은(生) 겨레의 이름. 生은 소리도"},
+      {"char": "星", "hun_eum": "별 성", "why": "晶(별빛)이 日로 줄고, 生이 소리"},
+      {"char": "產", "hun_eum": "낳을 산", "why": "낳다(生). 彥을 줄인 부분이 소리"}
+    ],
+    "words": [
+      {"word": "學生", "reading": "학생", "meaning": "학교에서 배우는 사람"},
+      {"word": "先生", "reading": "선생", "meaning": "먼저 나서 가르치는 사람"},
+      {"word": "生活", "reading": "생활", "meaning": "살아가며 일상을 보냄"},
+      {"word": "誕生", "reading": "탄생", "meaning": "새로 생겨남"}
+    ],
+    "tips": [
+      "연상: 땅 위로 새싹이 쑥. '나다·낳다·살다·날것'을 모두 한 뿌리로 묶어 외우자.",
+      "연상: 性·姓·星·牲·甥은 '생·성' 소리 한 가족. 生이 소리 부수이니 소리부터 읽자."
+    ],
+    "confusable": [
+      {"char": "牛", "diff": "生은 아래 가로획 위에 세로획이 서고, 牛는 세로획이 가로획을 뚫고 내려간다"}
+    ],
+    "expand": "性·姓·星·牲·甥·笙처럼 生이 소리(생·성)인 글자가 많다. 뜻 부수와 함께 읽자.",
+    "scene": "A small green seedling with two leaves pushing up from the soil, plain background"
+  },
+  {
+    "no": 97,
+    "char": "瓜",
+    "hun_eum": "오이 과",
+    "names": "오이과",
+    "usage": "limited",
+    "usage_note": "오이·박 이름 몇 자와 소리 부분으로만 남음",
+    "formation": "상형",
+    "origin": "덩굴 사이에 열매가 달린 오이·박 종류를 본뜬 글자. 가운데 厶 꼴이 열매라고 본다.",
+    "variants": [],
+    "family": [
+      {"char": "孤", "hun_eum": "외로울 고", "why": "아비 없는 아이(子). 瓜(과→고)가 소리"},
+      {"char": "狐", "hun_eum": "여우 호", "why": "짐승(犭) 이름. 瓜(과→호)가 소리"},
+      {"char": "瓢", "hun_eum": "바가지 표", "why": "박(瓜)으로 만든 바가지. 票(표)가 소리"}
+    ],
+    "words": [
+      {"word": "瓜田李下", "reading": "과전이하", "meaning": "오해받을 행동은 삼가라는 말"},
+      {"word": "木瓜", "reading": "모과", "meaning": "향이 좋은 노란 열매"}
+    ],
+    "tips": [
+      "연상: 덩굴 아래 대롱대롱 매달린 오이. 孤·狐·弧의 瓜는 뜻보다 '고·호' 소리 힌트다."
+    ],
+    "confusable": [
+      {"char": "爪", "diff": "爪는 손톱·발톱을 내려다본 모양(爫), 瓜는 덩굴 속에 열매 厶가 있다"}
+    ],
+    "expand": "孤·狐·弧·瓠는 瓜가 소리(고·호). 瓜는 뜻보다 소리 힌트로 3,000자에서 더 자주 만난다.",
+    "scene": "A cucumber hanging from a curling vine with a broad leaf, plain background"
+  },
+  {
+    "no": 179,
+    "char": "韭",
+    "hun_eum": "부추 구",
+    "names": "부추구",
+    "usage": "limited",
+    "usage_note": "부추 한 가지 식물 전용. 韱의 부품으로만 보임",
+    "formation": "상형",
+    "origin": "땅(一) 위에 가는 부추 잎이 무리 지어 돋은 모양. 한 번 심으면 오래(久) 난다 하여 소리가 통한다는 설이 있다.",
+    "variants": [],
+    "family": [
+      {"char": "韱", "hun_eum": "산부추 섬", "why": "산부추. 韭가 뜻 부분이고 나머지는 소리"},
+      {"char": "纖", "hun_eum": "가늘 섬", "why": "가는 실(糸). 韱(섬)이 소리를 맡는다"},
+      {"char": "懺", "hun_eum": "뉘우칠 참", "why": "마음(忄)으로 뉘우침. 韱이 소리"}
+    ],
+    "words": [
+      {"word": "纖維", "reading": "섬유", "meaning": "실처럼 가늘고 긴 물질"},
+      {"word": "懺悔", "reading": "참회", "meaning": "잘못을 뉘우치고 고백함"}
+    ],
+    "tips": [
+      "연상: 非 꼴 잎 아래에 땅(一)을 깔면 부추. 纖·懺은 韭에서 나온 韱이 소리를 준다."
+    ],
+    "confusable": [
+      {"char": "非", "diff": "非(아닐 비)는 두 날개가 마주 선 모양이고, 韭는 그 아래 땅(一)이 깔린다"}
+    ],
+    "expand": "韭 자체는 드물고 韱을 거쳐 纖(가늘 섬)·懺(뉘우칠 참)·籤(제비 첨)로 이어진다.",
+    "scene": "A tuft of long slender flat green chive blades growing upright from soil, plain background"
+  },
+  {
+    "no": 200,
+    "char": "麻",
+    "hun_eum": "삼 마",
+    "names": "삼마",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "집(广) 아래에서 삼 껍질을 벗긴 가닥(林 꼴)을 손질하는 모습이라는 설이 통설이다. 삼(대마)은 삼베의 원료다.",
+    "variants": [],
+    "family": [
+      {"char": "磨", "hun_eum": "갈 마", "why": "돌(石)로 문질러 갊. 麻(마)가 소리"},
+      {"char": "摩", "hun_eum": "문지를 마", "why": "손(手)으로 문지름. 麻(마)가 소리"},
+      {"char": "魔", "hun_eum": "마귀 마", "why": "귀신(鬼) 뜻. 麻는 소리(범어 mara의 음역)"},
+      {"char": "靡", "hun_eum": "쓰러질 미", "why": "쓸려 눕는다는 뜻(非). 麻가 소리"}
+    ],
+    "words": [
+      {"word": "麻布", "reading": "마포", "meaning": "삼 껍질로 짠 베"},
+      {"word": "麻藥", "reading": "마약", "meaning": "감각을 마비시키는 약"},
+      {"word": "麻痺", "reading": "마비", "meaning": "신경·기능이 굳어 감각을 잃음"},
+      {"word": "亞麻", "reading": "아마", "meaning": "줄기 섬유로 리넨을 짜는 풀"}
+    ],
+    "tips": [
+      "연상: 지붕(广) 아래 가닥 둘(林)이 널린 모양. 林(숲)이 아니라 삼 껍질 가닥으로 보자.",
+      "연상: 磨·摩·魔·麻가 모두 '마'. '마' 소리가 나는 글자는 麻를 의심하고 아래 부수로 뜻을 정하자."
+    ],
+    "confusable": [
+      {"char": "摩", "diff": "磨는 石(돌로 갈다), 摩는 手(손으로 문지르다). 소리는 둘 다 '마'"}
+    ],
+    "expand": "磨·摩·魔·靡는 麻가 소리(마·미). 麻는 부수보다 소리 힌트로 더 많이 쓰인다.",
+    "scene": "Tall hemp plants with slender stalks bundled and hung to dry under a simple wooden shed, plain background"
+  },
+  {
+    "no": 115,
+    "char": "禾",
+    "hun_eum": "벼 화",
+    "names": "벼화(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "줄기(木) 위에 이삭(丿)이 무겁게 고개를 숙인 벼의 모습을 본뜬 글자. 곡식 일반을 가리키는 부수로 쓰인다.",
+    "variants": [
+      {"form": "禾", "name": "벼화변", "where": "왼쪽, 끝획이 점으로", "example": "秋"}
+    ],
+    "family": [
+      {"char": "秋", "hun_eum": "가을 추", "why": "곡식(禾)이 불(火)빛으로 익는 철이라는 설"},
+      {"char": "科", "hun_eum": "과목 과", "why": "곡식(禾)을 말(斗)로 되어 등급을 나눔"},
+      {"char": "稅", "hun_eum": "세금 세", "why": "곡식(禾)으로 바치던 세금. 兌(태)가 소리"},
+      {"char": "種", "hun_eum": "씨 종", "why": "곡식(禾)의 씨앗. 重(중)이 소리"},
+      {"char": "稻", "hun_eum": "벼 도", "why": "논에 심는 곡식(禾). 舀(요)가 소리"}
+    ],
+    "words": [
+      {"word": "秋夕", "reading": "추석", "meaning": "음력 팔월 보름, 한가위"},
+      {"word": "稅金", "reading": "세금", "meaning": "나라에 내는 돈"},
+      {"word": "種類", "reading": "종류", "meaning": "어떤 기준으로 나눈 갈래"},
+      {"word": "科學", "reading": "과학", "meaning": "체계적으로 쌓은 지식"}
+    ],
+    "tips": [
+      "연상: 木 위에 삐침(丿)이 얹힌 禾는 이삭이 무거워 고개 숙인 벼. 禾 변이면 곡식 글자다.",
+      "연상: 곡식 이야기로 이어 보자. 씨(種)→벼(稻)→가을(秋)→세금(稅)→과목(科)."
+    ],
+    "confusable": [
+      {"char": "木", "diff": "禾는 木 위에 삐침(丿)이 얹혀 고개 숙인 이삭, 木은 삐침이 없다"}
+    ],
+    "expand": "교육용 1800자 중 禾 계열 19자(秋·科·稅…). 곡식·세금·시간 글자를 禾 변으로 짐작한다.",
+    "scene": "A single ripe rice stalk bowing under heavy grain heads, roots in soil, plain background"
+  },
+  {
+    "no": 119,
+    "char": "米",
+    "hun_eum": "쌀 미",
+    "names": "쌀미(변)",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "벼 이삭에서 떨어진 낟알이 가운데 줄기 둘레로 흩어진 모양을 본뜬 글자라고 본다. 껍질을 벗긴 곡식 알맹이, 쌀을 뜻한다.",
+    "variants": [],
+    "family": [
+      {"char": "粉", "hun_eum": "가루 분", "why": "쌀(米)을 나누어(分) 잘게 빻은 가루"},
+      {"char": "精", "hun_eum": "정할 정", "why": "쌀(米)을 쓿어 깨끗이 가림. 靑(청)이 소리"},
+      {"char": "糖", "hun_eum": "엿 당", "why": "쌀(米)로 만든 엿. 唐(당)이 소리"},
+      {"char": "糧", "hun_eum": "양식 량", "why": "곡식(米)을 되어(量) 쌓아 둔 양식"},
+      {"char": "粧", "hun_eum": "단장할 장", "why": "쌀(米)가루를 발라 꾸밈. 庄(장)이 소리"}
+    ],
+    "words": [
+      {"word": "白米", "reading": "백미", "meaning": "깨끗이 찧은 흰쌀"},
+      {"word": "玄米", "reading": "현미", "meaning": "겉겨만 벗긴 쌀"},
+      {"word": "食糧", "reading": "식량", "meaning": "먹고 살 곡식"},
+      {"word": "精密", "reading": "정밀", "meaning": "아주 자세하고 빈틈이 없음"}
+    ],
+    "tips": [
+      "연상: 十자 줄기 위아래로 낟알이 튀는 모양. 木 위에 점 둘이 얹히면 쌀알이 떨어지는 米다.",
+      "연상: 米 변은 쌀·가루·엿·양식. 粉·糖·糧처럼 곡식을 가공해 먹는 글자를 떠올리자."
+    ],
+    "confusable": [
+      {"char": "木", "diff": "米는 木 위에 점 둘(丷)이 얹힌 꼴. 점이 없으면 나무 木"}
+    ],
+    "expand": "교육용 1800자 중 米 계열 7자(粉·精·糖…)는 곡식·가공식품 뜻. 3,000자에선 粥·粹·糊 등을 읽는다.",
+    "scene": "A small heap of white rice grains scattered from a ripe rice panicle onto a wooden tray, plain background"
+  },
+  {
+    "no": 199,
+    "char": "麥",
+    "hun_eum": "보리 맥",
+    "names": "보리맥",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "보리 이삭 그림 來가 '오다'로 쓰이게 되자, 발(夊)을 더해 보리 麥을 따로 만들었다는 설이 있다.",
+    "variants": [],
+    "family": [
+      {"char": "麵", "hun_eum": "국수 면", "why": "밀(麥)을 빻아 만든 국수. 面(면)이 소리"},
+      {"char": "麴", "hun_eum": "누룩 국", "why": "보리·밀(麥)로 띄운 누룩. 匊(국)이 소리"},
+      {"char": "麩", "hun_eum": "밀기울 부", "why": "밀(麥)을 빻고 남은 껍질. 夫(부)가 소리"},
+      {"char": "麪", "hun_eum": "밀가루 면", "why": "밀(麥)을 빻은 가루. 丏(면)이 소리"}
+    ],
+    "words": [
+      {"word": "麥酒", "reading": "맥주", "meaning": "보리 맥아로 빚은 술"},
+      {"word": "小麥", "reading": "소맥", "meaning": "밀"},
+      {"word": "麥芽", "reading": "맥아", "meaning": "보리에 싹을 틔운 것, 엿기름"}
+    ],
+    "tips": [
+      "연상: 來 아래 발(夊)이 달린 모양은 겨울에 보리를 발로 밟아 주던 '보리밟기'를 떠올려 보자.",
+      "연상: 麥 변 글자는 가루·발효 음식으로 끝난다. 麵=麥+面, 麴=麥+匊으로 묶자."
+    ],
+    "confusable": [
+      {"char": "來", "diff": "來는 원래 보리 이삭 그림. 아래에 발(夊)을 붙이면 보리 麥이 된다"}
+    ],
+    "expand": "麥은 麵(국수 면)·麴(누룩 국)·麩(밀기울 부)처럼 가루·발효 글자의 부수다.",
+    "scene": "A golden barley stalk with a drooping ear of bearded grain standing tall in a field, plain background"
+  },
+  {
+    "no": 202,
+    "char": "黍",
+    "hun_eum": "기장 서",
+    "names": "기장서",
+    "usage": "limited",
+    "usage_note": "기장 재배가 줄어 낱말도 드묾",
+    "formation": "회의",
+    "origin": "禾 아래에 물기(氺)를 더해 찰기 있는 기장을 나타냈다는 설이 있다. 설문은 형성자로 본다.",
+    "variants": [],
+    "family": [
+      {"char": "黏", "hun_eum": "끈끈할 점", "why": "끈끈한 기장(黍). 占(점)이 소리"},
+      {"char": "黎", "hun_eum": "검을 려", "why": "黍가 뜻 부분이라고 본다. 黎明에 쓰임"}
+    ],
+    "words": [
+      {"word": "黍稷", "reading": "서직", "meaning": "기장과 피, 곡식 전체"},
+      {"word": "黍粟", "reading": "서속", "meaning": "기장과 조 같은 잡곡"}
+    ],
+    "tips": [
+      "연상: 禾 아래에 人과 氺(水)가 붙은 꼴. '물기 머금어 끈끈한 곡식'으로 외워 보자."
+    ],
+    "confusable": [],
+    "expand": "黏(끈끈할 점)·黎(검을 려)에 남아 있다. 黍를 보면 '끈끈한 곡식'을 떠올리자.",
+    "scene": "A drooping panicle of golden millet with many small round grains on a thin stalk, plain background"
+  },
+  {
+    "no": 151,
+    "char": "豆",
+    "hun_eum": "콩 두",
+    "names": "콩두",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "뚜껑과 굽이 달린 높은 제기(그릇)를 본뜬 글자. 제사에 고기·젓갈을 담던 그릇이다. 콩 뜻은 소리가 같아 빌려 쓴 가차로 본다.",
+    "variants": [],
+    "family": [
+      {"char": "豐", "hun_eum": "풍년 풍", "why": "제기(豆)에 제물이 가득 담긴 풍성함"},
+      {"char": "登", "hun_eum": "오를 등", "why": "제기(豆)를 받들고 발(癶)로 오른다는 설"},
+      {"char": "頭", "hun_eum": "머리 두", "why": "머리(頁) 뜻. 豆(두)가 소리"},
+      {"char": "短", "hun_eum": "짧을 단", "why": "화살(矢)로 길이를 잼. 豆가 소리"},
+      {"char": "痘", "hun_eum": "천연두 두", "why": "병(疒). 콩알 같은 발진, 豆가 소리"}
+    ],
+    "words": [
+      {"word": "豆腐", "reading": "두부", "meaning": "콩을 갈아 굳힌 음식"},
+      {"word": "大豆", "reading": "대두", "meaning": "콩"},
+      {"word": "綠豆", "reading": "녹두", "meaning": "빈대떡·숙주의 재료인 콩"},
+      {"word": "豆乳", "reading": "두유", "meaning": "콩을 갈아 짠 음료"}
+    ],
+    "tips": [
+      "연상: 뚜껑·몸통·굽이 보이는 높은 접시. 제사상 그릇이 '콩'이 된 사연으로 기억하자.",
+      "연상: 頭·短·痘는 豆가 소리(두·단·두). 콩과 무관하니 소리 힌트로 읽는다."
+    ],
+    "confusable": [
+      {"char": "豈", "diff": "豈는 윗부분이 山 꼴이고 북(壴)에서 나왔다는 설이 있어, 제기 豆와 뜻이 무관하다"}
+    ],
+    "expand": "豐·登은 제기 뜻, 頭·短·痘는 소리. 교육용 1800자 중 豆 부수는 3자뿐이나 계열은 넓다.",
+    "scene": "A tall pedestal bowl with a flat lid and a stem foot, a few round beans resting beside it, plain background"
+  },
+  {
+    "no": 184,
+    "char": "食",
+    "hun_eum": "밥 식",
+    "names": "밥식(변)·먹을식변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "음식 담은 굽 달린 그릇(皀) 위에 뚜껑 또는 벌린 입(亼)이 놓인 모양이라는 설이 통설이다. 밥그릇과 입이 합쳐 '밥·먹다'가 되었다.",
+    "variants": [
+      {"form": "飠", "name": "밥식변", "where": "왼쪽(변)", "example": "飯"}
+    ],
+    "family": [
+      {"char": "飯", "hun_eum": "밥 반", "why": "밥(飠). 反(반)이 소리"},
+      {"char": "飮", "hun_eum": "마실 음", "why": "입 벌려(欠) 마시는 음식(飠)"},
+      {"char": "飽", "hun_eum": "배부를 포", "why": "배불리 먹음(飠). 包(포)가 소리"},
+      {"char": "養", "hun_eum": "기를 양", "why": "먹여(食) 기름. 羊(양)이 소리"},
+      {"char": "館", "hun_eum": "객사 관", "why": "손님을 먹이고 재우던 집(飠). 官이 소리"}
+    ],
+    "words": [
+      {"word": "食事", "reading": "식사", "meaning": "끼니로 음식을 먹음"},
+      {"word": "飮食", "reading": "음식", "meaning": "먹고 마시는 것"},
+      {"word": "食堂", "reading": "식당", "meaning": "밥을 파는 가게"},
+      {"word": "外食", "reading": "외식", "meaning": "집 밖에서 사 먹음"}
+    ],
+    "tips": [
+      "연상: 뚜껑(人) 아래 밥그릇(皀)이 놓인 모습을 그려 보자. 왼쪽에 서면 날씬한 飠가 된다.",
+      "연상: 飠 변은 먹고 마시고(飯·飮) 배부르고(飽) 주리는(飢·餓) 일, 먹는 곳(館)이다."
+    ],
+    "confusable": [
+      {"char": "良", "diff": "食은 아래가 점 없는 밥그릇(皀), 良은 맨 위에 점(丶)이 있다"}
+    ],
+    "expand": "교육용 1800자 중 食 계열 10자(飯·飮·館…). 먹는 일·음식·식당 글자를 飠로 짐작한다.",
+    "scene": "A bowl of steaming cooked rice with a domed lid lifted off, on a small pedestal tray, plain background"
+  },
+  {
+    "no": 197,
+    "char": "鹵",
+    "hun_eum": "소금밭 로",
+    "names": "소금밭로",
+    "usage": "limited",
+    "usage_note": "소금·짠맛 글자 몇 개에만 남은 부수",
+    "formation": "상형",
+    "origin": "소금을 거두는 짠 땅, 또는 소금 알갱이가 든 자루를 본뜬 글자라는 설이 있다. 설문은 소금 모양을 그렸다고 풀었다.",
+    "variants": [],
+    "family": [
+      {"char": "鹽", "hun_eum": "소금 염", "why": "소금(鹵). 監(감)이 소리를 맡는다"},
+      {"char": "鹹", "hun_eum": "짤 함", "why": "소금(鹵)처럼 짬. 咸(함)이 소리"},
+      {"char": "鹺", "hun_eum": "소금 차", "why": "소금(鹵). 差(차)가 소리"},
+      {"char": "鹻", "hun_eum": "소금기 감", "why": "소금기(鹵). 兼(겸→감)이 소리"}
+    ],
+    "words": [
+      {"word": "食鹽", "reading": "식염", "meaning": "먹는 소금"},
+      {"word": "鹽田", "reading": "염전", "meaning": "바닷물로 소금을 만드는 밭"},
+      {"word": "鹽分", "reading": "염분", "meaning": "소금기"},
+      {"word": "鹹水", "reading": "함수", "meaning": "소금기가 많은 짠물"}
+    ],
+    "tips": [
+      "연상: 자루(囗) 안에 소금알이 가득한 모양. 鹽·鹹은 모두 짜다는 느낌으로 묶어 외우자.",
+      "연상: 일상에서는 鹽(소금 염)만 읽으면 된다. 鹹·鹺는 '소금·짜다'로 뜻만 짐작하자."
+    ],
+    "confusable": [
+      {"char": "西", "diff": "鹵와 西는 닮았지만 별개의 글자. 鹵는 소금알이 든 자루, 西는 새 둥지라는 설"}
+    ],
+    "expand": "鹽(소금 염)·鹹(짤 함)·鹺·鹻처럼 소금·짠맛·염분 글자. 일상에선 鹽만 알아도 충분하다.",
+    "scene": "Shallow seaside salt pans with white salt crystals raked into small mounds under bright sun, plain background"
+  },
+  {
+    "no": 186,
+    "char": "香",
+    "hun_eum": "향기 향",
+    "names": "향기향",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "회의",
+    "origin": "설문은 기장(黍)에 달다(甘)를 합친 글자로 보아, 곡식 익는 달콤한 내음을 뜻한다고 풀었다. 해서에서는 禾와 日 꼴로 굳었다.",
+    "variants": [],
+    "family": [
+      {"char": "馨", "hun_eum": "향기 형", "why": "멀리 퍼지는 향기. 殸(경→형)이 소리"},
+      {"char": "馥", "hun_eum": "향기 복", "why": "그윽한 향기(香). 复(복)이 소리"},
+      {"char": "馝", "hun_eum": "향기로울 필", "why": "짙은 향기(香). 必(필)이 소리"},
+      {"char": "馣", "hun_eum": "향기 암", "why": "풍기는 향기(香). 奄(엄→암)이 소리"}
+    ],
+    "words": [
+      {"word": "香水", "reading": "향수", "meaning": "몸이나 옷에 뿌리는 향 액체"},
+      {"word": "香氣", "reading": "향기", "meaning": "좋은 냄새"},
+      {"word": "香辛料", "reading": "향신료", "meaning": "맛과 향을 돋우는 양념"},
+      {"word": "焚香", "reading": "분향", "meaning": "향을 피움"}
+    ],
+    "tips": [
+      "연상: 禾(곡식) 아래 日(따뜻한 해)라고 보면 '햇볕에 익는 곡식의 구수한 냄새'다.",
+      "연상: 香은 낱글자로 익히고, 馨·馥·馝는 '향기'라는 뜻의 형제 글자로만 알아 두자."
+    ],
+    "confusable": [
+      {"char": "季", "diff": "아래가 해(日)면 향기 香, 아이(子)면 막내·철을 뜻하는 季"}
+    ],
+    "expand": "香 부수는 馨(향기 형)·馥(향기 복)처럼 향기를 뜻하는 글자뿐이다. 香水·香氣로 익히자.",
+    "scene": "Wisps of fragrant steam curling up from a freshly cut sheaf of golden grain in warm sunlight, plain background"
+  },
+  {
+    "no": 164,
+    "char": "酉",
+    "hun_eum": "닭 유",
+    "names": "닭유·술유변",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "상형",
+    "origin": "목이 좁고 몸통이 불룩한 술 항아리를 본뜬 글자. 열두 띠의 '닭'은 소리를 빌린 가차라서, 酉 계열 글자는 닭이 아니라 술·발효와 이어진다.",
+    "variants": [],
+    "family": [
+      {"char": "酒", "hun_eum": "술 주", "why": "술독(酉)에 담긴 물(氵) 같은 액체, 술"},
+      {"char": "酌", "hun_eum": "따를 작", "why": "술(酉)을 국자(勺)로 떠서 따름"},
+      {"char": "醉", "hun_eum": "취할 취", "why": "술(酉)을 한도 끝(卒)까지 마셔 취함"},
+      {"char": "醫", "hun_eum": "의원 의", "why": "약으로 쓴 술(酉). 殹(예)가 소리"},
+      {"char": "酸", "hun_eum": "실 산", "why": "식초(酉)의 신맛. 夋(준)이 소리"}
+    ],
+    "words": [
+      {"word": "飮酒", "reading": "음주", "meaning": "술을 마심"},
+      {"word": "醫師", "reading": "의사", "meaning": "병을 고치는 전문 직업인"},
+      {"word": "酸素", "reading": "산소", "meaning": "호흡·연소에 필요한 기체"},
+      {"word": "配達", "reading": "배달", "meaning": "물건을 가져다 전함"}
+    ],
+    "tips": [
+      "알아 두기: 酉가 '닭'인 것은 가차일 뿐이다. 술독 그림임을 알면 酉 계열이 한 줄로 읽힌다.",
+      "연상: 술독 가운데 가로획은 '술이 찬 높이'. 술·발효·약이 이어진다(酒·醬·酵·醫)."
+    ],
+    "confusable": [
+      {"char": "西", "diff": "둘 다 아래가 막혔다. 酉는 안쪽에 가로획이 있어 술이 찬 독, 西는 없다"}
+    ],
+    "expand": "교육용 1800자 중 酉 계열 7자(酒·醉·醫…). 술·발효 음식·약 글자를 酉가 알려 준다(酸·醬·酵).",
+    "scene": "A tall-necked ceramic wine jar with a narrow mouth and a rounded body, plain background"
+  },
+  {
+    "no": 192,
+    "char": "鬯",
+    "hun_eum": "울창주 창",
+    "names": "울창주창",
+    "usage": "archaic",
+    "usage_note": "울창주는 고대 제사 술. 현대엔 鬱 속에만 남음",
+    "formation": "상형",
+    "origin": "그릇에 향초와 곡물을 넣어 빚은, 제사용 향기로운 술 울창주를 본뜬 글자라는 설이 통설이다.",
+    "variants": [],
+    "family": [
+      {"char": "鬱", "hun_eum": "답답할 울", "why": "울금 향초를 찧어 술(鬯)에 담근 것이라는 설"},
+      {"char": "鬰", "hun_eum": "답답할 울", "why": "鬱을 간략히 쓴 옛 꼴. 같은 뜻·같은 소리"}
+    ],
+    "words": [
+      {"word": "鬱蒼", "reading": "울창", "meaning": "나무가 빽빽이 푸르게 우거짐"},
+      {"word": "憂鬱", "reading": "우울", "meaning": "근심에 잠겨 마음이 답답함"}
+    ],
+    "tips": [
+      "연상: 향 짙은 술 기운이 꽉 들어찬 모양에서 '빽빽함·답답함'(鬱)으로 이어졌다고 외우자."
+    ],
+    "confusable": [],
+    "expand": "단독으로는 안 쓰이고 憂鬱·鬱蒼의 鬱 속에 남았다. 鬱을 읽는 열쇠가 곧 鬯이다.",
+    "scene": "An ancient bronze wine vessel filled with golden aromatic liquor, a ladle resting inside, soft steam rising, plain background"
+  },
+  {
+    "no": 99,
+    "char": "甘",
+    "hun_eum": "달 감",
+    "names": "달감",
+    "usage": "modern",
+    "usage_note": "",
+    "formation": "지사",
+    "origin": "입(口) 안에 한 획(一)을 넣어 입에 머금은 맛있는 것을 나타낸 글자. 단맛이 좋은 맛의 대표가 되어 '달다'가 되었다.",
+    "variants": [],
+    "family": [
+      {"char": "甚", "hun_eum": "심할 심", "why": "달콤함(甘)을 짝(匹) 지어 즐김→지나침이라는 설"},
+      {"char": "甜", "hun_eum": "달 첨", "why": "혀(舌)로 느끼는 단(甘) 맛"},
+      {"char": "柑", "hun_eum": "귤 감", "why": "단 열매가 열리는 나무(木). 甘이 소리도"},
+      {"char": "紺", "hun_eum": "감색 감", "why": "붉은 기 도는 푸른 실(糸). 甘이 소리"},
+      {"char": "某", "hun_eum": "아무 모", "why": "나무(木)의 단·신 열매, 매실의 옛 글자라는 설"}
+    ],
+    "words": [
+      {"word": "甘草", "reading": "감초", "meaning": "단맛 나는 한약재"},
+      {"word": "甘受", "reading": "감수", "meaning": "고통을 달게 받아들임"},
+      {"word": "甘味料", "reading": "감미료", "meaning": "단맛을 내는 첨가물"},
+      {"word": "極甚", "reading": "극심", "meaning": "정도가 매우 심함"}
+    ],
+    "tips": [
+      "연상: 입(口) 안에 사탕 한 알(一)이 들어 있는 그림으로 외우면 '달다'가 바로 나온다.",
+      "연상: 柑·紺·酣은 甘이 소리라 '감'으로 읽는다. 甚(심)은 소리 규칙에서 벗어난 예외."
+    ],
+    "confusable": [
+      {"char": "其", "diff": "其 윗부분은 甘 꼴이지만 키(箕) 모양일 뿐, 단맛과 무관하다"}
+    ],
+    "expand": "甘은 뜻(달다)과 소리(감)로 두루 쓰인다. 柑·紺·酣·疳 등 3,000자의 '감' 글자로 이어진다.",
+    "scene": "A smiling open mouth with a single golden honey drop resting on the tongue, plain background"
+  }
+]
