@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "d4-envious",
+    "en": "envious",
+    "ipa": "[énviəs]",
+    "pos": "형",
+    "meanings": [
+      "부러운",
+      "선망하는"
+    ],
+    "example_en": "I'm envious of him, as he has a plan for his future dream.",
+    "example_ko": "나는 그가 장래희망에 대한 계획을 가지고 있어서 부럽다.",
+    "day": 4,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-vice",
+    "en": "vice",
+    "ipa": "[vais]",
+    "pos": "형/명",
+    "meanings": [
+      "부의",
+      "대리의",
+      "범죄",
+      "악"
+    ],
+    "example_en": "The board recommended me for vice president.",
+    "example_ko": "이사회는 나를 부사장으로 추천했다.",
+    "day": 4,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-architect",
+    "en": "architect",
+    "ipa": "[ɑ́:rkətèkt]",
+    "pos": "명",
+    "meanings": [
+      "건축가",
+      "설계자"
+    ],
+    "example_en": "Giorgio Vasari, an architect and writer, was born in Arezzo.",
+    "example_ko": "건축가이자 작가인 조르조 바사리는 아레초에서 태어났다.",
+    "day": 4,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-relevant",
+    "en": "relevant",
+    "ipa": "[réləvənt]",
+    "pos": "형",
+    "meanings": [
+      "관련된",
+      "적절한"
+    ],
+    "example_en": "Make sure you highlight your relevant work experience on your résumé.",
+    "example_ko": "반드시 당신은 이력서에서 당신의 관련된 업무 경험을 강조하세요.",
+    "day": 4,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-enthusiasm",
+    "en": "enthusiasm",
+    "ipa": "[inθú:ziæzm]",
+    "pos": "명",
+    "meanings": [
+      "열정",
+      "열의",
+      "감격"
+    ],
+    "example_en": "Her enthusiasm for ballet made her practice the moves hundreds of times.",
+    "example_ko": "발레에 대한 그녀의 열정은 그녀가 그 동작들을 수백 번 연습하게 만들었다.",
+    "day": 4,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-desirable",
+    "en": "desirable",
+    "ipa": "[dizáiərəbl]",
+    "pos": "형",
+    "meanings": [
+      "바람직한",
+      "매력 있는",
+      "탐나는"
+    ],
+    "example_en": "It is desirable that people keep trying even after a failure.",
+    "example_ko": "실패 후에도 사람들은 계속 노력하는 것은 바람직하다.",
+    "day": 4,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-dismiss",
+    "en": "dismiss",
+    "ipa": "[dismís]",
+    "pos": "동",
+    "meanings": [
+      "해고하다",
+      "해산시키다"
+    ],
+    "example_en": "This letter is to confirm that you will be dismissed from the company.",
+    "example_ko": "이 편지는 당신이 회사에서 해고될 것임을 확인하기 위한 것이다.",
+    "day": 4,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-competent",
+    "en": "competent",
+    "ipa": "[kɑ́:mpətənt]",
+    "pos": "형",
+    "meanings": [
+      "유능한",
+      "능숙한"
+    ],
+    "example_en": "The managers judge employees as competent or incompetent.",
+    "example_ko": "그 관리자들은 직원들을 유능하거나 무능하다고 판단한다.",
+    "day": 4,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-memorize",
+    "en": "memorize",
+    "ipa": "[méməràiz]",
+    "pos": "동",
+    "meanings": [
+      "외우다",
+      "암기하다"
+    ],
+    "example_en": "The arrangement by category will help you to memorize the store's layout.",
+    "example_ko": "카테고리별 배열은 당신이 매장의 배치를 외우는 데 도움이 될 것이다.",
+    "day": 4,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-fix",
+    "en": "fix",
+    "ipa": "[fiks]",
+    "pos": "동",
+    "meanings": [
+      "고치다",
+      "(날짜, 시간 등을) 정하다"
+    ],
+    "example_en": "His job was to look into the pipe and fix the leak. / The upper stone is turned to mill the grain while the lower stone is fixed. / We need to fix the date of the employee picnic.",
+    "example_ko": "그의 일은 파이프를 들여다보고 누수를 고치는 것이었다. / 위쪽의 돌은 곡식을 빻기 위해 돌려지고 더 아랫돌은 고정되어 있다. / 우리는 직원 야유회 날짜를 정해야 한다.",
+    "day": 4,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-26 001.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d4-presentation",
+    "en": "presentation",
+    "ipa": "[prèzəntéiʃən]",
+    "pos": "명",
+    "meanings": [
+      "발표",
+      "제출"
+    ],
+    "example_en": "We don't have enough time to practice before the presentation.",
+    "example_ko": "우리는 발표 전에 연습할 충분한 시간이 없다.",
+    "day": 4,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-accomplish",
+    "en": "accomplish",
+    "ipa": "[əkɑ́:mpliʃ]",
+    "pos": "동",
+    "meanings": [
+      "해내다",
+      "성취하다"
+    ],
+    "example_en": "Focus on one task at a time, and you'll accomplish each task better.",
+    "example_ko": "한 번에 하나의 일에 집중해라, 그러면 당신은 각각의 일을 더 잘 해낼 것이다.",
+    "day": 4,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-convince",
+    "en": "convince",
+    "ipa": "[kənvíns]",
+    "pos": "동",
+    "meanings": [
+      "설득하다",
+      "확신시키다",
+      "납득시키다"
+    ],
+    "example_en": "Suji convinced me to wait in line for over twenty minutes.",
+    "example_ko": "Suji는 내가 20분 넘게 줄을 서서 기다리도록 설득했다.",
+    "day": 4,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-audience",
+    "en": "audience",
+    "ipa": "[ɔ́:diəns]",
+    "pos": "명",
+    "meanings": [
+      "청중",
+      "시청자"
+    ],
+    "example_en": "He performed wonderful card tricks in front of a huge audience.",
+    "example_ko": "그는 수많은 청중 앞에서 멋진 카드 묘기를 선보였다.",
+    "day": 4,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-wage",
+    "en": "wage",
+    "ipa": "[weidʒ]",
+    "pos": "명",
+    "meanings": [
+      "임금",
+      "급료"
+    ],
+    "example_en": "At most chains, employee wages are set by local managers.",
+    "example_ko": "대부분의 체인점에서, 직원 임금은 지점 매니저에 의해 책정된다.",
+    "day": 4,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-previous",
+    "en": "previous",
+    "ipa": "[prí:viəs]",
+    "pos": "형",
+    "meanings": [
+      "이전의",
+      "바로 앞의"
+    ],
+    "example_en": "Her previous position was sales manager.",
+    "example_ko": "그녀의 이전 직위는 영업 관리자였다.",
+    "day": 4,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-spend",
+    "en": "spend",
+    "ipa": "[spend]",
+    "pos": "동",
+    "meanings": [
+      "(시간, 돈 등을) 들이다",
+      "쓰다"
+    ],
+    "example_en": "You need to spend more time practicing.",
+    "example_ko": "당신은 연습하는 데 더 많은 시간을 들일 필요가 있다.",
+    "day": 4,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-distinguish",
+    "en": "distinguish",
+    "ipa": "[distíŋgwiʃ]",
+    "pos": "동",
+    "meanings": [
+      "구분하다",
+      "식별하다"
+    ],
+    "example_en": "Psychologists distinguish between good stress and bad stress.",
+    "example_ko": "심리학자들은 좋은 스트레스와 나쁜 스트레스를 구분한다.",
+    "day": 4,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-former",
+    "en": "former",
+    "ipa": "[fɔ́:rmər]",
+    "pos": "형",
+    "meanings": [
+      "전의",
+      "과거의"
+    ],
+    "example_en": "Winston Churchill, the former British prime minister, was an amateur painter.",
+    "example_ko": "전 영국 수상인 윈스턴 처칠은 아마추어 화가였다.",
+    "day": 4,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d4-formal",
+    "en": "formal",
+    "ipa": "[fɔ́:rməl]",
+    "pos": "",
+    "meanings": [
+      "공식적인"
+    ],
+    "example_en": "Casual clothes such as jeans and T-shirts are unsuitable for formal occasions.",
+    "example_ko": "청바지와 티셔츠와 같은 캐주얼한 옷은 공식적인 행사에는 적합하지 않다.",
+    "day": 4,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "low",
+    "meanings_inferred": true
+  },
+  {
+    "id": "d4-familiar",
+    "en": "familiar",
+    "ipa": "[fəmíliər]",
+    "pos": "형",
+    "meanings": [
+      "익숙한",
+      "친숙한"
+    ],
+    "example_en": "For the most part, we like things that are familiar to us.",
+    "example_ko": "대부분, 우리는 우리에게 익숙한 것들을 좋아한다.",
+    "day": 4,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-spread",
+    "en": "spread",
+    "ipa": "[spred]",
+    "pos": "동/명",
+    "meanings": [
+      "퍼뜨리다",
+      "펼치다",
+      "확산",
+      "전파"
+    ],
+    "example_en": "The employee who spread the rumor was fired.",
+    "example_ko": "그 소문을 퍼뜨린 직원은 해고되었다.",
+    "day": 4,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-divide",
+    "en": "divide",
+    "ipa": "[diváid]",
+    "pos": "동",
+    "meanings": [
+      "나누다",
+      "분할하다",
+      "분류하다"
+    ],
+    "example_en": "Photographers divide their frames into three-by-three sections.",
+    "example_ko": "사진작가들은 그들의 프레임을 3x3 섹션으로 나눈다.",
+    "day": 4,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-retire",
+    "en": "retire",
+    "ipa": "[ritáiər]",
+    "pos": "동",
+    "meanings": [
+      "은퇴하다",
+      "퇴직하다"
+    ],
+    "example_en": "Alex retired from the company that he had spent 35 years working at.",
+    "example_ko": "Alex는 그가 근무하며 35년을 보냈던 회사에서 은퇴했다.",
+    "day": 4,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-vision",
+    "en": "vision",
+    "ipa": "[víʒən]",
+    "pos": "명",
+    "meanings": [
+      "시력",
+      "시야",
+      "환상"
+    ],
+    "example_en": "A baby's vision has not developed enough to focus on the screen.",
+    "example_ko": "아기의 시력은 화면에 집중할 만큼 충분히 발달하지 않았다.",
+    "day": 4,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-obstacle",
+    "en": "obstacle",
+    "ipa": "[ɑ́:bstəkl]",
+    "pos": "명",
+    "meanings": [
+      "장애물",
+      "장애",
+      "방해물"
+    ],
+    "example_en": "Bill encountered many obstacles that delayed his promotion.",
+    "example_ko": "Bill은 그의 승진을 지연시키는 많은 장애물에 부딪혔다.",
+    "day": 4,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-contrary",
+    "en": "contrary",
+    "ipa": "[kɑ́:ntreri]",
+    "pos": "형",
+    "meanings": [
+      "반대인",
+      "다른"
+    ],
+    "example_en": "Contrary to popular belief, multitasking only slows you down.",
+    "example_ko": "일반적인 생각과 반대로, 멀티태스킹은 당신을 느리게만 할 뿐이다.",
+    "day": 4,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-arrange",
+    "en": "arrange",
+    "ipa": "[əréindʒ]",
+    "pos": "동",
+    "meanings": [
+      "준비하다",
+      "정렬하다",
+      "조정하다"
+    ],
+    "example_en": "After correcting the picture, the painter arranged a second preview.",
+    "example_ko": "그림을 수정한 후에, 화가는 두 번째 시연을 준비했다.",
+    "day": 4,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-attempt",
+    "en": "attempt",
+    "ipa": "[ətémpt]",
+    "pos": "동/명",
+    "meanings": [
+      "시도하다",
+      "시도",
+      "기도"
+    ],
+    "example_en": "The athlete will attempt to set a new Olympic record.",
+    "example_ko": "그 선수는 올림픽 신기록을 세우기 위해 시도할 것이다.",
+    "day": 4,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-board",
+    "en": "board",
+    "ipa": "[bɔ:rd]",
+    "pos": "명/동",
+    "meanings": [
+      "판",
+      "판자",
+      "타다",
+      "승선하다",
+      "게시판"
+    ],
+    "example_en": "Look at that menu board decorated with flowers. He was the first to board the bus in the morning. I put the poster up on the board. She's in an editorial board meeting at the moment.",
+    "example_ko": "꽃으로 장식된 메뉴판을 보세요. 그는 아침에 버스에 탄 첫 번째 사람이었다. 나는 게시판에 포스터를 붙였다. 그녀는 지금 편집국 회의에 참석 중이다.",
+    "day": 4,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d4-career",
+    "en": "career",
+    "ipa": "[kəríər]",
+    "pos": "명",
+    "meanings": [
+      "경력",
+      "직장 생활",
+      "직업"
+    ],
+    "example_en": "Unfortunately, a car accident forced her to end her career.",
+    "example_ko": "불행하게도, 자동차 사고는 그녀의 경력이 끝을 맺게 만들었다.",
+    "day": 4,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-skill",
+    "en": "skill",
+    "ipa": "[skil]",
+    "pos": "명",
+    "meanings": [
+      "기량",
+      "기술"
+    ],
+    "example_en": "Creative thinking is a skill that we can improve.",
+    "example_ko": "창의적인 사고는 우리가 발전시킬 수 있는 기량이다.",
+    "day": 4,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-task",
+    "en": "task",
+    "ipa": "[tæsk]",
+    "pos": "명",
+    "meanings": [
+      "일",
+      "과업"
+    ],
+    "example_en": "A job search is not a passive task.",
+    "example_ko": "구직 활동은 수동적인 일이 아니다.",
+    "day": 4,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-tend",
+    "en": "tend",
+    "ipa": "[tend]",
+    "pos": "동",
+    "meanings": [
+      "~하는 경향이 있다"
+    ],
+    "example_en": "Successful people tend to keep a good bedtime routine.",
+    "example_ko": "성공한 사람들은 건강한 취침 시간 루틴을 지키는 경향이 있다.",
+    "day": 4,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-position",
+    "en": "position",
+    "ipa": "[pəzíʃən]",
+    "pos": "명",
+    "meanings": [
+      "직책",
+      "자리",
+      "위치"
+    ],
+    "example_en": "All applicants for the position will receive a prompt reply.",
+    "example_ko": "그 직책의 모든 지원자들은 즉각적인 회신을 받을 것이다.",
+    "day": 4,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-hire",
+    "en": "hire",
+    "ipa": "[haiər]",
+    "pos": "동",
+    "meanings": [
+      "고용하다",
+      "쓰다"
+    ],
+    "example_en": "A grandmother hired someone to help with gardening chores.",
+    "example_ko": "한 할머니는 정원 가꾸는 일을 도울 누군가를 고용했다.",
+    "day": 4,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-quit",
+    "en": "quit",
+    "ipa": "[kwit]",
+    "pos": "동",
+    "meanings": [
+      "그만두다"
+    ],
+    "example_en": "Carrie quit her old job because she was recruited by a rival company.",
+    "example_ko": "Carrie는 경쟁사에 채용되었기 때문에 예전 직장을 그만두었다.",
+    "day": 4,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-proud",
+    "en": "proud",
+    "ipa": "[praud]",
+    "pos": "형",
+    "meanings": [
+      "자부심이 강한",
+      "자랑스러운"
+    ],
+    "example_en": "The woman, encouraged by people's responses, is proud of her work.",
+    "example_ko": "사람들의 반응에 용기가 북돋아진 그 여자는 자신의 일에 자부심이 강하다.",
+    "day": 4,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-labor",
+    "en": "labor",
+    "ipa": "[léibər]",
+    "pos": "명",
+    "meanings": [
+      "노동",
+      "업무",
+      "분만"
+    ],
+    "example_en": "Employees must be fairly compensated for their labor.",
+    "example_ko": "직원들은 그들의 노동에 대해 공정하게 보상되어야 한다.",
+    "day": 4,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d4-label",
+    "en": "label",
+    "ipa": "[léibəl]",
+    "pos": "",
+    "meanings": [
+      "표시",
+      "라벨"
+    ],
+    "example_en": "",
+    "example_ko": "",
+    "day": 4,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "low",
+    "meanings_inferred": true
+  },
+  {
+    "id": "d3-capital",
+    "en": "capital",
+    "ipa": "[kǽpətl]",
+    "pos": "명",
+    "meanings": [
+      "수도",
+      "자본금"
+    ],
+    "example_en": "Our next destination is Canberra, the capital city of Australia.",
+    "example_ko": "우리의 다음 목적지는 호주의 수도인 캔버라이다.",
+    "day": 3,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-absolute",
+    "en": "absolute",
+    "ipa": "[ǽbsəlùːt]",
+    "pos": "형",
+    "meanings": [
+      "절대적인",
+      "완전한",
+      "확고한"
+    ],
+    "example_en": "Traditionally, FIFA allowed the referees absolute authority over the administration of the game.",
+    "example_ko": "전통적으로, FIFA는 심판들에게 경기의 운영에 대한 절대적인 권한을 허용했다.",
+    "day": 3,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-anticipate",
+    "en": "anticipate",
+    "ipa": "[æntísəpèit]",
+    "pos": "동",
+    "meanings": [
+      "예상하다",
+      "예측하다"
+    ],
+    "example_en": "You will be faced with problems that you didn't anticipate.",
+    "example_ko": "당신은 당신이 예상하지 않았던 문제들에 직면하게 될 것이다.",
+    "day": 3,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-leisure",
+    "en": "leisure",
+    "ipa": "[líːʒər]",
+    "pos": "명",
+    "meanings": [
+      "여가",
+      "레저"
+    ],
+    "example_en": "People with sufficient leisure time tend to be relaxed and happy.",
+    "example_ko": "충분한 여가 시간을 가진 사람들은 여유롭고 행복한 경향이 있다.",
+    "day": 3,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d3-undergo",
+    "en": "undergo",
+    "ipa": "[ʌ̀ndərgóu]",
+    "pos": "동",
+    "meanings": [
+      "받다",
+      "겪다",
+      "경험하다"
+    ],
+    "example_en": "Emergency workers should undergo a counseling process after traumatic events.",
+    "example_ko": "응급 요원들은 외상적 사건 이후에 상담 과정을 받아야 한다.",
+    "day": 3,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-spare",
+    "en": "spare",
+    "ipa": "[spɛər]",
+    "pos": "형/동",
+    "meanings": [
+      "여가의",
+      "남는",
+      "여분의",
+      "(시간, 돈 등을) 내어 주다"
+    ],
+    "example_en": "He paints in his spare time as a hobby.",
+    "example_ko": "그는 취미로 여가 시간에 그림을 그린다.",
+    "day": 3,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-aquarium",
+    "en": "aquarium",
+    "ipa": "[əkwɛ́əriəm]",
+    "pos": "명",
+    "meanings": [
+      "수족관"
+    ],
+    "example_en": "I'd like to buy tickets for the aquarium.",
+    "example_ko": "저는 수족관 티켓을 구매하고 싶어요.",
+    "day": 3,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-applaud",
+    "en": "applaud",
+    "ipa": "[əplɔ́ːd]",
+    "pos": "동",
+    "meanings": [
+      "갈채를 보내다",
+      "박수를 치다"
+    ],
+    "example_en": "She applauded the passionate performance.",
+    "example_ko": "그녀는 열정적인 공연에 갈채를 보냈다.",
+    "day": 3,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-insurance",
+    "en": "insurance",
+    "ipa": "[inʃúərəns]",
+    "pos": "명",
+    "meanings": [
+      "보험",
+      "보험금"
+    ],
+    "example_en": "Do you know if my insurance will cover the repairs?",
+    "example_ko": "당신은 제 보험이 수리비를 보장해 줄지 아나요?",
+    "day": 3,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-return",
+    "en": "return",
+    "ipa": "[ritə́ːrn]",
+    "pos": "동/명",
+    "meanings": [
+      "반납하다",
+      "되돌아오다",
+      "답례",
+      "귀환",
+      "수익"
+    ],
+    "example_en": "I'm on my way to the library to return some books.",
+    "example_ko": "나는 몇몇 책을 반납하러 도서관에 가는 길이다.",
+    "day": 3,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d3-reserve",
+    "en": "reserve",
+    "ipa": "[rizə́ːrv]",
+    "pos": "동/명",
+    "meanings": [
+      "예약하다",
+      "남겨두다",
+      "비축",
+      "예비"
+    ],
+    "example_en": "I'd like to reserve tickets for the game between the Tigers and the Lions.",
+    "example_ko": "저는 타이거즈와 라이온즈 간의 경기 티켓을 예약하고 싶어요.",
+    "day": 3,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-wrap",
+    "en": "wrap",
+    "ipa": "[ræp]",
+    "pos": "동/명",
+    "meanings": [
+      "포장하다",
+      "싸다",
+      "덮개",
+      "포장지"
+    ],
+    "example_en": "I'm going to wrap the box with shiny paper.",
+    "example_ko": "나는 반짝이는 종이로 상자를 포장할 것이다.",
+    "day": 3,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-occasion",
+    "en": "occasion",
+    "ipa": "[əkéiʒən]",
+    "pos": "명",
+    "meanings": [
+      "경우",
+      "기회",
+      "행사",
+      "의식"
+    ],
+    "example_en": "People take pictures mostly on special occasions, such as weddings and graduations.",
+    "example_ko": "사람들은 주로 결혼식과 졸업식 같은 특별한 경우에 사진을 찍는다.",
+    "day": 3,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-allow",
+    "en": "allow",
+    "ipa": "[əláu]",
+    "pos": "동",
+    "meanings": [
+      "허락하다",
+      "용납하다"
+    ],
+    "example_en": "My parents didn't allow me to go skiing.",
+    "example_ko": "부모님은 내가 스키 타러 가는 것을 허락하지 않으셨다.",
+    "day": 3,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-ensure",
+    "en": "ensure",
+    "ipa": "[inʃúər]",
+    "pos": "동",
+    "meanings": [
+      "반드시 ~하도록 하다",
+      "확실하게 하다"
+    ],
+    "example_en": "All travelers should ensure they have adequate travel insurance.",
+    "example_ko": "모든 여행자들은 반드시 적절한 여행 보험에 가입하도록 해야 한다.",
+    "day": 3,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-agent",
+    "en": "agent",
+    "ipa": "[éidʒənt]",
+    "pos": "명",
+    "meanings": [
+      "(대리) 판매 업체",
+      "대리인",
+      "중개상"
+    ],
+    "example_en": "She walked over to the ticket agent and offered to take a later flight.",
+    "example_ko": "그녀는 티켓 판매 업체에 걸어가서 나중의 비행기를 타겠다고 말했다.",
+    "day": 3,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-argue",
+    "en": "argue",
+    "ipa": "[ɑ́ːrgjuː]",
+    "pos": "동",
+    "meanings": [
+      "주장하다",
+      "말다툼하다"
+    ],
+    "example_en": "Some people argue that admission to museums should be free.",
+    "example_ko": "일부 사람들은 박물관 입장료가 무료여야 한다고 주장한다.",
+    "day": 3,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-confirm",
+    "en": "confirm",
+    "ipa": "[kənfə́ːrm]",
+    "pos": "동",
+    "meanings": [
+      "확인하다",
+      "확정하다"
+    ],
+    "example_en": "I'm here to confirm my reservation for a flight to Singapore next week.",
+    "example_ko": "저는 다음 주 싱가포르행 항공편 예약을 확인하기 위해 왔어요.",
+    "day": 3,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-wonder",
+    "en": "wonder",
+    "ipa": "[wʌ́ndər]",
+    "pos": "동/명",
+    "meanings": [
+      "궁금해하다",
+      "놀라움",
+      "경이"
+    ],
+    "example_en": "I wonder if I can join your conversation club.",
+    "example_ko": "제가 당신의 회화 동아리에 가입할 수 있는지 궁금해요.",
+    "day": 3,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d3-wander",
+    "en": "wander",
+    "ipa": "[wɑ́ːndər]",
+    "pos": "동",
+    "meanings": [
+      "돌아다니다"
+    ],
+    "example_en": "Wandering around at night is especially dangerous.",
+    "example_ko": "밤에 여기저기 돌아다니는 것은 특히 위험하다.",
+    "day": 3,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "low",
+    "meanings_inferred": true
+  },
+  {
+    "id": "d3-pack",
+    "en": "pack",
+    "ipa": "[pæk]",
+    "pos": "동",
+    "meanings": [
+      "짐을 싸다",
+      "포장하다"
+    ],
+    "example_en": "I will help you pack for the camping trip.",
+    "example_ko": "나는 네가 캠핑 여행을 위해 짐을 싸는 것을 도와줄 것이다.",
+    "day": 3,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-host",
+    "en": "host",
+    "ipa": "[houst]",
+    "pos": "동/명",
+    "meanings": [
+      "주최하다",
+      "진행하다",
+      "주인",
+      "주최자"
+    ],
+    "example_en": "The Natural History Museum hosts birthday parties for children ages four to twelve.",
+    "example_ko": "자연사 박물관은 4세에서 12세의 어린이들을 위한 생일 파티를 주최한다.",
+    "day": 3,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-private",
+    "en": "private",
+    "ipa": "[práivət]",
+    "pos": "형",
+    "meanings": [
+      "개인의",
+      "사적인",
+      "사립의"
+    ],
+    "example_en": "Some youth hostels have rooms with a private bathroom.",
+    "example_ko": "일부 유스호스텔에는 개인 욕실이 딸린 객실들이 있다.",
+    "day": 3,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-craft",
+    "en": "craft",
+    "ipa": "[kræft]",
+    "pos": "명/동",
+    "meanings": [
+      "공예(품)",
+      "수공예",
+      "정교하게 만들다"
+    ],
+    "example_en": "They developed their craft skills over generations.",
+    "example_ko": "그들은 세대에 걸쳐 공예 기술을 발전시켰다.",
+    "day": 3,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-post",
+    "en": "post",
+    "ipa": "[poust]",
+    "pos": "동/명",
+    "meanings": [
+      "게시하다",
+      "발송하다",
+      "우편",
+      "우체통"
+    ],
+    "example_en": "We will select the top 10 amazing pets and post them online.",
+    "example_ko": "우리는 상위 10마리의 놀라운 반려동물을 선정하여 그들을 온라인에 게시할 것이다.",
+    "day": 3,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d3-relieve",
+    "en": "relieve",
+    "ipa": "[rilí:v]",
+    "pos": "동",
+    "meanings": [
+      "풀다",
+      "완화시키다"
+    ],
+    "example_en": "Taking a trip is a great way to relieve stress.",
+    "example_ko": "여행을 가는 것은 스트레스를 푸는 좋은 방법이다.",
+    "day": 3,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-practice",
+    "en": "practice",
+    "ipa": "[prǽktis]",
+    "pos": "동/명",
+    "meanings": [
+      "연습하다",
+      "연습",
+      "관행"
+    ],
+    "example_en": "I often practice the guitar with my dad.",
+    "example_ko": "나는 종종 아빠와 함께 기타를 연습한다.",
+    "day": 3,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-souvenir",
+    "en": "souvenir",
+    "ipa": "[sù:vəníər]",
+    "pos": "명",
+    "meanings": [
+      "기념품",
+      "선물"
+    ],
+    "example_en": "You can buy various kinds of gifts at the souvenir shop.",
+    "example_ko": "당신은 기념품 가게에서 다양한 종류의 선물을 살 수 있다.",
+    "day": 3,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-decorate",
+    "en": "decorate",
+    "ipa": "[dékərèit]",
+    "pos": "동",
+    "meanings": [
+      "꾸미다",
+      "장식하다"
+    ],
+    "example_en": "I think this blog will be helpful when we decorate our room.",
+    "example_ko": "나는 우리가 우리 방을 꾸밀 때 이 블로그가 도움이 될 것이라고 생각한다.",
+    "day": 3,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-book",
+    "en": "book",
+    "ipa": "[buk]",
+    "pos": "동/명",
+    "meanings": [
+      "예약하다",
+      "책",
+      "서적",
+      "도서"
+    ],
+    "example_en": "",
+    "example_ko": "",
+    "day": 3,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 007.jpeg",
+    "confidence": "low"
+  },
+  {
+    "id": "d3-journey",
+    "en": "journey",
+    "ipa": "[dʒə́:rni]",
+    "pos": "명",
+    "meanings": [
+      "여행",
+      "여정",
+      "이동"
+    ],
+    "example_en": "We went to Kangerlussuaq, the final destination of our journey.",
+    "example_ko": "우리는 우리 여행의 최종 목적지인 Kangerlussuaq에 갔다.",
+    "day": 3,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-theater",
+    "en": "theater",
+    "ipa": "[θí:ətər]",
+    "pos": "명",
+    "meanings": [
+      "극장",
+      "영화관"
+    ],
+    "example_en": "Once you get into the theater, you have to be quiet all the time.",
+    "example_ko": "일단 극장에 들어가면, 당신은 항상 조용해야 한다.",
+    "day": 3,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-fee",
+    "en": "fee",
+    "ipa": "[fi:]",
+    "pos": "명",
+    "meanings": [
+      "요금",
+      "수수료"
+    ],
+    "example_en": "Souvenirs are included in the admission fee.",
+    "example_ko": "기념품은 입장 요금에 포함된다.",
+    "day": 3,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-prepare",
+    "en": "prepare",
+    "ipa": "[pripɛ́ər]",
+    "pos": "동",
+    "meanings": [
+      "준비하다",
+      "대비하다"
+    ],
+    "example_en": "They prepared some food for the party.",
+    "example_ko": "그들은 파티를 위해 약간의 음식을 준비했다.",
+    "day": 3,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-surprised",
+    "en": "surprised",
+    "ipa": "[sərpráizd]",
+    "pos": "형",
+    "meanings": [
+      "놀란",
+      "놀라는"
+    ],
+    "example_en": "Many people would probably be surprised that stress can benefit your body.",
+    "example_ko": "아마도 많은 사람들은 스트레스가 우리의 몸에 이로울 수 있다는 것에 놀랄 것이다.",
+    "day": 3,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-receive",
+    "en": "receive",
+    "ipa": "[risí:v]",
+    "pos": "동",
+    "meanings": [
+      "받다",
+      "얻다"
+    ],
+    "example_en": "Ticket holders will receive a free drink coupon.",
+    "example_ko": "티켓 소지자는 무료 음료 쿠폰을 받을 것이다.",
+    "day": 3,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-nervous",
+    "en": "nervous",
+    "ipa": "[nə́:rvəs]",
+    "pos": "형",
+    "meanings": [
+      "긴장한",
+      "불안해 하는",
+      "신경의"
+    ],
+    "example_en": "I was nervous because I had never traveled alone.",
+    "example_ko": "나는 혼자 여행해 본 적이 전혀 없어서 긴장했다.",
+    "day": 3,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-stage",
+    "en": "stage",
+    "ipa": "[steidʒ]",
+    "pos": "명/동",
+    "meanings": [
+      "무대",
+      "단계",
+      "시기",
+      "상연하다",
+      "기획하다"
+    ],
+    "example_en": "At the stage door, the girl asked the violinist for his autograph.",
+    "example_ko": "무대 출입구에서, 그 소녀는 바이올리니스트에게 그의 사인을 요청했다.",
+    "day": 3,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-vacation",
+    "en": "vacation",
+    "ipa": "[veikéiʃən]",
+    "pos": "명",
+    "meanings": [
+      "방학",
+      "휴가"
+    ],
+    "example_en": "I'm considering taking swimming lessons during the summer vacation.",
+    "example_ko": "나는 여름 방학 동안 수영 레슨을 받는 것을 고려하고 있다.",
+    "day": 3,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d3-vocation",
+    "en": "vocation",
+    "ipa": "[voukéiʃən]",
+    "pos": "명",
+    "meanings": [
+      "직업",
+      "천직",
+      "소명"
+    ],
+    "example_en": "Achieving financial success is often dependent on one's vocation.",
+    "example_ko": "",
+    "day": 3,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 008.jpeg",
+    "confidence": "low"
+  }
+]

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>학습 자료 목차 · docs</title>
-<meta name="description" content="docs 폴더의 HTML 학습 자료 11개를 분야별로 정리한 목차입니다. 인체 장기 모형, KSTAR 토카막, 자동차 공장, 조선소 모형, 항공기 조립 공장, 카메라 모듈 공장, 일차함수 칠판 강의, 타원곡선과 Ed25519 칠판 강의, 손자병법 칠판 강의, 양자물리학 칠판 강의, 한자 부수 박살내기 읽기 앱.">
+<meta name="description" content="docs 폴더의 HTML 학습 자료 12개를 분야별로 정리한 목차입니다. 인체 장기 모형, KSTAR 토카막, 자동차 공장, 조선소 모형, 항공기 조립 공장, 카메라 모듈 공장, 일차함수 칠판 강의, 타원곡선과 Ed25519 칠판 강의, 손자병법 칠판 강의, 양자물리학 칠판 강의, 한자 부수 박살내기 읽기 앱, 영어 단어 퀴즈 게임.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23111e3b'/%3E%3Cpath d='M16 4v24' stroke='%2312773d' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%23f6f9fb' stroke='%23ba4a00' stroke-width='3'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <style>
@@ -27,6 +27,7 @@
   --eng:#ba4a00;  --eng-ink:#8d3700;
   --math:#0064be; --math-ink:#004d9a;
   --hum:#a8234f;  --hum-ink:#82183a;
+  --lang:#6a3fc0; --lang-ink:#52309a;
   --ease:cubic-bezier(.16,1,.3,1);
   --sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR","Nanum Barun Gothic",system-ui,sans-serif;
   --display:"Station",var(--sans);
@@ -83,7 +84,7 @@ a{color:inherit;text-underline-offset:.22em}
 .cat:hover{background:color-mix(in srgb,var(--c) 10%,var(--panel))}
 .cat[aria-pressed="true"]{border-color:var(--c);background:#fff;font-weight:700}
 .cat__n{font-size:.875rem;color:var(--muted)}
-.cat--sci{--c:var(--sci)}.cat--eng{--c:var(--eng)}.cat--math{--c:var(--math)}.cat--hum{--c:var(--hum)}
+.cat--sci{--c:var(--sci)}.cat--eng{--c:var(--eng)}.cat--math{--c:var(--math)}.cat--hum{--c:var(--hum)}.cat--lang{--c:var(--lang)}
 .status{margin:18px 0 0;font-size:.875rem;line-height:1.55;color:var(--ink-2);min-height:1.55em}
 @media (max-width:959px){
   .cats{display:flex;flex-wrap:wrap;gap:8px}
@@ -104,6 +105,7 @@ a{color:inherit;text-underline-offset:.22em}
 .line--eng{--c:var(--eng);--c-ink:var(--eng-ink)}
 .line--math{--c:var(--math);--c-ink:var(--math-ink)}
 .line--hum{--c:var(--hum);--c-ink:var(--hum-ink)}
+.line--lang{--c:var(--lang);--c-ink:var(--lang-ink)}
 .line::before{content:"";position:absolute;z-index:0;left:calc(var(--rc) - 5px);top:var(--rc);bottom:18px;width:10px;border-radius:5px;background:var(--c)}
 .line::after{content:"";position:absolute;z-index:0;left:calc(var(--rc) - 15px);bottom:12px;width:30px;height:6px;border-radius:3px;background:var(--c)}
 .line__head{position:relative;z-index:1;display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;min-height:calc(var(--rc)*2)}
@@ -199,11 +201,12 @@ code{font:.8125rem/1.55 var(--mono);color:var(--ink);overflow-wrap:anywhere;word
     </form>
     <h2 class="tools__h tools__h--cats" id="cats-h">분야</h2>
     <div class="cats" role="group" aria-labelledby="cats-h">
-      <button type="button" class="cat cat--all" data-cat="all" aria-pressed="true"><span class="roundel roundel--s" aria-hidden="true">전</span><span>전체</span><span class="cat__n">11</span></button>
+      <button type="button" class="cat cat--all" data-cat="all" aria-pressed="true"><span class="roundel roundel--s" aria-hidden="true">전</span><span>전체</span><span class="cat__n">12</span></button>
       <button type="button" class="cat cat--sci" data-cat="sci" aria-pressed="false"><span class="roundel roundel--s" aria-hidden="true">과</span><span>과학</span><span class="cat__n">3</span></button>
       <button type="button" class="cat cat--eng" data-cat="eng" aria-pressed="false"><span class="roundel roundel--s" aria-hidden="true">공</span><span>기술·공학</span><span class="cat__n">4</span></button>
       <button type="button" class="cat cat--math" data-cat="math" aria-pressed="false"><span class="roundel roundel--s" aria-hidden="true">수</span><span>수학</span><span class="cat__n">2</span></button>
       <button type="button" class="cat cat--hum" data-cat="hum" aria-pressed="false"><span class="roundel roundel--s" aria-hidden="true">인</span><span>역사·인문</span><span class="cat__n">2</span></button>
+      <button type="button" class="cat cat--lang" data-cat="lang" aria-pressed="false"><span class="roundel roundel--s" aria-hidden="true">영</span><span>어학·게임</span><span class="cat__n">1</span></button>
     </div>
     <p class="status" role="status" aria-live="polite" data-status></p>
   </section>
@@ -388,6 +391,29 @@ code{font:.8125rem/1.55 var(--mono);color:var(--ink);overflow-wrap:anywhere;word
             <div><dt>언어</dt><dd>한국어</dd></div>
             <div><dt>크기</dt><dd>약 13 MB</dd></div>
             <div><dt>경로</dt><dd><code id="p-hanja">hanja/<wbr>hanja-radicals.html</code></dd></div>
+          </dl>
+        </li>
+      </ol>
+    </section>
+
+    <section class="line line--lang" id="line-lang" aria-labelledby="h-lang" style="--n:4">
+      <header class="line__head">
+        <span class="roundel" aria-hidden="true">영</span>
+        <h2 id="h-lang">어학·게임</h2>
+        <p class="line__count">자료 <span data-count>1</span>개</p>
+      </header>
+      <ol class="stops">
+        <li class="stop" data-cat="lang" style="--i:0">
+          <div class="stop__main">
+            <h3 class="stop__name"><a href="english_exam/english-quiz.html" aria-describedby="p-eq">영어 단어 퀴즈<svg class="i go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></h3>
+            <p class="stop__sub">뜻 5문제 + 빈칸 5문제, 9개 이상 맞히면 100 로벅스</p>
+            <p class="stop__sum">교재 사진에서 읽어 낸 단어로 만든 어린이용 영어 단어 퀴즈입니다. Day 묶음을 고르고 별명을 적은 뒤, 한국어 뜻에 맞는 영어 단어 5문제와 세 문장 지문의 빈칸에 맞는 단어 5문제를 차례로 풉니다. 정답을 맞히면 다마고치 같은 캐릭터가 축하하고, 9개 이상 맞히면 가족 쿠폰 번호가 나와요.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>형식</dt><dd>퀴즈 게임 · 10문제 · 5지선다</dd></div>
+            <div><dt>언어</dt><dd>한국어 · English</dd></div>
+            <div><dt>크기</dt><dd>약 0.5 MB</dd></div>
+            <div><dt>경로</dt><dd><code id="p-eq">english_exam/<wbr>english-quiz.html</code></dd></div>
           </dl>
         </li>
       </ol>

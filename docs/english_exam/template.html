@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="__CSP__">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1b2a6b">
+<meta name="description" content="알을 키우며 푸는 영어 단어 퀴즈. 뜻을 보고 영어 단어 고르기, 빈칸에 알맞은 단어 고르기. 인터넷 없이 열려요.">
+<title>알 키우기 영어 단어 퀴즈</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<a class="skip" href="#game">본문으로 건너뛰기</a>
+<header class="sky" id="sky" role="region" aria-label="100 로벅스를 받은 친구들 소식">
+  <div class="sky-row">
+    <div class="sky-track" id="skyTrack" aria-hidden="true"></div>
+    <button type="button" class="sky-pause" id="skyPause">멈춤</button>
+  </div>
+  <p class="sky-cap" id="skyCap">이 기기에서 받은 기록만 보여요 (최근 20개까지)</p>
+  <p class="sr" id="skySr"></p>
+</header>
+<div class="stage">
+  <main class="device" id="device">
+    <h1 class="brand">알 키우기 영어 단어 퀴즈</h1>
+    <div class="toolbar" id="toolbar"></div>
+    <section id="game" tabindex="-1" aria-label="퀴즈 화면"></section>
+  </main>
+  <p class="foot">기록과 쿠폰은 이 기기(이 브라우저)에만 저장돼요. 인터넷이 없어도 열려요.</p>
+</div>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<dialog id="coupon" class="dlg" aria-labelledby="cpKo"></dialog>
+<dialog id="checker" class="dlg" aria-labelledby="ckTitle"></dialog>
+<noscript><p class="foot">이 퀴즈는 JavaScript가 필요해요. 브라우저 설정에서 JavaScript를 켜 주세요.</p></noscript>
+<script id="data" type="application/json">__DATA__</script>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

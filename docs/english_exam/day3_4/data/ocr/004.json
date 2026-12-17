@@ -1,0 +1,170 @@
+[
+  {
+    "no": 1,
+    "day": 4,
+    "en": "career",
+    "ipa": "[kəríər]",
+    "pos": "명",
+    "meanings": ["경력", "직장 생활", "직업"],
+    "example_en": "Unfortunately, a car accident forced her to end her career.",
+    "example_ko": "불행하게도, 자동차 사고는 그녀의 경력이 끝을 맺게 만들었다.",
+    "related": [
+      {"en": "profession", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.34, DAY 04 section ① (circled 1)"
+  },
+  {
+    "no": 2,
+    "day": 4,
+    "en": "skill",
+    "ipa": "[skil]",
+    "pos": "명",
+    "meanings": ["기량", "기술"],
+    "example_en": "Creative thinking is a skill that we can improve.",
+    "example_ko": "창의적인 사고는 우리가 발전시킬 수 있는 기량이다.",
+    "related": [
+      {"en": "skilled", "ko": "숙련된"},
+      {"en": "skillful", "ko": "능숙한"},
+      {"en": "technique", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.34, DAY 04 section ①"
+  },
+  {
+    "no": 3,
+    "day": 4,
+    "en": "task",
+    "ipa": "[tæsk]",
+    "pos": "명",
+    "meanings": ["일", "과업"],
+    "example_en": "A job search is not a passive task.",
+    "example_ko": "구직 활동은 수동적인 일이 아니다.",
+    "related": [
+      {"en": "job", "ko": ""},
+      {"en": "assignment", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.34, DAY 04 section ①. TIPS task와 관련된 표현들: task force (특정한 문제를 해결하기 위한) 대책 위원회, 프로젝트 팀 / perform a task 업무를 수행하다"
+  },
+  {
+    "no": 4,
+    "day": 4,
+    "en": "tend",
+    "ipa": "[tend]",
+    "pos": "동",
+    "meanings": ["~하는 경향이 있다"],
+    "example_en": "Successful people tend to keep a good bedtime routine.",
+    "example_ko": "성공한 사람들은 건강한 취침 시간 루틴을 지키는 경향이 있다.",
+    "related": [
+      {"en": "tendency", "ko": "경향, 성향"},
+      {"en": "incline", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.34, DAY 04 section ①. 'routine'의 첫 글자가 반사로 약간 가려졌으나 한글(루틴)과 일치"
+  },
+  {
+    "no": 5,
+    "day": 4,
+    "en": "position",
+    "ipa": "[pəzíʃən]",
+    "pos": "명",
+    "meanings": ["직책", "자리", "위치"],
+    "example_en": "All applicants for the position will receive a prompt reply.",
+    "example_ko": "그 직책의 모든 지원자들은 즉각적인 회신을 받을 것이다.",
+    "related": [
+      {"en": "job", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.34, DAY 04 section ①"
+  },
+  {
+    "no": 6,
+    "day": 4,
+    "en": "hire",
+    "ipa": "[haiər]",
+    "pos": "동",
+    "meanings": ["고용하다", "쓰다"],
+    "example_en": "A grandmother hired someone to help with gardening chores.",
+    "example_ko": "한 할머니는 정원 가꾸는 일을 도울 누군가를 고용했다.",
+    "related": [
+      {"en": "employ", "ko": ""},
+      {"en": "fire", "ko": "해고하다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.35, DAY 04 section ①. fire는 반의어 표시(⊟)"
+  },
+  {
+    "no": 7,
+    "day": 4,
+    "en": "quit",
+    "ipa": "[kwit]",
+    "pos": "동",
+    "meanings": ["그만두다"],
+    "example_en": "Carrie quit her old job because she was recruited by a rival company.",
+    "example_ko": "Carrie는 경쟁사에 채용되었기 때문에 예전 직장을 그만두었다.",
+    "related": [
+      {"en": "stop", "ko": ""},
+      {"en": "resign", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.35, DAY 04 section ①"
+  },
+  {
+    "no": 8,
+    "day": 4,
+    "en": "proud",
+    "ipa": "[praud]",
+    "pos": "형",
+    "meanings": ["자부심이 강한", "자랑스러운"],
+    "example_en": "The woman, encouraged by people's responses, is proud of her work.",
+    "example_ko": "사람들의 반응에 용기가 북돋아진 그 여자는 자신의 일에 자부심이 강하다.",
+    "related": [
+      {"en": "proudly", "ko": "자랑스럽게"},
+      {"en": "pride", "ko": "자부심, 긍지"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.35, DAY 04 section ①. TIPS proud처럼 전치사 of와 함께 쓰이는 관용 표현들: be full of ~으로 가득 차 있다 / be short of ~이 부족하다 / be capable of ~을 할 수 있다"
+  },
+  {
+    "no": 9,
+    "day": 4,
+    "en": "labor",
+    "ipa": "[léibər]",
+    "pos": "명",
+    "meanings": ["노동", "업무", "분만"],
+    "example_en": "Employees must be fairly compensated for their labor.",
+    "example_ko": "직원들은 그들의 노동에 대해 공정하게 보상되어야 한다.",
+    "related": [
+      {"en": "laborer", "ko": "노동자"},
+      {"en": "laborious", "ko": "힘든"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "high",
+    "note": "p.35, DAY 04 section ①, 혼동어(VS label). laborer/laborious 옆 뜻은 반사광으로 약간 흐림"
+  },
+  {
+    "no": 10,
+    "day": 4,
+    "en": "label",
+    "ipa": "[léibəl]",
+    "pos": "",
+    "meanings": [],
+    "example_en": "",
+    "example_ko": "",
+    "related": [
+      {"en": "tag", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 004.jpeg",
+    "confidence": "low",
+    "note": "p.35, DAY 04 section ①, 혼동어(VS labor). 이 항목은 뒷면 글자 비침+빛 반사로 대부분 읽을 수 없음. 읽힌 조각만: 뜻줄 '[표시, 라… (불명) …, …표시', 예문 'Label every… (불명) …'s full name and class.', 번역 '모든 물건에 당신의 … (불명) … 학급의 라벨을 붙이세요.', 관련어 'tag, ma?k(불명)'. 품사 상자도 명/동 구별 불가. 원문 확인 필요"
+  }
+]

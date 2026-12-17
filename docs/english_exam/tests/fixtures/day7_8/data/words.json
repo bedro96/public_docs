@@ -1,0 +1,8 @@
+[
+  {"id": "d7-01-bark", "en": "bark", "pos": "동", "meanings": ["짖다"], "example_en": "The dog began to bark at the mailman.", "example_ko": "개가 우편배달부를 보고 짖기 시작했다.", "day": 7, "no": 1},
+  {"id": "d7-02-fur", "en": "fur", "pos": "명", "meanings": ["털"], "example_en": "The cat has soft white fur.", "example_ko": "그 고양이는 부드러운 흰 털을 가졌다.", "day": 7, "no": 2},
+  {"id": "d7-03-feed", "en": "feed", "pos": "동", "meanings": ["먹이를 주다"], "example_en": "I feed the fish every morning.", "example_ko": "나는 매일 아침 물고기에게 먹이를 준다.", "day": 7, "no": 3},
+  {"id": "d7-04-nest", "en": "nest", "pos": "명", "meanings": ["둥지"], "example_en": "A bird built a nest in the tree.", "example_ko": "새가 나무에 둥지를 지었다.", "day": 8, "no": 1},
+  {"id": "d7-05-tail", "en": "tail", "pos": "명", "meanings": ["꼬리"], "example_en": "The puppy wagged its tail.", "example_ko": "강아지가 꼬리를 흔들었다.", "day": 8, "no": 2},
+  {"id": "d7-06-paw", "en": "paw", "pos": "명", "meanings": ["(동물의) 발"], "example_en": "The bear lifted its paw.", "example_ko": "곰이 발을 들어 올렸다.", "day": 8, "no": 3}
+]

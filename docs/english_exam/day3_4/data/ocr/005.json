@@ -1,0 +1,164 @@
+[
+  {
+    "no": 1,
+    "day": 3,
+    "en": "capital",
+    "ipa": "[kǽpətl]",
+    "pos": "명",
+    "meanings": ["수도", "자본금"],
+    "example_en": "Our next destination is Canberra, the capital city of Australia.",
+    "example_ko": "우리의 다음 목적지는 호주의 수도인 캔버라이다.",
+    "related": [
+      {"en": "capitalist", "ko": "자본주의자"},
+      {"en": "capitalism", "ko": "자본주의"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 2,
+    "day": 3,
+    "en": "absolute",
+    "ipa": "[ǽbsəlùːt]",
+    "pos": "형",
+    "meanings": ["절대적인", "완전한", "확고한"],
+    "example_en": "Traditionally, FIFA allowed the referees absolute authority over the administration of the game.",
+    "example_ko": "전통적으로, FIFA는 심판들에게 경기의 운영에 대한 절대적인 권한을 허용했다.",
+    "related": [
+      {"en": "absolutely", "ko": "전적으로"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 3,
+    "day": 3,
+    "en": "anticipate",
+    "ipa": "[æntísəpèit]",
+    "pos": "동",
+    "meanings": ["예상하다", "예측하다"],
+    "example_en": "You will be faced with problems that you didn't anticipate.",
+    "example_ko": "당신은 당신이 예상하지 않았던 문제들에 직면하게 될 것이다.",
+    "related": [
+      {"en": "anticipation", "ko": "예상"},
+      {"en": "expect", "ko": ""},
+      {"en": "predict", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": "expect, predict는 유의어(⊖) 표시."
+  },
+  {
+    "no": 4,
+    "day": 3,
+    "en": "leisure",
+    "ipa": "[líːʒər]",
+    "pos": "명",
+    "meanings": ["여가", "레저"],
+    "example_en": "People with sufficient leisure time tend to be relaxed and happy.",
+    "example_ko": "충분한 여가 시간을 가진 사람들은 여유롭고 행복한 경향이 있다.",
+    "related": [
+      {"en": "leisurely", "ko": "한가한, 여유로운"},
+      {"en": "recreation", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "medium",
+    "note": "예문의 'be'와 한국어 번역 끝 '있다.'가 뒷면 비침 때문에 일부 흐림(문맥상 읽음). recreation은 유의어(⊖) 표시."
+  },
+  {
+    "no": 5,
+    "day": 3,
+    "en": "undergo",
+    "ipa": "[ʌ̀ndərgóu]",
+    "pos": "동",
+    "meanings": ["받다", "겪다", "경험하다"],
+    "example_en": "Emergency workers should undergo a counseling process after traumatic events.",
+    "example_ko": "응급 요원들은 외상적 사건 이후에 상담 과정을 받아야 한다.",
+    "related": [
+      {"en": "receive", "ko": ""},
+      {"en": "experience", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": "receive, experience는 유의어(⊖) 표시. TIPS: undergo a checkup 건강 진단을 받다 / undergo treatment 치료를 받다."
+  },
+  {
+    "no": 6,
+    "day": 3,
+    "en": "spare",
+    "ipa": "[spɛər]",
+    "pos": "형/동",
+    "meanings": ["여가의", "남는", "여분의", "(시간, 돈 등을) 내어 주다"],
+    "example_en": "He paints in his spare time as a hobby.",
+    "example_ko": "그는 취미로 여가 시간에 그림을 그린다.",
+    "related": [
+      {"en": "extra", "ko": ""},
+      {"en": "additional", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": "형 뜻: 여가의, 남는, 여분의 / 동 뜻: (시간, 돈 등을) 내어 주다. extra, additional은 유의어(⊖) 표시."
+  },
+  {
+    "no": 7,
+    "day": 3,
+    "en": "aquarium",
+    "ipa": "[əkwɛ́əriəm]",
+    "pos": "명",
+    "meanings": ["수족관"],
+    "example_en": "I'd like to buy tickets for the aquarium.",
+    "example_ko": "저는 수족관 티켓을 구매하고 싶어요.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 8,
+    "day": 3,
+    "en": "applaud",
+    "ipa": "[əplɔ́ːd]",
+    "pos": "동",
+    "meanings": ["갈채를 보내다", "박수를 치다"],
+    "example_en": "She applauded the passionate performance.",
+    "example_ko": "그녀는 열정적인 공연에 갈채를 보냈다.",
+    "related": [
+      {"en": "clap", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": "뜻 '갈채를 / 박수를'의 조사 '를'은 책에서 검은 강조 칸으로 인쇄됨(를로 읽음). clap은 유의어(⊖) 표시."
+  },
+  {
+    "no": 9,
+    "day": 3,
+    "en": "insurance",
+    "ipa": "[inʃúərəns]",
+    "pos": "명",
+    "meanings": ["보험", "보험금"],
+    "example_en": "Do you know if my insurance will cover the repairs?",
+    "example_ko": "당신은 제 보험이 수리비를 보장해 줄지 아나요?",
+    "related": [
+      {"en": "insure", "ko": "보험을 들다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 10,
+    "day": 3,
+    "en": "return",
+    "ipa": "[ritə́ːrn]",
+    "pos": "동/명",
+    "meanings": ["반납하다", "되돌아오다", "답례", "귀환", "수익"],
+    "example_en": "I'm on my way to the library to return some books.",
+    "example_ko": "나는 몇몇 책을 반납하러 도서관에 가는 길이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 005.jpeg",
+    "confidence": "medium",
+    "note": "다의어. 동 반납하다, 되돌아오다 / 명 답례(감사의 표시로 되돌려주는 것), 귀환(본래 있던 곳으로 되돌아오는 것), 수익(경제 활동의 대가로 되돌아오는 것). 첫 예문은 뒷면 글자가 비쳐 'on my way to the library'와 한국어 '몇몇 책을 반납하러'가 일부 흐림(문맥상 읽음). 나머지 예문: 'We'll give you a free ticket for the musical in return.' = 우리가 당신에게 답례로 무료 뮤지컬 티켓을 드릴게요. / 'Legend says that a single coin thrown into Trevi fountain will ensure a return to Rome.' = 전설은 트레비 분수에 던져진 동전 하나가 로마로의 귀환을 책임져 줄 것이라고 말한다. / 'A high risk investment can lead to a high return.' = 고위험 투자는 고수익으로 이어질 수 있다."
+  }
+]

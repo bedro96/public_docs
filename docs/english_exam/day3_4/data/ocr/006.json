@@ -1,0 +1,168 @@
+[
+  {
+    "no": 1,
+    "day": 3,
+    "en": "reserve",
+    "ipa": "[rizə́ːrv]",
+    "pos": "동/명",
+    "meanings": ["예약하다", "남겨두다", "비축", "예비"],
+    "example_en": "I'd like to reserve tickets for the game between the Tigers and the Lions.",
+    "example_ko": "저는 타이거즈와 라이온즈 간의 경기 티켓을 예약하고 싶어요.",
+    "related": [
+      {"en": "reserved", "ko": "예약한, 남겨 둔"},
+      {"en": "reservation", "ko": "예약, 보류"},
+      {"en": "book", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": "동 뜻: 예약하다, 남겨두다 / 명 뜻: 비축, 예비. book은 유의어(⊖) 표시. TIPS: re 뒤에 + serv(e) 지키다 → 지켜서 뒤에 따로 남겨두다, 즉 예약하다."
+  },
+  {
+    "no": 2,
+    "day": 3,
+    "en": "wrap",
+    "ipa": "[ræp]",
+    "pos": "동/명",
+    "meanings": ["포장하다", "싸다", "덮개", "포장지"],
+    "example_en": "I'm going to wrap the box with shiny paper.",
+    "example_ko": "나는 반짝이는 종이로 상자를 포장할 것이다.",
+    "related": [
+      {"en": "wrapping", "ko": "포장 재료, 포장지"},
+      {"en": "pack", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": "동 뜻: 포장하다, 싸다 / 명 뜻: 덮개, 포장지. pack은 유의어(⊖) 표시."
+  },
+  {
+    "no": 3,
+    "day": 3,
+    "en": "occasion",
+    "ipa": "[əkéiʒən]",
+    "pos": "명",
+    "meanings": ["경우", "기회", "행사", "의식"],
+    "example_en": "People take pictures mostly on special occasions, such as weddings and graduations.",
+    "example_ko": "사람들은 주로 결혼식과 졸업식 같은 특별한 경우에 사진을 찍는다.",
+    "related": [
+      {"en": "occasional", "ko": "때때로의"},
+      {"en": "occasionally", "ko": "가끔, 때때로"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 4,
+    "day": 3,
+    "en": "allow",
+    "ipa": "[əláu]",
+    "pos": "동",
+    "meanings": ["허락하다", "용납하다"],
+    "example_en": "My parents didn't allow me to go skiing.",
+    "example_ko": "부모님은 내가 스키 타러 가는 것을 허락하지 않으셨다.",
+    "related": [
+      {"en": "allowance", "ko": "용돈, 할당량"},
+      {"en": "permit", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": "permit은 유의어(⊖) 표시. TIPS: to부정사를 목적격 보어로 쓰는 5형식 동사들 - advise 조언하다, cause 야기하다, require 요구하다, force 강요하다."
+  },
+  {
+    "no": 5,
+    "day": 3,
+    "en": "ensure",
+    "ipa": "[inʃúər]",
+    "pos": "동",
+    "meanings": ["반드시 ~하도록 하다", "확실하게 하다"],
+    "example_en": "All travelers should ensure they have adequate travel insurance.",
+    "example_ko": "모든 여행자들은 반드시 적절한 여행 보험에 가입하도록 해야 한다.",
+    "related": [
+      {"en": "assure", "ko": ""},
+      {"en": "guarantee", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": "assure, guarantee는 유의어(⊖) 표시."
+  },
+  {
+    "no": 6,
+    "day": 3,
+    "en": "agent",
+    "ipa": "[éidʒənt]",
+    "pos": "명",
+    "meanings": ["(대리) 판매 업체", "대리인", "중개상"],
+    "example_en": "She walked over to the ticket agent and offered to take a later flight.",
+    "example_ko": "그녀는 티켓 판매 업체에 걸어가서 나중의 비행기를 타겠다고 말했다.",
+    "related": [
+      {"en": "agency", "ko": "대리점"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 7,
+    "day": 3,
+    "en": "argue",
+    "ipa": "[ɑ́ːrgjuː]",
+    "pos": "동",
+    "meanings": ["주장하다", "말다툼하다"],
+    "example_en": "Some people argue that admission to museums should be free.",
+    "example_ko": "일부 사람들은 박물관 입장료가 무료여야 한다고 주장한다.",
+    "related": [
+      {"en": "argument", "ko": "논쟁, 언쟁"},
+      {"en": "claim", "ko": ""},
+      {"en": "debate", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": "claim, debate는 유의어(⊖) 표시."
+  },
+  {
+    "no": 8,
+    "day": 3,
+    "en": "confirm",
+    "ipa": "[kənfə́ːrm]",
+    "pos": "동",
+    "meanings": ["확인하다", "확정하다"],
+    "example_en": "I'm here to confirm my reservation for a flight to Singapore next week.",
+    "example_ko": "저는 다음 주 싱가포르행 항공편 예약을 확인하기 위해 왔어요.",
+    "related": [
+      {"en": "confirmation", "ko": "확인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 9,
+    "day": 3,
+    "en": "wonder",
+    "ipa": "[wʌ́ndər]",
+    "pos": "동/명",
+    "meanings": ["궁금해하다", "놀라움", "경이"],
+    "example_en": "I wonder if I can join your conversation club.",
+    "example_ko": "제가 당신의 회화 동아리에 가입할 수 있는지 궁금해요.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "medium",
+    "note": "혼동어(wonder vs wander). 동 뜻: 궁금해하다 / 명 뜻: 놀라움, 경이. 오른쪽 쪽이 뒷면 글자 비침으로 흐림: 예문 'join your'과 한국어 '회화 동아리에 가입할'은 일부 흐림(문맥상 읽음). 관련어 줄('wonder…' 로 시작, 뒤 글자와 한국어 뜻)은 읽을 수 없어 related를 비움."
+  },
+  {
+    "no": 10,
+    "day": 3,
+    "en": "wander",
+    "ipa": "[wɑ́ːndər]",
+    "pos": "동",
+    "meanings": [],
+    "example_en": "Wandering around at night is especially dangerous.",
+    "example_ko": "밤에 여기저기 돌아다니는 것은 특히 위험하다.",
+    "related": [
+      {"en": "wanderer", "ko": "방랑자"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-28 006.jpeg",
+    "confidence": "low",
+    "note": "혼동어(wonder vs wander). 한국어 뜻 줄(품사 칸 뒤)이 뒷면 글자 비침으로 읽을 수 없어 meanings를 비움(끝부분이 '…다'로 끝나는 두 낱말 정도만 보임). 품사 칸은 일부만 보이며 동(동사)처럼 보임. 예문 'Wandering'과 한국어 번역의 '돌' 글자는 일부 흐림(문맥상 읽음)."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "no": 1,
+    "day": 4,
+    "en": "familiar",
+    "ipa": "[fəmíliər]",
+    "pos": "형",
+    "meanings": ["익숙한", "친숙한"],
+    "example_en": "For the most part, we like things that are familiar to us.",
+    "example_ko": "대부분, 우리는 우리에게 익숙한 것들을 좋아한다.",
+    "related": [
+      {"en": "familiarity", "ko": "익숙함"},
+      {"en": "familiarize", "ko": "익숙하게 하다"},
+      {"en": "unfamiliar", "ko": "익숙하지 않은"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.36, DAY 04 section ② (circled 2)"
+  },
+  {
+    "no": 2,
+    "day": 4,
+    "en": "spread",
+    "ipa": "[spred]",
+    "pos": "동/명",
+    "meanings": ["퍼뜨리다", "펼치다", "확산", "전파"],
+    "example_en": "The employee who spread the rumor was fired.",
+    "example_ko": "그 소문을 퍼뜨린 직원은 해고되었다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.36, DAY 04 section ②. 동 퍼뜨리다, 펼치다 / 명 확산, 전파"
+  },
+  {
+    "no": 3,
+    "day": 4,
+    "en": "divide",
+    "ipa": "[diváid]",
+    "pos": "동",
+    "meanings": ["나누다", "분할하다", "분류하다"],
+    "example_en": "Photographers divide their frames into three-by-three sections.",
+    "example_ko": "사진작가들은 그들의 프레임을 3x3 섹션으로 나눈다.",
+    "related": [
+      {"en": "division", "ko": "분할, 나눗셈"},
+      {"en": "separate", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.36, DAY 04 section ②. TIPS 연산과 관련된 단어들: add 더하다, subtract 빼다, multiply 곱하다, square 제곱하다 (square의 한글은 번져서 흐릿함)"
+  },
+  {
+    "no": 4,
+    "day": 4,
+    "en": "retire",
+    "ipa": "[ritáiər]",
+    "pos": "동",
+    "meanings": ["은퇴하다", "퇴직하다"],
+    "example_en": "Alex retired from the company that he had spent 35 years working at.",
+    "example_ko": "Alex는 그가 근무하며 35년을 보냈던 회사에서 은퇴했다.",
+    "related": [
+      {"en": "retired", "ko": "은퇴한"},
+      {"en": "retirement", "ko": "은퇴, 퇴직"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.36, DAY 04 section ②. 'spent'의 가운데 글자가 쪽 접힘/반사로 약간 가려졌으나 한글 번역(보냈던)과 일치"
+  },
+  {
+    "no": 5,
+    "day": 4,
+    "en": "vision",
+    "ipa": "[víʒən]",
+    "pos": "명",
+    "meanings": ["시력", "시야", "환상"],
+    "example_en": "A baby's vision has not developed enough to focus on the screen.",
+    "example_ko": "아기의 시력은 화면에 집중할 만큼 충분히 발달하지 않았다.",
+    "related": [
+      {"en": "visible", "ko": "보이는"},
+      {"en": "sight", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.36, DAY 04 section ②"
+  },
+  {
+    "no": 6,
+    "day": 4,
+    "en": "obstacle",
+    "ipa": "[ɑ́:bstəkl]",
+    "pos": "명",
+    "meanings": ["장애물", "장애", "방해물"],
+    "example_en": "Bill encountered many obstacles that delayed his promotion.",
+    "example_ko": "Bill은 그의 승진을 지연시키는 많은 장애물에 부딪혔다.",
+    "related": [
+      {"en": "barrier", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.37, DAY 04 section ②"
+  },
+  {
+    "no": 7,
+    "day": 4,
+    "en": "contrary",
+    "ipa": "[kɑ́:ntreri]",
+    "pos": "형",
+    "meanings": ["반대인", "다른"],
+    "example_en": "Contrary to popular belief, multitasking only slows you down.",
+    "example_ko": "일반적인 생각과 반대로, 멀티태스킹은 당신을 느리게만 할 뿐이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.37, DAY 04 section ②. TIPS: 'on the contrary'의 형태로 쓸 경우 '반면에'라는 의미를 나타내요."
+  },
+  {
+    "no": 8,
+    "day": 4,
+    "en": "arrange",
+    "ipa": "[əréindʒ]",
+    "pos": "동",
+    "meanings": ["준비하다", "정렬하다", "조정하다"],
+    "example_en": "After correcting the picture, the painter arranged a second preview.",
+    "example_ko": "그림을 수정한 후에, 화가는 두 번째 시연을 준비했다.",
+    "related": [
+      {"en": "arrangement", "ko": "준비, 조정"},
+      {"en": "rearrange", "ko": "재배열하다"},
+      {"en": "prepare", "ko": ""},
+      {"en": "organize", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.37, DAY 04 section ②"
+  },
+  {
+    "no": 9,
+    "day": 4,
+    "en": "attempt",
+    "ipa": "[ətémpt]",
+    "pos": "동/명",
+    "meanings": ["시도하다", "시도", "기도"],
+    "example_en": "The athlete will attempt to set a new Olympic record.",
+    "example_ko": "그 선수는 올림픽 신기록을 세우기 위해 시도할 것이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "high",
+    "note": "p.37, DAY 04 section ②. 동 시도하다 / 명 시도, 기도"
+  },
+  {
+    "no": 10,
+    "day": 4,
+    "en": "board",
+    "ipa": "[bɔ:rd]",
+    "pos": "명/동",
+    "meanings": ["판", "판자", "타다", "승선하다", "게시판"],
+    "example_en": "Look at that menu board decorated with flowers. He was the first to board the bus in the morning. I put the poster up on the board. She's in an editorial board meeting at the moment.",
+    "example_ko": "꽃으로 장식된 메뉴판을 보세요. 그는 아침에 버스에 탄 첫 번째 사람이었다. 나는 게시판에 포스터를 붙였다. 그녀는 지금 편집국 회의에 참석 중이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 003.jpeg",
+    "confidence": "medium",
+    "note": "p.37, DAY 04 section ②, 다의어. 4개 예문(menu board / board the bus / on the board / editorial board meeting). (1) 두 번째 뜻 상자 '명 (…의) …, …'는 빛 반사와 뒷면 비침으로 읽을 수 없어 meanings에서 제외(예문 4의 번역 '편집국 회의'가 이 뜻에 해당). (2) 첫 예문의 'that'과 한글 '꽃으로 장식된 메뉴판을 보세요'는 비침 때문에 일부 흐릿해 문맥으로 읽음. 뜻 상자: 명 판, 판자 / 동 타다, 승선하다(판자 위에 오르다) / 명 게시판(사람들에게 알림 내용을 붙이는 판)"
+  }
+]

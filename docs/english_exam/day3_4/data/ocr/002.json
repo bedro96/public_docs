@@ -1,0 +1,256 @@
+[
+  {
+    "no": 1,
+    "day": 4,
+    "en": "presentation",
+    "ipa": "[prèzəntéiʃən]",
+    "pos": "명",
+    "meanings": [
+      "발표",
+      "제출"
+    ],
+    "example_en": "We don't have enough time to practice before the presentation.",
+    "example_ko": "우리는 발표 전에 연습할 충분한 시간이 없다.",
+    "related": [
+      {
+        "en": "present",
+        "ko": "나타내다, 제시하다"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 2,
+    "day": 4,
+    "en": "accomplish",
+    "ipa": "[əkɑ́:mpliʃ]",
+    "pos": "동",
+    "meanings": [
+      "해내다",
+      "성취하다"
+    ],
+    "example_en": "Focus on one task at a time, and you'll accomplish each task better.",
+    "example_ko": "한 번에 하나의 일에 집중해라, 그러면 당신은 각각의 일을 더 잘 해낼 것이다.",
+    "related": [
+      {
+        "en": "accomplishment",
+        "ko": "성취"
+      },
+      {
+        "en": "achieve",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 3,
+    "day": 4,
+    "en": "convince",
+    "ipa": "[kənvíns]",
+    "pos": "동",
+    "meanings": [
+      "설득하다",
+      "확신시키다",
+      "납득시키다"
+    ],
+    "example_en": "Suji convinced me to wait in line for over twenty minutes.",
+    "example_ko": "Suji는 내가 20분 넘게 줄을 서서 기다리도록 설득했다.",
+    "related": [
+      {
+        "en": "convincing",
+        "ko": "설득력 있는"
+      },
+      {
+        "en": "persuade",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": "TIPS: 'convince A of B'의 형태로 쓰일 경우 'A에게 B를 납득시키는' 의미를 나타내요. ('납득시키는'의 일부 글자는 빛 반사로 가려져 문맥으로 읽음)"
+  },
+  {
+    "no": 4,
+    "day": 4,
+    "en": "audience",
+    "ipa": "[ɔ́:diəns]",
+    "pos": "명",
+    "meanings": [
+      "청중",
+      "시청자"
+    ],
+    "example_en": "He performed wonderful card tricks in front of a huge audience.",
+    "example_ko": "그는 수많은 청중 앞에서 멋진 카드 묘기를 선보였다.",
+    "related": [
+      {
+        "en": "listener",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": "예문의 'a'가 뒷장 비침 글자에 살짝 가려짐."
+  },
+  {
+    "no": 5,
+    "day": 4,
+    "en": "wage",
+    "ipa": "[weidʒ]",
+    "pos": "명",
+    "meanings": [
+      "임금",
+      "급료"
+    ],
+    "example_en": "At most chains, employee wages are set by local managers.",
+    "example_ko": "대부분의 체인점에서, 직원 임금은 지점 매니저에 의해 책정된다.",
+    "related": [
+      {
+        "en": "salary",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 6,
+    "day": 4,
+    "en": "previous",
+    "ipa": "[prí:viəs]",
+    "pos": "형",
+    "meanings": [
+      "이전의",
+      "바로 앞의"
+    ],
+    "example_en": "Her previous position was sales manager.",
+    "example_ko": "그녀의 이전 직위는 영업 관리자였다.",
+    "related": [
+      {
+        "en": "previously",
+        "ko": "이전에"
+      },
+      {
+        "en": "former",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": "TIPS previous와 관련된 표현들: previous engagement 선약 / previous experience 이전의 경험"
+  },
+  {
+    "no": 7,
+    "day": 4,
+    "en": "spend",
+    "ipa": "[spend]",
+    "pos": "동",
+    "meanings": [
+      "(시간, 돈 등을) 들이다",
+      "쓰다"
+    ],
+    "example_en": "You need to spend more time practicing.",
+    "example_ko": "당신은 연습하는 데 더 많은 시간을 들일 필요가 있다.",
+    "related": [
+      {
+        "en": "spending",
+        "ko": "지출"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": "인쇄된 뜻풀이는 '(시간, 돈 등을) 들이다, 쓰다'; 괄호 안 쉼표는 뜻 구분이 아니라 '(시간, 돈 등을)' 설명의 일부."
+  },
+  {
+    "no": 8,
+    "day": 4,
+    "en": "distinguish",
+    "ipa": "[distíŋgwiʃ]",
+    "pos": "동",
+    "meanings": [
+      "구분하다",
+      "식별하다"
+    ],
+    "example_en": "Psychologists distinguish between good stress and bad stress.",
+    "example_ko": "심리학자들은 좋은 스트레스와 나쁜 스트레스를 구분한다.",
+    "related": [
+      {
+        "en": "distinction",
+        "ko": "차이, 대조"
+      },
+      {
+        "en": "distinct",
+        "ko": "뚜렷한, 별개의"
+      },
+      {
+        "en": "differentiate",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "no": 9,
+    "day": 4,
+    "en": "former",
+    "ipa": "[fɔ́:rmər]",
+    "pos": "형",
+    "meanings": [
+      "전의",
+      "과거의"
+    ],
+    "example_en": "Winston Churchill, the former British prime minister, was an amateur painter.",
+    "example_ko": "전 영국 수상인 윈스턴 처칠은 아마추어 화가였다.",
+    "related": [
+      {
+        "en": "formerly",
+        "ko": "이전에"
+      },
+      {
+        "en": "previous",
+        "ko": ""
+      },
+      {
+        "en": "latter",
+        "ko": "후자의"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "medium",
+    "note": "혼동어(former VS formal) 표시가 붙음. 표제어·뜻·예문은 선명. related 줄은 뒷장 비침 글자에 가려짐: 'formerly 이전에'의 품사표시 일부, 'previous' 끝글자 일부 흐림, 마지막 'latter … 후자의'(반의어 표시)는 흐려서 읽은 대로 적은 것이라 불확실."
+  },
+  {
+    "no": 10,
+    "day": 4,
+    "en": "formal",
+    "ipa": "[fɔ́:rməl]",
+    "pos": "",
+    "meanings": [],
+    "example_en": "Casual clothes such as jeans and T-shirts are unsuitable for formal occasions.",
+    "example_ko": "청바지와 티셔츠와 같은 캐주얼한 옷은 공식적인 행사에는 적합하지 않다.",
+    "related": [
+      {
+        "en": "formality",
+        "ko": "형식적인 일"
+      },
+      {
+        "en": "official",
+        "ko": ""
+      },
+      {
+        "en": "informal",
+        "ko": "비공식의, 일상적인"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-17-23-24-27 002.jpeg",
+    "confidence": "low",
+    "note": "혼동어(former VS formal) 표시가 붙음. 뜻풀이 줄(품사 아이콘과 한국어 뜻)은 뒷장 비침 글자와 겹쳐 읽을 수 없어 pos/meanings를 비워 둠. 예문 'Casual [clothes such] as jeans ...'의 가운데 두 단어는 비침 글자에 가려 있으나 뒷면 비침(거울상 'Casual clothes')과 한글 번역(캐주얼한 옷, ~와 같은)으로 보충함. 한글 번역의 일부 글자도 흐림."
+  }
+]

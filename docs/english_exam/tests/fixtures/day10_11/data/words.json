@@ -1,0 +1,12 @@
+[
+  {"id": "d10-01-castle", "en": "castle", "pos": "명", "meanings": ["성"], "example_en": "The king lived in a big castle.", "example_ko": "왕은 큰 성에 살았다.", "day": 10, "no": 1},
+  {"id": "d10-02-bridge", "en": "bridge", "pos": "명", "meanings": ["다리"], "example_en": "We crossed the old bridge.", "example_ko": "우리는 오래된 다리를 건넜다.", "day": 10, "no": 2},
+  {"id": "d10-03-island", "en": "island", "pos": "명", "meanings": ["섬"], "example_en": "They live on a small island.", "example_ko": "그들은 작은 섬에 산다.", "day": 10, "no": 3},
+  {"id": "d10-04-valley", "en": "valley", "pos": "명", "meanings": ["계곡", "골짜기"], "example_en": "A river runs through the valley.", "example_ko": "강이 계곡을 가로질러 흐른다.", "day": 10, "no": 4},
+  {"id": "d10-05-harbor", "en": "harbor", "pos": "명", "meanings": ["항구"], "example_en": "Ships rested in the harbor.", "example_ko": "배들이 항구에서 쉬고 있었다.", "day": 10, "no": 5},
+  {"id": "d11-01-desert", "en": "desert", "pos": "명", "meanings": ["사막"], "example_en": "It is hot and dry in the desert.", "example_ko": "사막은 덥고 건조하다.", "day": 11, "no": 1},
+  {"id": "d11-02-cave", "en": "cave", "pos": "명", "meanings": ["동굴"], "example_en": "Bats sleep in the cave.", "example_ko": "박쥐들은 동굴에서 잔다.", "day": 11, "no": 2},
+  {"id": "d11-03-forest", "en": "forest", "pos": "명", "meanings": ["숲"], "example_en": "We walked through the forest.", "example_ko": "우리는 숲을 걸어서 지나갔다.", "day": 11, "no": 3},
+  {"id": "d11-04-waterfall", "en": "waterfall", "pos": "명", "meanings": ["폭포"], "example_en": "The waterfall was loud and beautiful.", "example_ko": "폭포는 시끄럽고 아름다웠다.", "day": 11, "no": 4},
+  {"id": "d11-05-glacier", "en": "glacier", "pos": "명", "meanings": ["빙하"], "example_en": "A glacier is a river of ice.", "example_ko": "빙하는 얼음으로 된 강이다.", "day": 11, "no": 5}
+]

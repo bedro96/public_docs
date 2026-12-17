@@ -1,0 +1,536 @@
+[
+  {
+    "word": "d4-envious",
+    "text": "Sora's friend Hana won a free trip to the beach for her whole family. Every day at school, Hana talked about swimming and building sand castles. Sora had to stay home all summer, so she felt ____ and wished she could go too.",
+    "ko": "소라의 친구 하나는 가족 모두가 가는 바닷가 무료 여행에 당첨되었다. 하나는 학교에서 매일 수영과 모래성 쌓기 이야기를 했다. 소라는 여름 내내 집에 있어야 해서 부러웠고, 자기도 갈 수 있으면 좋겠다고 생각했다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-vice",
+    "text": "Our soccer team has a captain named Minho. When he is sick or away, Yuna takes his place and leads the team. She is the ____ captain.",
+    "ko": "우리 축구팀에는 민호라는 주장이 있다. 민호가 아프거나 자리에 없을 때는 유나가 그를 대신해 팀을 이끈다. 유나는 부주장이다.",
+    "exclude": [
+      "d3-spare"
+    ]
+  },
+  {
+    "word": "d4-architect",
+    "text": "Mr. Kim draws the plans for houses, schools, and bridges before workers build them. Last year he designed our town's new library. Everyone says he is a very talented ____.",
+    "ko": "김 선생님은 일꾼들이 집과 학교와 다리를 짓기 전에 설계도를 그린다. 작년에 그는 우리 마을의 새 도서관을 설계했다. 모두가 그를 아주 재능 있는 건축가라고 말한다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-relevant",
+    "text": "Our teacher asked us to write about the history of our town. Dan wrote a long story about his pet dog instead. The teacher said, \"Your story is fun, but it is not ____ to our topic.\"",
+    "ko": "선생님은 우리에게 우리 마을의 역사에 대해 글을 쓰라고 하셨다. 댄은 대신 자기 반려견에 대한 긴 이야기를 썼다. 선생님은 \"네 이야기는 재미있지만 우리 주제와 관련이 없구나.\"라고 말씀하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-enthusiasm",
+    "text": "Ana was full of ____ on the first day of the art club. She smiled, laughed, and was the first to raise her hand for every job. Her excitement made everyone want to join in.",
+    "ko": "아나는 미술 동아리 첫날 열정으로 가득했다. 아나는 웃고 또 웃었고, 어떤 일이든 가장 먼저 손을 들었다. 아나의 들뜬 마음 덕분에 모두가 함께하고 싶어졌다.",
+    "exclude": [
+      "d3-wonder"
+    ]
+  },
+  {
+    "word": "d4-desirable",
+    "text": "At our school, students are asked to keep the playground clean. It is ____ that every student puts trash in the bin, because a tidy playground is nicer and safer for everyone.",
+    "ko": "우리 학교에서는 학생들에게 운동장을 깨끗하게 사용하라고 한다. 깨끗한 운동장은 모두에게 더 좋고 더 안전하므로, 모든 학생이 쓰레기를 쓰레기통에 버리는 것이 바람직하다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-dismiss",
+    "text": "When the bell rang at three o'clock, our teacher said, \"I will ____ you now. Have a nice weekend!\" Everyone grabbed their bags and ran out of the room.",
+    "ko": "세 시에 종이 울리자 선생님이 \"이제 너희를 해산시킬게. 주말 잘 보내렴!\"이라고 말씀하셨다. 모두 가방을 집어 들고 교실 밖으로 뛰어나갔다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-competent",
+    "text": "The new bus driver drove through the heavy snow with no trouble, and he arrived at school exactly on time. The parents said he was very ____, so they trusted him with their children.",
+    "ko": "새로 온 버스 기사님은 폭설 속에서도 아무 어려움 없이 운전했고 학교에 정확히 제시간에 도착했다. 부모님들은 그가 매우 유능하다고 말했고, 그래서 아이들을 믿고 맡겼다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-memorize",
+    "text": "Tomorrow, Theo must say a long poem in front of the class without looking at any paper. Tonight he reads each line again and again to ____ it, so that every word stays in his head.",
+    "ko": "내일 테오는 종이를 보지 않고 반 친구들 앞에서 긴 시를 말해야 한다. 오늘 밤 테오는 모든 단어가 머릿속에 남도록 한 줄 한 줄 읽고 또 읽으며 시를 외운다.",
+    "exclude": [
+      "d3-practice",
+      "d3-prepare"
+    ]
+  },
+  {
+    "word": "d4-fix",
+    "text": "The wheel of Jisu's toy car was broken, and the car could not move. Her grandfather took out his small tools and said, \"Do not cry. I can ____ it in five minutes.\"",
+    "ko": "지수의 장난감 자동차 바퀴가 부러져서 자동차가 움직이지 못했다. 할아버지가 작은 공구를 꺼내며 말씀하셨다. \"울지 마라. 오 분이면 고칠 수 있단다.\"",
+    "exclude": []
+  },
+  {
+    "word": "d4-presentation",
+    "text": "Tomorrow, Mia will give a ____ to her class. She made twelve colorful slides about pandas and will talk about them for five minutes.",
+    "ko": "내일 미아는 반 친구들 앞에서 발표를 할 것이다. 미아는 판다에 대한 알록달록한 슬라이드 열두 장을 만들었고, 그것에 대해 5분 동안 이야기할 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-accomplish",
+    "text": "Kenji set a goal to read ten books before summer ended. He read a little every night, and on the last day of August he finished the tenth book. He was happy that he could ____ his goal.",
+    "ko": "겐지는 여름이 끝나기 전에 책 열 권을 읽겠다는 목표를 세웠다. 매일 밤 조금씩 읽었고, 8월의 마지막 날 열 번째 책을 다 읽었다. 겐지는 목표를 해낼 수 있어서 기뻤다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-convince",
+    "text": "Sara wanted a puppy, but her parents kept saying no. She showed them photos of cute dogs and promised to walk the puppy every morning. In the end, she was able to ____ them, and they finally said yes.",
+    "ko": "사라는 강아지를 키우고 싶었지만 부모님은 계속 안 된다고 하셨다. 사라는 귀여운 강아지 사진을 보여 드리고 매일 아침 강아지를 산책시키겠다고 약속했다. 결국 사라는 부모님을 설득할 수 있었고, 부모님은 마침내 좋다고 하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-audience",
+    "text": "The magician thanked the ____ for coming. More than two hundred people watched him pull rabbits out of his hat, and they laughed and clapped at every trick.",
+    "ko": "마술사는 와 준 청중에게 고맙다고 말했다. 이백 명이 넘는 사람들이 그가 모자에서 토끼를 꺼내는 것을 보았고, 마술이 끝날 때마다 웃으며 박수를 쳤다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-wage",
+    "text": "Dara's older brother works at a bakery after school. For every hour he works, his boss pays him a little money. With his first ____, he bought a birthday gift for their mom.",
+    "ko": "다라의 오빠는 방과 후에 빵집에서 일한다. 한 시간 일할 때마다 사장님이 약간의 돈을 준다. 오빠는 첫 임금으로 엄마의 생일 선물을 샀다.",
+    "exclude": [
+      "d3-fee"
+    ]
+  },
+  {
+    "word": "d4-previous",
+    "text": "We moved last month. Our new apartment is much bigger than our ____ one. In the old place, three of us had to share one tiny room.",
+    "ko": "우리는 지난달에 이사했다. 새 아파트는 이전 아파트보다 훨씬 크다. 예전 집에서는 우리 셋이 아주 작은 방 하나를 같이 써야 했다.",
+    "exclude": [
+      "d4-former"
+    ]
+  },
+  {
+    "word": "d4-spend",
+    "text": "Eun-ji got 10,000 won as a birthday gift. She did not buy snacks right away, because she wanted to ____ the money only on a new storybook.",
+    "ko": "은지는 생일 선물로 만 원을 받았다. 은지는 바로 간식을 사 먹지 않았다. 그 돈을 새 동화책에만 쓰고 싶었기 때문이다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-distinguish",
+    "text": "Ben and Jake are twins, and they look exactly alike. Even their grandmother cannot ____ them, so she often calls Ben by Jake's name.",
+    "ko": "벤과 제이크는 쌍둥이이고 똑같이 생겼다. 할머니조차 둘을 구분하지 못해서 벤을 제이크의 이름으로 자주 부르신다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-former",
+    "text": "Mr. Kim is our principal now. Mrs. Park is our ____ principal. She ran our school for ten years, but she moved to another city and no longer works here.",
+    "ko": "지금은 김 선생님이 우리 교장 선생님이시다. 박 선생님은 우리 학교의 전 교장 선생님이시다. 십 년 동안 학교를 이끄셨지만 다른 도시로 이사 가셔서 더는 여기서 일하지 않으신다.",
+    "exclude": [
+      "d4-previous"
+    ]
+  },
+  {
+    "word": "d4-formal",
+    "text": "Tonight is my dad's company dinner at a fancy hotel. Everyone must wear a suit or a nice dress, and nobody may wear jeans or sneakers. It is a very ____ dinner, so I have to dress up too.",
+    "ko": "오늘 밤은 아빠 회사의 저녁 모임이 고급 호텔에서 열린다. 모두 정장이나 멋진 원피스를 입어야 하고, 청바지나 운동화는 안 된다. 아주 격식 있는 저녁 자리라서 나도 차려입어야 한다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-familiar",
+    "text": "When Leo walked into his new school, everything felt strange. Then he heard someone call his name. It was his old neighbor, and seeing a ____ face made him feel much better.",
+    "ko": "레오는 새 학교에 들어서자 모든 것이 낯설게 느껴졌다. 그때 누군가 그의 이름을 불렀다. 옛날 이웃이었고, 낯익은 얼굴을 보니 마음이 훨씬 편안해졌다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-spread",
+    "text": "Be careful about telling lies, because even a small lie can ____ very quickly. If one student whispers it at breakfast, half the school will have heard it by lunch.",
+    "ko": "거짓말은 조심해야 한다. 작은 거짓말도 아주 빠르게 퍼질 수 있기 때문이다. 한 학생이 아침 식사 때 속삭이면 점심때쯤에는 학교의 절반이 그것을 듣게 된다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-divide",
+    "text": "Ms. Oh wrote 12 ÷ 4 on the board and asked, \"What happens when we ____ twelve by four?\" Ji-ho raised his hand and said, \"We get three!\"",
+    "ko": "오 선생님은 칠판에 12 ÷ 4를 쓰고 물으셨다. \"12를 4로 나누면 어떻게 될까요?\" 지호가 손을 들고 \"3이 돼요!\"라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-retire",
+    "text": "Mr. Han is seventy years old. He delivered letters at the post office for forty years. Next month he will ____ from his job, and then he will rest at home and go fishing every day.",
+    "ko": "한 할아버지는 일흔 살이시다. 우체국에서 사십 년 동안 편지를 배달하셨다. 다음 달에 일에서 은퇴하시면 집에서 쉬면서 매일 낚시를 가실 것이다.",
+    "exclude": [
+      "d4-quit"
+    ]
+  },
+  {
+    "word": "d4-vision",
+    "text": "Grandpa's ____ is getting worse. He cannot read the small letters in the newspaper anymore, so he is going to see an eye doctor to get new glasses.",
+    "ko": "할아버지의 시력이 점점 나빠지고 있다. 할아버지는 신문의 작은 글씨를 더는 읽지 못하셔서, 안과에 가서 새 안경을 맞추실 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-obstacle",
+    "text": "During the school race, a large rock rolled onto the track and blocked the runners' way. Kai did not stop. He jumped over the ____ and kept running.",
+    "ko": "학교 달리기 시합 중에 큰 바위가 트랙으로 굴러 와서 주자들의 길을 막았다. 카이는 멈추지 않았다. 그는 장애물을 뛰어넘어 계속 달렸다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-contrary",
+    "text": "Everyone thought the new student, Lucia, would be shy and quiet. But the truth was ____ to what we expected, because she told jokes all day and made the whole class laugh.",
+    "ko": "모두가 새로 온 학생 루시아가 수줍고 조용할 거라고 생각했다. 하지만 사실은 우리의 예상과 반대였다. 루시아는 하루 종일 농담을 해서 반 전체를 웃게 만들었기 때문이다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-arrange",
+    "text": "Yuri's bookshelf was a big mess. Before her friends came over, she wanted to ____ her books in order from the tallest to the smallest. When she finished, the shelf looked neat and tidy.",
+    "ko": "유리의 책장은 엉망이었다. 친구들이 놀러 오기 전에, 유리는 책을 키가 큰 것부터 작은 것 순서로 가지런히 정렬하고 싶었다. 다 끝내자 책장이 깔끔하고 단정해 보였다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-attempt",
+    "text": "Eunji's first ____ at baking bread was a disaster. The loaf came out flat and as hard as a stone. She read the recipe again, and her second loaf was soft and tasty.",
+    "ko": "은지가 처음으로 빵을 구워 보려고 한 시도는 엉망이었다. 빵은 납작하고 돌처럼 딱딱하게 나왔다. 은지가 요리법을 다시 읽고 나서 구운 두 번째 빵은 부드럽고 맛있었다.",
+    "exclude": [
+      "d3-practice"
+    ]
+  },
+  {
+    "word": "d4-board",
+    "text": "The train to Busan was about to leave. Sam ran across the platform as fast as he could. He was just in time to ____ the train before its doors closed.",
+    "ko": "부산행 기차가 막 떠나려 하고 있었다. 샘은 승강장을 전속력으로 달렸다. 문이 닫히기 직전에 간신히 기차에 탈 수 있었다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-career",
+    "text": "Mr. Han worked at a school, then at a library, and later at a museum. When he looked back on his long ____, he said that every job had taught him something new.",
+    "ko": "한 선생님은 학교에서 일하다가 도서관에서, 나중에는 박물관에서 일했다. 그는 자신의 긴 경력을 돌아보며, 어떤 일이든 자신에게 새로운 것을 가르쳐 주었다고 말했다.",
+    "exclude": [
+      "d3-vocation",
+      "d3-journey"
+    ]
+  },
+  {
+    "word": "d4-skill",
+    "text": "At first, Leo kept falling off his new bike. His uncle smiled and said, \"Riding a bike is a ____ you learn by trying again and again.\" A week later, Leo could ride all the way to the park.",
+    "ko": "처음에 레오는 새 자전거에서 계속 넘어졌다. 삼촌이 웃으며 말했다. \"자전거 타기는 계속 다시 해 보면서 익히는 기술이란다.\" 일주일 뒤, 레오는 공원까지 내내 자전거를 타고 갈 수 있었다.",
+    "exclude": [
+      "d4-task"
+    ]
+  },
+  {
+    "word": "d4-task",
+    "text": "The teacher gave each of us a small ____ for cleaning day. Joon had to wipe the windows, Eva had to water the plants, and I had to sweep the floor.",
+    "ko": "선생님은 청소 날에 우리에게 저마다 작은 일을 하나씩 맡기셨다. 준은 창문을 닦아야 했고, 에바는 식물에 물을 주어야 했고, 나는 바닥을 쓸어야 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-tend",
+    "text": "In winter, the sun goes down very early. Because of that, many people ____ to feel sleepy in the early evening and go to bed sooner than usual.",
+    "ko": "겨울에는 해가 아주 일찍 진다. 그래서 많은 사람들이 이른 저녁부터 졸린 경향이 있고, 평소보다 일찍 잠자리에 든다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-position",
+    "text": "Before the class photo, the teacher told every student where to stand. Hana's ____ was in the middle of the front row, right next to her best friend.",
+    "ko": "단체 사진을 찍기 전에 선생님은 모든 학생에게 어디에 설지 알려 주셨다. 하나의 자리는 앞줄 가운데, 단짝 친구 바로 옆이었다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-hire",
+    "text": "The bakery was getting busier every week, and the owner could not bake all the bread alone. So he decided to ____ a young helper for weekends and promised to pay her a fair wage every Friday.",
+    "ko": "그 빵집은 주마다 점점 더 바빠져서 주인 혼자서는 빵을 다 구울 수 없었다. 그래서 주말에 일할 젊은 도우미를 고용하기로 했고, 매주 금요일에 정당한 임금을 주겠다고 약속했다.",
+    "exclude": [
+      "d3-book",
+      "d3-reserve"
+    ]
+  },
+  {
+    "word": "d4-quit",
+    "text": "Jisoo played the violin for three years, but she never really enjoyed it. She loves painting much more, so last week she told her mom that she wanted to ____ playing the violin and join an art class instead.",
+    "ko": "지수는 3년 동안 바이올린을 연주했지만 한 번도 진짜로 즐거워한 적이 없었다. 지수는 그림 그리기를 훨씬 더 좋아해서, 지난주에 엄마에게 바이올린 연주를 그만두고 대신 미술 수업에 들어가고 싶다고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-proud",
+    "text": "Yuna worked for a whole month to finish her model of the solar system. When her teacher hung it in the hallway for everyone to see, Yuna smiled and felt very ____ of herself.",
+    "ko": "유나는 태양계 모형을 완성하려고 한 달 내내 열심히 만들었다. 선생님이 그 모형을 모두가 볼 수 있게 복도에 걸어 주시자, 유나는 미소를 지으며 스스로가 매우 자랑스러웠다.",
+    "exclude": []
+  },
+  {
+    "word": "d4-labor",
+    "text": "Building the old stone wall took years of hard ____. Without machines, the villagers had to carry every heavy stone by hand, and they were tired at the end of every day.",
+    "ko": "오래된 돌담을 쌓는 데는 여러 해 동안의 고된 노동이 필요했다. 기계가 없어서 마을 사람들은 무거운 돌을 모두 손으로 날라야 했고, 매일 저녁 몹시 지쳐 있었다.",
+    "exclude": [
+      "d3-practice"
+    ]
+  },
+  {
+    "word": "d4-label",
+    "text": "Before the school trip, Ben wrote his name on a ____ and stuck it on his lunch box. That way, nobody could take it by mistake, and everyone knew whose box it was.",
+    "ko": "수학여행 가기 전에 벤은 라벨에 자기 이름을 써서 도시락 통에 붙였다. 그렇게 하면 아무도 실수로 가져가지 않고, 누구의 도시락인지 모두가 알 수 있었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-capital",
+    "text": "In geography class, we are learning about countries in Europe. The teacher asked, \"Which city is the ____ of France, where the government works?\" Everyone shouted, \"Paris!\"",
+    "ko": "지리 시간에 우리는 유럽의 나라들을 배우고 있다. 선생님이 \"정부가 일하는 프랑스의 수도는 어느 도시일까요?\"라고 물으셨다. 모두가 \"파리요!\"라고 외쳤다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-absolute",
+    "text": "My little sister never tells a lie, so I have ____ trust in her. If she says the cake is gone, I believe her at once, without any doubt.",
+    "ko": "내 여동생은 절대 거짓말을 하지 않아서, 나는 동생을 절대적으로 믿는다. 동생이 케이크가 없어졌다고 말하면, 나는 조금도 의심하지 않고 바로 믿는다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-anticipate",
+    "text": "Sora invited five friends to her birthday party, but ten kids showed up. She did not ____ so many guests, so there was not enough pizza for everyone. Luckily, her mom quickly ordered more.",
+    "ko": "소라는 생일 파티에 친구 다섯 명을 초대했는데 열 명이 왔다. 소라는 그렇게 많은 손님이 올 거라고는 예상하지 못해서 모두가 먹을 피자가 부족했다. 다행히 엄마가 얼른 더 주문해 주셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-leisure",
+    "text": "After school and on weekends, many children enjoy their ____ with sports, games, and music. They are free from homework for a while, so they can do whatever they like.",
+    "ko": "방과 후와 주말에 많은 아이들이 운동, 게임, 음악과 함께 여가 시간을 즐긴다. 잠시 숙제에서 벗어나 있으니 하고 싶은 것을 마음껏 할 수 있다.",
+    "exclude": [
+      "d3-vacation"
+    ]
+  },
+  {
+    "word": "d3-undergo",
+    "text": "Before a caterpillar becomes a butterfly, it must ____ a great change. Its body changes inside a case called a chrysalis, and it comes out with colorful wings.",
+    "ko": "애벌레는 나비가 되기 전에 큰 변화를 겪어야 한다. 번데기라고 불리는 껍질 안에서 몸이 변하고, 알록달록한 날개를 가진 채 나온다.",
+    "exclude": [
+      "d4-accomplish"
+    ]
+  },
+  {
+    "word": "d3-spare",
+    "text": "Don't worry if you forgot your pencil. I always carry a ____ one in my bag, just in case. Here, you can use it.",
+    "ko": "연필을 깜빡했어도 걱정하지 마. 나는 혹시 몰라서 늘 가방에 여분의 연필을 하나 넣고 다녀. 자, 이거 써.",
+    "exclude": [
+      "d3-reserve"
+    ]
+  },
+  {
+    "word": "d3-aquarium",
+    "text": "On Saturday, we spent the whole afternoon inside the ____. We watched colorful fish swim around huge glass tanks, and my little brother waved at a big shark.",
+    "ko": "토요일에 우리는 오후 내내 수족관 안에서 시간을 보냈다. 알록달록한 물고기들이 커다란 유리 수조 안을 헤엄쳐 다니는 것을 구경했고, 내 남동생은 커다란 상어에게 손을 흔들었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-applaud",
+    "text": "When the young singer finished her last song, the hall was quiet for one second. Then everyone stood up to ____ and shout \"Encore!\" until she came back onto the stage.",
+    "ko": "젊은 가수가 마지막 노래를 마치자 공연장은 잠깐 고요했다. 그러더니 모두가 일어나 박수를 치며 \"앙코르!\"를 외쳤고, 가수가 다시 무대에 나올 때까지 계속했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-insurance",
+    "text": "Aunt Rosa's car got a big dent when a delivery truck backed into it in the parking lot. Luckily, her ____ paid for all the repairs. For years she had sent a small amount of money to the company every month, just in case something like this happened.",
+    "ko": "로사 이모의 차는 주차장에서 배달 트럭이 후진하다가 부딪혀 크게 찌그러졌다. 다행히 이모의 보험이 수리비를 전부 내 주었다. 이모는 이런 일이 생길 때를 대비해 몇 년 동안 매달 회사에 적은 돈을 보내 왔다.",
+    "exclude": [
+      "d3-agent"
+    ]
+  },
+  {
+    "word": "d3-return",
+    "text": "Jun borrowed a soccer ball from the sports room at lunch. The coach said, \"Please ____ it before the next class starts.\" Jun ran back to the sports room and handed her the ball with a thank-you.",
+    "ko": "준은 점심시간에 체육실에서 축구공을 빌렸다. 코치 선생님이 \"다음 수업이 시작되기 전에 그것을 반납해 주렴.\"이라고 말씀하셨다. 준은 체육실로 달려가 고맙다는 인사와 함께 공을 건네 드렸다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-reserve",
+    "text": "Min-ho's family wanted to eat at a popular noodle restaurant on Grandma's birthday. Min-ho called early in the morning to ____ a table for four at seven o'clock, because the place is always full on weekends.",
+    "ko": "민호네 가족은 할머니 생신에 인기 있는 국수 식당에서 식사하고 싶었다. 민호는 그 가게가 주말에는 늘 만석이라서, 이른 아침에 전화해 저녁 일곱 시에 네 명이 앉을 자리를 예약했다.",
+    "exclude": [
+      "d3-book",
+      "d4-arrange"
+    ]
+  },
+  {
+    "word": "d3-wrap",
+    "text": "Sophie bought a scarf for her mom's birthday. Before Mom came home, she wanted to ____ the scarf in pretty red paper and finish it with a ribbon on top.",
+    "ko": "소피는 엄마 생신 선물로 스카프를 샀다. 엄마가 집에 오시기 전에, 소피는 스카프를 예쁜 빨간 종이로 포장하고 맨 위에 리본으로 마무리하고 싶었다.",
+    "exclude": [
+      "d3-pack"
+    ]
+  },
+  {
+    "word": "d3-occasion",
+    "text": "Maya keeps her blue silk dress in the closet and almost never wears it. She saves it for a big ____, like the school concert or her grandmother's seventieth birthday party.",
+    "ko": "마야는 파란 실크 원피스를 옷장에 넣어 두고 거의 입지 않는다. 마야는 학교 음악회나 할머니의 칠순 생일 잔치 같은 큰 행사를 위해 그 옷을 아껴 둔다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-allow",
+    "text": "Our school has a rule about phones. During class, the teacher does not ____ us to use them, but at lunch time we can play with them freely.",
+    "ko": "우리 학교에는 휴대폰에 관한 규칙이 있다. 수업 시간에 선생님은 우리가 휴대폰을 쓰는 것을 허락하지 않지만, 점심시간에는 마음껏 가지고 놀 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-ensure",
+    "text": "Leo has a big test tomorrow morning. Before going to bed, he set two alarm clocks to ____ that he would not wake up late. His mom smiled and said, \"Good plan!\"",
+    "ko": "레오는 내일 아침에 큰 시험이 있다. 자기 전에 그는 늦게 일어나지 않도록 확실히 하려고 알람 시계를 두 개 맞췄다. 엄마는 웃으며 \"좋은 계획이구나!\"라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-agent",
+    "text": "My family wanted to visit Japan this winter. A travel ____ at the office near our house helped us choose a hotel and buy the plane tickets. Dad said she was very helpful.",
+    "ko": "우리 가족은 이번 겨울에 일본에 가고 싶었다. 집 근처 사무실의 여행사 직원이 호텔을 고르고 비행기 표를 사는 것을 도와주었다. 아빠는 그분이 정말 도움이 되었다고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-argue",
+    "text": "Hana and her sister both wanted the last slice of pizza. They began to ____ loudly about whose turn it was. Finally, their dad cut the slice in half, and everyone smiled.",
+    "ko": "하나와 언니는 둘 다 마지막 피자 한 조각을 원했다. 둘은 누구 차례인지를 두고 큰 소리로 말다툼하기 시작했다. 마침내 아빠가 그 조각을 반으로 잘랐고, 모두 웃었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-confirm",
+    "text": "Jiho thought his soccer game started at 3 o'clock. To be sure, he sent his coach a message to ____ the time. The coach wrote back, \"Yes, you are right. See you at 3!\"",
+    "ko": "지호는 축구 경기가 3시에 시작한다고 생각했다. 확실히 하려고 그는 코치님께 시간을 확인하는 메시지를 보냈다. 코치님은 \"그래, 맞아. 3시에 보자!\"라고 답장했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-wonder",
+    "text": "On the way home, Yuri looked up at the night sky full of stars. She began to ____ how far away they were and if anyone lived there. She decided to ask her teacher the next day.",
+    "ko": "집에 가는 길에 유리는 별이 가득한 밤하늘을 올려다보았다. 유리는 별들이 얼마나 멀리 있는지, 그리고 그곳에 누가 살고 있는지 궁금해지기 시작했다. 유리는 다음 날 선생님께 물어보기로 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-wander",
+    "text": "Ben and his dad went to a huge zoo without a map. They had no plan, so they liked to ____ from one animal house to the next and see whatever came up. By lunchtime, they had found the pandas by accident.",
+    "ko": "벤과 아빠는 지도 없이 아주 큰 동물원에 갔다. 계획이 없었기 때문에 두 사람은 이 동물 우리에서 저 동물 우리로 돌아다니며 눈앞에 나타나는 것은 무엇이든 구경하는 것을 좋아했다. 점심때쯤 두 사람은 우연히 판다를 발견했다.",
+    "exclude": [
+      "d3-journey"
+    ]
+  },
+  {
+    "word": "d3-pack",
+    "text": "Our plane leaves very early tomorrow morning. Tonight I must ____ my clothes, a toothbrush, and a camera into my suitcase. Then I can go to bed without worrying.",
+    "ko": "우리 비행기는 내일 아주 이른 아침에 떠난다. 오늘 밤 나는 옷, 칫솔, 카메라를 여행 가방에 싸야 한다. 그러고 나면 걱정 없이 잠자리에 들 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-host",
+    "text": "Sora invited five friends to her house for dinner. She greeted them at the door and showed them to their seats. She was a very kind ____ to everyone who came.",
+    "ko": "소라는 친구 다섯 명을 저녁 식사에 집으로 초대했다. 소라는 문 앞에서 친구들을 맞이하고 자리를 안내해 주었다. 소라는 찾아온 모두에게 아주 친절한 주인이었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-private",
+    "text": "Minho keeps a diary, and every night he closes it with a small lock. The diary is ____, so no one else may read what he writes in it.",
+    "ko": "민호는 일기를 쓰는데, 매일 밤 작은 자물쇠로 잠가 둔다. 그 일기는 개인적인(사적인) 것이어서 다른 누구도 거기에 쓴 글을 읽어서는 안 된다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-craft",
+    "text": "Ari's favorite class at school is art and ____. She uses clay, paper, and wood to make little gifts with her own hands. Last week she made a bowl for her grandma.",
+    "ko": "아리가 학교에서 가장 좋아하는 수업은 미술과 공예이다. 아리는 점토, 종이, 나무로 자기 손으로 작은 선물을 만든다. 지난주에는 할머니께 드릴 그릇을 만들었다.",
+    "exclude": [
+      "d3-theater"
+    ]
+  },
+  {
+    "word": "d3-post",
+    "text": "Aunt Rose wrote a birthday card for her nephew Theo. She put a stamp on the envelope and ran to the red box at the street corner so she could ____ it before the last pickup of the day. The card will arrive in two days.",
+    "ko": "로즈 이모는 조카 테오에게 줄 생일 카드를 썼다. 이모는 봉투에 우표를 붙이고, 그날 마지막 수거 시간 전에 부칠 수 있도록 길모퉁이의 빨간 통으로 달려갔다. 카드는 이틀 뒤에 도착할 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-relieve",
+    "text": "Jina studied for six hours and got a bad headache. Her mom put a cool, wet towel on her forehead to ____ the pain. After a few minutes, Jina felt much better.",
+    "ko": "지나는 여섯 시간 동안 공부해서 심한 두통이 생겼다. 엄마는 통증을 덜어 주려고 지나의 이마에 시원하고 젖은 수건을 올려 주었다. 몇 분 뒤 지나는 훨씬 나아졌다.",
+    "exclude": [
+      "d4-fix"
+    ]
+  },
+  {
+    "word": "d3-practice",
+    "text": "Eunji wants to get better at the violin. Her teacher says she has to ____ it for twenty minutes every single day. Little by little, her music is getting smoother.",
+    "ko": "은지는 바이올린을 더 잘 켜고 싶다. 선생님은 은지가 매일 20분씩 연습해야 한다고 말한다. 조금씩 은지의 연주가 더 매끄러워지고 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-souvenir",
+    "text": "As a ____ of our family trip to Jeju Island, I bought a small shell necklace at a shop by the beach. Whenever I wear it, I remember the sunny sea.",
+    "ko": "제주도 가족 여행의 기념품으로 나는 해변가 가게에서 작은 조개 목걸이를 샀다. 그것을 걸 때마다 햇살 가득한 바다가 생각난다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-decorate",
+    "text": "Tomorrow is Mom's birthday, and we have a plan. After school, my brother and I will ____ the living room with balloons and paper chains to make it look pretty. Then we will hide and shout, \"Happy birthday!\"",
+    "ko": "내일은 엄마 생일이라서 우리에게는 계획이 있다. 방과 후에 동생과 나는 거실이 예뻐 보이도록 풍선과 종이 고리로 꾸밀 것이다. 그러고 나서 숨어 있다가 \"생일 축하해요!\"라고 외칠 것이다.",
+    "exclude": [
+      "d3-pack",
+      "d3-prepare",
+      "d4-arrange"
+    ]
+  },
+  {
+    "word": "d3-book",
+    "text": "Dara loves stories. Every night before bed, she picks up a ____ from her shelf and reads a few pages. Tonight's story is about a dragon who is afraid of the dark.",
+    "ko": "다라는 이야기를 좋아한다. 매일 밤 자기 전에 다라는 책장에서 책을 한 권 꺼내 몇 쪽을 읽는다. 오늘 밤 이야기는 어둠을 무서워하는 용에 관한 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-journey",
+    "text": "We had a long ____ from Seoul to Busan. We sat on the train for five hours, watching green hills and rivers pass by the window. When we arrived, my legs were tired, but I was happy.",
+    "ko": "우리는 서울에서 부산까지 긴 여행을 했다. 기차에 다섯 시간 동안 앉아 창밖으로 지나가는 푸른 언덕과 강을 바라보았다. 도착했을 때 다리는 피곤했지만 나는 행복했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-theater",
+    "text": "On Saturday afternoon, my cousin and I went to a ____ to watch a new cartoon movie. We bought popcorn, found our seats, and waited until the lights went down.",
+    "ko": "토요일 오후에 사촌과 나는 새 만화 영화를 보러 극장에 갔다. 우리는 팝콘을 사고 자리를 찾은 다음 불이 꺼질 때까지 기다렸다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-fee",
+    "text": "The science museum is not free. Each visitor must pay a ____ of five dollars at the door before going in. Children under five can enter for nothing.",
+    "ko": "과학 박물관은 무료가 아니다. 방문객은 누구나 들어가기 전에 입구에서 5달러의 요금을 내야 한다. 다섯 살 미만 어린이는 공짜로 들어갈 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-prepare",
+    "text": "The weather report says a lot of snow will fall tonight. Dad filled the car with gas, and Mom bought bread and milk to ____ for it. My sister and I put our warm coats and boots by the door.",
+    "ko": "일기 예보에서 오늘 밤 눈이 많이 올 거라고 한다. 아빠는 차에 기름을 채웠고, 엄마는 눈에 대비하려고 빵과 우유를 사 왔다. 여동생과 나는 따뜻한 외투와 장화를 문 옆에 놓아 두었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-surprised",
+    "text": "When Jin opened the door, all of his friends jumped out and shouted, \"Happy birthday!\" He had not known about the party at all, so he was very ____. Then he started to laugh.",
+    "ko": "진이 문을 열자 친구들이 모두 뛰어나와 \"생일 축하해!\"라고 외쳤다. 진은 파티에 대해 전혀 모르고 있었기 때문에 매우 놀랐다. 그러고 나서 그는 웃기 시작했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-receive",
+    "text": "Sena wrote a letter to her pen pal in Canada last month. Every afternoon she checks the mailbox, hoping to ____ an answer from her friend. Today, at last, she found a blue envelope inside.",
+    "ko": "세나는 지난달에 캐나다에 사는 펜팔 친구에게 편지를 썼다. 세나는 매일 오후 우편함을 확인하며 친구의 답장을 받기를 바란다. 오늘 마침내 우편함 안에서 파란 봉투를 발견했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-nervous",
+    "text": "Chloe's hands were shaking while she waited for her turn to speak in front of the whole class. Her heart was beating fast, and she felt very ____. She took a deep breath and started to speak.",
+    "ko": "클로이는 반 전체 앞에서 말할 차례를 기다리는 동안 손이 떨렸다. 심장이 빠르게 뛰었고 클로이는 매우 긴장되었다. 클로이는 심호흡을 한 번 하고 말하기 시작했다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-stage",
+    "text": "The school play was about to begin. When the curtain went up, the actors walked onto the ____ in bright costumes, and the lights shone down on them. Parents in the seats clapped and smiled.",
+    "ko": "학교 연극이 곧 시작되려고 했다. 막이 오르자 배우들이 밝은 의상을 입고 무대 위로 걸어 나왔고, 조명이 그들을 비추었다. 객석에 앉은 부모님들은 박수를 치며 웃었다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-vacation",
+    "text": "School is closed for six weeks in July and August. During the summer ____, Tae goes to his grandparents' farm and plays with the dogs every day. He does not even open a textbook.",
+    "ko": "7월과 8월에는 학교가 여섯 주 동안 문을 닫는다. 여름 방학 동안 태이는 조부모님의 농장에 가서 날마다 개들과 논다. 태이는 교과서를 펼쳐 보지도 않는다.",
+    "exclude": []
+  },
+  {
+    "word": "d3-vocation",
+    "text": "Mr. Han has taught children for thirty years, and he has never wanted to change. Teaching is not only a job for him; it is his true ____ in life, the work he feels he was born to do.",
+    "ko": "한 선생님은 30년 동안 아이들을 가르쳐 왔고 한 번도 바꾸고 싶어 한 적이 없다. 그에게 가르치는 일은 단순한 직업이 아니라, 태어날 때부터 하도록 정해져 있었다고 느끼는 삶의 진정한 천직이다.",
+    "exclude": [
+      "d4-career",
+      "d4-task",
+      "d3-craft"
+    ]
+  }
+]
