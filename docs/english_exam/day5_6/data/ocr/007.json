@@ -1,0 +1,255 @@
+[
+  {
+    "no": 1,
+    "day": 5,
+    "en": "capable",
+    "ipa": "[kéipəbl]",
+    "pos": "형",
+    "meanings": [
+      "~할 수 있는",
+      "유능한"
+    ],
+    "example_en": "Whoever has a healthy mind is capable of reading other people's minds.",
+    "example_ko": "누구든 건강한 마음을 가진 사람은 다른 사람들의 마음을 읽을 수 있다.",
+    "related": [
+      {
+        "en": "capability",
+        "ko": "능력, 역량"
+      },
+      {
+        "en": "able",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.46, DAY 05 section ③ (circled 3)"
+  },
+  {
+    "no": 2,
+    "day": 5,
+    "en": "proper",
+    "ipa": "[prɑ́:pər]",
+    "pos": "형",
+    "meanings": [
+      "올바른",
+      "적절한",
+      "고유의"
+    ],
+    "example_en": "Remember that proper posture is the first step to healthy computer use.",
+    "example_ko": "올바른 자세는 건강한 컴퓨터 사용의 첫 단계라는 것을 기억해라.",
+    "related": [
+      {
+        "en": "properly",
+        "ko": "적절하게"
+      },
+      {
+        "en": "appropriate",
+        "ko": ""
+      },
+      {
+        "en": "correct",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.46, DAY 05 section ③"
+  },
+  {
+    "no": 3,
+    "day": 5,
+    "en": "frequent",
+    "ipa": "[frí:kwənt]",
+    "pos": "형",
+    "meanings": [
+      "자주 발생하는",
+      "빈번한"
+    ],
+    "example_en": "Headaches are more frequent when our brains lack water.",
+    "example_ko": "두통은 우리 뇌가 수분이 부족할 때 더 자주 발생한다.",
+    "related": [
+      {
+        "en": "frequently",
+        "ko": "자주, 흔히"
+      },
+      {
+        "en": "frequency",
+        "ko": "빈도, 잦음"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.46, DAY 05 section ③"
+  },
+  {
+    "no": 4,
+    "day": 5,
+    "en": "symptom",
+    "ipa": "[símptəm]",
+    "pos": "명",
+    "meanings": [
+      "증상",
+      "징후"
+    ],
+    "example_en": "Coughing is one of the most common symptoms of a cold.",
+    "example_ko": "기침은 감기의 가장 흔한 증상 중 하나이다.",
+    "related": [
+      {
+        "en": "sign",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.46, DAY 05 section ③. 예문에는 복수형 symptoms로 인쇄됨"
+  },
+  {
+    "no": 5,
+    "day": 5,
+    "en": "monitor",
+    "ipa": "[mɑ́:nətər]",
+    "pos": "동/명",
+    "meanings": [
+      "(추적) 관찰하다",
+      "감시하다",
+      "화면",
+      "감시 장치"
+    ],
+    "example_en": "They monitor the city's air quality by using sensors.",
+    "example_ko": "그들은 센서를 사용하여 도시의 공기 질을 추적 관찰한다.",
+    "related": [
+      {
+        "en": "check",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.46, DAY 05 section ③. 동: (추적) 관찰하다, 감시하다 / 명: 화면, 감시 장치"
+  },
+  {
+    "no": 6,
+    "day": 5,
+    "en": "consume",
+    "ipa": "[kənsú:m]",
+    "pos": "동",
+    "meanings": [
+      "섭취하다",
+      "소모하다",
+      "먹다"
+    ],
+    "example_en": "The WHO recommends that people consume less than 25 grams of sugar a day.",
+    "example_ko": "세계보건기구는 사람들이 하루에 25그램 미만의 설탕을 섭취할 것을 권고한다.",
+    "related": [
+      {
+        "en": "consumer",
+        "ko": "소비자"
+      },
+      {
+        "en": "consumption",
+        "ko": "소비, 섭취"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.47, DAY 05 section ③. TIPS: con 모두(com) + sum(e) 취하다 → 어떤 것을 취해서 모두 소비하다, 먹다"
+  },
+  {
+    "no": 7,
+    "day": 5,
+    "en": "struggle",
+    "ipa": "[strʌ́gl]",
+    "pos": "동/명",
+    "meanings": [
+      "고생하다",
+      "고군분투하다",
+      "싸우다",
+      "투쟁",
+      "분투"
+    ],
+    "example_en": "Billions of people around the world struggle with sleep disorders.",
+    "example_ko": "전 세계의 수십억 명의 사람들이 수면 장애로 고생한다.",
+    "related": [
+      {
+        "en": "strive",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.47, DAY 05 section ③. 동: 고생하다, 고군분투하다, 싸우다 / 명: 투쟁, 분투"
+  },
+  {
+    "no": 8,
+    "day": 5,
+    "en": "strengthen",
+    "ipa": "[stréŋkθən]",
+    "pos": "동",
+    "meanings": [
+      "강화시키다",
+      "증강하다"
+    ],
+    "example_en": "Laughing prevents numerous diseases by strengthening the immune system.",
+    "example_ko": "웃음은 면역 체계를 강화시켜 수많은 질병을 예방한다.",
+    "related": [
+      {
+        "en": "strength",
+        "ko": "힘, 기운"
+      },
+      {
+        "en": "fortify",
+        "ko": ""
+      },
+      {
+        "en": "weaken",
+        "ko": "약화시키다"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.47, DAY 05 section ③. weaken은 반의어 표시(■) 항목"
+  },
+  {
+    "no": 9,
+    "day": 5,
+    "en": "slide",
+    "ipa": "[slaid]",
+    "pos": "명/동",
+    "meanings": [
+      "미끄럼틀",
+      "산사태",
+      "미끄러지다",
+      "내려가다"
+    ],
+    "example_en": "The slide on the playground in summer was a hot stove.",
+    "example_ko": "여름에 운동장의 미끄럼틀은 불가마였다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "medium",
+    "note": "p.47, DAY 05 section ③. 혼동어 slide(09) VS slice(10). 명: 미끄럼틀, 산사태 / 동: 미끄러지다, 내려가다. 뜻 줄의 '미끄럼' 뒤 글자가 인쇄 번짐으로 검은 네모로 보임: 같은 쪽 예문 번역의 '미끄럼틀'로 보충함"
+  },
+  {
+    "no": 10,
+    "day": 5,
+    "en": "slice",
+    "ipa": "[slais]",
+    "pos": "명/동",
+    "meanings": [
+      "(얇게 썬) 조각",
+      "일부분",
+      "(얇게) 썰다"
+    ],
+    "example_en": "To add flavor, put a slice of lemon in the water.",
+    "example_ko": "풍미를 더하기 위해, 물에 레몬 한 조각을 넣으세요.",
+    "related": [
+      {
+        "en": "piece",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 007.jpeg",
+    "confidence": "high",
+    "note": "p.47, DAY 05 section ③. 혼동어 slide(09) VS slice(10). 명: (얇게 썬) 조각, 일부분 / 동: (얇게) 썰다"
+  }
+]

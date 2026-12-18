@@ -1,0 +1,236 @@
+[
+  {
+    "no": 1,
+    "day": 5,
+    "en": "sufficient",
+    "ipa": "[səfíʃənt]",
+    "pos": "형",
+    "meanings": [
+      "충분한",
+      "흡족한"
+    ],
+    "example_en": "If you are getting sufficient sleep, you should feel refreshed.",
+    "example_ko": "만약 당신이 충분한 수면을 취하고 있다면, 당신은 상쾌함을 느낄 것이다.",
+    "related": [
+      {
+        "en": "sufficiently",
+        "ko": "충분하게"
+      },
+      {
+        "en": "enough",
+        "ko": ""
+      },
+      {
+        "en": "insufficient",
+        "ko": "불충분한"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.48, DAY 05 section ④ (circled 4). TIPS sufficient와 관련된 표현들: self-sufficient 자급자족할 수 있는, sufficient amount 충분한 양"
+  },
+  {
+    "no": 2,
+    "day": 5,
+    "en": "fulfill",
+    "ipa": "[fulfíl]",
+    "pos": "동",
+    "meanings": [
+      "이루다",
+      "실현하다"
+    ],
+    "example_en": "Usain Bolt fulfilled his dream of winning eight Olympic gold medals.",
+    "example_ko": "우사인 볼트는 8개의 올림픽 금메달을 따겠다는 그의 꿈을 이뤘다.",
+    "related": [
+      {
+        "en": "fulfillment",
+        "ko": "실현"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.48, DAY 05 section ④. 예문에는 과거형 fulfilled로 인쇄됨"
+  },
+  {
+    "no": 3,
+    "day": 5,
+    "en": "suggest",
+    "ipa": "[səgdʒést]",
+    "pos": "동",
+    "meanings": [
+      "제안하다",
+      "암시하다"
+    ],
+    "example_en": "Experts suggest that people stretch in the morning.",
+    "example_ko": "전문가들은 사람들이 아침에 스트레칭을 할 것을 제안한다.",
+    "related": [
+      {
+        "en": "suggestion",
+        "ko": "제안, 암시"
+      },
+      {
+        "en": "recommend",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.48, DAY 05 section ④"
+  },
+  {
+    "no": 4,
+    "day": 5,
+    "en": "fatigue",
+    "ipa": "[fətí:g]",
+    "pos": "명",
+    "meanings": [
+      "피로",
+      "피곤"
+    ],
+    "example_en": "Fatigue and pain are your body's ways of saying that it is in danger.",
+    "example_ko": "피로와 통증은 당신의 신체가 위험에 빠졌음을 말하는 그것의 방식이다.",
+    "related": [
+      {
+        "en": "fatigued",
+        "ko": "피로한"
+      },
+      {
+        "en": "tiredness",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.48, DAY 05 section ④"
+  },
+  {
+    "no": 5,
+    "day": 5,
+    "en": "intake",
+    "ipa": "[íntèik]",
+    "pos": "명",
+    "meanings": [
+      "섭취(량)",
+      "흡입"
+    ],
+    "example_en": "You can increase your water intake by eating more fruits.",
+    "example_ko": "당신은 더 많은 과일을 먹음으로써 수분 섭취를 늘릴 수 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.48, DAY 05 section ④"
+  },
+  {
+    "no": 6,
+    "day": 5,
+    "en": "pace",
+    "ipa": "[peis]",
+    "pos": "명",
+    "meanings": [
+      "(걸음, 달리기 등의) 속도"
+    ],
+    "example_en": "Be sure to go at the pace of the slowest person.",
+    "example_ko": "반드시 가장 느린 사람의 속도로 가세요.",
+    "related": [
+      {
+        "en": "speed",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.49, DAY 05 section ④"
+  },
+  {
+    "no": 7,
+    "day": 5,
+    "en": "disorder",
+    "ipa": "[disɔ́:rdər]",
+    "pos": "명",
+    "meanings": [
+      "장애",
+      "무질서",
+      "혼란"
+    ],
+    "example_en": "Sleeplessness is a type of sleep disorder.",
+    "example_ko": "불면증은 수면 장애의 한 종류이다.",
+    "related": [
+      {
+        "en": "illness",
+        "ko": ""
+      },
+      {
+        "en": "disturbance",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.49, DAY 05 section ④"
+  },
+  {
+    "no": 8,
+    "day": 5,
+    "en": "flexible",
+    "ipa": "[fléksəbl]",
+    "pos": "형",
+    "meanings": [
+      "유연한",
+      "융통성 있는"
+    ],
+    "example_en": "Stretching is a natural way to keep your muscles flexible.",
+    "example_ko": "스트레칭은 당신의 근육을 유연하게 유지하는 자연스러운 방법이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.49, DAY 05 section ④"
+  },
+  {
+    "no": 9,
+    "day": 5,
+    "en": "supplement",
+    "ipa": "[sʌ́pləmənt] / [sʌ́pləmènt]",
+    "pos": "명/동",
+    "meanings": [
+      "보충(제)",
+      "추가",
+      "보충하다",
+      "추가하다"
+    ],
+    "example_en": "Most nutrients are better absorbed when consumed from a whole food instead of a supplement.",
+    "example_ko": "대부분의 영양소는 보충제 대신 자연 식품으로 섭취될 때 더 잘 흡수된다.",
+    "related": [
+      {
+        "en": "supplementary",
+        "ko": "보충의, 추가의"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.49, DAY 05 section ④. 발음: 명 [sʌ́pləmənt], 동 [sʌ́pləmènt] / 명: 보충(제), 추가 / 동: 보충하다, 추가하다. TIPS supplement와 관련된 표현들: vitamin supplement 비타민 보조제, dietary supplement 식이 보조제"
+  },
+  {
+    "no": 10,
+    "day": 5,
+    "en": "physical",
+    "ipa": "[fízikəl]",
+    "pos": "형",
+    "meanings": [
+      "신체의",
+      "육체의",
+      "물리적인",
+      "물리의"
+    ],
+    "example_en": "Doing certain physical activities puts stress on the joints. / You won't have to chase physical balls if you use VR.",
+    "example_ko": "특정한 신체 활동을 하는 것은 관절에 압력을 준다. / 만약 당신이 VR을 이용하면 당신은 물리적인 공을 쫓아가지 않아도 될 것이다.",
+    "related": [
+      {
+        "en": "physically",
+        "ko": "신체적으로"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-45 008.jpeg",
+    "confidence": "high",
+    "note": "p.49, DAY 05 section ④. 다의어: 형 신체의, 육체의 / 형 물리적인, 물리의. 예문 2개를 ' / '로 연결"
+  }
+]

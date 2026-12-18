@@ -1,0 +1,166 @@
+[
+  {
+    "no": 1,
+    "day": 5,
+    "en": "muscle",
+    "ipa": "[mʌ́sl]",
+    "pos": "명",
+    "meanings": ["근육", "근력"],
+    "example_en": "We have lots of muscles in our faces.",
+    "example_ko": "우리는 우리의 얼굴에 근육을 많이 가지고 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.42, DAY 05 section ① 운동과 건강. 사진이 180도 뒤집혀 있음"
+  },
+  {
+    "no": 2,
+    "day": 5,
+    "en": "regular",
+    "ipa": "[régjulər]",
+    "pos": "형/명",
+    "meanings": ["정기적인", "규칙적인", "단골손님"],
+    "example_en": "Everyone over the age of 25 should have a regular physical examination.",
+    "example_ko": "25세가 넘는 모든 사람들은 정기적인 건강 검진을 받아야 한다.",
+    "related": [
+      {"en": "regularly", "ko": "정기적으로"},
+      {"en": "regularity", "ko": "규칙적임"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.42. 형: 정기적인, 규칙적인 / 명: 단골손님. regularly는 부, regularity는 명"
+  },
+  {
+    "no": 3,
+    "day": 5,
+    "en": "stretch",
+    "ipa": "[stretʃ]",
+    "pos": "동",
+    "meanings": ["스트레칭을 하다", "늘이다", "뻗다"],
+    "example_en": "Yoga is a good way to stretch safely.",
+    "example_ko": "요가는 안전하게 스트레칭을 하는 좋은 방법이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.42. 요가하는 세 사람의 삽화가 오른쪽에 있음"
+  },
+  {
+    "no": 4,
+    "day": 5,
+    "en": "reduce",
+    "ipa": "[ridjú:s]",
+    "pos": "동",
+    "meanings": ["줄이다", "낮추다"],
+    "example_en": "Wearing a helmet can reduce the risk of head injuries.",
+    "example_ko": "헬멧을 쓰는 것은 머리 부상의 위험을 줄일 수 있다.",
+    "related": [
+      {"en": "reduction", "ko": "감소, 축소"},
+      {"en": "decrease", "ko": ""},
+      {"en": "lessen", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.42. reduction은 명. decrease, lessen은 유의어(− 표시). TIPS reduce와 관련된 표현들: reduce costs 비용을 줄이다, reduce waste 쓰레기를 줄이다"
+  },
+  {
+    "no": 5,
+    "day": 5,
+    "en": "opponent",
+    "ipa": "[əpóunənt]",
+    "pos": "명",
+    "meanings": ["적수", "상대(방)", "반대자"],
+    "example_en": "His opponent was stronger and more experienced.",
+    "example_ko": "그의 적수는 더 강했고, 더 노련했다.",
+    "related": [
+      {"en": "oppose", "ko": "반대하다"},
+      {"en": "enemy", "ko": ""},
+      {"en": "rival", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.42. oppose는 동. enemy, rival은 유의어(− 표시)"
+  },
+  {
+    "no": 6,
+    "day": 5,
+    "en": "recommend",
+    "ipa": "[rèkəménd]",
+    "pos": "동",
+    "meanings": ["권하다", "추천하다"],
+    "example_en": "The doctor recommended that Phillip get enough rest.",
+    "example_ko": "의사는 Phillip이 충분한 휴식을 취할 것을 권했다.",
+    "related": [
+      {"en": "recommendation", "ko": "추천"},
+      {"en": "propose", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.43, DAY 05 section ①. recommendation은 명, propose는 유의어(− 표시)"
+  },
+  {
+    "no": 7,
+    "day": 5,
+    "en": "warn",
+    "ipa": "[wɔ:rn]",
+    "pos": "동",
+    "meanings": ["경고하다", "주의를 주다"],
+    "example_en": "Doctors warn about the increasing number of overweight children.",
+    "example_ko": "의사들은 증가하는 과체중 어린이의 수에 대해 경고한다.",
+    "related": [
+      {"en": "warning", "ko": "경고"},
+      {"en": "alert", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "medium",
+    "note": "p.43. warning은 명, alert는 유의어(− 표시). 뜻 줄의 '주의를 주다'에서 '를'이 잉크가 번져 까맣게 뭉개져 보임(확대해도 동일) — '주의 ■ 주다' 문맥상 '를'로 읽음"
+  },
+  {
+    "no": 8,
+    "day": 5,
+    "en": "cause",
+    "ipa": "[kɔ:z]",
+    "pos": "동/명",
+    "meanings": ["일으키다", "초래하다", "원인", "이유"],
+    "example_en": "A lack of sleep may cause mood problems.",
+    "example_ko": "수면 부족은 기분 문제를 일으킬 수 있다.",
+    "related": [
+      {"en": "lead to", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.43. 동: 일으키다, 초래하다 / 명: 원인, 이유. lead to는 유의어(− 표시). TIPS cause와 관련된 표현들: cause and effect 원인과 결과, cause damage 피해를 야기하다"
+  },
+  {
+    "no": 9,
+    "day": 5,
+    "en": "lose",
+    "ipa": "[lu:z]",
+    "pos": "동",
+    "meanings": ["지다", "잃어버리다", "뺏기다"],
+    "example_en": "His mistake caused his team to lose the game.",
+    "example_ko": "그의 실수는 그의 팀이 경기를 지게 만들었다.",
+    "related": [
+      {"en": "loser", "ko": "패배자"},
+      {"en": "win", "ko": "이기다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "medium",
+    "note": "p.43. 혼동어(lose vs loose) 묶음의 첫째 단어. loser는 명, win은 동이며 반의어(− 표시). 세 번째 뜻 '뺏기다'의 첫 글자 받침이 까맣게 뭉개져 보여 '뺏'으로 읽음"
+  },
+  {
+    "no": 10,
+    "day": 5,
+    "en": "loose",
+    "ipa": "[lu:s]",
+    "pos": "형/동",
+    "meanings": ["느슨한", "헐거운", "느슨하게 풀다"],
+    "example_en": "The flight attendant told the passenger that the seatbelt was too loose.",
+    "example_ko": "승무원은 그 승객에게 안전벨트가 너무 느슨하다고 말했다.",
+    "related": [
+      {"en": "loosen", "ko": "느슨하게 하다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 005.jpeg",
+    "confidence": "high",
+    "note": "p.43. 혼동어(lose vs loose) 묶음의 둘째 단어. 형: 느슨한, 헐거운 / 동: 느슨하게 풀다. loosen은 동"
+  }
+]

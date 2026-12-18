@@ -1,0 +1,171 @@
+[
+  {
+    "no": 1,
+    "day": 6,
+    "en": "isolated",
+    "ipa": "[áisəlèitid]",
+    "pos": "형",
+    "meanings": ["고립된", "외딴"],
+    "example_en": "Students studying abroad often feel so isolated.",
+    "example_ko": "해외에서 공부하는 학생들은 종종 매우 고립되었다고 느낀다.",
+    "related": [
+      {"en": "isolate", "ko": "격리하다, 고립시키다"},
+      {"en": "isolation", "ko": "고립"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.58, DAY 06 section ④ (circled 4)"
+  },
+  {
+    "no": 2,
+    "day": 6,
+    "en": "awkward",
+    "ipa": "[ɔ́:kwərd]",
+    "pos": "형",
+    "meanings": ["어색한", "곤란한", "불편한"],
+    "example_en": "People often avoid awkward situations by telling lies.",
+    "example_ko": "사람들은 종종 거짓말을 함으로써 어색한 상황을 피한다.",
+    "related": [
+      {"en": "awkwardly", "ko": "어색하게"},
+      {"en": "awkwardness", "ko": "어색함"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.58, DAY 06 section ④"
+  },
+  {
+    "no": 3,
+    "day": 6,
+    "en": "sympathy",
+    "ipa": "[símpəθi]",
+    "pos": "명",
+    "meanings": ["동정(심)", "연민"],
+    "example_en": "Emotions are strong feelings such as love, sympathy or anger.",
+    "example_ko": "감정은 사랑, 동정 또는 분노와 같은 강력한 느낌이다.",
+    "related": [
+      {"en": "sympathetic", "ko": "동정하는"},
+      {"en": "sympathize", "ko": "동정하다"},
+      {"en": "compassion", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.58, DAY 06 section ④. TIPS sympathy와 관련된 표현들: have sympathy for ~를 동정하다 / express sympathy for ~를 위문하다"
+  },
+  {
+    "no": 4,
+    "day": 6,
+    "en": "terrifying",
+    "ipa": "[térəfàiŋ]",
+    "pos": "형",
+    "meanings": ["무시무시한", "놀라게 하는"],
+    "example_en": "I let out a terrifying scream that could be heard all the way down the block.",
+    "example_ko": "나는 한 블록 저 아래까지 들렸을 수도 있는 무시무시한 비명을 질렀다.",
+    "related": [
+      {"en": "terrify", "ko": "무섭게 하다, 겁먹게 하다"},
+      {"en": "terrified", "ko": "무서워하는, 겁먹은"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.58, DAY 06 section ④"
+  },
+  {
+    "no": 5,
+    "day": 6,
+    "en": "optimistic",
+    "ipa": "[à:ptəmístik]",
+    "pos": "형",
+    "meanings": ["낙관적인", "낙천적인"],
+    "example_en": "The students' attitudes were quite optimistic.",
+    "example_ko": "학생들의 태도는 꽤 낙관적이었다.",
+    "related": [
+      {"en": "optimist", "ko": "낙관주의자"},
+      {"en": "optimistically", "ko": "낙관적으로"},
+      {"en": "pessimistic", "ko": "비관적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.58, DAY 06 section ④. pessimistic은 반의어 표시(⊟)"
+  },
+  {
+    "no": 6,
+    "day": 6,
+    "en": "sincere",
+    "ipa": "[sinsíər]",
+    "pos": "형",
+    "meanings": ["성실한", "진실된", "진정한"],
+    "example_en": "He is very diligent and sincere in everything.",
+    "example_ko": "그는 모든 것에 매우 부지런하고 성실하다.",
+    "related": [
+      {"en": "sincerely", "ko": "진심으로"},
+      {"en": "faithful", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.59, DAY 06 section ④ (오른쪽 쪽 첫 표제어)"
+  },
+  {
+    "no": 7,
+    "day": 6,
+    "en": "likely",
+    "ipa": "[láikli]",
+    "pos": "형/부",
+    "meanings": ["가능성이 있는", "그럴듯한", "아마", "어쩌면"],
+    "example_en": "You are more likely to be disappointed if you set expectations too high.",
+    "example_ko": "만약 당신이 기대치를 너무 높게 설정하면 당신은 실망할 가능성이 더 많다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.59, DAY 06 section ④. 형 가능성이 있는, 그럴듯한 / 부 아마, 어쩌면"
+  },
+  {
+    "no": 8,
+    "day": 6,
+    "en": "endure",
+    "ipa": "[indjúər]",
+    "pos": "동",
+    "meanings": ["견디다", "참다", "인내하다"],
+    "example_en": "It's hard to endure the loss of a cherished puppy.",
+    "example_ko": "소중한 강아지의 죽음을 견디는 것은 힘들다.",
+    "related": [
+      {"en": "endurance", "ko": "참을성, 인내"},
+      {"en": "bear", "ko": ""},
+      {"en": "stand", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.59, DAY 06 section ④. 유의어 'bear, stand'는 한 줄에 쉼표로 인쇄됨"
+  },
+  {
+    "no": 9,
+    "day": 6,
+    "en": "cognitive",
+    "ipa": "[kɑ́:gnitiv]",
+    "pos": "형",
+    "meanings": ["인지의", "인식의"],
+    "example_en": "Cognitive behavior therapy is used to treat depression.",
+    "example_ko": "인지 행동 치료는 우울증을 치료하는 데 이용된다.",
+    "related": [
+      {"en": "cognition", "ko": "인지, 지각"},
+      {"en": "cognitively", "ko": "인식적으로"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.59, DAY 06 section ④. TIPS cognitive와 관련된 표현들: cognitive therapy 인지 요법 / cognitive development 인지 발달"
+  },
+  {
+    "no": 10,
+    "day": 6,
+    "en": "reflect",
+    "ipa": "[riflékt]",
+    "pos": "동",
+    "meanings": ["반사하다", "비추다", "반성하다", "반영하다", "나타내다"],
+    "example_en": "To be safe, attach some tape that reflects light to your clothes. / As communities became larger, some people had time to reflect and debate. / Culture reflects our lives.",
+    "example_ko": "안전하도록, 당신의 옷에 빛을 반사하는 테이프를 좀 붙이세요. / 공동체가 더 커지면서, 일부 사람들은 반성하고 토론하는 시간을 가졌다. / 문화는 우리의 삶을 반영한다.",
+    "related": [
+      {"en": "reflection", "ko": "반영"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-42 001.jpeg",
+    "confidence": "high",
+    "note": "p.59, DAY 06 section ④, 다의어. 뜻 도표: 동 반사하다, 비추다 / 동 반성하다(스스로를 거울에 비추어 돌이켜 보다) / 동 반영하다, 나타내다(어떤 것을 비추어 보여주다). 예문 3개를 ' / '로 이어 붙임(반사 / 반성 / 반영 순)."
+  }
+]

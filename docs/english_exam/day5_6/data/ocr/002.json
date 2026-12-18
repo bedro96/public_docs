@@ -1,0 +1,169 @@
+[
+  {
+    "no": 1,
+    "day": 6,
+    "en": "discouraged",
+    "ipa": "[diskə́:ridʒd]",
+    "pos": "형",
+    "meanings": ["낙담한", "낙심한"],
+    "example_en": "Can you cheer up your friends when they are discouraged?",
+    "example_ko": "너는 친구들이 낙담했을 때 그들을 격려할 수 있니?",
+    "related": [
+      {"en": "discourage", "ko": "낙담시키다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.56, DAY 06 section ③ (circled 3)"
+  },
+  {
+    "no": 2,
+    "day": 6,
+    "en": "stare",
+    "ipa": "[stɛər]",
+    "pos": "동/명",
+    "meanings": ["응시하다", "빤히 쳐다보다", "빤히 봄", "응시"],
+    "example_en": "Babies will apparently stare longer at the things they like more.",
+    "example_ko": "아기들은 분명히 그들이 더 좋아하는 것들을 더 오래 응시할 것이다.",
+    "related": [
+      {"en": "gaze", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.56, DAY 06 section ③. 동 응시하다, 빤히 쳐다보다 / 명 빤히 봄, 응시. TIPS stare와 관련된 표현들: stare into space 허공을 응시하다 / stare in wonder 경이의 눈으로 보다"
+  },
+  {
+    "no": 3,
+    "day": 6,
+    "en": "burst",
+    "ipa": "[bə:rst]",
+    "pos": "동/명",
+    "meanings": ["터뜨리다", "터지다", "파열", "터뜨림"],
+    "example_en": "People were bursting with excited shouts and unending cheers for Ethan.",
+    "example_ko": "사람들은 Ethan을 향한 들뜬 외침과 끝없는 환호성을 터뜨리고 있었다.",
+    "related": [
+      {"en": "explode", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.56, DAY 06 section ③. 동 터뜨리다, 터지다 / 명 파열, 터뜨림"
+  },
+  {
+    "no": 4,
+    "day": 6,
+    "en": "miserable",
+    "ipa": "[mízərəbl]",
+    "pos": "형",
+    "meanings": ["비참한", "불쌍한"],
+    "example_en": "Don't act like you're the most miserable person in the world.",
+    "example_ko": "네가 세상에서 가장 비참한 사람인 것처럼 행동하지 마라.",
+    "related": [
+      {"en": "miserably", "ko": "비참하게도"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.56, DAY 06 section ③"
+  },
+  {
+    "no": 5,
+    "day": 6,
+    "en": "embarrassed",
+    "ipa": "[imbǽrəst]",
+    "pos": "형",
+    "meanings": ["당황한", "어색한", "창피한"],
+    "example_en": "I was so embarrassed that I couldn't say anything.",
+    "example_ko": "나는 너무 당황해서 아무것도 말할 수 없었다.",
+    "related": [
+      {"en": "embarrassment", "ko": "당황, 어색함"},
+      {"en": "embarrass", "ko": "당황하게 하다"},
+      {"en": "ashamed", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.56, DAY 06 section ③"
+  },
+  {
+    "no": 6,
+    "day": 6,
+    "en": "hardly",
+    "ipa": "[há:rdli]",
+    "pos": "부",
+    "meanings": ["거의 ~하지 않다"],
+    "example_en": "We can hardly expect to learn without making many mistakes in the process.",
+    "example_ko": "우리는 과정 속의 많은 실수가 없이는 배우는 것을 거의 기대할 수 없다.",
+    "related": [
+      {"en": "barely", "ko": ""},
+      {"en": "scarcely", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.57, DAY 06 section ③ (오른쪽 쪽 첫 표제어). TIPS hardly는 단어 자체로 이미 부정의 의미를 나타내기 때문에, 다른 부정어와 함께 사용하지 않아요. '~'는 인쇄된 표기 그대로."
+  },
+  {
+    "no": 7,
+    "day": 6,
+    "en": "panic",
+    "ipa": "[pǽnik]",
+    "pos": "동/명",
+    "meanings": ["당황하다", "공황 상태에 빠지다", "공포", "공황"],
+    "example_en": "When I traveled around Spain, I panicked because I lost all of my money.",
+    "example_ko": "내가 스페인 여기저기를 여행했을 때, 나는 내 돈을 다 잃어버려서 당황했다.",
+    "related": [
+      {"en": "fear", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.57, DAY 06 section ③. 동 당황하다, 공황 상태에 빠지다 / 명 공포, 공황"
+  },
+  {
+    "no": 8,
+    "day": 6,
+    "en": "correspond",
+    "ipa": "[kɔ̀:rəspɑ́:nd]",
+    "pos": "동",
+    "meanings": ["일치하다", "부합하다", "서신을 주고받다"],
+    "example_en": "His facial expressions didn't correspond with the mood.",
+    "example_ko": "그의 얼굴 표정은 분위기와 일치하지 않았다.",
+    "related": [
+      {"en": "correspondence", "ko": "유사함, 서신"},
+      {"en": "match", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.57, DAY 06 section ③"
+  },
+  {
+    "no": 9,
+    "day": 6,
+    "en": "cruel",
+    "ipa": "[krú:əl]",
+    "pos": "형",
+    "meanings": ["잔인한", "잔혹한"],
+    "example_en": "It's sad that people can be so cruel sometimes.",
+    "example_ko": "때때로 사람들이 매우 잔인할 수 있다는 것은 슬프다.",
+    "related": [
+      {"en": "cruelty", "ko": "잔인함"},
+      {"en": "brutal", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.57, DAY 06 section ③. 혼동어 표시가 붙음(cruel과 crucial을 묶는 괄호; 가운데 'VS'는 쪽 가장자리에 일부만 보임)"
+  },
+  {
+    "no": 10,
+    "day": 6,
+    "en": "crucial",
+    "ipa": "[krú:ʃəl]",
+    "pos": "형",
+    "meanings": ["매우 중요한", "결정적인"],
+    "example_en": "Feelings and emotions are crucial for everyday decision making.",
+    "example_ko": "기분과 감정은 일상적인 의사 결정에 매우 중요하다.",
+    "related": [
+      {"en": "crucially", "ko": "결정적으로"},
+      {"en": "important", "ko": ""},
+      {"en": "vital", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 002.jpeg",
+    "confidence": "high",
+    "note": "p.57, DAY 06 section ③. 혼동어 표시(cruel과 crucial을 묶는 괄호)에 속함. 유의어 'important, vital'은 한 줄에 쉼표로 인쇄됨"
+  }
+]

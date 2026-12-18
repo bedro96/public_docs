@@ -1,0 +1,278 @@
+[
+  {
+    "no": 1,
+    "day": 6,
+    "en": "relax",
+    "ipa": "[rilǽks]",
+    "pos": "동",
+    "meanings": [
+      "긴장을 풀다",
+      "안정을 취하다"
+    ],
+    "example_en": "Please take a deep breath and relax.",
+    "example_ko": "심호흡을 하고 긴장을 푸세요.",
+    "related": [
+      {
+        "en": "relaxed",
+        "ko": "느긋한"
+      },
+      {
+        "en": "relaxation",
+        "ko": "휴식, 완화"
+      },
+      {
+        "en": "ease",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.52, DAY 06 section ① (circled 1)"
+  },
+  {
+    "no": 2,
+    "day": 6,
+    "en": "grateful",
+    "ipa": "[gréitfəl]",
+    "pos": "형",
+    "meanings": [
+      "감사하는",
+      "고맙게 여기는"
+    ],
+    "example_en": "I was very grateful to that man for saving my husband's life.",
+    "example_ko": "나는 나의 남편의 목숨을 구해준 것에 대해 그 남자에게 매우 감사했다.",
+    "related": [
+      {
+        "en": "gratefully",
+        "ko": "감사하여, 기꺼이"
+      },
+      {
+        "en": "thankful",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.52, DAY 06 section ①. 예문 끝 출처 아이콘이 쪽 가장자리에 걸림"
+  },
+  {
+    "no": 3,
+    "day": 6,
+    "en": "complain",
+    "ipa": "[kəmpléin]",
+    "pos": "동",
+    "meanings": [
+      "불평하다",
+      "항의하다"
+    ],
+    "example_en": "You should not complain about yourself.",
+    "example_ko": "당신은 스스로에 대해 불평하지 말아야 한다.",
+    "related": [
+      {
+        "en": "complaint",
+        "ko": "불평, 항의"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.52, DAY 06 section ①"
+  },
+  {
+    "no": 4,
+    "day": 6,
+    "en": "delighted",
+    "ipa": "[diláitid]",
+    "pos": "형",
+    "meanings": [
+      "기쁜",
+      "아주 즐거운"
+    ],
+    "example_en": "I'm delighted you're fully recovered from your illness.",
+    "example_ko": "나는 네가 병에서 완전히 회복되어서 기쁘다.",
+    "related": [
+      {
+        "en": "delight",
+        "ko": "기쁨, 즐겁게 하다"
+      },
+      {
+        "en": "delightful",
+        "ko": "기쁨을 주는"
+      },
+      {
+        "en": "pleased",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.52, DAY 06 section ①. delight는 명 기쁨 / 동 즐겁게 하다"
+  },
+  {
+    "no": 5,
+    "day": 6,
+    "en": "express",
+    "ipa": "[iksprés]",
+    "pos": "동/형",
+    "meanings": [
+      "표현하다",
+      "나타내다",
+      "급행의",
+      "신속한"
+    ],
+    "example_en": "I'd like to somehow express my thanks in person.",
+    "example_ko": "저는 어떻게 해서든 직접 제 감사를 표현하고 싶습니다.",
+    "related": [
+      {
+        "en": "expression",
+        "ko": "표현"
+      },
+      {
+        "en": "expressive",
+        "ko": "(감정 등을) 나타내는"
+      },
+      {
+        "en": "represent",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.52, DAY 06 section ①. 동 표현하다, 나타내다 / 형 급행의, 신속한"
+  },
+  {
+    "no": 6,
+    "day": 6,
+    "en": "reward",
+    "ipa": "[riwɔ́:rd]",
+    "pos": "명/동",
+    "meanings": [
+      "보상",
+      "사례금",
+      "보상하다",
+      "보답하다"
+    ],
+    "example_en": "Humans have a strong preference for immediate reward.",
+    "example_ko": "인간은 즉각적인 보상에 대한 강한 선호가 있다.",
+    "related": [
+      {
+        "en": "rewarding",
+        "ko": "보람 있는, 수익이 많이 나는"
+      },
+      {
+        "en": "prize",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.53, DAY 06 section ①. 명 보상, 사례금 / 동 보상하다, 보답하다. TIPS reward와 관련된 표현들: reward for ~에 대한 보상 / financial reward 재정적 보상"
+  },
+  {
+    "no": 7,
+    "day": 6,
+    "en": "frustrated",
+    "ipa": "[frʌ́streitid]",
+    "pos": "형",
+    "meanings": [
+      "좌절한",
+      "실망한"
+    ],
+    "example_en": "I remember feeling very frustrated sometimes in my teens.",
+    "example_ko": "나는 나의 10대 때 가끔 매우 좌절했던 것을 기억한다.",
+    "related": [
+      {
+        "en": "frustrate",
+        "ko": "좌절시키다"
+      },
+      {
+        "en": "frustration",
+        "ko": "좌절감"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.53, DAY 06 section ①"
+  },
+  {
+    "no": 8,
+    "day": 6,
+    "en": "recognize",
+    "ipa": "[rékəgnàiz]",
+    "pos": "동",
+    "meanings": [
+      "인식하다",
+      "인정하다"
+    ],
+    "example_en": "Positive thinkers recognize their limitations but focus on their strengths.",
+    "example_ko": "긍정적인 사고를 하는 사람들은 그들의 한계를 인식하지만 그들의 강점에 집중한다.",
+    "related": [
+      {
+        "en": "recognition",
+        "ko": "인식"
+      },
+      {
+        "en": "recognizable",
+        "ko": "알아볼 수 있는"
+      },
+      {
+        "en": "identify",
+        "ko": ""
+      },
+      {
+        "en": "notice",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.53, DAY 06 section ①"
+  },
+  {
+    "no": 9,
+    "day": 6,
+    "en": "temper",
+    "ipa": "[témpər]",
+    "pos": "명",
+    "meanings": [
+      "성질",
+      "성미"
+    ],
+    "example_en": "The boy's parents were concerned about his bad temper.",
+    "example_ko": "그 소년의 부모는 그의 나쁜 성질을 걱정했다.",
+    "related": [
+      {
+        "en": "temperament",
+        "ko": "기질, 성질"
+      },
+      {
+        "en": "anger",
+        "ko": ""
+      },
+      {
+        "en": "rage",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.53, DAY 06 section ①. 혼동어 표시(temper와 다음 단어 temple을 묶는 괄호; 왼쪽 여백의 'VS'는 쪽 안쪽 곡면에 가려 'S'만 보임). TIPS temper와 관련된 표현들: keep one's temper 성질을 참다 / have a quick temper 성질이 급하다. anger, rage는 유의어(⊖) 표시"
+  },
+  {
+    "no": 10,
+    "day": 6,
+    "en": "temple",
+    "ipa": "[témpl]",
+    "pos": "명",
+    "meanings": [
+      "사찰",
+      "절",
+      "사원"
+    ],
+    "example_en": "Take off your shoes when entering temples.",
+    "example_ko": "사찰에 들어갈 때는 당신의 신발을 벗으세요.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-43 004.jpeg",
+    "confidence": "high",
+    "note": "p.53, DAY 06 section ①. 혼동어 묶음(temper–temple)의 둘째 단어. 뒷장 비치는 글자가 있으나 앞면 글자는 선명"
+  }
+]

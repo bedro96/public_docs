@@ -1,0 +1,571 @@
+[
+  {
+    "word": "d6-isolated",
+    "text": "Minji's grandmother lives in a small cabin high in the mountains. The cabin is very ____, with no neighbors and no shops for many kilometers around. Minji brings a big bag of food every time she visits.",
+    "ko": "민지의 할머니는 산 높은 곳의 작은 오두막에 사신다. 그 오두막은 사방 몇 킬로미터 안에 이웃도 가게도 없는 아주 외딴 곳이다. 민지는 찾아갈 때마다 먹을거리를 큰 가방 가득 가져간다.",
+    "exclude": [
+      "d5-ordinary"
+    ]
+  },
+  {
+    "word": "d6-awkward",
+    "text": "Hyun said hello to a girl he thought was his classmate, but she was a stranger. Neither of them knew what to say, so they just stood there, and the silence was very ____. Then they both laughed and walked away.",
+    "ko": "현은 같은 반 친구라고 생각한 여자아이에게 인사했지만, 그 아이는 모르는 사람이었다. 둘 다 무슨 말을 해야 할지 몰라 그냥 서 있었고, 침묵이 몹시 어색했다. 그러다 둘은 함께 웃고는 각자 갈 길을 갔다.",
+    "exclude": [
+      "d6-terrifying"
+    ]
+  },
+  {
+    "word": "d6-sympathy",
+    "text": "Jiho fell off his bike and broke his arm, so he could not play in the school soccer final. His classmates felt very sorry for him. They showed their ____ by writing kind cards and carrying his bag.",
+    "ko": "지호는 자전거에서 떨어져 팔이 부러지는 바람에 학교 축구 결승전에서 뛸 수 없었다. 반 친구들은 그를 몹시 안쓰럽게 여겼다. 친구들은 다정한 카드를 쓰고 그의 가방을 들어 주며 동정심을 보여 주었다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-terrifying",
+    "text": "Ara rode the tallest roller coaster in the park. It dropped so fast that she screamed, and her legs shook for a minute afterward. She said it was the most ____ ride of her life, but she still wanted to try it again.",
+    "ko": "아라는 놀이공원에서 가장 높은 롤러코스터를 탔다. 너무 빨리 떨어져서 아라는 비명을 질렀고, 그 뒤로 1분 동안 다리가 후들거렸다. 아라는 그것이 평생 탄 놀이기구 중 가장 무시무시했다고 말했지만, 그래도 또 타 보고 싶어 했다.",
+    "exclude": [
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d6-optimistic",
+    "text": "Our team lost the first three games of the season. Coach Park was still ____, though. He smiled and said, \"We get better every week, so I believe we will win the next one.\"",
+    "ko": "우리 팀은 시즌 첫 세 경기를 졌다. 그래도 박 코치님은 여전히 낙관적이었다. 코치님은 웃으며 \"우리는 매주 나아지고 있으니까, 다음 경기는 이길 거라고 믿는다.\"라고 말씀하셨다.",
+    "exclude": [
+      "d6-delighted",
+      "d6-sincere"
+    ]
+  },
+  {
+    "word": "d6-sincere",
+    "text": "Many people say \"I'm sorry\" only because they have to. When Woojin broke Ben's toy, though, he looked Ben in the eye and spoke from his heart. Ben could tell that Woojin meant every word, and that his apology was truly ____.",
+    "ko": "많은 사람들이 어쩔 수 없어서 \"미안해\"라고 말한다. 하지만 우진은 벤의 장난감을 망가뜨렸을 때 벤의 눈을 바라보며 마음에서 우러나오는 말을 했다. 벤은 우진이 한마디 한마디 진심으로 말했으며 그 사과가 정말 진실하다는 것을 알 수 있었다.",
+    "exclude": [
+      "d5-proper",
+      "d5-sufficient",
+      "d6-crucial"
+    ]
+  },
+  {
+    "word": "d6-likely",
+    "text": "Dark clouds are covering the sky, and the wind is getting stronger. It is ____ to rain this afternoon. Dad told us to take our umbrellas to school.",
+    "ko": "먹구름이 하늘을 덮고 있고 바람도 점점 세지고 있다. 오늘 오후에는 비가 올 가능성이 높다. 아빠는 우리에게 학교에 우산을 가져가라고 하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-endure",
+    "text": "Last winter, the heating in our school broke for a whole month. The students wore thick coats in class and had to ____ the cold until it was fixed. Nobody liked it, but nobody missed a day of school.",
+    "ko": "지난겨울 우리 학교의 난방이 한 달 내내 고장 났다. 학생들은 교실에서 두꺼운 외투를 입었고, 난방이 수리될 때까지 추위를 견뎌야 했다. 아무도 그 상황을 좋아하지 않았지만, 학교에 하루도 빠진 사람은 없었다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-cognitive",
+    "text": "Dr. Han studies how the human mind learns, remembers, and solves problems. She says that puzzles and chess are good for children's ____ skills, such as memory, attention, and thinking. These games make young brains work hard.",
+    "ko": "한 박사는 인간의 마음이 어떻게 배우고, 기억하고, 문제를 해결하는지 연구한다. 그녀는 퍼즐과 체스가 기억력, 주의력, 사고력 같은 아이들의 인지 능력에 좋다고 말한다. 이런 놀이는 어린 두뇌를 열심히 움직이게 만든다.",
+    "exclude": [
+      "d6-crucial"
+    ]
+  },
+  {
+    "word": "d6-reflect",
+    "text": "Every night, Hana likes to sit quietly on her bed and ____ on her day. She thinks about what she did well and what she can do better tomorrow. Then she turns off the light and falls asleep.",
+    "ko": "매일 밤 하나는 침대에 조용히 앉아 하루를 되돌아보며 반성하는 것을 좋아한다. 하나는 자신이 잘한 일과 내일 더 잘할 수 있는 일을 생각한다. 그러고는 불을 끄고 잠이 든다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-discouraged",
+    "text": "Eun-seo tried out for the school choir three times, but she was never chosen. \"There is no point in trying again,\" she thought, and she lost all hope. She felt so ____ that she almost gave up singing for good.",
+    "ko": "은서는 학교 합창단 오디션을 세 번 봤지만 한 번도 뽑히지 못했다. \"다시 해 봤자 소용없어.\"라고 생각하며 은서는 모든 희망을 잃었다. 은서는 너무 낙담해서 노래를 아예 그만둘 뻔했다.",
+    "exclude": [
+      "d6-anxious",
+      "d6-awkward",
+      "d6-disappointed",
+      "d6-embarrassed",
+      "d6-frustrated",
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d6-stare",
+    "text": "At the zoo, little Jina saw a huge, colorful parrot sitting on a branch. She could not take her eyes off it, and she began to ____ at it without even blinking. The parrot looked back at her and said, \"Hello!\"",
+    "ko": "동물원에서 어린 지나는 나뭇가지에 앉아 있는 커다랗고 알록달록한 앵무새를 보았다. 지나는 눈을 뗄 수가 없어서 눈도 깜빡이지 않고 앵무새를 빤히 쳐다보기 시작했다. 앵무새도 지나를 바라보며 \"안녕!\"이라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-burst",
+    "text": "Dad blew up a huge red balloon for Eun-ho's birthday party. \"Don't squeeze it too hard,\" he said, \"or it will ____ with a loud pop!\" Eun-ho gently put the balloon on the table.",
+    "ko": "아빠는 은호의 생일 파티를 위해 커다란 빨간 풍선을 불었다. 아빠는 \"너무 세게 누르지 마. 안 그러면 '펑' 하는 큰 소리와 함께 터질 거야!\"라고 말씀하셨다. 은호는 풍선을 조심스럽게 탁자 위에 올려놓았다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-miserable",
+    "text": "Soo-ah had a high fever, a sore stomach, and a bad cough. She lay in bed all day and felt completely ____, even though her mom kept bringing her warm soup. All she wanted was for the day to end.",
+    "ko": "수아는 열이 높고 배가 아프고 기침도 심했다. 하루 종일 침대에 누워 있었고, 엄마가 따뜻한 수프를 계속 가져다주는데도 완전히 비참한 기분이었다. 수아는 그저 하루가 어서 끝나기만을 바랐다.",
+    "exclude": [
+      "d6-anxious",
+      "d6-disappointed",
+      "d6-discouraged",
+      "d6-frustrated",
+      "d6-isolated"
+    ]
+  },
+  {
+    "word": "d6-embarrassed",
+    "text": "In front of the whole class, Tae-yang tripped over his own shoelace and landed on the floor. Everybody saw it, and his face turned as red as a tomato. He felt so ____ that he wanted to hide under his desk.",
+    "ko": "태양이는 반 친구들 모두가 보는 앞에서 자기 신발 끈에 걸려 넘어져 바닥에 쓰러졌다. 모두가 그것을 보았고, 태양이의 얼굴은 토마토처럼 빨개졌다. 태양이는 너무 창피해서 책상 밑에 숨고 싶었다.",
+    "exclude": [
+      "d6-anxious",
+      "d6-awkward",
+      "d6-frustrated",
+      "d6-miserable",
+      "d6-panic"
+    ]
+  },
+  {
+    "word": "d6-hardly",
+    "text": "After two hours of swimming practice, Yerin was so tired that she could ____ lift her arms. She fell asleep in the car before we even left the parking lot. Mom quietly turned the radio off.",
+    "ko": "두 시간 동안 수영 연습을 한 뒤 예린이는 너무 피곤해서 팔을 거의 들 수 없었다. 예린이는 우리가 주차장을 떠나기도 전에 차 안에서 잠이 들었다. 엄마는 조용히 라디오를 껐다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-panic",
+    "text": "If you get lost in a big shopping mall, do not ____ and run around in fear. Stay where you are, take a deep breath, and ask a worker for help. Soon your parents will find you.",
+    "ko": "큰 쇼핑몰에서 길을 잃으면 당황해서 겁에 질려 뛰어다니지 마라. 있던 자리에 가만히 서서 심호흡을 하고 직원에게 도움을 청해라. 곧 부모님이 너를 찾아 주실 것이다.",
+    "exclude": [
+      "d6-embarrassed"
+    ]
+  },
+  {
+    "word": "d6-correspond",
+    "text": "Nara has a pen pal in Canada named Emma. The two girls have never met, but they like to ____ with each other by letter and email every month. Nara's mailbox is always full of Emma's colorful postcards.",
+    "ko": "나라에게는 캐나다에 사는 엠마라는 펜팔 친구가 있다. 두 소녀는 만난 적은 없지만 매달 편지와 이메일로 서로 서신을 주고받는 것을 좋아한다. 나라의 우편함은 언제나 엠마가 보낸 알록달록한 엽서로 가득하다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-cruel",
+    "text": "In the fairy tale, the old king was so ____ that he gave the poor no food, even in winter. He laughed when the villagers cried. Everyone hoped for a kinder ruler.",
+    "ko": "그 동화 속 늙은 왕은 너무 잔인해서 겨울에도 가난한 사람들에게 음식을 주지 않았다. 그는 마을 사람들이 울면 비웃었다. 모두가 더 친절한 통치자를 바랐다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-crucial",
+    "text": "On a long summer hike, a hat and a bottle of water are absolutely ____, because without them you could get sunburned and very thirsty. Dad never forgets to pack them. He even checks his bag twice before we leave.",
+    "ko": "여름에 오래 하이킹을 할 때는 모자와 물 한 병이 반드시 필요할 만큼 매우 중요하다. 그것이 없으면 햇볕에 타고 몹시 목이 마를 수 있기 때문이다. 아빠는 그것들을 챙기는 것을 절대 잊지 않으신다. 심지어 출발하기 전에 가방을 두 번 확인하신다.",
+    "exclude": [
+      "d5-sufficient"
+    ]
+  },
+  {
+    "word": "d6-object",
+    "text": "Our movie club leader said we would move our movie night from Friday to Saturday. Everyone liked the idea, and nobody wanted to ____ to it. All the members voted yes.",
+    "ko": "우리 영화 동아리 회장은 영화 감상의 밤을 금요일에서 토요일로 옮기겠다고 말했다. 모두가 그 생각을 마음에 들어 했고, 아무도 그것에 반대하고 싶어 하지 않았다. 모든 회원이 찬성표를 던졌다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-disappointed",
+    "text": "Joon had looked forward to the class picnic for weeks, and he had even made special sandwiches for it. On the morning of the picnic, it poured, and the teacher said it was cancelled. He had expected a wonderful day, so he was very ____.",
+    "ko": "준은 몇 주 동안 학급 소풍을 기다렸고, 소풍을 위해 특별한 샌드위치까지 만들어 두었다. 소풍 날 아침에 비가 쏟아졌고, 선생님은 소풍이 취소되었다고 말씀하셨다. 준은 멋진 하루를 기대했기 때문에 몹시 실망했다.",
+    "exclude": [
+      "d6-frustrated",
+      "d6-discouraged",
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d6-anxious",
+    "text": "Seo-yeon cannot stop worrying about tomorrow, her first day at a new school. She does not know anyone there, and she keeps asking, \"What if nobody likes me?\" She feels very ____ and cannot fall asleep.",
+    "ko": "서연이는 새 학교에 가는 첫날인 내일 일이 계속 걱정된다. 그곳에는 아는 사람이 아무도 없고, 서연이는 \"아무도 나를 좋아하지 않으면 어쩌지?\"라고 계속 자문한다. 서연이는 너무 불안해서 잠을 이룰 수 없다.",
+    "exclude": [
+      "d6-awkward",
+      "d6-discouraged",
+      "d6-frustrated",
+      "d6-isolated",
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d6-insist",
+    "text": "At the restaurant, Grandma reached for her purse to pay for our dinner. Dad quickly shook his head and said, \"No, Mom, I will ____ on paying this time.\" Grandma smiled and put her purse away.",
+    "ko": "식당에서 할머니가 우리 저녁값을 내려고 지갑에 손을 뻗으셨다. 아빠는 재빨리 고개를 저으며 말했다. \"아니에요, 어머니. 이번에는 제가 꼭 내겠다고 고집할 거예요.\" 할머니는 미소를 지으며 지갑을 다시 넣으셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-sudden",
+    "text": "We were eating lunch on the beach under a clear blue sky. Then, with no warning at all, dark clouds rolled in and the rain began. The storm was so ____ that nobody had time to open an umbrella.",
+    "ko": "우리는 맑고 푸른 하늘 아래 해변에서 점심을 먹고 있었다. 그때 아무런 경고도 없이 먹구름이 몰려오고 비가 내리기 시작했다. 폭풍이 너무 갑작스러워서 아무도 우산을 펼 시간이 없었다.",
+    "exclude": [
+      "d6-immediate"
+    ]
+  },
+  {
+    "word": "d6-immediate",
+    "text": "Our house is small, so we kept Dad's birthday party simple. Only the ____ family came: Mom, Dad, my little sister, and me. My cousins, aunts, and uncles sent cards instead.",
+    "ko": "우리 집은 작아서 아빠의 생일 파티를 간단하게 했다. 가장 가까운 가족인 엄마, 아빠, 여동생, 나만 왔다. 사촌과 이모, 삼촌들은 대신 카드를 보내 주셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-appreciate",
+    "text": "After dinner, Haneul washed all the dishes by himself without being asked. His mother gave him a big hug and said, \"I really ____ your help, Haneul!\" Then she told him that he had made her evening much easier.",
+    "ko": "저녁 식사 후 하늘이는 시키지 않았는데도 혼자서 설거지를 전부 했다. 엄마는 하늘이를 꼭 안아 주며 \"네가 도와줘서 정말 고맙구나, 하늘아!\"라고 말했다. 그러고는 덕분에 저녁 시간이 훨씬 편해졌다고 말해 주었다.",
+    "exclude": [
+      "d6-grateful",
+      "d6-recognize"
+    ]
+  },
+  {
+    "word": "d6-pale",
+    "text": "Hana felt dizzy after running in the hot sun. Her cheeks, which are usually pink, had no color at all. The nurse said, \"Your face is very ____, so please lie down for a while.\"",
+    "ko": "하나는 뜨거운 햇볕 아래에서 달리고 나서 어지러웠다. 평소에는 분홍빛인 하나의 볼에 핏기가 전혀 없었다. 간호사 선생님이 \"얼굴이 너무 창백하구나. 잠시 누워 있으렴.\"이라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-purpose",
+    "text": "Minho found a strange metal tool in the garden shed. He asked Grandpa what it was used for. Grandpa smiled and said, \"Its ____ is to pick apples from high branches.\"",
+    "ko": "민호는 정원 창고에서 낯선 금속 도구를 발견했다. 민호는 할아버지께 그것이 무엇에 쓰이는지 여쭤보았다. 할아버지는 웃으며 \"이 도구의 용도는 높은 가지에서 사과를 따는 거란다.\"라고 말씀하셨다.",
+    "exclude": [
+      "d6-object"
+    ]
+  },
+  {
+    "word": "d6-race",
+    "text": "Every Saturday, Jun and his little sister stand at the top of the hill. When Mom shouts \"Go!\", they run as fast as they can, and the first one to touch the mailbox wins a cookie. It is a fun ____ that they run every week.",
+    "ko": "토요일마다 준과 여동생은 언덕 꼭대기에 선다. 엄마가 \"출발!\" 하고 외치면 둘은 있는 힘껏 달리고, 우편함을 먼저 만지는 사람이 쿠키를 받는다. 이것은 둘이 매주 하는 즐거운 경주이다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-relax",
+    "text": "Seoyeon studied hard all week for her tests. On Saturday she had no homework at all. She lay on the sofa with a warm blanket and a good book because she just wanted to ____ and give her tired brain a rest.",
+    "ko": "서연은 일주일 내내 시험공부를 열심히 했다. 토요일에는 숙제가 전혀 없었다. 서연은 지친 머리를 쉬게 하면서 긴장을 풀고 싶어서 따뜻한 담요를 덮고 소파에 누워 좋은 책을 읽었다.",
+    "exclude": [
+      "d5-stretch"
+    ]
+  },
+  {
+    "word": "d6-grateful",
+    "text": "On her way to school, Dana's bike broke, and she was going to be late. A kind neighbor stopped his car and gave her a ride for free. Dana felt very ____ to him and thanked him again and again.",
+    "ko": "등굣길에 다나의 자전거가 고장 나서 지각할 뻔했다. 친절한 이웃 아저씨가 차를 세우고 공짜로 태워 주셨다. 다나는 아저씨께 매우 고마운 마음이 들어 몇 번이고 고맙다고 말씀드렸다.",
+    "exclude": [
+      "d6-appreciate"
+    ]
+  },
+  {
+    "word": "d6-complain",
+    "text": "The soup at lunch was cold, and the rice was too hard. In the hallway, many students kept saying, \"This food is terrible!\" The cook heard them and said, \"Please tell me about any problem, but do not ____ behind my back.\"",
+    "ko": "점심 수프는 차가웠고 밥은 너무 딱딱했다. 복도에서 많은 학생들이 \"이 음식 너무 별로야!\"라고 계속 말했다. 조리사 선생님이 그 말을 듣고 \"문제가 있으면 내게 말해 주렴. 하지만 내 등 뒤에서 불평하지는 말아라.\"라고 하셨다.",
+    "exclude": [
+      "d6-object"
+    ]
+  },
+  {
+    "word": "d6-delighted",
+    "text": "Sunho had wished for a puppy for three years. On his birthday, Dad opened a box, and a tiny brown puppy jumped out. Sunho smiled from ear to ear and said he was ____ with his new friend.",
+    "ko": "선호는 3년 동안 강아지를 갖고 싶어 했다. 생일날 아빠가 상자를 열자 작은 갈색 강아지가 폴짝 튀어나왔다. 선호는 입이 귀에 걸리도록 웃으며 새 친구가 생겨서 아주 기쁘다고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-express",
+    "text": "Dae-ho felt too shy to say \"I love you\" out loud to his grandmother. So he wrote her a long card to ____ his feelings in words. She read it twice and cried happy tears.",
+    "ko": "대호는 수줍어서 할머니께 \"사랑해요\"라고 소리 내어 말하지 못했다. 그래서 자신의 마음을 글로 표현하려고 할머니께 긴 카드를 썼다. 할머니는 카드를 두 번 읽고 기쁨의 눈물을 흘리셨다.",
+    "exclude": [
+      "d6-reflect"
+    ]
+  },
+  {
+    "word": "d6-reward",
+    "text": "Jenny found a wallet on the street and took it to the police station. The owner was so happy to get it back that she gave Jenny ten dollars as a ____ for her honesty. Jenny used the money to buy a gift for her mom.",
+    "ko": "제니는 길에서 지갑을 발견해 경찰서에 가져다주었다. 주인은 지갑을 되찾아 너무 기뻐서 제니의 정직함에 대한 보상으로 10달러를 주었다. 제니는 그 돈으로 엄마에게 드릴 선물을 샀다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-frustrated",
+    "text": "Sam pulled and twisted the lid of the jar again and again, but it would not open. His face turned red, and he said, \"Nothing I try works!\" He felt so ____ that he wanted to shout.",
+    "ko": "샘은 병뚜껑을 계속 당기고 비틀었지만 열리지 않았다. 얼굴이 빨개진 샘은 \"뭘 해 봐도 안 돼!\"라고 말했다. 샘은 너무 좌절해서 소리를 지르고 싶었다.",
+    "exclude": [
+      "d6-disappointed",
+      "d6-discouraged",
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d6-recognize",
+    "text": "Ten years later, Soo-jin met her old classmate at the bus stop. He had grown very tall and had a beard, so she almost could not ____ him. Then she saw his friendly smile and called out his name.",
+    "ko": "십 년 뒤 수진은 버스 정류장에서 옛 반 친구를 만났다. 그는 키가 아주 크고 수염도 길러서 수진은 그를 거의 알아보지 못할 뻔했다. 그러다 그의 다정한 미소를 보고 그의 이름을 불렀다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-temper",
+    "text": "When Seungwoo's team is behind in a board game, his face turns red and he shouts at everyone. Mom says he has a bad ____ and must learn to stay calm. Last night he took a deep breath, and everybody was proud of him.",
+    "ko": "승우의 팀이 보드게임에서 뒤지고 있으면 승우는 얼굴이 빨개지고 모두에게 소리를 지른다. 엄마는 승우가 성질이 나빠서 침착함을 유지하는 법을 배워야 한다고 말한다. 어젯밤 승우는 심호흡을 했고, 모두가 그를 자랑스러워했다.",
+    "exclude": []
+  },
+  {
+    "word": "d6-temple",
+    "text": "On our trip to Gyeongju, we visited an old ____ on a green mountain. A monk in gray clothes was ringing a big bell, and we took off our shoes before going inside. It was so quiet and peaceful there.",
+    "ko": "경주 여행에서 우리는 푸른 산에 있는 오래된 절을 방문했다. 회색 옷을 입은 스님이 큰 종을 치고 계셨고, 우리는 안으로 들어가기 전에 신발을 벗었다. 그곳은 정말 조용하고 평화로웠다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-muscle",
+    "text": "Doyun wants to join the school swim team, so he goes to the gym three times a week. After a month, he is proud to feel the ____ in his upper arm getting stronger. Now he can lift more than before.",
+    "ko": "도윤은 학교 수영부에 들어가고 싶어서 일주일에 세 번 체육관에 간다. 한 달 뒤, 그는 위팔의 근육이 더 튼튼해진 것을 느끼고 뿌듯하다. 이제 그는 전보다 더 많이 들어 올릴 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-regular",
+    "text": "Grandma's morning walks are very ____. She leaves home at exactly seven o'clock, never a minute earlier or later. The neighbors say they can tell the time just by seeing her walk by.",
+    "ko": "할머니의 아침 산책은 아주 규칙적이다. 할머니는 정확히 일곱 시에 집을 나서시고, 단 일 분도 더 일찍이나 더 늦게 나서시는 법이 없다. 이웃들은 할머니가 지나가시는 것만 봐도 시간을 알 수 있다고 한다.",
+    "exclude": [
+      "d5-frequent"
+    ]
+  },
+  {
+    "word": "d5-stretch",
+    "text": "Before swimming, Coach Lee told us to ____ our arms and legs. We reached our hands up as high as we could and then touched our toes. After that, our bodies felt warm and ready to swim.",
+    "ko": "수영하기 전에 이 코치님은 우리에게 팔과 다리를 스트레칭하라고 하셨다. 우리는 손을 최대한 높이 뻗은 다음 발끝을 만졌다. 그러고 나니 몸이 따뜻해져서 수영할 준비가 되었다.",
+    "exclude": [
+      "d6-relax"
+    ]
+  },
+  {
+    "word": "d5-reduce",
+    "text": "Our class made too much trash every day. Ms. Han asked us to use fewer paper cups and to bring our own bottles. With these small steps, we can ____ the amount of trash by half.",
+    "ko": "우리 반은 매일 쓰레기를 너무 많이 만들었다. 한 선생님은 종이컵을 덜 쓰고 각자 물병을 가져오라고 하셨다. 이런 작은 실천으로 우리는 쓰레기의 양을 절반으로 줄일 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-opponent",
+    "text": "In the final tennis match, Jisoo played against a tall girl from another school. The girl hit every ball back, so the game was very hard. After the match, Jisoo shook hands with her ____ and said, \"Good game!\"",
+    "ko": "결승 테니스 경기에서 지수는 다른 학교의 키 큰 여학생과 맞붙었다. 그 여학생은 모든 공을 받아쳐서 경기가 매우 힘들었다. 경기가 끝난 뒤 지수는 상대 선수와 악수하며 \"좋은 경기였어!\"라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-recommend",
+    "text": "Minji's dad wanted to buy a good birthday book for her, so he asked the clerk at the bookstore for help. \"Which book would you ____ for a ten-year-old girl who loves dogs?\" he asked. The clerk smiled and handed him a funny story about a puppy.",
+    "ko": "민지의 아빠는 민지의 생일 선물로 좋은 책을 사 주고 싶어서 서점 점원에게 도움을 청했다. \"개를 좋아하는 열 살 여자아이에게 어떤 책을 추천해 주시겠어요?\"라고 아빠가 물었다. 점원은 웃으며 강아지가 나오는 재미있는 이야기책을 건네주었다.",
+    "exclude": [
+      "d5-suggest"
+    ]
+  },
+  {
+    "word": "d5-warn",
+    "text": "Mom heard loud thunder and saw dark clouds coming over the hill. The children were still playing in the yard. She ran to the door to ____ them that a big storm was coming.",
+    "ko": "엄마는 커다란 천둥소리를 듣고 언덕 위로 먹구름이 몰려오는 것을 보았다. 아이들은 아직 마당에서 놀고 있었다. 엄마는 큰 폭풍이 오고 있다고 아이들에게 경고하려고 문으로 달려갔다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-cause",
+    "text": "Nari's bike had a flat tire, so she could not ride it to school. Dad looked at the wheel carefully and found a small nail stuck in it. The nail was the ____ of the problem.",
+    "ko": "나리의 자전거 타이어에 바람이 빠져서 나리는 자전거를 타고 학교에 갈 수 없었다. 아빠가 바퀴를 자세히 살펴보다가 작은 못이 박혀 있는 것을 발견했다. 그 못이 문제의 원인이었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-lose",
+    "text": "Jin often forgets where he puts things. Yesterday he left his umbrella on the bus. Mom said, \"If you are not careful, you will ____ your new backpack too.\"",
+    "ko": "진은 물건을 어디에 두었는지 자주 잊어버린다. 어제는 우산을 버스에 두고 내렸다. 엄마는 \"조심하지 않으면 새 책가방도 잃어버리게 될 거야.\"라고 말씀하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-loose",
+    "text": "The laces on Taemin's shoes were not tied tightly, and his shoes moved on his feet with every step. He almost fell on the stairs. \"Your shoes are too ____,\" said his mom. \"Tie the laces tighter.\"",
+    "ko": "태민이의 운동화는 끈이 꽉 묶여 있지 않아서 걸을 때마다 신발이 발에서 움직였다. 태민이는 계단에서 넘어질 뻔했다. 엄마는 \"신발이 너무 헐겁구나. 끈을 더 단단히 묶으렴.\"이라고 말씀하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-rather",
+    "text": "Some kids love playing outside on weekends, but Hyun is different. He thinks the playground is too noisy. He would ____ stay home and read a book than go there.",
+    "ko": "주말에 밖에서 노는 것을 좋아하는 아이들도 있지만 현은 다르다. 현은 놀이터가 너무 시끄럽다고 생각한다. 현은 놀이터에 가느니 차라리 집에서 책을 읽겠다고 한다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-straight",
+    "text": "Yuna sat at her desk with her back bent like a banana. Her teacher walked over and said, \"Please sit up and keep your back ____, like a ruler.\" Soon Yuna's neck stopped hurting.",
+    "ko": "유나는 등을 바나나처럼 구부린 채 책상에 앉아 있었다. 선생님이 다가와서 \"바르게 앉아서 등을 자처럼 곧게 펴렴.\"이라고 말씀하셨다. 곧 유나의 목이 아프지 않게 되었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-meanwhile",
+    "text": "Dad was cooking dinner in the kitchen, and Mina was setting the table. Her little brother, ____, was folding a napkin for each plate. Soon the whole family sat down to eat.",
+    "ko": "아빠는 부엌에서 저녁을 만들고 계셨고, 미나는 식탁을 차리고 있었다. 한편 미나의 남동생은 접시마다 냅킨을 하나씩 접고 있었다. 곧 온 가족이 둘러앉아 저녁을 먹었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-continuous",
+    "text": "At night, a big machine outside Eun-ji's window made a loud sound. It never stopped, not even for one minute, so the sound was ____ from ten o'clock until sunrise. Eun-ji could not sleep at all.",
+    "ko": "밤에 은지의 창문 밖에서 커다란 기계가 시끄러운 소리를 냈다. 기계는 단 일 분도 멈추지 않아서 소리는 밤 열 시부터 해가 뜰 때까지 끊임없이 이어졌다. 은지는 한숨도 잘 수 없었다.",
+    "exclude": [
+      "d5-regular",
+      "d6-terrifying"
+    ]
+  },
+  {
+    "word": "d5-ordinary",
+    "text": "Hyun-woo hoped for a big surprise on his birthday, but nothing special happened. He ate breakfast, went to school, and did his homework just like on any other day. In the end, it was a very ____ day.",
+    "ko": "현우는 생일에 깜짝 놀랄 일이 생기기를 바랐지만 특별한 일은 아무것도 일어나지 않았다. 그는 아침을 먹고 학교에 가서 다른 날과 똑같이 숙제를 했다. 결국 그날은 아주 평범한 하루였다.",
+    "exclude": [
+      "d5-regular",
+      "d6-miserable"
+    ]
+  },
+  {
+    "word": "d5-relationship",
+    "text": "Soo-ah visits her grandfather every Sunday. They cook together and tell each other all their secrets. Their ____ is so close that she even calls him her best friend.",
+    "ko": "수아는 일요일마다 할아버지를 찾아간다. 둘은 함께 요리를 하고 서로의 비밀을 모두 털어놓는다. 둘의 관계는 아주 가까워서 수아는 할아버지를 가장 친한 친구라고 부르기까지 한다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-throat",
+    "text": "Eun-ji sang and shouted at a concert for three hours. The next morning her voice was gone, and it hurt whenever she swallowed. She drank warm tea with honey to make her ____ feel better.",
+    "ko": "은지는 콘서트에서 세 시간 동안 노래하고 소리를 질렀다. 다음 날 아침 목소리가 나오지 않았고, 무언가를 삼킬 때마다 아팠다. 은지는 목이 나아지도록 꿀을 넣은 따뜻한 차를 마셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-encounter",
+    "text": "Hana did not plan to meet anyone on the bus ride home. But she happened to ____ her old kindergarten friend Jiwoo there. They had not seen each other for six years, so they were both very surprised.",
+    "ko": "하나는 집에 가는 버스에서 누구를 만날 계획이 전혀 없었다. 하지만 우연히 그곳에서 유치원 때 친구 지우를 마주쳤다. 둘은 6년 동안 서로 보지 못했기 때문에 둘 다 몹시 놀랐다.",
+    "exclude": [
+      "d6-recognize"
+    ]
+  },
+  {
+    "word": "d5-disturb",
+    "text": "Jun was reading a book in the library. A group of boys at the next table kept talking loudly, so he asked them to stop. He explained that their noise might ____ everyone who was trying to read.",
+    "ko": "준은 도서관에서 책을 읽고 있었다. 옆 탁자의 남자아이 몇 명이 계속 큰 소리로 떠들어서 준은 그만하라고 부탁했다. 준은 그들의 소음이 책을 읽으려는 모든 사람을 방해할 수 있다고 설명했다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-lead",
+    "text": "Tomorrow our class will hike up a high mountain, but nobody knows the way. A park guide named Seo-yeon will ____ us along the path to the top. All we have to do is stay close behind her.",
+    "ko": "내일 우리 반은 높은 산을 오를 예정인데, 아무도 길을 모른다. 공원 안내원인 서연 선생님이 정상으로 가는 길을 따라 우리를 이끌어 주실 것이다. 우리는 선생님 바로 뒤에 바짝 붙어 있기만 하면 된다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-capable",
+    "text": "Ruby is only eight years old, but she is ____ of solving hard math problems. Last week she finished a worksheet that some older students could not do. Her teacher says she is a very smart girl.",
+    "ko": "루비는 겨우 여덟 살이지만 어려운 수학 문제를 풀 수 있다. 지난주에 루비는 몇몇 더 큰 학생들도 풀지 못한 연습 문제지를 끝냈다. 선생님은 루비가 아주 똑똑한 아이라고 말씀하신다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-proper",
+    "text": "Min-ho tried to cut paper with a spoon, but it did not work. His sister laughed and handed him scissors, saying that the spoon was the wrong tool. \"Always use the ____ tool for each job,\" she said.",
+    "ko": "민호는 숟가락으로 종이를 자르려 했지만 되지 않았다. 누나는 웃으면서 가위를 건네주며 숟가락은 맞지 않는 도구라고 말했다. \"일마다 적절한 도구를 꼭 써야 해.\"라고 누나가 말했다.",
+    "exclude": [
+      "d5-regular"
+    ]
+  },
+  {
+    "word": "d5-frequent",
+    "text": "The buses in our town are very ____. One arrives every five minutes, so we never have to wait long at the stop. That is why my mom takes the bus to work every day.",
+    "ko": "우리 동네 버스는 매우 자주 온다. 5분마다 한 대씩 와서 정류장에서 오래 기다릴 일이 없다. 그래서 우리 엄마는 매일 버스로 출근하신다.",
+    "exclude": [
+      "d5-regular"
+    ]
+  },
+  {
+    "word": "d5-symptom",
+    "text": "Tae-yang woke up with a hot forehead and a runny nose. His mom said that a fever is often the first ____ of a cold. She gave him warm water and took him to see the doctor.",
+    "ko": "태양이는 이마가 뜨겁고 콧물이 나는 채로 잠에서 깼다. 엄마는 열이 감기의 첫 증상인 경우가 많다고 말했다. 엄마는 태양이에게 따뜻한 물을 주고 병원에 데려갔다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-monitor",
+    "text": "A farmer in our village uses a small camera to ____ his sheep. He can watch them on his phone from home and quickly see if one wanders off or gets sick. It saves him many long walks up the hill.",
+    "ko": "우리 마을의 한 농부는 작은 카메라로 양들을 감시한다. 그는 집에서 휴대전화로 양들을 지켜보며 한 마리가 멀리 가거나 아픈지 바로 알 수 있다. 덕분에 언덕까지 먼 길을 걸어가는 일이 많이 줄었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-consume",
+    "text": "Mom says that kids should not ____ more than one sweet drink a day. Too much sugar is bad for our teeth and makes us feel tired. So she tells us to drink plain water the rest of the time.",
+    "ko": "엄마는 아이들이 하루에 단 음료를 한 잔보다 많이 섭취하면 안 된다고 하신다. 설탕이 너무 많으면 이에 나쁘고 피곤하게 만든다. 그래서 엄마는 나머지 시간에는 맹물을 마시라고 하신다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-struggle",
+    "text": "Learning to ride a bike is not easy. At first, many kids ____ to keep their balance and fall down a lot. But after some practice, they start to ride smoothly.",
+    "ko": "자전거 타기를 배우는 것은 쉽지 않다. 처음에는 많은 아이들이 균형을 잡으려고 고생하며 자주 넘어진다. 하지만 연습을 좀 하고 나면 부드럽게 타기 시작한다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-strengthen",
+    "text": "Dae-ho does push-ups and pull-ups every morning. His coach says this will ____ his arms. After a month of practice, Dae-ho can now carry two heavy bags without any trouble.",
+    "ko": "대호는 매일 아침 팔굽혀펴기와 턱걸이를 한다. 코치님은 이 운동이 그의 팔을 튼튼하게 강화시켜 줄 것이라고 말한다. 한 달 동안 연습한 뒤, 대호는 이제 무거운 가방 두 개도 어렵지 않게 들 수 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-slide",
+    "text": "At the playground, Yuri climbed the ladder and sat at the top. Then she went down the ____ with her hands up in the air. Her little brother was waiting at the bottom and clapped for her.",
+    "ko": "놀이터에서 유리는 사다리를 올라가 맨 위에 앉았다. 그러고는 두 손을 번쩍 들고 미끄럼틀을 타고 내려왔다. 어린 남동생이 아래에서 기다리다가 누나에게 박수를 쳐 주었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-slice",
+    "text": "Dad made sandwiches for our picnic. He cut a red tomato into thin pieces and put one ____ of it on top of the cheese. Then he closed the sandwich and gave it to me.",
+    "ko": "아빠는 소풍에 가져갈 샌드위치를 만드셨다. 아빠는 빨간 토마토를 얇게 잘라 그중 한 조각을 치즈 위에 올리셨다. 그러고는 샌드위치를 덮어 나에게 건네주셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-sufficient",
+    "text": "Ji-ho packed three bottles of water for a one-hour walk in the park. His mother looked inside the bag and said that was more than ____. He took one bottle out to make the bag lighter.",
+    "ko": "지호는 공원에서 한 시간 동안 걷기 위해 물 세 병을 챙겼다. 어머니는 가방 안을 들여다보고 그 정도면 충분하고도 남는다고 말씀하셨다. 지호는 가방을 가볍게 하려고 한 병을 꺼냈다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-fulfill",
+    "text": "After many years of hard study, Ara finally became a pilot. She felt proud that she was able to ____ her childhood dream. Her parents cried with joy when they saw her first flight.",
+    "ko": "여러 해 동안 열심히 공부한 끝에 아라는 마침내 조종사가 되었다. 아라는 어릴 때부터 품어 온 꿈을 이룰 수 있어서 자랑스러웠다. 부모님은 아라의 첫 비행을 보고 기쁨의 눈물을 흘리셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-suggest",
+    "text": "Ben walks into the kitchen. It smells of butter, the oven is still warm, and flour is all over the table. These signs ____ that his dad has been baking cookies.",
+    "ko": "벤이 부엌에 들어선다. 버터 냄새가 나고, 오븐은 아직 따뜻하며, 식탁 위는 온통 밀가루투성이다. 이런 징후들은 아빠가 쿠키를 구우셨다는 것을 암시한다.",
+    "exclude": [
+      "d6-reflect"
+    ]
+  },
+  {
+    "word": "d5-fatigue",
+    "text": "Jin ran the whole marathon and crossed the finish line at last. Afterward, he felt great ____. His legs were heavy, his eyes kept closing, and all he wanted was to sleep.",
+    "ko": "진은 마라톤을 끝까지 달려 마침내 결승선을 통과했다. 그 뒤 그는 극심한 피로를 느꼈다. 다리는 무겁고 눈은 자꾸 감겼으며, 그저 자고 싶은 마음뿐이었다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-intake",
+    "text": "Nurse Kim told the class to count our daily water ____. She said that most kids should drink about six cups a day, but many of us drink only one or two. So now we write down every cup in a notebook.",
+    "ko": "김 간호사 선생님은 우리 반에게 하루 물 섭취량을 세어 보라고 하셨다. 선생님은 대부분의 아이들이 하루에 여섯 컵쯤 마셔야 하는데, 우리 중 많은 아이들은 한두 컵만 마신다고 하셨다. 그래서 이제 우리는 공책에 한 컵 한 컵 모두 적는다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-pace",
+    "text": "Sora hurt her ankle, so she could not walk fast. Our whole class went to the museum at a slow ____ so that she could keep up with us. Nobody minded, and we all enjoyed the walk together.",
+    "ko": "소라는 발목을 다쳐서 빨리 걸을 수 없었다. 우리 반 전체는 소라가 따라올 수 있도록 느린 속도로 박물관에 갔다. 아무도 개의치 않았고, 우리는 모두 함께하는 산책을 즐겼다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-disorder",
+    "text": "Hajun's room was in complete ____. Dirty socks lay on the floor, books were piled under the bed, and he could not find his left shoe. His mom smiled and told him it was time to clean up.",
+    "ko": "하준이의 방은 완전히 엉망진창이었다. 더러운 양말이 바닥에 널려 있고 책은 침대 밑에 쌓여 있었으며, 왼쪽 신발은 찾을 수가 없었다. 엄마는 웃으며 이제 치울 시간이라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-flexible",
+    "text": "Yuna has done ballet since she was five. She can sit with her legs wide apart and bend her back like a bow. Her body is so ____ that her friends call her \"the rubber girl.\"",
+    "ko": "유나는 다섯 살 때부터 발레를 했다. 다리를 옆으로 활짝 벌리고 앉아 등을 활처럼 휘게 할 수 있다. 몸이 너무 유연해서 친구들은 유나를 '고무 소녀'라고 부른다.",
+    "exclude": [
+      "d5-loose"
+    ]
+  },
+  {
+    "word": "d5-supplement",
+    "text": "Grandma's doctor said that she does not get enough vitamin D from her food. So he told her to take a ____ every morning. It is a small pill that she swallows with a glass of water.",
+    "ko": "할머니의 의사 선생님은 할머니가 음식에서 비타민 D를 충분히 얻지 못한다고 말했다. 그래서 선생님은 할머니에게 매일 아침 보충제를 먹으라고 하셨다. 그것은 작은 알약이라서 물 한 잔과 함께 삼킨다.",
+    "exclude": []
+  },
+  {
+    "word": "d5-physical",
+    "text": "Dong-hyun went to the doctor for a health check. The doctor listened to his heart and checked his bones and arms. She said, \"Your ____ health is excellent!\"",
+    "ko": "동현이는 건강 검진을 받으러 병원에 갔다. 의사 선생님은 동현이의 심장 소리를 듣고 뼈와 팔을 살펴보셨다. 선생님은 \"신체 건강이 아주 좋네요!\"라고 말씀하셨다.",
+    "exclude": []
+  }
+]

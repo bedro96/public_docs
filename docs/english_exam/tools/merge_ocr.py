@@ -6,7 +6,7 @@ into dayA_B/data/words.json, the only list the quiz draws its options from.
 
 Checks: duplicate headwords, empty fields, ids. Entries whose Korean meaning line was unreadable in the
 photo (meanings == []) can be given a meaning taken from the book's own printed Korean example translation
-through INFERRED below; those words get "meanings_inferred": true so a person can verify them against the book.
+through data/inferred.json; those words get "meanings_inferred": true so a person can verify them against the book.
 """
 import json
 import re
@@ -15,18 +15,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# word -> meanings read from the printed Korean translation of that word's own example sentence
-# (the meaning line itself was hidden by show-through in the photo). Verify against the book.
-INFERRED = {
-    "formal": ["공식적인"],            # example_ko: "...공식적인 행사에는 적합하지 않다" + related: official / informal 비공식의
-    "wander": ["돌아다니다"],          # example_ko: "밤에 여기저기 돌아다니는 것은 특히 위험하다"
-    "label": ["표시", "라벨"],         # readable fragments of the meaning line: '표시, 라…' and '…표시'; example_ko: '…라벨을 붙이세요'
-}
+def load_inferred(base):
+    """Optional dayA_B/data/inferred.json: {"word": ["뜻", ...]} for words whose Korean meaning line was hidden in the photo
+    and was taken from the book's own printed Korean example translation. Those words get meanings_inferred=true so a
+    person can verify them against the book."""
+    f = base / "data" / "inferred.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
 def main(day_dir):
     base = ROOT / day_dir
     words, seen = [], {}
+    INFERRED = load_inferred(base)
     for f in sorted((base / "data" / "ocr").glob("*.json")):
         for e in json.loads(f.read_text(encoding="utf-8")):
             en = e["en"].strip().lower()

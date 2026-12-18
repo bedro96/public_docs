@@ -50,7 +50,7 @@ docs/english_exam/
 
 ### `meanings_inferred` 단어는 사람이 확인해 주세요
 
-사진에서 뜻 줄이 가려져 읽히지 않아 **예문 번역에서 추측해 채운 단어**에는 `words.json`에 `"meanings_inferred": true`가 붙어 있습니다(현재 `day3_4`: `formal`, `wander`, `label`). 퀴즈에는 보통 단어처럼 나오므로, **교재 원본과 대조해 뜻이 맞는지** 부모님이 한 번 확인해 주세요. 틀렸다면 `tools/merge_ocr.py`의 `INFERRED`를 고치고 3번(합치기)부터 다시 합니다. `confidence`가 `medium`/`low`인 단어도 같은 방식으로 확인하면 좋습니다.
+사진에서 뜻 줄이 가려져 읽히지 않아 **예문 번역에서 추측해 채운 단어**에는 `words.json`에 `"meanings_inferred": true`가 붙어 있습니다(현재 `day3_4`: `formal`, `wander`, `label`). 퀴즈에는 보통 단어처럼 나오므로, **교재 원본과 대조해 뜻이 맞는지** 부모님이 한 번 확인해 주세요. 틀렸다면 `dayA_B/data/inferred.json`을 고치고 3번(합치기)부터 다시 합니다. `confidence`가 `medium`/`low`인 단어도 같은 방식으로 확인하면 좋습니다.
 
 ## 3. 퀴즈 규칙 (자세한 계약은 `SCHEMA.md` 4번)
 

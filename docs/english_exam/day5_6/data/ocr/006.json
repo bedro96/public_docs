@@ -1,0 +1,244 @@
+[
+  {
+    "no": 1,
+    "day": 5,
+    "en": "rather",
+    "ipa": "[rǽðər]",
+    "pos": "부",
+    "meanings": [
+      "차라리",
+      "오히려"
+    ],
+    "example_en": "I'd rather choose a regular bike than a foldable one.",
+    "example_ko": "나는 접을 수 있는 자전거보다 차라리 보통 자전거를 선택하겠다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.44, DAY 05 section ② 운동과 건강. 사진이 180도 뒤집혀 있음. 쪽 머리가 DAY 06이 아니라 DAY 05로 인쇄되어 있음"
+  },
+  {
+    "no": 2,
+    "day": 5,
+    "en": "straight",
+    "ipa": "[streit]",
+    "pos": "부/형",
+    "meanings": [
+      "쭉",
+      "일직선으로",
+      "똑바로",
+      "곧은",
+      "똑바른"
+    ],
+    "example_en": "Hold your arms straight in front of you, and keep your back straight.",
+    "example_ko": "당신의 팔을 앞으로 쭉 뻗고, 등을 일직선으로 유지하세요.",
+    "related": [
+      {
+        "en": "straighten",
+        "ko": "똑바르게 하다"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.44. 부: 쪽, 일직선으로, 똑바로 / 형: 곧은, 똑바른. straighten은 동 QA: 첫 뜻은 사진에서 쭉으로 확인."
+  },
+  {
+    "no": 3,
+    "day": 5,
+    "en": "meanwhile",
+    "ipa": "[mí:nwàil]",
+    "pos": "부",
+    "meanings": [
+      "한편",
+      "그동안에"
+    ],
+    "example_en": "In America, people prefer cold drinks. Meanwhile, the opposite is true in Europe.",
+    "example_ko": "미국에서, 사람들은 차가운 음료를 선호한다. 한편, 유럽에서는 그 반대가 사실이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.44"
+  },
+  {
+    "no": 4,
+    "day": 5,
+    "en": "continuous",
+    "ipa": "[kəntínjuəs]",
+    "pos": "형",
+    "meanings": [
+      "지속적인",
+      "끊임없는"
+    ],
+    "example_en": "A continuous lack of sleep increases the risk for developing serious diseases.",
+    "example_ko": "지속적인 수면 부족은 심각한 질병을 발생시킬 위험을 증가시킨다.",
+    "related": [
+      {
+        "en": "continuously",
+        "ko": "지속적으로"
+      },
+      {
+        "en": "continue",
+        "ko": "지속하다, 계속하다"
+      },
+      {
+        "en": "constant",
+        "ko": ""
+      },
+      {
+        "en": "consistent",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.44. continuously는 부, continue는 동. constant, consistent는 유의어(− 표시)"
+  },
+  {
+    "no": 5,
+    "day": 5,
+    "en": "ordinary",
+    "ipa": "[ɔ́:rdənèri]",
+    "pos": "형",
+    "meanings": [
+      "보통의",
+      "일상적인",
+      "평범한"
+    ],
+    "example_en": "99 percent of ordinary people are affected by the feelings of people close to them.",
+    "example_ko": "보통 사람들의 99퍼센트는 그들에게 가까운 사람들의 감정에 영향을 받는다.",
+    "related": [
+      {
+        "en": "usual",
+        "ko": ""
+      },
+      {
+        "en": "common",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.44. usual, common은 유의어(− 표시). TIPS ordinary와 관련된 표현들: ordinary clothes 평상복, ordinary life 평범한 생활, ordinary citizen 평범한 시민"
+  },
+  {
+    "no": 6,
+    "day": 5,
+    "en": "relationship",
+    "ipa": "[riléiʃənʃip]",
+    "pos": "명",
+    "meanings": [
+      "관계",
+      "관련성"
+    ],
+    "example_en": "There's a close relationship between sleep and exercise.",
+    "example_ko": "수면과 운동 사이에는 밀접한 관계가 있다.",
+    "related": [
+      {
+        "en": "relation",
+        "ko": "관계"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.45, DAY 05 section ②. relation은 명"
+  },
+  {
+    "no": 7,
+    "day": 5,
+    "en": "throat",
+    "ipa": "[θrout]",
+    "pos": "명",
+    "meanings": [
+      "목",
+      "목구멍"
+    ],
+    "example_en": "I have a sore throat and a headache.",
+    "example_ko": "나는 목이 아프고 두통이 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.45. 머리가 아픈 캐릭터 삽화가 오른쪽에 있음"
+  },
+  {
+    "no": 8,
+    "day": 5,
+    "en": "encounter",
+    "ipa": "[inkáuntər]",
+    "pos": "동/명",
+    "meanings": [
+      "맞닥뜨리다",
+      "부딪히다",
+      "만나다",
+      "마주침",
+      "만남"
+    ],
+    "example_en": "When humans encounter a dangerous circumstance, their breathing becomes faster.",
+    "example_ko": "인간이 위험한 상황을 맞닥뜨리면, 그들의 호흡은 더 빨라진다.",
+    "related": [
+      {
+        "en": "face",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.45. 동: 맞닥뜨리다, 부딪히다, 만나다 / 명: 마주침, 만남. face는 유의어(− 표시). TIPS encounter와 관련된 표현들: close encounter (다른 천체·물체로의) 근접, encounter with ~와 만나다"
+  },
+  {
+    "no": 9,
+    "day": 5,
+    "en": "disturb",
+    "ipa": "[distə́:rb]",
+    "pos": "동",
+    "meanings": [
+      "방해하다",
+      "어지럽히다"
+    ],
+    "example_en": "Drinking too many energy drinks can disturb your sleep.",
+    "example_ko": "너무 많은 에너지 음료를 마시는 것은 당신의 수면을 방해할 수 있다.",
+    "related": [
+      {
+        "en": "disturbance",
+        "ko": "방해, 소란"
+      },
+      {
+        "en": "interrupt",
+        "ko": ""
+      },
+      {
+        "en": "bother",
+        "ko": ""
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.45. disturbance는 명. interrupt, bother는 유의어(− 표시)"
+  },
+  {
+    "no": 10,
+    "day": 5,
+    "en": "lead",
+    "ipa": "[li:d] / [led]",
+    "pos": "동/명",
+    "meanings": [
+      "이끌다",
+      "데리고 가다",
+      "(결과적으로) 이어지다",
+      "납"
+    ],
+    "example_en": "He is leading his discussion group. / This can lead to neck pain during the day. / Lately, lead is most commonly used in car batteries.",
+    "example_ko": "그는 그의 토론 그룹을 이끌고 있다. / 이것은 낮 동안에 목의 통증으로 이어질 수 있다. / 최근에, 납은 자동차 배터리에서 가장 흔하게 사용된다.",
+    "related": [
+      {
+        "en": "leader",
+        "ko": "지도자"
+      },
+      {
+        "en": "leadership",
+        "ko": "지도력"
+      }
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-11-08-44 006.jpeg",
+    "confidence": "high",
+    "note": "p.45. 다의어(도표): 동 [li:d] 이끌다, 데리고 가다 → ('어떠한 결과로 이끌다') 동 (결과적으로) 이어지다 / 명 [led] 납. 예문은 차례로 이끌다 / 이어지다 / 납. leader, leadership은 명"
+  }
+]
