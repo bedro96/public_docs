@@ -1,0 +1,170 @@
+[
+  {
+    "no": 1,
+    "day": 7,
+    "en": "capacity",
+    "ipa": "[kəpǽsəti]",
+    "pos": "명",
+    "meanings": ["능력", "수용력", "용량"],
+    "example_en": "Thomas Jefferson, the third US president, had a great capacity for leadership.",
+    "example_ko": "세 번째 미국 대통령인 토머스 제퍼슨은 탁월한 지도 능력을 갖췄다.",
+    "related": [
+      {"en": "ability", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.64, DAY 07 section ③ (circled 3). ability는 유의어(⊖) 표시. TIPS capacity와 관련된 표현들: production capacity 생산 능력 / memory capacity 기억 용량 / beyond capacity 능력 밖으로"
+  },
+  {
+    "no": 2,
+    "day": 7,
+    "en": "passion",
+    "ipa": "[pǽʃən]",
+    "pos": "명",
+    "meanings": ["열정", "격정", "격노"],
+    "example_en": "His sense of humor and passion for life brought so much pleasure to others.",
+    "example_ko": "그의 유머 감각과 삶에 대한 열정은 다른 사람들에게 아주 많은 즐거움을 가져다 주었다.",
+    "related": [
+      {"en": "passionate", "ko": "열정적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.64, DAY 07 section ③"
+  },
+  {
+    "no": 3,
+    "day": 7,
+    "en": "surround",
+    "ipa": "[səráund]",
+    "pos": "동",
+    "meanings": ["둘러싸다", "에워싸다", "포위하다"],
+    "example_en": "Say positive words and surround yourself with positive people.",
+    "example_ko": "긍정적인 말을 하고, 긍정적인 사람들로 스스로를 둘러싸세요.",
+    "related": [
+      {"en": "surrounding", "ko": "주위의, 주변, 환경"},
+      {"en": "enclose", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.64, DAY 07 section ③. surrounding: 형 주위의 / 명 주변, 환경. enclose는 유의어(⊖) 표시. 예문 번역의 '스스로를'에서 '를'은 책에 굵은 검은 칸처럼 인쇄됨(를로 읽음)."
+  },
+  {
+    "no": 4,
+    "day": 7,
+    "en": "indeed",
+    "ipa": "[indí:d]",
+    "pos": "부",
+    "meanings": ["정말", "참으로", "실제로"],
+    "example_en": "A friend in need is a friend indeed.",
+    "example_ko": "어려울 때의 친구가 정말 친구이다.",
+    "related": [
+      {"en": "actually", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.64, DAY 07 section ③. actually는 유의어(⊖) 표시"
+  },
+  {
+    "no": 5,
+    "day": 7,
+    "en": "imitate",
+    "ipa": "[ímətèit]",
+    "pos": "동",
+    "meanings": ["모방하다", "흉내 내다"],
+    "example_en": "People tend to imitate those around them.",
+    "example_ko": "사람들은 그들 주위의 사람들을 모방하는 경향이 있다.",
+    "related": [
+      {"en": "imitation", "ko": "모조품"},
+      {"en": "copy", "ko": ""},
+      {"en": "mimic", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.64, DAY 07 section ③. 유의어 'copy, mimic'은 한 줄에 쉼표로 인쇄됨. 쪽 아래 오른쪽에 캐릭터 그림."
+  },
+  {
+    "no": 6,
+    "day": 7,
+    "en": "bond",
+    "ipa": "[ba:nd]",
+    "pos": "명/동",
+    "meanings": ["유대(감)", "끈", "유대를 맺다"],
+    "example_en": "Toys build a bond between you and your pet.",
+    "example_ko": "장난감은 당신과 당신의 반려동물 사이에 유대감을 형성한다.",
+    "related": [
+      {"en": "bondage", "ko": "구속, 속박"},
+      {"en": "tie", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "medium",
+    "note": "p.65, DAY 07 section ③ (오른쪽 쪽 첫 표제어). 명 유대(감), 끈 / 동 유대를 맺다. 동사 뜻의 조사 '를'은 책에서 검은 칸처럼 인쇄되어 문맥으로 읽음(같은 쪽 TIPS '허가를 얻다'의 '를'도 같은 모양). tie는 유의어(⊖) 표시."
+  },
+  {
+    "no": 7,
+    "day": 7,
+    "en": "obtain",
+    "ipa": "[əbtéin]",
+    "pos": "동",
+    "meanings": ["얻다", "획득하다"],
+    "example_en": "People are attracted to things they cannot readily obtain.",
+    "example_ko": "사람들은 손쉽게 얻을 수 없는 것들에 끌린다.",
+    "related": [
+      {"en": "obtainable", "ko": "얻을 수 있는"},
+      {"en": "gain", "ko": ""},
+      {"en": "acquire", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.65, DAY 07 section ③. 유의어 'gain, acquire'는 한 줄에 쉼표로 인쇄됨. TIPS obtain과 관련된 표현들: obtain permission 허가를 얻다 / obtain a position 지위를 얻다 ('를'은 검은 칸처럼 인쇄됨)."
+  },
+  {
+    "no": 8,
+    "day": 7,
+    "en": "precious",
+    "ipa": "[préʃəs]",
+    "pos": "형",
+    "meanings": ["소중한", "값비싼"],
+    "example_en": "Families don't grow strong unless parents invest their precious time in them.",
+    "example_ko": "가족은 부모가 그들에게 소중한 시간을 투자하지 않으면 견고해지지 않는다.",
+    "related": [
+      {"en": "valuable", "ko": ""},
+      {"en": "expensive", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.65, DAY 07 section ③. 유의어 'valuable, expensive'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 9,
+    "day": 7,
+    "en": "contribute",
+    "ipa": "[kəntríbju:t]",
+    "pos": "동",
+    "meanings": ["기여하다", "~한 원인이 되다", "기부하다"],
+    "example_en": "She plans on finding volunteer work to contribute to the community.",
+    "example_ko": "그녀는 지역사회에 기여할 자원봉사 일을 찾을 계획이다.",
+    "related": [
+      {"en": "contribution", "ko": "기여"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.65, DAY 07 section ③. 혼동어 표시(contribute와 distribute를 묶는 괄호, 가운데 'VS')."
+  },
+  {
+    "no": 10,
+    "day": 7,
+    "en": "distribute",
+    "ipa": "[distríbju:t]",
+    "pos": "동",
+    "meanings": ["나눠주다", "분배하다"],
+    "example_en": "We will distribute the food to our neighbors on Christmas Eve.",
+    "example_ko": "우리는 크리스마스이브에 이웃들에게 음식을 나눠줄 것이다.",
+    "related": [
+      {"en": "distribution", "ko": "분배"},
+      {"en": "spread", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high",
+    "note": "p.65, DAY 07 section ③. 혼동어 표시(contribute와 묶임). spread는 유의어(⊖) 표시."
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "no": 1,
+    "day": 7,
+    "en": "similar",
+    "ipa": "[símələr]",
+    "pos": "형",
+    "meanings": ["비슷한", "닮은"],
+    "example_en": "We were of similar age and had similar interests.",
+    "example_ko": "우리는 비슷한 나이였고, 비슷한 관심사를 갖고 있었다.",
+    "related": [
+      {"en": "similarly", "ko": "비슷하게"},
+      {"en": "similarity", "ko": "유사성, 닮음"},
+      {"en": "alike", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.60 (left page), DAY 07 section ① (인간관계)"
+  },
+  {
+    "no": 2,
+    "day": 7,
+    "en": "situation",
+    "ipa": "[sìtʃuéiʃən]",
+    "pos": "명",
+    "meanings": ["상황", "위치"],
+    "example_en": "She should explain the situation to her parents.",
+    "example_ko": "그녀는 그녀의 부모님께 그 상황을 설명해야 한다.",
+    "related": [
+      {"en": "situational", "ko": "상황에 따른"},
+      {"en": "circumstance", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.60"
+  },
+  {
+    "no": 3,
+    "day": 7,
+    "en": "related",
+    "ipa": "[riléitid]",
+    "pos": "형",
+    "meanings": ["관련이 있는", "친족의"],
+    "example_en": "Willpower is related to a person's success and happiness.",
+    "example_ko": "의지력은 한 사람의 성공 및 행복과 관련이 있다.",
+    "related": [
+      {"en": "relative", "ko": "상대적인(형), 친척(명)"},
+      {"en": "relation", "ko": "관계"},
+      {"en": "relevant", "ko": ""},
+      {"en": "associated", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.60. Related word 'relative' has two POS boxes: 형 상대적인 / 명 친척. 'relevant, associated' are synonyms with no Korean printed."
+  },
+  {
+    "no": 4,
+    "day": 7,
+    "en": "suppose",
+    "ipa": "[səpóuz]",
+    "pos": "동",
+    "meanings": ["생각하다", "가정하다"],
+    "example_en": "Many people suppose that to keep bees, it is necessary to have a large garden in the country.",
+    "example_ko": "많은 사람들은 벌을 기르기 위해서 시골에 큰 정원을 가지는 것이 필수적이라고 생각한다.",
+    "related": [
+      {"en": "supposedly", "ko": "가정상, 짐작건대"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.60. TIPS: 'be supposed to + 동사원형'의 형태로 쓰일 경우 '~하기로 되어 있다'라는 의미를 나타내요."
+  },
+  {
+    "no": 5,
+    "day": 7,
+    "en": "social",
+    "ipa": "[sóuʃəl]",
+    "pos": "형",
+    "meanings": ["사회적인", "사회의"],
+    "example_en": "Some gestures can build trust and social bonds.",
+    "example_ko": "몇몇 제스처는 신뢰와 사회적 유대감을 형성할 수 있다.",
+    "related": [
+      {"en": "society", "ko": "사회, 모임"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.60 (bottom of left page)"
+  },
+  {
+    "no": 6,
+    "day": 7,
+    "en": "unique",
+    "ipa": "[ju:ní:k]",
+    "pos": "형",
+    "meanings": ["특별한", "독특한", "유일무이한"],
+    "example_en": "Everyone is unique and has different gifts.",
+    "example_ko": "모든 사람들은 특별하며 서로 다른 재능을 가진다.",
+    "related": [
+      {"en": "uniquely", "ko": "독특하게"},
+      {"en": "special", "ko": ""},
+      {"en": "distinct", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.61 (right page, photo slightly out of focus but all text readable)"
+  },
+  {
+    "no": 7,
+    "day": 7,
+    "en": "prefer",
+    "ipa": "[prifə́:r]",
+    "pos": "동",
+    "meanings": ["선호하다", "더 좋아하다"],
+    "example_en": "Even though babies have poor eyesight, they prefer to look at faces.",
+    "example_ko": "비록 아기들은 안 좋은 시력을 가지고 있지만, 그들은 얼굴을 바라보는 것을 선호한다.",
+    "related": [
+      {"en": "preference", "ko": "선호도"},
+      {"en": "favor", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.61"
+  },
+  {
+    "no": 8,
+    "day": 7,
+    "en": "remain",
+    "ipa": "[riméin]",
+    "pos": "동/명",
+    "meanings": ["유지하다", "계속 ~하다", "나머지", "잔액"],
+    "example_en": "Alex and Sally remained in close touch even after he left the city.",
+    "example_ko": "Alex와 Sally는 심지어 그가 도시를 떠난 후에도 긴밀한 연락을 유지했다.",
+    "related": [
+      {"en": "remaining", "ko": "남아있는"},
+      {"en": "remainder", "ko": "나머지"},
+      {"en": "continue", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.61. Two POS boxes: 동 유지하다, 계속 ~하다 / 명 나머지, 잔액"
+  },
+  {
+    "no": 9,
+    "day": 7,
+    "en": "distract",
+    "ipa": "[distrǽkt]",
+    "pos": "동",
+    "meanings": ["흐트러뜨리다", "산만하게 하다"],
+    "example_en": "Her attention was distracted by a noisy quarrel taking place at the counter.",
+    "example_ko": "그녀의 주의력은 계산대에서 일어난 시끄러운 말다툼으로 인해 흐트러졌다.",
+    "related": [
+      {"en": "distraction", "ko": "집중을 방해하는 것"},
+      {"en": "disturb", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.61. 혼동어 (confusable words) pair: distract VS district."
+  },
+  {
+    "no": 10,
+    "day": 7,
+    "en": "district",
+    "ipa": "[dístrikt]",
+    "pos": "명",
+    "meanings": ["지역", "구역"],
+    "example_en": "There are 12 districts and the capital in the country.",
+    "example_ko": "그 나라에는 12개의 지역과 수도가 있다.",
+    "related": [
+      {"en": "area", "ko": ""},
+      {"en": "region", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high",
+    "note": "p.61. 혼동어 pair: distract VS district. Small North/East/West/South map illustration next to the example."
+  }
+]

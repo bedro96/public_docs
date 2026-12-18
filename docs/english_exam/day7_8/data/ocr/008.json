@@ -1,0 +1,175 @@
+[
+  {
+    "no": 1,
+    "day": 8,
+    "en": "comment",
+    "ipa": "[ká:ment]",
+    "pos": "명/동",
+    "meanings": ["의견", "논평", "비판", "주석", "비평하다", "의견을 말하다"],
+    "example_en": "The famous novelist welcomed comments about his book from readers.",
+    "example_ko": "그 유명 소설가는 독자들로부터 자신의 책에 대한 의견을 기꺼이 받아들였다.",
+    "related": [
+      {"en": "commentary", "ko": "해설, 논평"},
+      {"en": "remark", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.68 (left page), DAY 08 말과 언어, section ① (circled 1). Two POS boxes: 명 의견, 논평, 비판, 주석 / 동 비평하다, 의견을 말하다"
+  },
+  {
+    "no": 2,
+    "day": 8,
+    "en": "popular",
+    "ipa": "[pá:pjulər]",
+    "pos": "형",
+    "meanings": ["인기가 있는", "대중적인"],
+    "example_en": "Mr. Juan's Spanish class is always popular.",
+    "example_ko": "Mr. Juan의 스페인어 수업은 항상 인기가 있다.",
+    "related": [
+      {"en": "popularity", "ko": "인기"},
+      {"en": "popularly", "ko": "대중적으로"},
+      {"en": "famous", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.68"
+  },
+  {
+    "no": 3,
+    "day": 8,
+    "en": "develop",
+    "ipa": "[divéləp]",
+    "pos": "동",
+    "meanings": ["개발하다", "발전하다"],
+    "example_en": "I tried to develop a talent for public speaking.",
+    "example_ko": "나는 대중 연설에 대한 재능을 개발하기 위해 노력했다.",
+    "related": [
+      {"en": "development", "ko": "발전"},
+      {"en": "developer", "ko": "개발자"},
+      {"en": "improve", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.68"
+  },
+  {
+    "no": 4,
+    "day": 8,
+    "en": "moment",
+    "ipa": "[móumənt]",
+    "pos": "명",
+    "meanings": ["잠시", "잠깐"],
+    "example_en": "Steve thought for a moment and then answered.",
+    "example_ko": "Steve는 잠시 동안 생각하고 나서 대답했다.",
+    "related": [
+      {"en": "momentary", "ko": "순간의"},
+      {"en": "instant", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.68. TIPS: mom 움직이다 + (m)ent 명·접 → 움직인 바로 그 순간"
+  },
+  {
+    "no": 5,
+    "day": 8,
+    "en": "public",
+    "ipa": "[pʌ́blik]",
+    "pos": "명/형",
+    "meanings": ["대중", "일반 사람들", "대중의", "공공의"],
+    "example_en": "It's my first time speaking in public.",
+    "example_ko": "내가 대중 앞에서 발표하는 것은 이번이 처음이다.",
+    "related": [
+      {"en": "publication", "ko": "공표, 출판"},
+      {"en": "publicly", "ko": "공개적으로"},
+      {"en": "private", "ko": "개인의, 민간의"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.68. Two POS boxes: 명 대중, 일반 사람들 / 형 대중의, 공공의. private is the antonym line."
+  },
+  {
+    "no": 6,
+    "day": 8,
+    "en": "promise",
+    "ipa": "[prá:mis]",
+    "pos": "동/명",
+    "meanings": ["약속하다", "공약하다", "약속", "전망"],
+    "example_en": "We promise an invitation to our house when we return.",
+    "example_ko": "우리가 돌아올 때 우리 집으로의 초대를 약속해.",
+    "related": [
+      {"en": "promising", "ko": "유망한"},
+      {"en": "guarantee", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.69 (right page), first headword on the page. Two POS boxes: 동 약속하다, 공약하다 / 명 약속, 전망."
+  },
+  {
+    "no": 7,
+    "day": 8,
+    "en": "select",
+    "ipa": "[silékt]",
+    "pos": "동/형",
+    "meanings": ["선택하다", "선발하다", "선택된", "엄선된"],
+    "example_en": "We discussed how to select a topic for the speech.",
+    "example_ko": "우리는 연설 주제를 선택하는 방법을 논의했다.",
+    "related": [
+      {"en": "selection", "ko": "선발"},
+      {"en": "selective", "ko": "선택적인"},
+      {"en": "choose", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.69. Two POS boxes: 동 선택하다, 선발하다 / 형 선택된, 엄선된"
+  },
+  {
+    "no": 8,
+    "day": 8,
+    "en": "pleasure",
+    "ipa": "[pléʒər]",
+    "pos": "명",
+    "meanings": ["즐거움", "기쁨"],
+    "example_en": "Some people feel that reading \"for pleasure\" is a waste of time.",
+    "example_ko": "어떤 사람들은 '즐거움을 위해' 책을 읽는 것이 시간 낭비라고 느낀다.",
+    "related": [
+      {"en": "pleasant", "ko": "즐거운, 좋은"},
+      {"en": "happiness", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.69"
+  },
+  {
+    "no": 9,
+    "day": 8,
+    "en": "involve",
+    "ipa": "[invá:lv]",
+    "pos": "동",
+    "meanings": ["관련 있다", "참여시키다", "포함하다"],
+    "example_en": "The situation or the relationship between the people involved determines the meaning of a smile.",
+    "example_ko": "상황 또는 관련된 사람들 간의 관계가 미소의 의미를 결정한다.",
+    "related": [
+      {"en": "involvement", "ko": "관련, 관여"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.69, 혼동어 box (VS evolve, no. 10)"
+  },
+  {
+    "no": 10,
+    "day": 8,
+    "en": "evolve",
+    "ipa": "[ivá:lv]",
+    "pos": "동",
+    "meanings": ["진화하다", "서서히 발전하다"],
+    "example_en": "Every aspect of human language has evolved.",
+    "example_ko": "인간 언어의 모든 측면은 진화해왔다.",
+    "related": [
+      {"en": "evolvement", "ko": "진화, 전개"},
+      {"en": "progress", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high",
+    "note": "p.69, 혼동어 box (VS involve, no. 9). TIPS evolve와 관련된 표현들: evolve into ~으로 진화하다 / evolve from ~으로부터 진화하다"
+  }
+]

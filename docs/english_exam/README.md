@@ -20,7 +20,7 @@ GitHub Pages로 올리면 `…/english_exam/english-quiz.html` 주소로 열립�
 
 ## 2. 새 Day 묶음 추가하기
 
-폴더 이름이 곧 드롭다운 이름입니다: `day3_4` → **Day3 and 4**, `day5_6` → **Day5 and 6**, `day10_11` → **Day10 and 11** (숫자 순서로 정렬).
+폴더 이름이 곧 드롭다운 이름입니다: `day3_4` → **Day3 and 4**, `day5_6` → **Day5 and 6**, `day7_8` → **Day7 and 8**, `day10_11` → **Day10 and 11** (숫자 순서로 정렬).
 `data/words.json`과 `data/cloze.json`이 **둘 다** 있는 `day숫자_숫자` 폴더만 드롭다운에 나타납니다(하나라도 없으면 경고를 내고 건너뜁니다).
 
 ```

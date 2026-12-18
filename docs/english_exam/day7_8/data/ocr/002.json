@@ -1,0 +1,172 @@
+[
+  {
+    "no": 1,
+    "day": 8,
+    "en": "strike",
+    "ipa": "[straik]",
+    "pos": "동/명",
+    "meanings": ["두드리다", "치다", "때리다", "파업", "공격"],
+    "example_en": "Strike while the iron is hot.",
+    "example_ko": "쇠가 뜨거울 때 두드려라.(기회를 놓치지 말아라)",
+    "related": [
+      {"en": "stroke", "ko": "타법, 때리기"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.74, DAY 08 section ④ (circled 4). 동 두드리다, 치다, 때리다 / 명 파업, 공격. TIPS strike와 관련된 표현들: air strike 공습 / go (out) on strike 파업에 들어가다"
+  },
+  {
+    "no": 2,
+    "day": 8,
+    "en": "channel",
+    "ipa": "[tʃǽnl]",
+    "pos": "명/동",
+    "meanings": ["수단", "방법", "채널", "경로", "수로를 열다", "~을 통해 보내다"],
+    "example_en": "Social media can be an effective channel of communication.",
+    "example_ko": "소셜 미디어는 효과적인 의사소통 수단이 될 수 있다.",
+    "related": [
+      {"en": "means", "ko": ""},
+      {"en": "way", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "medium",
+    "note": "p.74, DAY 08 section ④. 명 수단, 방법, 채널, 경로 / 동 수로를 열다, ~을 통해 보내다. 유의어 'means, way'는 한 줄에 쉼표로 인쇄됨. 예문 영어 줄의 끝(communication.)이 쪽 곡면에 눌려 마침표가 작게 붙어 보임(마침표 포함으로 읽음)."
+  },
+  {
+    "no": 3,
+    "day": 8,
+    "en": "gratitude",
+    "ipa": "[grǽtətjù:d]",
+    "pos": "명",
+    "meanings": ["감사", "고마움"],
+    "example_en": "A gratitude journal is a diary in which you can express all the things you're thankful for.",
+    "example_ko": "감사 일기는 당신이 감사하는 모든 것들을 표현할 수 있는 일기이다.",
+    "related": [
+      {"en": "thankfulness", "ko": ""},
+      {"en": "appreciation", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.74, DAY 08 section ④. 유의어 'thankfulness, appreciation'은 한 줄에 쉼표로 인쇄됨. 예문 옆에 일기장 그림."
+  },
+  {
+    "no": 4,
+    "day": 8,
+    "en": "metaphor",
+    "ipa": "[métəfɔ̀:r]",
+    "pos": "명",
+    "meanings": ["은유", "비유"],
+    "example_en": "A metaphor is a figure of speech in which a comparison is made between two different things.",
+    "example_ko": "은유는 서로 다른 두 사물 간의 비교가 이루어지는 비유적 표현이다.",
+    "related": [
+      {"en": "metaphorical", "ko": "은유의"},
+      {"en": "metaphorically", "ko": "은유적으로"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.74, DAY 08 section ④"
+  },
+  {
+    "no": 5,
+    "day": 8,
+    "en": "interpret",
+    "ipa": "[intə́:rprit]",
+    "pos": "동",
+    "meanings": ["해석하다", "이해하다"],
+    "example_en": "You can interpret the story any way you want.",
+    "example_ko": "당신은 당신이 원하는 어떤 방식으로든 이야기를 해석해도 된다.",
+    "related": [
+      {"en": "interpretation", "ko": "해석"},
+      {"en": "interpreter", "ko": "통역사"},
+      {"en": "translate", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.74, DAY 08 section ④. translate는 유의어(⊖) 표시."
+  },
+  {
+    "no": 6,
+    "day": 8,
+    "en": "insult",
+    "ipa": "[insʌ́lt] / [ínsʌlt]",
+    "pos": "동/명",
+    "meanings": ["모욕하다", "욕보이다", "모욕", "무례"],
+    "example_en": "It is possible to insult people without intending to.",
+    "example_ko": "의도하지 않고 사람들을 모욕하는 것은 가능하다.",
+    "related": [
+      {"en": "insulting", "ko": "모욕적인"},
+      {"en": "abuse", "ko": ""},
+      {"en": "offend", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.75, DAY 08 section ④ (오른쪽 쪽 첫 표제어). 동 모욕하다, 욕보이다 / 명 모욕, 무례. 발음 두 줄: 동 [insʌ́lt], 명 [ínsʌlt]. 유의어 'abuse, offend'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 7,
+    "day": 8,
+    "en": "weird",
+    "ipa": "[wiərd]",
+    "pos": "형",
+    "meanings": ["이상한", "기이한"],
+    "example_en": "Every language sounds weird the first time you hear it.",
+    "example_ko": "모든 언어는 당신이 그것을 처음 들을 땐 이상하게 들린다.",
+    "related": [
+      {"en": "weirdly", "ko": "이상하게"},
+      {"en": "strange", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.75, DAY 08 section ④. strange는 유의어(⊖) 표시."
+  },
+  {
+    "no": 8,
+    "day": 8,
+    "en": "random",
+    "ipa": "[rǽndəm]",
+    "pos": "형",
+    "meanings": ["무작위의"],
+    "example_en": "Is random breath testing for drivers a good idea?",
+    "example_ko": "운전자들에 대한 무작위의 음주운전 검사는 좋은 생각인가?",
+    "related": [
+      {"en": "randomly", "ko": "무작위로"},
+      {"en": "randomness", "ko": "임의성"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.75, DAY 08 section ④"
+  },
+  {
+    "no": 9,
+    "day": 8,
+    "en": "remark",
+    "ipa": "[rimá:rk]",
+    "pos": "명/동",
+    "meanings": ["말", "발언", "주목", "언급하다", "발언하다"],
+    "example_en": "Children and adults alike want to hear positive remarks.",
+    "example_ko": "어린이와 어른 모두 긍정적인 말을 듣고 싶어한다.",
+    "related": [
+      {"en": "remarkable", "ko": "놀라운"},
+      {"en": "remarkably", "ko": "현저하게"},
+      {"en": "comment", "ko": ""},
+      {"en": "statement", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.75, DAY 08 section ④. 명 말, 발언, 주목 / 동 언급하다, 발언하다. 유의어 'comment, statement'는 한 줄에 쉼표로 인쇄됨. TIPS: 'make a remark'의 형태로 쓰일 경우 '발언을 하다'라는 의미를 나타내요."
+  },
+  {
+    "no": 10,
+    "day": 8,
+    "en": "sentence",
+    "ipa": "[séntəns]",
+    "pos": "명/동",
+    "meanings": ["문장", "글", "(형을) 선고하다", "판결하다"],
+    "example_en": "The English teacher asked me to write several sentences. / The politician was sentenced to ten years in prison for corruption.",
+    "example_ko": "영어 선생님은 나에게 여러 문장을 쓸 것을 요구했다. / 그 정치인은 부정부패로 징역 10년 형을 선고받았다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high",
+    "note": "p.75, DAY 08 section ④. 다의어. 뜻 도표: 명 문장, 글 / 동 (형을) 선고하다, 판결하다. 예문 2개(sentences 문장 / sentenced 선고). 연관어 칸 없음."
+  }
+]

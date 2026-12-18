@@ -1,0 +1,555 @@
+[
+  {
+    "word": "d7-capacity",
+    "text": "Minho's family took a small boat across the lake. The boat had room for only six people, so six was its ____. Because there were seven of them, one person had to wait for the next trip.",
+    "ko": "민호네 가족은 작은 배를 타고 호수를 건넜다. 그 배에는 여섯 명만 탈 수 있어서, 여섯 명이 그 배의 수용 능력이었다. 일곱 명이었기 때문에 한 사람은 다음 배를 기다려야 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-passion",
+    "text": "Sora plays the violin every morning before school. Even when she is tired, she keeps playing because she loves music so much. Her teacher says her ____ for music is like a fire that never goes out.",
+    "ko": "소라는 매일 아침 학교에 가기 전에 바이올린을 켠다. 피곤할 때도 음악을 아주 좋아해서 계속 연주한다. 선생님은 소라의 음악에 대한 열정이 꺼지지 않는 불꽃 같다고 말씀하신다.",
+    "exclude": [
+      "d8-pleasure"
+    ]
+  },
+  {
+    "word": "d7-surround",
+    "text": "Tom's dad planted twelve tall trees in a circle in the yard. When the trees grow big, they will ____ the small pond on every side. Then nobody on the road will be able to see the water.",
+    "ko": "톰의 아빠는 마당에 키 큰 나무 열두 그루를 둥글게 심었다. 나무가 크게 자라면 작은 연못을 사방에서 둘러쌀 것이다. 그러면 길에서는 아무도 물을 볼 수 없을 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-indeed",
+    "text": "Mina's friends told her that the new library was very big and very quiet. On Saturday, she visited it for the first time. It was big and quiet ____, just as they said.",
+    "ko": "미나의 친구들은 새 도서관이 아주 크고 아주 조용하다고 말했다. 토요일에 미나는 처음으로 그곳에 가 보았다. 친구들이 말한 대로 정말 크고 조용했다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-imitate",
+    "text": "Little Ella watches her big brother all day. When he claps, she claps the same way, and when he sings, she sings in the same funny voice. She loves to ____ everything he does.",
+    "ko": "어린 엘라는 하루 종일 오빠를 바라본다. 오빠가 손뼉을 치면 엘라도 똑같이 치고, 오빠가 노래하면 엘라도 똑같은 우스운 목소리로 노래한다. 엘라는 오빠가 하는 모든 것을 흉내 내기를 좋아한다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-bond",
+    "text": "Sam and his grandfather go fishing every Sunday. They do not talk much, but they laugh at the same jokes and eat their snacks side by side. These quiet days have made a strong ____ between them.",
+    "ko": "샘과 할아버지는 일요일마다 낚시를 간다. 두 사람은 말은 많이 하지 않지만, 같은 농담에 웃고 나란히 앉아 간식을 먹는다. 이런 조용한 날들이 두 사람 사이에 강한 유대감을 만들어 주었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-obtain",
+    "text": "Jiwoo collects old coins from many countries. A rare silver coin was on her wish list, but it was very hard to ____ because none of the shops had one for sale. She asked her uncle, who travels a lot, to look for one abroad.",
+    "ko": "지우는 여러 나라의 오래된 동전을 모은다. 희귀한 은화 하나가 갖고 싶은 목록에 있었지만, 어느 가게에서도 팔지 않아서 구하기가 아주 어려웠다. 지우는 여행을 자주 다니는 삼촌에게 외국에서 하나 찾아봐 달라고 부탁했다.",
+    "exclude": [
+      "d7-uncover"
+    ]
+  },
+  {
+    "word": "d7-precious",
+    "text": "Grandma gave Yuna a small gold ring that her own mother wore long ago. A rich shop owner offered her a pile of money for it, but Yuna said no. To her, the ring is far more ____ than any amount of money.",
+    "ko": "할머니는 유나에게 할머니의 어머니가 오래전에 끼셨던 작은 금반지를 주셨다. 돈 많은 가게 주인이 그 반지에 큰돈을 주겠다고 했지만 유나는 거절했다. 유나에게 그 반지는 어떤 돈보다도 훨씬 더 소중하다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-contribute",
+    "text": "Our class wanted to build a small reading corner. Every child agreed to ____ something to the project. Sua gave three storybooks, and Jaemin gave a little shelf from his room.",
+    "ko": "우리 반은 작은 독서 코너를 만들고 싶었다. 모든 아이가 그 일에 무언가를 기부하기로 했다. 수아는 동화책 세 권을 냈고, 재민이는 자기 방에 있던 작은 선반을 냈다.",
+    "exclude": [
+      "d8-share",
+      "d7-distribute"
+    ]
+  },
+  {
+    "word": "d7-distribute",
+    "text": "After the bake sale, the teacher had forty cupcakes left over. She asked two students to ____ them to the ten classrooms. Each room got exactly four cupcakes.",
+    "ko": "바자회가 끝난 뒤, 선생님에게 컵케이크 마흔 개가 남았다. 선생님은 학생 두 명에게 그것을 열 개의 교실에 나눠 주라고 부탁했다. 교실마다 컵케이크가 정확히 네 개씩 돌아갔다.",
+    "exclude": [
+      "d7-contribute"
+    ]
+  },
+  {
+    "word": "d8-strike",
+    "text": "At the school festival, Hana held a wooden stick above a big drum. When the teacher raised her hand, Hana's job was to ____ the drum once. It made a loud BOOM, and the show began.",
+    "ko": "학교 축제에서 하나는 큰 북 위로 나무 막대를 들고 있었다. 선생님이 손을 들면 북을 한 번 치는 것이 하나가 할 일이었다. 북에서 쿵 하는 큰 소리가 나자 공연이 시작되었다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-channel",
+    "text": "Jun looked for his favorite cartoon on TV. It was not playing, so he pressed the remote button to change the ____. After three clicks, the cartoon appeared.",
+    "ko": "준은 텔레비전에서 좋아하는 만화를 찾았다. 만화가 나오지 않아서 리모컨 버튼을 눌러 채널을 바꿨다. 세 번 누르자 만화가 나왔다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-gratitude",
+    "text": "A kind bus driver waited for Somi when she ran to the stop in the rain. The next day, she gave him a small card that said, \"Thank you for waiting.\" She wanted to show her ____ for his kindness.",
+    "ko": "마음씨 고운 버스 기사님은 소미가 빗속에서 정류장으로 달려오자 기다려 주셨다. 다음 날 소미는 기사님께 '기다려 주셔서 감사합니다.'라고 쓴 작은 카드를 드렸다. 소미는 기사님의 친절에 고마운 마음을 전하고 싶었다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-metaphor",
+    "text": "In class, the teacher wrote \"The classroom was a zoo\" on the board. Of course, the room was not full of animals; the students were just very noisy. This way of talking about something by comparing it to something very different is called a ____.",
+    "ko": "수업 시간에 선생님은 칠판에 '교실은 동물원이었다'라고 썼다. 물론 교실이 동물로 가득 찬 것은 아니었고, 학생들이 아주 시끄러웠을 뿐이다. 이렇게 어떤 것을 아주 다른 것에 빗대어 말하는 방식을 은유라고 한다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-interpret",
+    "text": "Yena and Daniel looked at a painting made of colorful dots. Yena saw a sunny day, but Daniel saw a noisy party. The artist never explained it, so each person has to ____ the painting alone.",
+    "ko": "예나와 대니얼은 알록달록한 점들로 그려진 그림을 보았다. 예나는 화창한 날을 보았지만 대니얼은 시끌벅적한 파티를 보았다. 화가가 아무 설명도 해 주지 않았기 때문에, 각자 혼자서 그 그림을 해석해야 한다.",
+    "exclude": [
+      "d8-translate"
+    ]
+  },
+  {
+    "word": "d8-insult",
+    "text": "Leo told his friend Dan, \"Your new haircut looks like a bowl of noodles!\" Everyone laughed, but Dan did not, because the words were rude and hurt his feelings. Dan said, \"Please do not ____ me in front of other people again.\"",
+    "ko": "리오는 친구 댄에게 '네 새 머리 모양은 국수 한 그릇 같아!'라고 말했다. 모두 웃었지만 댄은 웃지 않았는데, 그 말이 무례했고 마음을 아프게 했기 때문이다. 댄은 '다른 사람들 앞에서 다시는 나를 모욕하지 말아 줘.'라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-weird",
+    "text": "Ben put peanut butter, pickles, and strawberry jam together in one sandwich. His classmates made faces and said it was too ____ to eat. Ben took a big bite and said it was the best lunch ever.",
+    "ko": "벤은 땅콩버터, 피클, 딸기잼을 한 샌드위치에 함께 넣었다. 반 친구들은 얼굴을 찌푸리며 너무 이상해서 먹을 수 없다고 말했다. 벤은 크게 한 입 베어 물고 지금까지 먹어 본 최고의 점심이라고 말했다.",
+    "exclude": [
+      "d8-random"
+    ]
+  },
+  {
+    "word": "d8-random",
+    "text": "Our teacher wanted to be fair when she chose the first reader. She wrote every name on a small paper, put them in a hat, and pulled out one without looking. The choice was completely ____, so nobody could complain.",
+    "ko": "선생님은 첫 번째 낭독자를 뽑을 때 공정하고 싶었다. 선생님은 이름을 모두 작은 종이에 써서 모자에 넣고, 보지 않은 채 하나를 뽑았다. 선택이 완전히 무작위였기 때문에 아무도 불평할 수 없었다.",
+    "exclude": [
+      "d8-weird"
+    ]
+  },
+  {
+    "word": "d8-remark",
+    "text": "Dana danced on the school stage for the first time. When she finished, the principal said, \"That was lovely!\" Dana smiled all day because of his kind ____.",
+    "ko": "다나는 처음으로 학교 무대에서 춤을 췄다. 춤이 끝나자 교장 선생님이 '정말 멋졌어요!'라고 말씀하셨다. 다나는 교장 선생님의 다정한 말 한마디 덕분에 하루 종일 웃었다.",
+    "exclude": [
+      "d8-comment",
+      "d7-assume"
+    ]
+  },
+  {
+    "word": "d8-sentence",
+    "text": "On Monday, our teacher wrote a short line on the board. It started with a capital letter, ended with a period, and had a subject and a verb. \"This is a complete ____,\" she said.",
+    "ko": "월요일에 선생님은 칠판에 짧은 줄 하나를 썼다. 그것은 대문자로 시작해서 마침표로 끝났고, 주어와 동사가 있었다. 선생님은 '이것은 완전한 문장이에요.'라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-conclude",
+    "text": "Nari was giving a speech about recycling, and she had only one minute left. It was time to ____ her speech, so she smiled and said, \"Small actions can help our planet.\" Everyone clapped when she said thank you and walked off the stage.",
+    "ko": "나리는 재활용에 대한 연설을 하고 있었고, 남은 시간은 1분뿐이었다. 이제 연설을 마칠 때가 되어, 나리는 미소를 지으며 '작은 실천이 우리 지구를 도울 수 있어요.'라고 말했다. 나리가 감사하다고 말하고 무대에서 내려오자 모두 박수를 쳤다.",
+    "exclude": [
+      "d7-assume"
+    ]
+  },
+  {
+    "word": "d8-intend",
+    "text": "Theo accidentally stepped on Sara's foot in the crowded hallway. He did not plan to hurt her at all; it was just an accident. \"I did not ____ to step on your foot,\" he said.",
+    "ko": "테오는 붐비는 복도에서 실수로 사라의 발을 밟았다. 그는 사라를 아프게 할 생각이 전혀 없었고, 그저 사고였을 뿐이다. 그는 '네 발을 밟으려던 게 아니었어.'라고 말했다.",
+    "exclude": [
+      "d8-mean"
+    ]
+  },
+  {
+    "word": "d8-worth",
+    "text": "Lina thought the long walk up the hill would be boring. At the top, she saw the whole city and a beautiful sunset. She said the view was ____ the climb.",
+    "ko": "리나는 언덕까지 오래 걷는 일이 지루할 거라고 생각했다. 꼭대기에서 리나는 도시 전체와 아름다운 노을을 보았다. 리나는 그 경치가 올라온 수고만큼의 가치가 있다고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-outcome",
+    "text": "Our class held a paper airplane contest on Friday. Everybody thought the biggest plane would fly the farthest, but the smallest one won. The ____ of the contest surprised us all.",
+    "ko": "우리 반은 금요일에 종이비행기 대회를 열었다. 모두 가장 큰 비행기가 가장 멀리 날 거라고 생각했지만, 가장 작은 비행기가 우승했다. 대회의 결과는 우리 모두를 놀라게 했다.",
+    "exclude": [
+      "d7-situation"
+    ]
+  },
+  {
+    "word": "d8-honor",
+    "text": "Every spring, the town holds a ceremony for people who have helped others for many years. Each person receives a gold medal while the crowd claps and says, \"We are proud of you!\" The ceremony is held to ____ them for their kindness.",
+    "ko": "매년 봄, 마을에서는 오랫동안 다른 사람들을 도와 온 사람들을 위한 기념식을 연다. 관중이 박수를 치며 '우리는 여러분이 자랑스러워요!'라고 외치는 가운데 한 사람씩 금메달을 받는다. 이 기념식은 그들의 친절에 경의를 표하기 위해 열린다.",
+    "exclude": [
+      "d7-cherish"
+    ]
+  },
+  {
+    "word": "d8-internal",
+    "text": "At the science museum, Minsu saw a model of a human body with clear plastic skin. Through it, he could see the heart, the lungs, and the stomach inside. His teacher said these parts are called our ____ organs.",
+    "ko": "과학관에서 민수는 투명한 플라스틱 피부를 가진 사람 몸 모형을 보았다. 그 너머로 안쪽에 있는 심장과 폐와 위가 보였다. 선생님은 이 부분들을 우리 몸의 내부 장기라고 부른다고 말씀하셨다.",
+    "exclude": [
+      "d8-core"
+    ]
+  },
+  {
+    "word": "d8-verbal",
+    "text": "Our teacher gave the class two tests this week. The first one used paper and a pencil. The second was a ____ test, so students had to answer by speaking out loud.",
+    "ko": "선생님은 이번 주에 반 학생들에게 시험을 두 번 보게 했다. 첫 번째 시험은 종이와 연필을 사용했다. 두 번째는 말로 하는 시험이어서 학생들은 소리 내어 말하며 대답해야 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-besides",
+    "text": "Hana wanted to go camping at the lake this weekend, but her parents said no. The bus tickets cost too much money. ____, she has a big math test on Monday.",
+    "ko": "하나는 이번 주말에 호숫가로 캠핑을 가고 싶었지만, 부모님은 안 된다고 하셨다. 버스표 값이 너무 비쌌다. 게다가 하나는 월요일에 큰 수학 시험이 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-cure",
+    "text": "Dr. Lee studies a rare illness that makes children feel very tired. Right now, medicine can only make the children feel a little better. She works every night to find a ____ for the illness, so that they can be healthy again.",
+    "ko": "이 박사는 아이들을 몹시 피곤하게 만드는 희귀한 병을 연구한다. 지금은 약이 아이들을 조금 나아지게 할 뿐이다. 그녀는 아이들이 다시 건강해질 수 있도록 그 병의 치료법을 찾으려고 매일 밤 일한다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-core",
+    "text": "Ben ate a red apple after lunch. He ate all the soft, sweet part and left only the ____. It is the hard part in the middle, and it holds the seeds.",
+    "ko": "벤은 점심 뒤에 빨간 사과를 먹었다. 그는 부드럽고 달콤한 부분을 모두 먹고 심만 남겼다. 그것은 가운데에 있는 딱딱한 부분으로, 씨가 들어 있다.",
+    "exclude": [
+      "d8-internal",
+      "d7-related"
+    ]
+  },
+  {
+    "word": "d8-range",
+    "text": "Jina went to a shoe shop to buy new sneakers. The shop has a wide ____ of sizes, from tiny baby shoes to very big ones. She found a pair that fit her perfectly.",
+    "ko": "지나는 새 운동화를 사러 신발 가게에 갔다. 그 가게에는 아주 작은 아기 신발부터 아주 큰 신발까지 폭넓은 범위의 치수가 있다. 지나는 발에 꼭 맞는 한 켤레를 찾았다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-stuff",
+    "text": "Eun's family moved to a new house on Saturday. A big pile of clothes, toys, and books was lying in the living room. Eun asked, \"Where should I put all this ____?\"",
+    "ko": "은이네 가족은 토요일에 새 집으로 이사했다. 거실에는 옷과 장난감과 책이 큰 더미로 쌓여 있었다. 은이가 물었다. \"이 물건들을 다 어디에 둬야 해요?\"",
+    "exclude": []
+  },
+  {
+    "word": "d8-journal",
+    "text": "Sora has a small notebook with a lock. Every night, she writes about her day in her ____. Then she hides it in a drawer so nobody can read her secrets.",
+    "ko": "소라에게는 자물쇠가 달린 작은 공책이 있다. 소라는 매일 밤 그날 하루에 대해 일기를 쓴다. 그러고는 아무도 자기 비밀을 읽지 못하도록 서랍 속에 숨긴다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-describe",
+    "text": "Yuna left her umbrella at the library. The librarian asked her to ____ it so she could find the right one. Yuna said it was yellow with white dots and had a long wooden handle.",
+    "ko": "유나는 도서관에 우산을 두고 왔다. 사서 선생님은 맞는 우산을 찾을 수 있도록 유나에게 그 우산을 묘사해 보라고 했다. 유나는 노란색에 하얀 물방울무늬가 있고 긴 나무 손잡이가 달렸다고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-otherwise",
+    "text": "Taemin's favorite team plays a soccer game on TV at seven o'clock. His mother said he must finish his homework before then. ____, he cannot watch the game.",
+    "ko": "태민이가 가장 좋아하는 팀이 7시에 텔레비전에서 축구 경기를 한다. 엄마는 그 전에 숙제를 끝내야 한다고 말했다. 그러지 않으면 태민이는 경기를 볼 수 없다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-share",
+    "text": "It started to rain on the way home from school. Mina had one umbrella, but her friend Jena had none. Mina smiled and said, \"Let's ____ my umbrella and walk together.\"",
+    "ko": "학교에서 집에 오는 길에 비가 내리기 시작했다. 미나에게는 우산이 하나 있었지만 친구 제나에게는 없었다. 미나는 웃으며 말했다. \"내 우산을 같이 쓰고 함께 걸어가자.\"",
+    "exclude": [
+      "d7-contribute"
+    ]
+  },
+  {
+    "word": "d8-jealous",
+    "text": "Sumi's best friend won first prize in the art contest. Sumi worked hard too, but she did not win anything. She felt a bit ____ of her friend's shiny medal.",
+    "ko": "수미의 단짝 친구가 미술 대회에서 1등상을 받았다. 수미도 열심히 했지만 아무 상도 받지 못했다. 수미는 친구의 반짝이는 메달을 보고 조금 샘이 났다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-translate",
+    "text": "Tom got a letter from his grandmother in Korea. It was written in Korean, but Tom can only read English. His mom opened a dictionary and helped him ____ it, word by word, into English.",
+    "ko": "톰은 한국에 계신 할머니께 편지를 받았다. 편지는 한국어로 쓰여 있었지만 톰은 영어만 읽을 수 있다. 엄마는 사전을 펴서 톰이 그 편지를 한 단어씩 영어로 옮기는 것을 도와주었다.",
+    "exclude": [
+      "d8-interpret"
+    ]
+  },
+  {
+    "word": "d8-nod",
+    "text": "Dad asked Woojin, \"Do you want pizza for dinner?\" Woojin's mouth was full of cookies, so he could not say a word. He just began to ____ his head up and down to say yes.",
+    "ko": "아빠가 우진이에게 물었다. \"저녁으로 피자 먹을래?\" 우진이는 입안이 쿠키로 가득 차서 한마디도 할 수 없었다. 그래서 그냥 고개를 위아래로 끄덕이기 시작해 좋다고 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-mean",
+    "text": "Seoyun and her dad walked to the crossing near her school. A red light was on, and Seoyun asked, \"What does a red light ____?\" Her dad said it tells people and cars to stop.",
+    "ko": "서윤이와 아빠는 학교 근처 건널목까지 걸어갔다. 빨간 불이 켜져 있어서 서윤이가 물었다. \"빨간 불은 무슨 뜻이에요?\" 아빠는 사람과 차에게 멈추라고 알려 주는 것이라고 말했다.",
+    "exclude": [
+      "d8-intend"
+    ]
+  },
+  {
+    "word": "d7-similar",
+    "text": "Dana and Eva are classmates, not sisters. Still, their faces look very ____, with the same round eyes and curly hair. Teachers sometimes call them by the wrong names.",
+    "ko": "다나와 에바는 같은 반 친구일 뿐 자매가 아니다. 그런데도 둘은 똑같이 동그란 눈과 곱슬머리를 가져서 얼굴이 아주 닮았다. 선생님들은 가끔 둘의 이름을 잘못 부르신다.",
+    "exclude": [
+      "d7-related"
+    ]
+  },
+  {
+    "word": "d7-situation",
+    "text": "On Friday night, Jun's bus broke down, his phone had no battery, and it began to rain. He finally got home late at night and told his mother about the whole ____. She listened carefully and gave him a warm hug.",
+    "ko": "금요일 밤, 준이 탄 버스가 고장 났고 휴대폰 배터리도 없었으며 비까지 내리기 시작했다. 준은 늦은 밤에야 겨우 집에 도착해서 엄마에게 그 모든 상황을 이야기했다. 엄마는 귀 기울여 듣고 준을 따뜻하게 안아 주었다.",
+    "exclude": [
+      "d8-outcome"
+    ]
+  },
+  {
+    "word": "d7-related",
+    "text": "Mr. Kim asked his class to think about breakfast and school grades. He said that eating breakfast is ____ to doing well at school. Students who eat it can think better, while those who skip it often feel sleepy.",
+    "ko": "김 선생님은 반 아이들에게 아침밥과 성적에 대해 생각해 보라고 하셨다. 선생님은 아침을 먹는 것이 학교생활을 잘하는 것과 관련이 있다고 말씀하셨다. 아침을 먹는 학생은 더 잘 생각할 수 있지만, 거르는 학생은 자주 졸려 한다.",
+    "exclude": [
+      "d8-core",
+      "d7-similar"
+    ]
+  },
+  {
+    "word": "d7-suppose",
+    "text": "Mr. Park likes to ask tricky questions. Today he asked his class, \"____ you found a wallet full of money on the street, what would you do?\" Everyone began to think hard.",
+    "ko": "박 선생님은 어려운 질문을 하시는 것을 좋아한다. 오늘 선생님은 반 아이들에게 물으셨다. \"길에서 돈이 가득 든 지갑을 주웠다고 가정해 보자. 어떻게 할래?\" 아이들은 모두 곰곰이 생각하기 시작했다.",
+    "exclude": [
+      "d7-assume"
+    ]
+  },
+  {
+    "word": "d7-social",
+    "text": "Ants live together in big groups. Each ant has a job, and they all work together to find food and build their nest. Scientists call them ____ animals because they live and work as a group.",
+    "ko": "개미는 큰 무리를 지어 함께 산다. 개미마다 맡은 일이 있어서 모두 힘을 합쳐 먹이를 찾고 집을 짓는다. 과학자들은 개미가 무리를 이루어 살고 일하기 때문에 사회적 동물이라고 부른다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-unique",
+    "text": "Even twins have different fingerprints. No other person in the world has the same ones as you. This means your fingerprints are ____.",
+    "ko": "쌍둥이도 지문이 서로 다르다. 세상에 너와 똑같은 지문을 가진 사람은 없다. 이것은 네 지문이 유일무이하다는 뜻이다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-prefer",
+    "text": "Yerin has a cat and a dog at home. She likes both of them, but she loves the cat a little more. If you ask her, she will always ____ the cat to the dog.",
+    "ko": "예린이네 집에는 고양이와 개가 있다. 예린이는 둘 다 좋아하지만 고양이를 조금 더 사랑한다. 누가 물어보면 예린이는 언제나 개보다 고양이를 더 좋아할 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-remain",
+    "text": "Haeun's baby brother finally fell asleep in the next room. Her mother whispered, \"Everyone must ____ quiet until he wakes up.\" So Haeun read a book without making a sound.",
+    "ko": "하은이의 아기 남동생이 마침내 옆방에서 잠들었다. 엄마가 속삭였다. \"동생이 깰 때까지 모두 조용히 있어야 해.\" 그래서 하은이는 소리 없이 책을 읽었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-distract",
+    "text": "Sujin was doing her math homework at her desk. Her little brother kept making funny faces and loud noises next to her. He tried to ____ her, and soon she could not think about the numbers at all.",
+    "ko": "수진이는 책상에서 수학 숙제를 하고 있었다. 남동생이 옆에서 계속 웃긴 표정을 짓고 시끄러운 소리를 냈다. 동생은 누나의 주의를 흩뜨리려 했고, 곧 수진이는 숫자를 전혀 생각할 수 없었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-district",
+    "text": "Hajun lives in a very big city. The city is divided into smaller parts, and each part is called a ____. His part has a big park and two libraries.",
+    "ko": "하준이는 아주 큰 도시에 산다. 그 도시는 더 작은 부분들로 나뉘어 있고, 각 부분은 구라고 불린다. 하준이가 사는 곳에는 큰 공원 하나와 도서관 두 곳이 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-apologize",
+    "text": "Jiwon dropped her friend's new pencil case, and it broke. She felt terrible and walked over to her friend's desk. She looked down and said, \"I want to ____ for breaking it.\"",
+    "ko": "지원이는 친구의 새 필통을 떨어뜨렸고, 필통이 깨졌다. 지원이는 너무 속상해서 친구의 책상으로 걸어갔다. 지원이는 고개를 숙이고 말했다. \"그걸 깨뜨려서 사과하고 싶어.\"",
+    "exclude": []
+  },
+  {
+    "word": "d7-refer",
+    "text": "Ms. Oh gave the class an open-book test today. She told us, \"You may ____ to your notes if you forget an answer.\" Everybody smiled and opened their notebooks.",
+    "ko": "오 선생님은 오늘 반 아이들에게 책을 펴 놓고 보는 시험을 치르게 하셨다. 선생님은 \"답이 기억나지 않으면 공책을 참고해도 좋아요.\"라고 말씀하셨다. 아이들은 모두 미소를 지으며 공책을 펼쳤다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-colleague",
+    "text": "Mom is a nurse at a small hospital. Every morning, she has tea with Ms. Choi, who works in the same hospital. Ms. Choi is Mom's ____, and they help each other at work.",
+    "ko": "엄마는 작은 병원의 간호사이다. 매일 아침 엄마는 같은 병원에서 일하는 최 선생님과 차를 마신다. 최 선생님은 엄마의 동료이고, 두 사람은 일할 때 서로 돕는다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-rely",
+    "text": "Minseo's big sister is always there for her. When Minseo has trouble with her homework, her sister stops everything and helps. Minseo knows she can always ____ on her sister to help her.",
+    "ko": "민서의 언니는 언제나 민서 곁에 있어 준다. 민서가 숙제를 어려워하면 언니는 하던 일을 멈추고 도와준다. 민서는 언제든 언니에게 의지해 도움을 받을 수 있다는 것을 안다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-mistake",
+    "text": "Tom added 5 and 7 and wrote 13 on his math test. His teacher put a red circle around the number and wrote 12 next to it. Tom smiled because he knew he had made a small ____, and next time he would check his numbers twice.",
+    "ko": "톰은 수학 시험에서 5와 7을 더하고 13이라고 썼다. 선생님은 그 숫자에 빨간 동그라미를 치고 옆에 12라고 적어 주셨다. 톰은 자신이 작은 실수를 했다는 것을 알고 웃었고, 다음에는 숫자를 두 번 확인하기로 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-request",
+    "text": "Mina's little brother came to her room at night. He asked her to read him one story before he went to sleep. Mina smiled and said yes to his ____.",
+    "ko": "미나의 어린 동생이 밤에 언니 방으로 왔다. 동생은 잠들기 전에 이야기를 하나 읽어 달라고 부탁했다. 미나는 웃으며 동생의 요청을 들어주었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-assume",
+    "text": "Ben stood in front of his friend's house and saw that all the lights were off. Without even knocking, he began to ____ that his friend was out. Then the door opened, and his friend came out in his pajamas.",
+    "ko": "벤은 친구 집 앞에 서서 불이 모두 꺼져 있는 것을 보았다. 노크도 해 보지 않고, 그는 친구가 외출했다고 생각하기 시작했다. 그때 문이 열리더니 친구가 잠옷 차림으로 나왔다.",
+    "exclude": [
+      "d7-suppose",
+      "d8-conclude",
+      "d8-remark",
+      "d8-comment"
+    ]
+  },
+  {
+    "word": "d7-refuse",
+    "text": "It was ten o'clock at night, and Sam was still playing a video game. His mother asked him three times to turn it off, but he said no each time. He would ____ to stop until he finished the level.",
+    "ko": "밤 열 시였는데도 샘은 여전히 비디오 게임을 하고 있었다. 엄마가 게임을 끄라고 세 번이나 말했지만, 샘은 그때마다 싫다고 했다. 샘은 그 단계를 끝낼 때까지 멈추지 않겠다고 끝까지 거부했다.",
+    "exclude": [
+      "d7-reject"
+    ]
+  },
+  {
+    "word": "d7-reply",
+    "text": "Yuri wrote a letter to her pen pal in Canada and asked her many questions. She checked the mailbox every day for two weeks. At last she found a ____ with an answer to every question.",
+    "ko": "유리는 캐나다에 사는 펜팔 친구에게 편지를 써서 질문을 많이 했다. 유리는 2주 동안 매일 우체통을 확인했다. 마침내 모든 질문에 대한 답이 적힌 답장을 발견했다.",
+    "exclude": [
+      "d8-comment"
+    ]
+  },
+  {
+    "word": "d7-degree",
+    "text": "Yuna looked at the weather report on her phone. It said the temperature outside was only one ____ above zero. She put on her warmest coat and gloves.",
+    "ko": "유나는 휴대전화로 일기 예보를 보았다. 바깥 기온이 영상 1도밖에 되지 않는다고 했다. 유나는 가장 따뜻한 외투와 장갑을 챙겨 입었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-reject",
+    "text": "Mina wrote a short story and sent it to a children's magazine. A month later, she got a note saying that the magazine did not want it. She felt sad that the editors had chosen to ____ her story, but she started writing a new one.",
+    "ko": "미나는 짧은 이야기를 써서 어린이 잡지에 보냈다. 한 달 뒤, 그 잡지가 그 글을 원하지 않는다는 쪽지를 받았다. 미나는 편집자들이 자기 이야기를 거절하기로 해서 슬펐지만, 곧 새 이야기를 쓰기 시작했다.",
+    "exclude": [
+      "d7-refuse"
+    ]
+  },
+  {
+    "word": "d7-gaze",
+    "text": "On a clear summer night, Lisa lay on the grass behind her house. She liked to ____ up at the sky for a long time without saying a word. Thousands of stars were shining above her.",
+    "ko": "맑은 여름밤, 리사는 집 뒤 잔디밭에 누웠다. 리사는 한마디도 하지 않고 오랫동안 하늘을 물끄러미 바라보는 것을 좋아했다. 머리 위에서는 수천 개의 별이 반짝이고 있었다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-cherish",
+    "text": "Grandpa made a small wooden horse for Hana when she was five years old. The paint is old and has started to come off, but she keeps it in a special box. She will always ____ it, because it reminds her of him.",
+    "ko": "할아버지는 하나가 다섯 살이었을 때 작은 나무 말을 만들어 주셨다. 페인트가 낡아서 벗겨지기 시작했지만, 하나는 그것을 특별한 상자에 보관한다. 하나는 그것이 할아버지를 떠올리게 해 주기 때문에 언제까지나 소중히 간직할 것이다.",
+    "exclude": [
+      "d8-honor"
+    ]
+  },
+  {
+    "word": "d7-hospitality",
+    "text": "Our family stayed in a small village by the sea for a week. Every evening, the neighbors invited us to dinner, gave us tea, and let us rest in their houses. We will never forget their warm ____.",
+    "ko": "우리 가족은 바닷가의 작은 마을에서 일주일 동안 머물렀다. 매일 저녁 이웃들이 우리를 저녁 식사에 초대하고, 차를 내주고, 자기 집에서 쉬게 해 주었다. 우리는 그들의 따뜻한 환대를 절대 잊지 못할 것이다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-uncover",
+    "text": "Mom noticed that three cookies were missing from the jar. She wanted to ____ the truth, so she asked her two sons some questions. Soon the younger one blushed and told her that he had eaten them.",
+    "ko": "엄마는 항아리에서 쿠키 세 개가 사라진 것을 알아챘다. 엄마는 진실을 밝혀내고 싶어서 두 아들에게 몇 가지를 물었다. 곧 동생이 얼굴을 붉히며 자기가 먹었다고 말했다.",
+    "exclude": [
+      "d7-obtain",
+      "d8-develop"
+    ]
+  },
+  {
+    "word": "d7-casual",
+    "text": "Jin's class had a party, and the teacher said everyone could wear any clothes they liked. Jin came in jeans and a T-shirt, and so did most of his friends. It was a very ____ party, not a formal one.",
+    "ko": "진의 반에서 파티가 열렸고, 선생님은 모두 입고 싶은 옷을 입어도 된다고 하셨다. 진은 청바지와 티셔츠를 입고 왔고, 친구들 대부분도 그랬다. 그것은 격식을 차리지 않은 아주 편안한 파티였다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-mutual",
+    "text": "Mina and Joon had never met until Sam's birthday party. They soon found out that both of them were close friends with Sam. Sam was their ____ friend, so they had a lot to talk about.",
+    "ko": "미나와 준은 샘의 생일 파티에서 처음 만났다. 두 사람은 곧 둘 다 샘과 아주 친한 사이라는 것을 알게 되었다. 샘은 두 사람 모두와 친한 공통의 친구였기 때문에, 둘은 이야기할 거리가 아주 많았다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-farewell",
+    "text": "Jamie is moving to another country next week. On her last day at school, the whole class gathered around her with a card and a cake. We hugged her and said ____ with tears in our eyes.",
+    "ko": "제이미는 다음 주에 다른 나라로 이사한다. 학교에서의 마지막 날, 반 친구들 모두 카드와 케이크를 들고 제이미 주위에 모였다. 우리는 제이미를 안아 주며 눈물을 글썽이면서 작별 인사를 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-owe",
+    "text": "Tom forgot his lunch money, so his friend Anna paid two dollars for his sandwich. Tom has not given the money back yet. Until he does, he will ____ her two dollars.",
+    "ko": "톰이 점심값을 깜빡해서, 친구 안나가 샌드위치 값 2달러를 대신 냈다. 톰은 아직 그 돈을 갚지 않았다. 갚을 때까지 톰은 안나에게 2달러를 빚지고 있는 셈이다.",
+    "exclude": []
+  },
+  {
+    "word": "d7-treat",
+    "text": "Mina got a perfect score on her math test. Her dad was so proud that he decided to ____ her to ice cream. Mina chose her favorite flavor, and they ate it together.",
+    "ko": "미나는 수학 시험에서 만점을 받았다. 아빠는 너무 자랑스러워서 미나에게 아이스크림을 사 주기로 했다. 미나는 제일 좋아하는 맛을 골랐고, 둘은 함께 먹었다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-comment",
+    "text": "Ken drew a picture for the art contest and hung it on the classroom wall. Most classmates just smiled as they walked by, but one gave him an honest ____ that the colors were too dark. Ken thought about it and tried again with brighter colors.",
+    "ko": "켄은 미술 대회에 낼 그림을 그려서 교실 벽에 걸었다. 반 친구들 대부분은 그냥 웃으며 지나갔지만, 한 친구는 색이 너무 어둡다는 솔직한 의견을 말해 주었다. 켄은 곰곰이 생각한 뒤 더 밝은 색으로 다시 그렸다.",
+    "exclude": [
+      "d8-remark",
+      "d7-reply",
+      "d7-assume"
+    ]
+  },
+  {
+    "word": "d8-popular",
+    "text": "Many students wanted to join the school's new cooking club. By the end of the first week, forty children had signed up, and some had to wait outside the room. Everyone agreed that it was the most ____ club in the school.",
+    "ko": "많은 학생이 학교의 새 요리 동아리에 들어가고 싶어 했다. 첫 주가 끝날 때까지 마흔 명의 아이들이 신청했고, 몇몇은 교실 밖에서 기다려야 했다. 모두가 그곳이 학교에서 가장 인기 있는 동아리라는 데 동의했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-develop",
+    "text": "Sora loved to draw, but her pictures were not very good yet. She practiced every day because she wanted to ____ her talent step by step. After a year, her teacher said she was ready for an art contest.",
+    "ko": "소라는 그림 그리는 것을 좋아했지만, 아직 그림 솜씨가 썩 좋지는 않았다. 소라는 자신의 재능을 한 걸음씩 키우고 싶어서 매일 연습했다. 일 년 뒤, 선생님은 소라가 미술 대회에 나갈 준비가 되었다고 말씀하셨다.",
+    "exclude": [
+      "d8-evolve",
+      "d7-uncover"
+    ]
+  },
+  {
+    "word": "d8-moment",
+    "text": "Bora asked her dad if they could get a puppy. Dad did not answer right away, and he looked up at the ceiling for a ____. Then he smiled and said yes.",
+    "ko": "보라는 아빠에게 강아지를 키워도 되느냐고 물었다. 아빠는 바로 대답하지 않고 잠시 천장을 올려다보았다. 그러고는 웃으며 좋다고 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-public",
+    "text": "Eli was very shy and never liked to sing in front of other people. One day his teacher asked him to sing at the school festival, in front of a large crowd. It was the first time he had ever sung in ____, and his hands shook.",
+    "ko": "엘리는 몹시 수줍음이 많아서 다른 사람들 앞에서 노래하는 것을 절대 좋아하지 않았다. 어느 날 선생님이 학교 축제에서 많은 관중 앞에서 노래해 달라고 부탁하셨다. 엘리가 여러 사람 앞에서 노래하는 것은 태어나서 처음이었고, 손이 덜덜 떨렸다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-promise",
+    "text": "Last week Dad told Ben that he would take him to the zoo on Sunday. On Sunday it rained very hard, but Dad still took him there with two big umbrellas. He always keeps his ____, even on a rainy day.",
+    "ko": "지난주에 아빠는 벤에게 일요일에 동물원에 데려가겠다고 말했다. 일요일에 비가 아주 세차게 내렸지만, 아빠는 큰 우산 두 개를 들고 벤을 동물원에 데려갔다. 아빠는 비 오는 날에도 항상 약속을 지킨다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-select",
+    "text": "The art teacher put ten paintings on the wall. She asked each student to ____ just one of them as their favorite. Minho looked at all of them for a long time and pointed to a painting of a blue whale.",
+    "ko": "미술 선생님은 그림 열 점을 벽에 걸어 놓았다. 선생님은 학생들에게 가장 좋아하는 그림을 딱 하나씩 고르라고 하셨다. 민호는 오랫동안 그림을 모두 살펴본 뒤 푸른 고래 그림을 가리켰다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-pleasure",
+    "text": "Dohun reads many books for school, but he does not enjoy them much. On weekends he reads comic books only for ____, with no tests or homework about them. He says that is when reading is the most fun.",
+    "ko": "도훈이는 학교 때문에 책을 많이 읽지만, 그다지 즐기지는 않는다. 주말에는 시험이나 숙제가 전혀 없는 만화책을 오직 즐거움을 위해서만 읽는다. 도훈이는 그때가 독서가 가장 재미있는 때라고 말한다.",
+    "exclude": [
+      "d7-passion"
+    ]
+  },
+  {
+    "word": "d8-involve",
+    "text": "Our class is planning a school play. The teacher wants to ____ every student, so even shy children will have a small job. Some will act, some will paint, and some will help with the lights.",
+    "ko": "우리 반은 학교 연극을 준비하고 있다. 선생님은 모든 학생을 참여시키고 싶어 하셔서 수줍음 많은 아이들도 작은 역할을 맡게 될 것이다. 어떤 아이들은 연기를 하고, 어떤 아이들은 그림을 그리고, 어떤 아이들은 조명을 돕는다.",
+    "exclude": []
+  },
+  {
+    "word": "d8-evolve",
+    "text": "Giraffes with longer necks could reach more leaves, so they lived longer and had more babies. After millions of years, almost all giraffes had long necks. This is how animals slowly ____ to fit the place where they live.",
+    "ko": "목이 더 긴 기린은 더 많은 나뭇잎에 닿을 수 있어서 더 오래 살았고 새끼도 더 많이 낳았다. 수백만 년이 지나자 거의 모든 기린의 목이 길어졌다. 동물들은 이렇게 서서히 진화하여 자신이 사는 곳에 맞게 변해 간다.",
+    "exclude": [
+      "d8-develop"
+    ]
+  }
+]

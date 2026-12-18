@@ -1,0 +1,161 @@
+[
+  {
+    "no": 1,
+    "day": 8,
+    "en": "range",
+    "ipa": "[reindʒ]",
+    "pos": "명",
+    "meanings": ["범위", "영역"],
+    "example_en": "Movies and television cannot provide the wide range of emotions and knowledge that books do.",
+    "example_ko": "영화와 텔레비전은 책이 제공하는 넓은 범위의 감정과 지식을 제공할 수 없다.",
+    "related": [
+      {"en": "scope", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ② (circled 2). TIPS range와 관련된 표현들: a range of 범위가 ~정도인 / out of one's range ~의 힘이 미치지 못하는, 능력 밖의"
+  },
+  {
+    "no": 2,
+    "day": 8,
+    "en": "stuff",
+    "ipa": "[stʌf]",
+    "pos": "명",
+    "meanings": ["물건", "물질"],
+    "example_en": "He asked his mother to get his stuff ready for the trip.",
+    "example_ko": "그는 그의 어머니에게 여행을 위해 그의 물건을 준비해달라고 부탁했다.",
+    "related": [
+      {"en": "stuffy", "ko": "답답한, 탁한"},
+      {"en": "thing", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ②"
+  },
+  {
+    "no": 3,
+    "day": 8,
+    "en": "journal",
+    "ipa": "[dʒə́:rnl]",
+    "pos": "명",
+    "meanings": ["일기", "잡지", "학술지"],
+    "example_en": "Writing in a journal can reduce a person's anxiety.",
+    "example_ko": "일기에 글을 쓰는 것은 한 사람의 걱정을 줄여줄 수 있다.",
+    "related": [
+      {"en": "diary", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ②"
+  },
+  {
+    "no": 4,
+    "day": 8,
+    "en": "describe",
+    "ipa": "[diskráib]",
+    "pos": "동",
+    "meanings": ["묘사하다", "서술하다"],
+    "example_en": "My uncle described how busy he was in his office.",
+    "example_ko": "삼촌은 그의 사무실에서 그가 얼마나 바빴는지를 묘사했다.",
+    "related": [
+      {"en": "description", "ko": "묘사"},
+      {"en": "descriptive", "ko": "묘사하는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ②"
+  },
+  {
+    "no": 5,
+    "day": 8,
+    "en": "otherwise",
+    "ipa": "[ʌ́ðərwàiz]",
+    "pos": "부",
+    "meanings": ["~하지 않으면", "그 외에는"],
+    "example_en": "Questions lead you to examine an issue that otherwise might go unexamined.",
+    "example_ko": "질문은 당신이 (질문)하지 않으면 검증되지 않았을 수도 있는 문제를 검토하게 한다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ②. The parenthesis in example_ko is printed in the book."
+  },
+  {
+    "no": 6,
+    "day": 8,
+    "en": "share",
+    "ipa": "[ʃɛər]",
+    "pos": "동/명",
+    "meanings": ["공유하다", "나누다", "몫", "할당"],
+    "example_en": "By communicating, people share ideas and information.",
+    "example_ko": "의사소통을 함으로써, 사람들은 생각과 정보를 공유한다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.70, DAY 08 section ②. Two POS boxes: 동 공유하다, 나누다 / 명 몫, 할당"
+  },
+  {
+    "no": 7,
+    "day": 8,
+    "en": "jealous",
+    "ipa": "[dʒéləs]",
+    "pos": "형",
+    "meanings": ["질투하는", "시기가 많은"],
+    "example_en": "In English, people will say that a jealous person is \"green with envy.\"",
+    "example_ko": "영어로, 사람들은 질투하는 사람은 '(안색이 창백해질 정도로) 심하게 질투하는'이라고 말할 것이다.",
+    "related": [
+      {"en": "jealousy", "ko": "질투심"},
+      {"en": "envious", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.71, DAY 08 section ② (right page restarts at no.07 of the spread)"
+  },
+  {
+    "no": 8,
+    "day": 8,
+    "en": "translate",
+    "ipa": "[trænsléit]",
+    "pos": "동",
+    "meanings": ["번역하다", "통역하다"],
+    "example_en": "Computers can recognize faces and translate languages.",
+    "example_ko": "컴퓨터는 얼굴을 인식하고 언어를 번역할 수 있다.",
+    "related": [
+      {"en": "translation", "ko": "번역, 통역"},
+      {"en": "translator", "ko": "번역가, 통역사"},
+      {"en": "interpret", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.71, DAY 08 section ②"
+  },
+  {
+    "no": 9,
+    "day": 8,
+    "en": "nod",
+    "ipa": "[nɑ:d]",
+    "pos": "동/명",
+    "meanings": ["고개를 끄덕이다", "끄덕임"],
+    "example_en": "I checked my appearance in the mirror and nodded in satisfaction.",
+    "example_ko": "나는 거울에서 내 모습을 확인하고 만족감에 고개를 끄덕였다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.71, DAY 08 section ②. Two POS boxes: 동 고개를 끄덕이다 / 명 끄덕임. Illustration of two animals at a mirror (not text)."
+  },
+  {
+    "no": 10,
+    "day": 8,
+    "en": "mean",
+    "ipa": "[mi:n]",
+    "pos": "동/명/형",
+    "meanings": ["의미하다", "의도하다", "수단", "도구", "못된", "비열한"],
+    "example_en": "I understand what you mean. / I'm sorry. I didn't mean to interrupt you. / They raise pigs as a means of exchange. / She is so mean.",
+    "example_ko": "나는 당신이 무엇을 의미하는지 이해한다. / 미안해. 나는 널 방해하려고 의도하지 않았어. / 그들은 교환의 수단으로 돼지를 기른다. / 그녀는 정말 못됐다.",
+    "related": [
+      {"en": "meaning", "ko": "뜻, 의미"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high",
+    "note": "p.71, DAY 08 section ②. 다의어 box. Printed diagram: 동 의미하다 -> (어떤 의미로 이해되도록 하다) 동 의도하다; 명 수단, 도구 -> (수단을 가리지 않고 욕심을 채우다) 형 못된, 비열한. Four examples printed (means is the noun form in 3rd example)."
+  }
+]

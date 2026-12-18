@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "d7-capacity",
+    "en": "capacity",
+    "ipa": "[kəpǽsəti]",
+    "pos": "명",
+    "meanings": [
+      "능력",
+      "수용력",
+      "용량"
+    ],
+    "example_en": "Thomas Jefferson, the third US president, had a great capacity for leadership.",
+    "example_ko": "세 번째 미국 대통령인 토머스 제퍼슨은 탁월한 지도 능력을 갖췄다.",
+    "day": 7,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-passion",
+    "en": "passion",
+    "ipa": "[pǽʃən]",
+    "pos": "명",
+    "meanings": [
+      "열정",
+      "격정",
+      "격노"
+    ],
+    "example_en": "His sense of humor and passion for life brought so much pleasure to others.",
+    "example_ko": "그의 유머 감각과 삶에 대한 열정은 다른 사람들에게 아주 많은 즐거움을 가져다 주었다.",
+    "day": 7,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-surround",
+    "en": "surround",
+    "ipa": "[səráund]",
+    "pos": "동",
+    "meanings": [
+      "둘러싸다",
+      "에워싸다",
+      "포위하다"
+    ],
+    "example_en": "Say positive words and surround yourself with positive people.",
+    "example_ko": "긍정적인 말을 하고, 긍정적인 사람들로 스스로를 둘러싸세요.",
+    "day": 7,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-indeed",
+    "en": "indeed",
+    "ipa": "[indí:d]",
+    "pos": "부",
+    "meanings": [
+      "정말",
+      "참으로",
+      "실제로"
+    ],
+    "example_en": "A friend in need is a friend indeed.",
+    "example_ko": "어려울 때의 친구가 정말 친구이다.",
+    "day": 7,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-imitate",
+    "en": "imitate",
+    "ipa": "[ímətèit]",
+    "pos": "동",
+    "meanings": [
+      "모방하다",
+      "흉내 내다"
+    ],
+    "example_en": "People tend to imitate those around them.",
+    "example_ko": "사람들은 그들 주위의 사람들을 모방하는 경향이 있다.",
+    "day": 7,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-bond",
+    "en": "bond",
+    "ipa": "[ba:nd]",
+    "pos": "명/동",
+    "meanings": [
+      "유대(감)",
+      "끈",
+      "유대를 맺다"
+    ],
+    "example_en": "Toys build a bond between you and your pet.",
+    "example_ko": "장난감은 당신과 당신의 반려동물 사이에 유대감을 형성한다.",
+    "day": 7,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d7-obtain",
+    "en": "obtain",
+    "ipa": "[əbtéin]",
+    "pos": "동",
+    "meanings": [
+      "얻다",
+      "획득하다"
+    ],
+    "example_en": "People are attracted to things they cannot readily obtain.",
+    "example_ko": "사람들은 손쉽게 얻을 수 없는 것들에 끌린다.",
+    "day": 7,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-precious",
+    "en": "precious",
+    "ipa": "[préʃəs]",
+    "pos": "형",
+    "meanings": [
+      "소중한",
+      "값비싼"
+    ],
+    "example_en": "Families don't grow strong unless parents invest their precious time in them.",
+    "example_ko": "가족은 부모가 그들에게 소중한 시간을 투자하지 않으면 견고해지지 않는다.",
+    "day": 7,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-contribute",
+    "en": "contribute",
+    "ipa": "[kəntríbju:t]",
+    "pos": "동",
+    "meanings": [
+      "기여하다",
+      "~한 원인이 되다",
+      "기부하다"
+    ],
+    "example_en": "She plans on finding volunteer work to contribute to the community.",
+    "example_ko": "그녀는 지역사회에 기여할 자원봉사 일을 찾을 계획이다.",
+    "day": 7,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-distribute",
+    "en": "distribute",
+    "ipa": "[distríbju:t]",
+    "pos": "동",
+    "meanings": [
+      "나눠주다",
+      "분배하다"
+    ],
+    "example_en": "We will distribute the food to our neighbors on Christmas Eve.",
+    "example_ko": "우리는 크리스마스이브에 이웃들에게 음식을 나눠줄 것이다.",
+    "day": 7,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-14 001.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-strike",
+    "en": "strike",
+    "ipa": "[straik]",
+    "pos": "동/명",
+    "meanings": [
+      "두드리다",
+      "치다",
+      "때리다",
+      "파업",
+      "공격"
+    ],
+    "example_en": "Strike while the iron is hot.",
+    "example_ko": "쇠가 뜨거울 때 두드려라.(기회를 놓치지 말아라)",
+    "day": 8,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-channel",
+    "en": "channel",
+    "ipa": "[tʃǽnl]",
+    "pos": "명/동",
+    "meanings": [
+      "수단",
+      "방법",
+      "채널",
+      "경로",
+      "수로를 열다",
+      "~을 통해 보내다"
+    ],
+    "example_en": "Social media can be an effective channel of communication.",
+    "example_ko": "소셜 미디어는 효과적인 의사소통 수단이 될 수 있다.",
+    "day": 8,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d8-gratitude",
+    "en": "gratitude",
+    "ipa": "[grǽtətjù:d]",
+    "pos": "명",
+    "meanings": [
+      "감사",
+      "고마움"
+    ],
+    "example_en": "A gratitude journal is a diary in which you can express all the things you're thankful for.",
+    "example_ko": "감사 일기는 당신이 감사하는 모든 것들을 표현할 수 있는 일기이다.",
+    "day": 8,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-metaphor",
+    "en": "metaphor",
+    "ipa": "[métəfɔ̀:r]",
+    "pos": "명",
+    "meanings": [
+      "은유",
+      "비유"
+    ],
+    "example_en": "A metaphor is a figure of speech in which a comparison is made between two different things.",
+    "example_ko": "은유는 서로 다른 두 사물 간의 비교가 이루어지는 비유적 표현이다.",
+    "day": 8,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-interpret",
+    "en": "interpret",
+    "ipa": "[intə́:rprit]",
+    "pos": "동",
+    "meanings": [
+      "해석하다",
+      "이해하다"
+    ],
+    "example_en": "You can interpret the story any way you want.",
+    "example_ko": "당신은 당신이 원하는 어떤 방식으로든 이야기를 해석해도 된다.",
+    "day": 8,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-insult",
+    "en": "insult",
+    "ipa": "[insʌ́lt] / [ínsʌlt]",
+    "pos": "동/명",
+    "meanings": [
+      "모욕하다",
+      "욕보이다",
+      "모욕",
+      "무례"
+    ],
+    "example_en": "It is possible to insult people without intending to.",
+    "example_ko": "의도하지 않고 사람들을 모욕하는 것은 가능하다.",
+    "day": 8,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-weird",
+    "en": "weird",
+    "ipa": "[wiərd]",
+    "pos": "형",
+    "meanings": [
+      "이상한",
+      "기이한"
+    ],
+    "example_en": "Every language sounds weird the first time you hear it.",
+    "example_ko": "모든 언어는 당신이 그것을 처음 들을 땐 이상하게 들린다.",
+    "day": 8,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-random",
+    "en": "random",
+    "ipa": "[rǽndəm]",
+    "pos": "형",
+    "meanings": [
+      "무작위의"
+    ],
+    "example_en": "Is random breath testing for drivers a good idea?",
+    "example_ko": "운전자들에 대한 무작위의 음주운전 검사는 좋은 생각인가?",
+    "day": 8,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-remark",
+    "en": "remark",
+    "ipa": "[rimá:rk]",
+    "pos": "명/동",
+    "meanings": [
+      "말",
+      "발언",
+      "주목",
+      "언급하다",
+      "발언하다"
+    ],
+    "example_en": "Children and adults alike want to hear positive remarks.",
+    "example_ko": "어린이와 어른 모두 긍정적인 말을 듣고 싶어한다.",
+    "day": 8,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-sentence",
+    "en": "sentence",
+    "ipa": "[séntəns]",
+    "pos": "명/동",
+    "meanings": [
+      "문장",
+      "글",
+      "(형을) 선고하다",
+      "판결하다"
+    ],
+    "example_en": "The English teacher asked me to write several sentences. / The politician was sentenced to ten years in prison for corruption.",
+    "example_ko": "영어 선생님은 나에게 여러 문장을 쓸 것을 요구했다. / 그 정치인은 부정부패로 징역 10년 형을 선고받았다.",
+    "day": 8,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 002.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-conclude",
+    "en": "conclude",
+    "ipa": "[kənklú:d]",
+    "pos": "동",
+    "meanings": [
+      "마치다",
+      "결론을 내리다"
+    ],
+    "example_en": "The man concluded his speech with a positive message.",
+    "example_ko": "그 남자는 긍정적인 메시지로 그의 연설을 마쳤다.",
+    "day": 8,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-intend",
+    "en": "intend",
+    "ipa": "[inténd]",
+    "pos": "동",
+    "meanings": [
+      "의도하다",
+      "의미하다"
+    ],
+    "example_en": "Words can carry meanings beyond those consciously intended by the speaker.",
+    "example_ko": "단어는 화자에 의해 의식적으로 의도된 것 이상의 의미를 전달할 수 있다.",
+    "day": 8,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-worth",
+    "en": "worth",
+    "ipa": "[wə:rθ]",
+    "pos": "형/명",
+    "meanings": [
+      "~의 가치가 있는",
+      "가치",
+      "진가"
+    ],
+    "example_en": "A bird in the hand is worth two in the bush.",
+    "example_ko": "손에 든 한 마리의 새는 덤불에 있는 두 마리 새의 가치가 있다.",
+    "day": 8,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-outcome",
+    "en": "outcome",
+    "ipa": "[áutkʌ̀m]",
+    "pos": "명",
+    "meanings": [
+      "결과",
+      "성과"
+    ],
+    "example_en": "The conversation should focus on the process of change rather than the outcome.",
+    "example_ko": "대화는 결과보다는 변화의 과정에 초점을 맞춰야 한다.",
+    "day": 8,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-honor",
+    "en": "honor",
+    "ipa": "[á:nər]",
+    "pos": "명/동",
+    "meanings": [
+      "영광",
+      "명예",
+      "경의",
+      "~를 매우 존경하다"
+    ],
+    "example_en": "It's an honor to meet you.",
+    "example_ko": "당신을 만나 뵙게 되어 영광입니다.",
+    "day": 8,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-internal",
+    "en": "internal",
+    "ipa": "",
+    "pos": "형",
+    "meanings": [
+      "내적인",
+      "내부의",
+      "체내의"
+    ],
+    "example_en": "We have an ability to control our own health condition simply by our internal dialogue.",
+    "example_ko": "우리는 간단히 내적 대화를 통해 우리 자신의 건강 상태를 관리할 수 있는 능력을 가진다.",
+    "day": 8,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "medium"
+  },
+  {
+    "id": "d8-verbal",
+    "en": "verbal",
+    "ipa": "[və́:rbəl]",
+    "pos": "형",
+    "meanings": [
+      "언어의",
+      "말로 된"
+    ],
+    "example_en": "Strong verbal skills are necessary to perform well in a debate.",
+    "example_ko": "강력한 언어 능력은 토론에서 좋은 성과를 내기 위해 필요하다.",
+    "day": 8,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-besides",
+    "en": "besides",
+    "ipa": "[bisáidz]",
+    "pos": "부",
+    "meanings": [
+      "게다가",
+      "뿐만 아니라"
+    ],
+    "example_en": "The boat already left. Besides, we didn't make a reservation.",
+    "example_ko": "배는 이미 떠났다. 게다가 우리는 예약을 하지 않았다.",
+    "day": 8,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-cure",
+    "en": "cure",
+    "ipa": "[kjuər]",
+    "pos": "동/명",
+    "meanings": [
+      "치료하다",
+      "치유하다",
+      "치유",
+      "치료법"
+    ],
+    "example_en": "Getting some rest can help a patient cure a disease.",
+    "example_ko": "약간의 휴식을 취하는 것은 환자가 병을 치료하는 데 도움을 줄 수 있다.",
+    "day": 8,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-core",
+    "en": "core",
+    "ipa": "[kɔ:r]",
+    "pos": "명/형",
+    "meanings": [
+      "핵심",
+      "중심부",
+      "핵심의"
+    ],
+    "example_en": "We'll be learning about the structure that lies at the core of our language.",
+    "example_ko": "우리는 우리 언어의 핵심에 있는 구조에 대해 배울 것이다.",
+    "day": 8,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-range",
+    "en": "range",
+    "ipa": "[reindʒ]",
+    "pos": "명",
+    "meanings": [
+      "범위",
+      "영역"
+    ],
+    "example_en": "Movies and television cannot provide the wide range of emotions and knowledge that books do.",
+    "example_ko": "영화와 텔레비전은 책이 제공하는 넓은 범위의 감정과 지식을 제공할 수 없다.",
+    "day": 8,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-stuff",
+    "en": "stuff",
+    "ipa": "[stʌf]",
+    "pos": "명",
+    "meanings": [
+      "물건",
+      "물질"
+    ],
+    "example_en": "He asked his mother to get his stuff ready for the trip.",
+    "example_ko": "그는 그의 어머니에게 여행을 위해 그의 물건을 준비해달라고 부탁했다.",
+    "day": 8,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-journal",
+    "en": "journal",
+    "ipa": "[dʒə́:rnl]",
+    "pos": "명",
+    "meanings": [
+      "일기",
+      "잡지",
+      "학술지"
+    ],
+    "example_en": "Writing in a journal can reduce a person's anxiety.",
+    "example_ko": "일기에 글을 쓰는 것은 한 사람의 걱정을 줄여줄 수 있다.",
+    "day": 8,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-describe",
+    "en": "describe",
+    "ipa": "[diskráib]",
+    "pos": "동",
+    "meanings": [
+      "묘사하다",
+      "서술하다"
+    ],
+    "example_en": "My uncle described how busy he was in his office.",
+    "example_ko": "삼촌은 그의 사무실에서 그가 얼마나 바빴는지를 묘사했다.",
+    "day": 8,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-otherwise",
+    "en": "otherwise",
+    "ipa": "[ʌ́ðərwàiz]",
+    "pos": "부",
+    "meanings": [
+      "~하지 않으면",
+      "그 외에는"
+    ],
+    "example_en": "Questions lead you to examine an issue that otherwise might go unexamined.",
+    "example_ko": "질문은 당신이 (질문)하지 않으면 검증되지 않았을 수도 있는 문제를 검토하게 한다.",
+    "day": 8,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-share",
+    "en": "share",
+    "ipa": "[ʃɛər]",
+    "pos": "동/명",
+    "meanings": [
+      "공유하다",
+      "나누다",
+      "몫",
+      "할당"
+    ],
+    "example_en": "By communicating, people share ideas and information.",
+    "example_ko": "의사소통을 함으로써, 사람들은 생각과 정보를 공유한다.",
+    "day": 8,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-jealous",
+    "en": "jealous",
+    "ipa": "[dʒéləs]",
+    "pos": "형",
+    "meanings": [
+      "질투하는",
+      "시기가 많은"
+    ],
+    "example_en": "In English, people will say that a jealous person is \"green with envy.\"",
+    "example_ko": "영어로, 사람들은 질투하는 사람은 '(안색이 창백해질 정도로) 심하게 질투하는'이라고 말할 것이다.",
+    "day": 8,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-translate",
+    "en": "translate",
+    "ipa": "[trænsléit]",
+    "pos": "동",
+    "meanings": [
+      "번역하다",
+      "통역하다"
+    ],
+    "example_en": "Computers can recognize faces and translate languages.",
+    "example_ko": "컴퓨터는 얼굴을 인식하고 언어를 번역할 수 있다.",
+    "day": 8,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-nod",
+    "en": "nod",
+    "ipa": "[nɑ:d]",
+    "pos": "동/명",
+    "meanings": [
+      "고개를 끄덕이다",
+      "끄덕임"
+    ],
+    "example_en": "I checked my appearance in the mirror and nodded in satisfaction.",
+    "example_ko": "나는 거울에서 내 모습을 확인하고 만족감에 고개를 끄덕였다.",
+    "day": 8,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-mean",
+    "en": "mean",
+    "ipa": "[mi:n]",
+    "pos": "동/명/형",
+    "meanings": [
+      "의미하다",
+      "의도하다",
+      "수단",
+      "도구",
+      "못된",
+      "비열한"
+    ],
+    "example_en": "I understand what you mean. / I'm sorry. I didn't mean to interrupt you. / They raise pigs as a means of exchange. / She is so mean.",
+    "example_ko": "나는 당신이 무엇을 의미하는지 이해한다. / 미안해. 나는 널 방해하려고 의도하지 않았어. / 그들은 교환의 수단으로 돼지를 기른다. / 그녀는 정말 못됐다.",
+    "day": 8,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 004.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-similar",
+    "en": "similar",
+    "ipa": "[símələr]",
+    "pos": "형",
+    "meanings": [
+      "비슷한",
+      "닮은"
+    ],
+    "example_en": "We were of similar age and had similar interests.",
+    "example_ko": "우리는 비슷한 나이였고, 비슷한 관심사를 갖고 있었다.",
+    "day": 7,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-situation",
+    "en": "situation",
+    "ipa": "[sìtʃuéiʃən]",
+    "pos": "명",
+    "meanings": [
+      "상황",
+      "위치"
+    ],
+    "example_en": "She should explain the situation to her parents.",
+    "example_ko": "그녀는 그녀의 부모님께 그 상황을 설명해야 한다.",
+    "day": 7,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-related",
+    "en": "related",
+    "ipa": "[riléitid]",
+    "pos": "형",
+    "meanings": [
+      "관련이 있는",
+      "친족의"
+    ],
+    "example_en": "Willpower is related to a person's success and happiness.",
+    "example_ko": "의지력은 한 사람의 성공 및 행복과 관련이 있다.",
+    "day": 7,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-suppose",
+    "en": "suppose",
+    "ipa": "[səpóuz]",
+    "pos": "동",
+    "meanings": [
+      "생각하다",
+      "가정하다"
+    ],
+    "example_en": "Many people suppose that to keep bees, it is necessary to have a large garden in the country.",
+    "example_ko": "많은 사람들은 벌을 기르기 위해서 시골에 큰 정원을 가지는 것이 필수적이라고 생각한다.",
+    "day": 7,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-social",
+    "en": "social",
+    "ipa": "[sóuʃəl]",
+    "pos": "형",
+    "meanings": [
+      "사회적인",
+      "사회의"
+    ],
+    "example_en": "Some gestures can build trust and social bonds.",
+    "example_ko": "몇몇 제스처는 신뢰와 사회적 유대감을 형성할 수 있다.",
+    "day": 7,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-unique",
+    "en": "unique",
+    "ipa": "[ju:ní:k]",
+    "pos": "형",
+    "meanings": [
+      "특별한",
+      "독특한",
+      "유일무이한"
+    ],
+    "example_en": "Everyone is unique and has different gifts.",
+    "example_ko": "모든 사람들은 특별하며 서로 다른 재능을 가진다.",
+    "day": 7,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-prefer",
+    "en": "prefer",
+    "ipa": "[prifə́:r]",
+    "pos": "동",
+    "meanings": [
+      "선호하다",
+      "더 좋아하다"
+    ],
+    "example_en": "Even though babies have poor eyesight, they prefer to look at faces.",
+    "example_ko": "비록 아기들은 안 좋은 시력을 가지고 있지만, 그들은 얼굴을 바라보는 것을 선호한다.",
+    "day": 7,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-remain",
+    "en": "remain",
+    "ipa": "[riméin]",
+    "pos": "동/명",
+    "meanings": [
+      "유지하다",
+      "계속 ~하다",
+      "나머지",
+      "잔액"
+    ],
+    "example_en": "Alex and Sally remained in close touch even after he left the city.",
+    "example_ko": "Alex와 Sally는 심지어 그가 도시를 떠난 후에도 긴밀한 연락을 유지했다.",
+    "day": 7,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-distract",
+    "en": "distract",
+    "ipa": "[distrǽkt]",
+    "pos": "동",
+    "meanings": [
+      "흐트러뜨리다",
+      "산만하게 하다"
+    ],
+    "example_en": "Her attention was distracted by a noisy quarrel taking place at the counter.",
+    "example_ko": "그녀의 주의력은 계산대에서 일어난 시끄러운 말다툼으로 인해 흐트러졌다.",
+    "day": 7,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-district",
+    "en": "district",
+    "ipa": "[dístrikt]",
+    "pos": "명",
+    "meanings": [
+      "지역",
+      "구역"
+    ],
+    "example_en": "There are 12 districts and the capital in the country.",
+    "example_ko": "그 나라에는 12개의 지역과 수도가 있다.",
+    "day": 7,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 005.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-apologize",
+    "en": "apologize",
+    "ipa": "[əpɑ́:lədʒàiz]",
+    "pos": "동",
+    "meanings": [
+      "사과하다",
+      "변명하다"
+    ],
+    "example_en": "Peter realizes his mistake, and he wants to apologize to Claire.",
+    "example_ko": "Peter는 자신의 실수를 깨닫고, Claire에게 사과하고 싶어 한다.",
+    "day": 7,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-refer",
+    "en": "refer",
+    "ipa": "[rifə́:r]",
+    "pos": "동",
+    "meanings": [
+      "나타내다",
+      "가리키다",
+      "참조하다"
+    ],
+    "example_en": "The term \"mentor\" refers to a person who gives a less experienced person help and advice.",
+    "example_ko": "'멘토'라는 용어는 덜 숙련된 사람에게 도움과 조언을 주는 사람을 나타낸다.",
+    "day": 7,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-colleague",
+    "en": "colleague",
+    "ipa": "[kɑ́:li:g]",
+    "pos": "명",
+    "meanings": [
+      "동료"
+    ],
+    "example_en": "Developing good relations with colleagues is essential for teamwork.",
+    "example_ko": "동료들과 좋은 관계를 발전시키는 것은 팀워크를 위해 필수적이다.",
+    "day": 7,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-rely",
+    "en": "rely",
+    "ipa": "[rilái]",
+    "pos": "동",
+    "meanings": [
+      "의지하다",
+      "신뢰하다"
+    ],
+    "example_en": "She has become a wonderful friend that I can rely on.",
+    "example_ko": "그녀는 내가 의지할 수 있는 멋진 친구가 되었다.",
+    "day": 7,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-mistake",
+    "en": "mistake",
+    "ipa": "[mistéik]",
+    "pos": "명/동",
+    "meanings": [
+      "실수",
+      "오해하다",
+      "착각하다"
+    ],
+    "example_en": "I always tried to learn from mistakes.",
+    "example_ko": "나는 항상 실수로부터 배우기 위해 노력했다.",
+    "day": 7,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-request",
+    "en": "request",
+    "ipa": "[rikwést]",
+    "pos": "명/동",
+    "meanings": [
+      "요청",
+      "요구사항",
+      "요청하다",
+      "부탁하다"
+    ],
+    "example_en": "The store manager agreed to my request for a full refund.",
+    "example_ko": "매장 매니저는 전액 환불에 대한 나의 요청을 승인했다.",
+    "day": 7,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-assume",
+    "en": "assume",
+    "ipa": "[əsú:m]",
+    "pos": "동",
+    "meanings": [
+      "생각하다",
+      "가정하다"
+    ],
+    "example_en": "I assume that we can't be friends with everyone.",
+    "example_ko": "나는 우리가 모든 사람과 친구가 될 수는 없다고 생각한다.",
+    "day": 7,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-refuse",
+    "en": "refuse",
+    "ipa": "[rifjú:z]",
+    "pos": "동",
+    "meanings": [
+      "거절하다",
+      "거부하다"
+    ],
+    "example_en": "Susan repeated her request, and I couldn't refuse it.",
+    "example_ko": "Susan은 그녀의 요청을 반복했고, 나는 그것을 거절할 수 없었다.",
+    "day": 7,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-reply",
+    "en": "reply",
+    "ipa": "[riplái]",
+    "pos": "명/동",
+    "meanings": [
+      "답장",
+      "대답",
+      "대답하다",
+      "대응하다"
+    ],
+    "example_en": "I was happy when I got my first reply from Santa.",
+    "example_ko": "나는 산타에게 첫 답장을 받았을 때 행복했다.",
+    "day": 7,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-degree",
+    "en": "degree",
+    "ipa": "[digrí:]",
+    "pos": "명",
+    "meanings": [
+      "정도",
+      "등급",
+      "(각도, 온도계 등의) 도",
+      "학위"
+    ],
+    "example_en": "Achieving professional success sometimes requires a degree of selfishness. / A bedroom temperature of around 65 degrees Fahrenheit is ideal for sleeping. / He went to Paris after getting his university degree.",
+    "example_ko": "직업적인 성공을 이루는 것은 때때로 어느 정도의 이기심을 요구한다. / 화씨 65도쯤의 침실 온도가 수면에 이상적이다. / 그는 대학 학위를 받은 후 파리로 갔다.",
+    "day": 7,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-reject",
+    "en": "reject",
+    "ipa": "[ridʒékt]",
+    "pos": "동",
+    "meanings": [
+      "거절하다",
+      "거부하다"
+    ],
+    "example_en": "We worry that we'll be rejected in relationships, business, and life.",
+    "example_ko": "우리는 관계, 사업, 그리고 삶에서 거절당할 것을 걱정한다.",
+    "day": 7,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-gaze",
+    "en": "gaze",
+    "ipa": "[geiz]",
+    "pos": "명/동",
+    "meanings": [
+      "시선",
+      "응시",
+      "응시하다",
+      "바라보다"
+    ],
+    "example_en": "Avoiding her son's gaze, she looked straight into the lady's eyes.",
+    "example_ko": "자신의 아들의 시선을 피하며, 그녀는 그 여인의 눈을 똑바로 쳐다보았다.",
+    "day": 7,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-cherish",
+    "en": "cherish",
+    "ipa": "[tʃériʃ]",
+    "pos": "동",
+    "meanings": [
+      "소중히 간직하다",
+      "아끼다"
+    ],
+    "example_en": "I'll cherish the happy times we had together.",
+    "example_ko": "나는 우리가 함께 했던 행복한 시간들을 소중히 간직할 것이다.",
+    "day": 7,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-hospitality",
+    "en": "hospitality",
+    "ipa": "[hà:spətǽləti]",
+    "pos": "명",
+    "meanings": [
+      "환대",
+      "후대",
+      "접대"
+    ],
+    "example_en": "The hospitality shown by every local person was far beyond our expectations.",
+    "example_ko": "모든 현지인들에 의해 보여진 환대는 우리의 예상을 훨씬 뛰어넘었다.",
+    "day": 7,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-uncover",
+    "en": "uncover",
+    "ipa": "[ʌnkʌ́vər]",
+    "pos": "동",
+    "meanings": [
+      "폭로하다",
+      "뚜껑을 열다"
+    ],
+    "example_en": "People who lie get into trouble when someone threatens to uncover their lie.",
+    "example_ko": "거짓말을 하는 사람들은 누군가가 그들의 거짓말을 폭로하겠다고 위협할 때 곤경에 처한다.",
+    "day": 7,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-casual",
+    "en": "casual",
+    "ipa": "[kǽʒuəl]",
+    "pos": "형",
+    "meanings": [
+      "무심한",
+      "가벼운",
+      "격식을 차리지 않은"
+    ],
+    "example_en": "Your casual behavior can cause inconvenience for others.",
+    "example_ko": "당신의 무심한 행동이 다른 사람들에게 불편을 일으킬 수 있다.",
+    "day": 7,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-mutual",
+    "en": "mutual",
+    "ipa": "[mjú:tʃuəl]",
+    "pos": "형",
+    "meanings": [
+      "상호 간의",
+      "서로의"
+    ],
+    "example_en": "Social lies may benefit mutual relations.",
+    "example_ko": "사회적 거짓말은 상호 간의 관계에 도움이 될 수 있다.",
+    "day": 7,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-farewell",
+    "en": "farewell",
+    "ipa": "[fɛərwél]",
+    "pos": "명",
+    "meanings": [
+      "송별",
+      "작별 (인사)"
+    ],
+    "example_en": "We've decided to have a surprise farewell party for Jamie tomorrow.",
+    "example_ko": "우리는 내일 Jamie를 위해 깜짝 송별 파티를 하기로 결정했다.",
+    "day": 7,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-owe",
+    "en": "owe",
+    "ipa": "[ou]",
+    "pos": "동",
+    "meanings": [
+      "신세를 지다",
+      "빚지다"
+    ],
+    "example_en": "I'll work for you this time, but you owe me.",
+    "example_ko": "내가 이번엔 너를 위해 일하는데, 너는 나한테 신세를 지는 것이다.",
+    "day": 7,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d7-treat",
+    "en": "treat",
+    "ipa": "[tri:t]",
+    "pos": "동",
+    "meanings": [
+      "대우하다",
+      "다루다",
+      "대접하다",
+      "치료하다"
+    ],
+    "example_en": "Everyone should be treated equally regardless of race. / You can treat her to a cake or pie you made. / In Malaysia, the roots of the rambutan tree are used for treating fever.",
+    "example_ko": "모든 사람은 인종에 관계없이 동등하게 대우받아야 한다. / 너는 네가 만든 케이크나 파이를 그녀에게 대접할 수 있다. / 말레이시아에서, 람부탄 나무의 뿌리는 고열을 치료하는 데 사용된다.",
+    "day": 7,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-comment",
+    "en": "comment",
+    "ipa": "[ká:ment]",
+    "pos": "명/동",
+    "meanings": [
+      "의견",
+      "논평",
+      "비판",
+      "주석",
+      "비평하다",
+      "의견을 말하다"
+    ],
+    "example_en": "The famous novelist welcomed comments about his book from readers.",
+    "example_ko": "그 유명 소설가는 독자들로부터 자신의 책에 대한 의견을 기꺼이 받아들였다.",
+    "day": 8,
+    "no": 1,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-popular",
+    "en": "popular",
+    "ipa": "[pá:pjulər]",
+    "pos": "형",
+    "meanings": [
+      "인기가 있는",
+      "대중적인"
+    ],
+    "example_en": "Mr. Juan's Spanish class is always popular.",
+    "example_ko": "Mr. Juan의 스페인어 수업은 항상 인기가 있다.",
+    "day": 8,
+    "no": 2,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-develop",
+    "en": "develop",
+    "ipa": "[divéləp]",
+    "pos": "동",
+    "meanings": [
+      "개발하다",
+      "발전하다"
+    ],
+    "example_en": "I tried to develop a talent for public speaking.",
+    "example_ko": "나는 대중 연설에 대한 재능을 개발하기 위해 노력했다.",
+    "day": 8,
+    "no": 3,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-moment",
+    "en": "moment",
+    "ipa": "[móumənt]",
+    "pos": "명",
+    "meanings": [
+      "잠시",
+      "잠깐"
+    ],
+    "example_en": "Steve thought for a moment and then answered.",
+    "example_ko": "Steve는 잠시 동안 생각하고 나서 대답했다.",
+    "day": 8,
+    "no": 4,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-public",
+    "en": "public",
+    "ipa": "[pʌ́blik]",
+    "pos": "명/형",
+    "meanings": [
+      "대중",
+      "일반 사람들",
+      "대중의",
+      "공공의"
+    ],
+    "example_en": "It's my first time speaking in public.",
+    "example_ko": "내가 대중 앞에서 발표하는 것은 이번이 처음이다.",
+    "day": 8,
+    "no": 5,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-promise",
+    "en": "promise",
+    "ipa": "[prá:mis]",
+    "pos": "동/명",
+    "meanings": [
+      "약속하다",
+      "공약하다",
+      "약속",
+      "전망"
+    ],
+    "example_en": "We promise an invitation to our house when we return.",
+    "example_ko": "우리가 돌아올 때 우리 집으로의 초대를 약속해.",
+    "day": 8,
+    "no": 6,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-select",
+    "en": "select",
+    "ipa": "[silékt]",
+    "pos": "동/형",
+    "meanings": [
+      "선택하다",
+      "선발하다",
+      "선택된",
+      "엄선된"
+    ],
+    "example_en": "We discussed how to select a topic for the speech.",
+    "example_ko": "우리는 연설 주제를 선택하는 방법을 논의했다.",
+    "day": 8,
+    "no": 7,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-pleasure",
+    "en": "pleasure",
+    "ipa": "[pléʒər]",
+    "pos": "명",
+    "meanings": [
+      "즐거움",
+      "기쁨"
+    ],
+    "example_en": "Some people feel that reading \"for pleasure\" is a waste of time.",
+    "example_ko": "어떤 사람들은 '즐거움을 위해' 책을 읽는 것이 시간 낭비라고 느낀다.",
+    "day": 8,
+    "no": 8,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-involve",
+    "en": "involve",
+    "ipa": "[invá:lv]",
+    "pos": "동",
+    "meanings": [
+      "관련 있다",
+      "참여시키다",
+      "포함하다"
+    ],
+    "example_en": "The situation or the relationship between the people involved determines the meaning of a smile.",
+    "example_ko": "상황 또는 관련된 사람들 간의 관계가 미소의 의미를 결정한다.",
+    "day": 8,
+    "no": 9,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  },
+  {
+    "id": "d8-evolve",
+    "en": "evolve",
+    "ipa": "[ivá:lv]",
+    "pos": "동",
+    "meanings": [
+      "진화하다",
+      "서서히 발전하다"
+    ],
+    "example_en": "Every aspect of human language has evolved.",
+    "example_ko": "인간 언어의 모든 측면은 진화해왔다.",
+    "day": 8,
+    "no": 10,
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-17 008.jpeg",
+    "confidence": "high"
+  }
+]

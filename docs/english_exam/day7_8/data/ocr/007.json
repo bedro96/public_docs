@@ -1,0 +1,162 @@
+[
+  {
+    "no": 1,
+    "day": 7,
+    "en": "reject",
+    "ipa": "[ridʒékt]",
+    "pos": "동",
+    "meanings": ["거절하다", "거부하다"],
+    "example_en": "We worry that we'll be rejected in relationships, business, and life.",
+    "example_ko": "우리는 관계, 사업, 그리고 삶에서 거절당할 것을 걱정한다.",
+    "related": [
+      {"en": "rejection", "ko": "거절"},
+      {"en": "refuse", "ko": ""},
+      {"en": "decline", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.66 (left page), DAY 07 인간관계, section ④ (circled 4)"
+  },
+  {
+    "no": 2,
+    "day": 7,
+    "en": "gaze",
+    "ipa": "[geiz]",
+    "pos": "명/동",
+    "meanings": ["시선", "응시", "응시하다", "바라보다"],
+    "example_en": "Avoiding her son's gaze, she looked straight into the lady's eyes.",
+    "example_ko": "자신의 아들의 시선을 피하며, 그녀는 그 여인의 눈을 똑바로 쳐다보았다.",
+    "related": [
+      {"en": "stare", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.66. Two POS boxes: 명 시선, 응시 / 동 응시하다, 바라보다"
+  },
+  {
+    "no": 3,
+    "day": 7,
+    "en": "cherish",
+    "ipa": "[tʃériʃ]",
+    "pos": "동",
+    "meanings": ["소중히 간직하다", "아끼다"],
+    "example_en": "I'll cherish the happy times we had together.",
+    "example_ko": "나는 우리가 함께 했던 행복한 시간들을 소중히 간직할 것이다.",
+    "related": [
+      {"en": "cherishable", "ko": "소중히 간직할 만한"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.66"
+  },
+  {
+    "no": 4,
+    "day": 7,
+    "en": "hospitality",
+    "ipa": "[hà:spətǽləti]",
+    "pos": "명",
+    "meanings": ["환대", "후대", "접대"],
+    "example_en": "The hospitality shown by every local person was far beyond our expectations.",
+    "example_ko": "모든 현지인들에 의해 보여진 환대는 우리의 예상을 훨씬 뛰어넘었다.",
+    "related": [
+      {"en": "hospitable", "ko": "환대하는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.66"
+  },
+  {
+    "no": 5,
+    "day": 7,
+    "en": "uncover",
+    "ipa": "[ʌnkʌ́vər]",
+    "pos": "동",
+    "meanings": ["폭로하다", "뚜껑을 열다"],
+    "example_en": "People who lie get into trouble when someone threatens to uncover their lie.",
+    "example_ko": "거짓말을 하는 사람들은 누군가가 그들의 거짓말을 폭로하겠다고 위협할 때 곤경에 처한다.",
+    "related": [
+      {"en": "reveal", "ko": ""},
+      {"en": "expose", "ko": ""},
+      {"en": "cover", "ko": "덮다, 가리다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.66. reveal, expose are the synonym line; cover (antonym, 동) 덮다, 가리다"
+  },
+  {
+    "no": 6,
+    "day": 7,
+    "en": "casual",
+    "ipa": "[kǽʒuəl]",
+    "pos": "형",
+    "meanings": ["무심한", "가벼운", "격식을 차리지 않은"],
+    "example_en": "Your casual behavior can cause inconvenience for others.",
+    "example_ko": "당신의 무심한 행동이 다른 사람들에게 불편을 일으킬 수 있다.",
+    "related": [
+      {"en": "casually", "ko": "무심코, 문득"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.67 (right page), first headword on the page"
+  },
+  {
+    "no": 7,
+    "day": 7,
+    "en": "mutual",
+    "ipa": "[mjú:tʃuəl]",
+    "pos": "형",
+    "meanings": ["상호 간의", "서로의"],
+    "example_en": "Social lies may benefit mutual relations.",
+    "example_ko": "사회적 거짓말은 상호 간의 관계에 도움이 될 수 있다.",
+    "related": [
+      {"en": "mutually", "ko": "서로"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.67. TIPS '상호 간의, 공동의'와 관련된 단어들: common 공통의 / shared 공유의 / joint 공동의"
+  },
+  {
+    "no": 8,
+    "day": 7,
+    "en": "farewell",
+    "ipa": "[fɛərwél]",
+    "pos": "명",
+    "meanings": ["송별", "작별 (인사)"],
+    "example_en": "We've decided to have a surprise farewell party for Jamie tomorrow.",
+    "example_ko": "우리는 내일 Jamie를 위해 깜짝 송별 파티를 하기로 결정했다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.67. No side-column words printed for this headword."
+  },
+  {
+    "no": 9,
+    "day": 7,
+    "en": "owe",
+    "ipa": "[ou]",
+    "pos": "동",
+    "meanings": ["신세를 지다", "빚지다"],
+    "example_en": "I'll work for you this time, but you owe me.",
+    "example_ko": "내가 이번엔 너를 위해 일하는데, 너는 나한테 신세를 지는 것이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.67. No side-column words printed for this headword."
+  },
+  {
+    "no": 10,
+    "day": 7,
+    "en": "treat",
+    "ipa": "[tri:t]",
+    "pos": "동",
+    "meanings": ["대우하다", "다루다", "대접하다", "치료하다"],
+    "example_en": "Everyone should be treated equally regardless of race. / You can treat her to a cake or pie you made. / In Malaysia, the roots of the rambutan tree are used for treating fever.",
+    "example_ko": "모든 사람은 인종에 관계없이 동등하게 대우받아야 한다. / 너는 네가 만든 케이크나 파이를 그녀에게 대접할 수 있다. / 말레이시아에서, 람부탄 나무의 뿌리는 고열을 치료하는 데 사용된다.",
+    "related": [
+      {"en": "treatment", "ko": "대우, 치료"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 007.jpeg",
+    "confidence": "high",
+    "note": "p.67, 다의어 box. Main sense 동 대우하다, 다루다; branch 1 (예의를 갖추어 대우하다) 동 대접하다; branch 2 (병을 낫게 하려고 환자를 다루다) 동 치료하다. Three example sentences."
+  }
+]

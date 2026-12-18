@@ -1,0 +1,173 @@
+[
+  {
+    "no": 1,
+    "day": 8,
+    "en": "conclude",
+    "ipa": "[kənklú:d]",
+    "pos": "동",
+    "meanings": ["마치다", "결론을 내리다"],
+    "example_en": "The man concluded his speech with a positive message.",
+    "example_ko": "그 남자는 긍정적인 메시지로 그의 연설을 마쳤다.",
+    "related": [
+      {"en": "conclusion", "ko": "결론, 결말"},
+      {"en": "conclusive", "ko": "결정적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.72, DAY 08 section ③ (circled 3)"
+  },
+  {
+    "no": 2,
+    "day": 8,
+    "en": "intend",
+    "ipa": "[inténd]",
+    "pos": "동",
+    "meanings": ["의도하다", "의미하다"],
+    "example_en": "Words can carry meanings beyond those consciously intended by the speaker.",
+    "example_ko": "단어는 화자에 의해 의식적으로 의도된 것 이상의 의미를 전달할 수 있다.",
+    "related": [
+      {"en": "intention", "ko": "의도, 목적"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.72, DAY 08 section ③"
+  },
+  {
+    "no": 3,
+    "day": 8,
+    "en": "worth",
+    "ipa": "[wə:rθ]",
+    "pos": "형/명",
+    "meanings": ["~의 가치가 있는", "가치", "진가"],
+    "example_en": "A bird in the hand is worth two in the bush.",
+    "example_ko": "손에 든 한 마리의 새는 덤불에 있는 두 마리 새의 가치가 있다.",
+    "related": [
+      {"en": "worthy", "ko": "가치 있는"},
+      {"en": "valuable", "ko": ""},
+      {"en": "worthless", "ko": "가치 없는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.72, DAY 08 section ③. Two POS boxes: 형 ~의 가치가 있는 / 명 가치, 진가. TIPS 동명사를 쓰는 관용 표현들: be worth + V-ing ~할 가치가 있다 / be busy + V-ing ~하느라 바쁘다 / cannot help + V-ing ~하지 않을 수 없다"
+  },
+  {
+    "no": 4,
+    "day": 8,
+    "en": "outcome",
+    "ipa": "[áutkʌ̀m]",
+    "pos": "명",
+    "meanings": ["결과", "성과"],
+    "example_en": "The conversation should focus on the process of change rather than the outcome.",
+    "example_ko": "대화는 결과보다는 변화의 과정에 초점을 맞춰야 한다.",
+    "related": [
+      {"en": "result", "ko": ""},
+      {"en": "conclusion", "ko": ""},
+      {"en": "consequence", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.72, DAY 08 section ③"
+  },
+  {
+    "no": 5,
+    "day": 8,
+    "en": "honor",
+    "ipa": "[á:nər]",
+    "pos": "명/동",
+    "meanings": ["영광", "명예", "경의", "~를 매우 존경하다"],
+    "example_en": "It's an honor to meet you.",
+    "example_ko": "당신을 만나 뵙게 되어 영광입니다.",
+    "related": [
+      {"en": "honorable", "ko": "고결한"},
+      {"en": "glory", "ko": ""},
+      {"en": "fame", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.72, DAY 08 section ③. Two POS boxes: 명 영광, 명예, 경의 / 동 ~를 매우 존경하다"
+  },
+  {
+    "no": 6,
+    "day": 8,
+    "en": "internal",
+    "ipa": "",
+    "pos": "형",
+    "meanings": ["내적인", "내부의", "체내의"],
+    "example_en": "We have an ability to control our own health condition simply by our internal dialogue.",
+    "example_ko": "우리는 간단히 내적 대화를 통해 우리 자신의 건강 상태를 관리할 수 있는 능력을 가진다.",
+    "related": [
+      {"en": "internalize", "ko": "내면화하다"},
+      {"en": "inner", "ko": ""},
+      {"en": "interior", "ko": ""},
+      {"en": "external", "ko": "외부의"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "medium",
+    "note": "p.73, DAY 08 section ③ (right page restarts at no.06 of the spread). Page slightly blurred/out of focus: IPA not reliably readable (looks like [int?:rnl]) so left empty; in example_ko the particle 를 (twice) is smudged and read from context."
+  },
+  {
+    "no": 7,
+    "day": 8,
+    "en": "verbal",
+    "ipa": "[və́:rbəl]",
+    "pos": "형",
+    "meanings": ["언어의", "말로 된"],
+    "example_en": "Strong verbal skills are necessary to perform well in a debate.",
+    "example_ko": "강력한 언어 능력은 토론에서 좋은 성과를 내기 위해 필요하다.",
+    "related": [
+      {"en": "verbally", "ko": "구두로"},
+      {"en": "spoken", "ko": ""},
+      {"en": "nonverbal", "ko": "비언어적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.73, DAY 08 section ③. Illustration of a girl with letters (not text)."
+  },
+  {
+    "no": 8,
+    "day": 8,
+    "en": "besides",
+    "ipa": "[bisáidz]",
+    "pos": "부",
+    "meanings": ["게다가", "뿐만 아니라"],
+    "example_en": "The boat already left. Besides, we didn't make a reservation.",
+    "example_ko": "배는 이미 떠났다. 게다가 우리는 예약을 하지 않았다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.73, DAY 08 section ③. TIPS besides와 형태가 비슷한 beside의 의미를 구별하여 함께 외워보세요: beside 전 ~의 옆에, ~의 곁에"
+  },
+  {
+    "no": 9,
+    "day": 8,
+    "en": "cure",
+    "ipa": "[kjuər]",
+    "pos": "동/명",
+    "meanings": ["치료하다", "치유하다", "치유", "치료법"],
+    "example_en": "Getting some rest can help a patient cure a disease.",
+    "example_ko": "약간의 휴식을 취하는 것은 환자가 병을 치료하는 데 도움을 줄 수 있다.",
+    "related": [
+      {"en": "treat", "ko": ""},
+      {"en": "heal", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.73, DAY 08 section ③. 혼동어 box: cure VS core (nos. 09 and 10 are a confusable pair). Two POS boxes: 동 치료하다, 치유하다 / 명 치유, 치료법"
+  },
+  {
+    "no": 10,
+    "day": 8,
+    "en": "core",
+    "ipa": "[kɔ:r]",
+    "pos": "명/형",
+    "meanings": ["핵심", "중심부", "핵심의"],
+    "example_en": "We'll be learning about the structure that lies at the core of our language.",
+    "example_ko": "우리는 우리 언어의 핵심에 있는 구조에 대해 배울 것이다.",
+    "related": [
+      {"en": "center", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-15 003.jpeg",
+    "confidence": "high",
+    "note": "p.73, DAY 08 section ③. 혼동어 box: cure VS core. Two POS boxes: 명 핵심, 중심부 / 형 핵심의"
+  }
+]

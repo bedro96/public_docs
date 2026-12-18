@@ -1,0 +1,164 @@
+[
+  {
+    "no": 1,
+    "day": 7,
+    "en": "apologize",
+    "ipa": "[əpɑ́:lədʒàiz]",
+    "pos": "동",
+    "meanings": ["사과하다", "변명하다"],
+    "example_en": "Peter realizes his mistake, and he wants to apologize to Claire.",
+    "example_ko": "Peter는 자신의 실수를 깨닫고, Claire에게 사과하고 싶어 한다.",
+    "related": [
+      {"en": "apology", "ko": "사과"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.62 (left page), DAY 07 section ② (인간관계). 'Sorry!' frog illustration next to the example."
+  },
+  {
+    "no": 2,
+    "day": 7,
+    "en": "refer",
+    "ipa": "[rifə́:r]",
+    "pos": "동",
+    "meanings": ["나타내다", "가리키다", "참조하다"],
+    "example_en": "The term \"mentor\" refers to a person who gives a less experienced person help and advice.",
+    "example_ko": "'멘토'라는 용어는 덜 숙련된 사람에게 도움과 조언을 주는 사람을 나타낸다.",
+    "related": [
+      {"en": "reference", "ko": "언급, 참고"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.62. TIPS: 'be referred to as'의 형태로 쓰일 경우 '~으로 불리다'라는 의미를 나타내요."
+  },
+  {
+    "no": 3,
+    "day": 7,
+    "en": "colleague",
+    "ipa": "[kɑ́:li:g]",
+    "pos": "명",
+    "meanings": ["동료"],
+    "example_en": "Developing good relations with colleagues is essential for teamwork.",
+    "example_ko": "동료들과 좋은 관계를 발전시키는 것은 팀워크를 위해 필수적이다.",
+    "related": [
+      {"en": "coworker", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.62"
+  },
+  {
+    "no": 4,
+    "day": 7,
+    "en": "rely",
+    "ipa": "[rilái]",
+    "pos": "동",
+    "meanings": ["의지하다", "신뢰하다"],
+    "example_en": "She has become a wonderful friend that I can rely on.",
+    "example_ko": "그녀는 내가 의지할 수 있는 멋진 친구가 되었다.",
+    "related": [
+      {"en": "reliable", "ko": "믿을 수 있는"},
+      {"en": "reliant", "ko": "의존하는"},
+      {"en": "depend", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.62"
+  },
+  {
+    "no": 5,
+    "day": 7,
+    "en": "mistake",
+    "ipa": "[mistéik]",
+    "pos": "명/동",
+    "meanings": ["실수", "오해하다", "착각하다"],
+    "example_en": "I always tried to learn from mistakes.",
+    "example_ko": "나는 항상 실수로부터 배우기 위해 노력했다.",
+    "related": [
+      {"en": "mistaken", "ko": "잘못된"},
+      {"en": "error", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.62. Two POS boxes: 명 실수 / 동 오해하다, 착각하다"
+  },
+  {
+    "no": 6,
+    "day": 7,
+    "en": "request",
+    "ipa": "[rikwést]",
+    "pos": "명/동",
+    "meanings": ["요청", "요구사항", "요청하다", "부탁하다"],
+    "example_en": "The store manager agreed to my request for a full refund.",
+    "example_ko": "매장 매니저는 전액 환불에 대한 나의 요청을 승인했다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.63 (right page). Two POS boxes: 명 요청, 요구사항 / 동 요청하다, 부탁하다. No related words printed."
+  },
+  {
+    "no": 7,
+    "day": 7,
+    "en": "assume",
+    "ipa": "[əsú:m]",
+    "pos": "동",
+    "meanings": ["생각하다", "가정하다"],
+    "example_en": "I assume that we can't be friends with everyone.",
+    "example_ko": "나는 우리가 모든 사람과 친구가 될 수는 없다고 생각한다.",
+    "related": [
+      {"en": "assumption", "ko": "추정"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.63"
+  },
+  {
+    "no": 8,
+    "day": 7,
+    "en": "refuse",
+    "ipa": "[rifjú:z]",
+    "pos": "동",
+    "meanings": ["거절하다", "거부하다"],
+    "example_en": "Susan repeated her request, and I couldn't refuse it.",
+    "example_ko": "Susan은 그녀의 요청을 반복했고, 나는 그것을 거절할 수 없었다.",
+    "related": [
+      {"en": "refusal", "ko": "거절, 거부"},
+      {"en": "decline", "ko": ""},
+      {"en": "reject", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.63. TIPS: refuse는 to부정사와 함께 쓰일 경우 '~하는 것을 거절하다'라는 뜻을 나타내요."
+  },
+  {
+    "no": 9,
+    "day": 7,
+    "en": "reply",
+    "ipa": "[riplái]",
+    "pos": "명/동",
+    "meanings": ["답장", "대답", "대답하다", "대응하다"],
+    "example_en": "I was happy when I got my first reply from Santa.",
+    "example_ko": "나는 산타에게 첫 답장을 받았을 때 행복했다.",
+    "related": [
+      {"en": "respond", "ko": ""},
+      {"en": "answer", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.63. Two POS boxes: 명 답장, 대답 / 동 대답하다, 대응하다"
+  },
+  {
+    "no": 10,
+    "day": 7,
+    "en": "degree",
+    "ipa": "[digrí:]",
+    "pos": "명",
+    "meanings": ["정도", "등급", "(각도, 온도계 등의) 도", "학위"],
+    "example_en": "Achieving professional success sometimes requires a degree of selfishness. / A bedroom temperature of around 65 degrees Fahrenheit is ideal for sleeping. / He went to Paris after getting his university degree.",
+    "example_ko": "직업적인 성공을 이루는 것은 때때로 어느 정도의 이기심을 요구한다. / 화씨 65도쯤의 침실 온도가 수면에 이상적이다. / 그는 대학 학위를 받은 후 파리로 갔다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-18-12-48-16 006.jpeg",
+    "confidence": "high",
+    "note": "p.63. 다의어 (polysemous). All senses are 명: 정도, 등급 / (각도, 온도계 등의) 도 / 공부한 정도를 나타내는 학위. Three example sentences printed, one per sense. No related words printed."
+  }
+]
