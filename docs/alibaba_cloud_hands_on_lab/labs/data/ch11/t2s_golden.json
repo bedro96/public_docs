@@ -1,0 +1,14 @@
+[
+  {"id": "q1", "question": "주문 상태별 건수를 알려줘",
+   "reference_sql": "SELECT status, COUNT(*) AS cnt FROM orders GROUP BY status ORDER BY status"},
+  {"id": "q2", "question": "지난달 완료된 주문의 총 매출은?",
+   "reference_sql": "SELECT SUM(amount) AS total FROM orders WHERE status='완료' AND ordered_on >= '2026-11-01' AND ordered_on < '2026-12-01'"},
+  {"id": "q3", "question": "카테고리별 매출 합계를 큰 순서로 (완료 주문만)",
+   "reference_sql": "SELECT p.category, SUM(o.amount) AS total FROM orders o JOIN products p ON p.product_id=o.product_id WHERE o.status='완료' GROUP BY p.category ORDER BY total DESC"},
+  {"id": "q4", "question": "매장별 매출 상위 3곳은?",
+   "reference_sql": "SELECT s.name, SUM(o.amount) AS total FROM orders o JOIN stores s ON s.store_id=o.store_id WHERE o.status='완료' GROUP BY s.name ORDER BY total DESC LIMIT 3"},
+  {"id": "q5", "question": "월별 완료 주문 매출 추이를 보여줘",
+   "reference_sql": "SELECT strftime('%Y-%m', ordered_on) AS month, SUM(amount) AS total FROM orders WHERE status='완료' GROUP BY month ORDER BY month"},
+  {"id": "q6", "question": "골드 등급 고객이 가장 많은 도시 상위 3개",
+   "reference_sql": "SELECT city, COUNT(*) AS gold_customers FROM customers WHERE tier='골드' GROUP BY city ORDER BY gold_customers DESC, city LIMIT 3"}
+]

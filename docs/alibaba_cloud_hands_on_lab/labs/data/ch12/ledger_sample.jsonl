@@ -1,0 +1,9 @@
+{"ts": "2026-12-17T09:12:03+00:00", "model": "qwen3.8-flash", "node": "think", "input_tokens": 1800, "output_tokens": 420, "reasoning_tokens": 0, "cached_tokens": 0, "usd": 0.0004674}
+{"ts": "2026-12-17T09:12:09+00:00", "model": "qwen3.8-flash", "node": "think", "input_tokens": 2100, "output_tokens": 380, "reasoning_tokens": 0, "cached_tokens": 0, "usd": 0.0004936}
+{"ts": "2026-12-17T14:40:51+00:00", "model": "qwen3.7-plus", "node": "answer", "input_tokens": 5200, "output_tokens": 900, "reasoning_tokens": 0, "cached_tokens": 0, "usd": 0.00352}
+{"ts": "2026-12-18T02:01:10+00:00", "model": "qwen3.8-flash", "node": "think", "input_tokens": 1900, "output_tokens": 410, "reasoning_tokens": 0, "cached_tokens": 0, "usd": 0.0004777}
+{"ts": "2026-12-18T10:33:27+00:00", "model": "qwen4-max", "node": "plan", "input_tokens": 7800, "output_tokens": 3600, "reasoning_tokens": 3000, "cached_tokens": 0, "usd": 0.0279}
+{"ts": "2026-12-18T10:33:41+00:00", "model": "qwen3.7-plus", "node": "answer", "input_tokens": 6100, "output_tokens": 950, "reasoning_tokens": 0, "cached_tokens": 4000, "usd": 0.00268}
+{"ts": "2026-12-19T08:05:00+00:00", "model": "qwen3.8-flash", "node": "think", "input_tokens": 2000, "output_tokens": 450, "reasoning_tokens": 0, "cached_tokens": 0, "usd": 0.0005115}
+{"ts": "2026-12-19T08:05:04+00:00", "model": "qwen3.7-plus", "node": "answer", "input_tokens": 5600, "output_tokens": 870, "reasoning_tokens": 0, "cached_tokens": 4000, "usd": 0.002352}
+{"ts": "2026-12-19T11:20:18+00:00", "model": "qwen4-max", "node": "plan", "input_tokens": 8200, "output_tokens": 4100, "reasoning_tokens": 3500, "cached_tokens": 0, "usd": 0.03075}

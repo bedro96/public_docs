@@ -1,0 +1,12 @@
+{
+  "n": 12,
+  "accuracy": 0.75,
+  "mean_judge": null,
+  "usd": 0.001292,
+  "cost_per_correct": 0.000144,
+  "failed": [
+    "g06",
+    "g07",
+    "g12"
+  ]
+}

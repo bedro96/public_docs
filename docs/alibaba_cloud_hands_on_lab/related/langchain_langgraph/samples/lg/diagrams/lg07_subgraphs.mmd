@@ -1,0 +1,20 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	__end__([<p>__end__</p>]):::last
+	__start__ --> shared\3aup;
+	shared\3aup --> mapped\3afind;
+	mapped\3afind --> __end__;
+	subgraph shared
+	shared\3aup(up)
+	end
+	subgraph mapped
+	mapped\3afind(find)
+	end
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,18 @@
+{
+  "08_복리후생_안내.pdf": {
+    "title": "한빛전자 복리후생 안내",
+    "doc_type": "안내",
+    "version": "2026",
+    "updated": "2026-01-02",
+    "status": "현행",
+    "access": "all"
+  },
+  "09_행사_공지.txt": {
+    "title": "2026년 하반기 사내 행사 공지",
+    "doc_type": "공지",
+    "version": "1",
+    "updated": "2026-10-01",
+    "status": "현행",
+    "access": "all"
+  }
+}

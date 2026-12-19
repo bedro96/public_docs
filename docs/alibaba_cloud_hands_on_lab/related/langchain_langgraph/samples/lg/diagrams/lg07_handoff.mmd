@@ -1,0 +1,35 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	__end__([<p>__end__</p>]):::last
+	__start__ --> sales\3a__start__;
+	sales\3a__end__ -.-> support\3a__start__;
+	support\3a__end__ -.-> sales\3a__start__;
+	sales\3a__end__ -.-> __end__;
+	subgraph sales
+	sales\3a__start__(<p>__start__</p>)
+	sales\3amodel(model)
+	sales\3atools(tools<hr/><small><em>__tools = transfer_to_support</em></small>)
+	sales\3a__end__(<p>__end__</p>)
+	sales\3a__start__ --> sales\3amodel;
+	sales\3amodel -.-> sales\3a__end__;
+	sales\3amodel -.-> sales\3atools;
+	sales\3atools -.-> sales\3amodel;
+	end
+	subgraph support
+	support\3a__start__(<p>__start__</p>)
+	support\3amodel(model)
+	support\3atools(tools<hr/><small><em>__tools = transfer_to_sales</em></small>)
+	support\3a__end__(<p>__end__</p>)
+	support\3a__start__ --> support\3amodel;
+	support\3amodel -.-> support\3a__end__;
+	support\3amodel -.-> support\3atools;
+	support\3atools -.-> support\3amodel;
+	end
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

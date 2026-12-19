@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한빛이 챗봇</title>
+<style>
+  body { font-family: system-ui, "Noto Sans KR", sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+  #log { border: 1px solid #ccc; border-radius: 8px; min-height: 320px; padding: .75rem; overflow-y: auto; }
+  #log div { margin: .4rem 0; white-space: pre-wrap; }
+  .me { text-align: right; color: #1a4d8f; }
+  .think { color: #777; font-size: .9em; }
+  .error { color: #b00020; }
+  form { display: flex; gap: .5rem; margin-top: .75rem; }
+  #m { flex: 1; padding: .5rem; }
+</style>
+</head>
+<body>
+<h1>한빛이</h1>
+<div id="log" aria-live="polite"></div>
+<form id="f">
+  <input id="m" maxlength="500" autocomplete="off" required aria-label="메시지">
+  <button id="b">보내기</button>
+  <label><input id="t" type="checkbox"> 사고</label>
+</form>
+<script>
+const log = document.getElementById("log");
+let sid = sessionStorage.getItem("sid");
+
+function add(cls, text) {
+  const d = document.createElement("div");
+  d.className = cls;
+  d.textContent = text;  // textContent only: model output is untrusted text, never parse it as HTML
+  log.append(d);
+  log.scrollTop = log.scrollHeight;
+  return d;
+}
+
+async function send(message) {
+  add("me", message);
+  const answer = add("bot", "");
+  let thought = null;
+  const res = await fetch("/chat/stream", {
+    method: "POST",
+    headers: {"content-type": "application/json"},
+    body: JSON.stringify({message, session_id: sid, thinking: document.getElementById("t").checked}),
+  });
+  if (res.status === 404) {  // the server does not know this session (restart or forged id): drop it, never reuse it
+    sid = null; sessionStorage.removeItem("sid");
+    answer.className = "error"; answer.textContent = "세션이 만료되어 새로 시작합니다. 같은 문장을 다시 보내 주세요."; return;
+  }
+  if (!res.ok) { answer.className = "error"; answer.textContent = res.status === 429 ? "요청이 너무 잦습니다." : "요청을 처리하지 못했습니다."; return; }
+  const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buf = "";
+  for (;;) {
+    const {value, done} = await reader.read();
+    if (done) break;
+    buf += value;
+    for (let i; (i = buf.indexOf("\n\n")) >= 0; buf = buf.slice(i + 2)) {
+      const frame = buf.slice(0, i);
+      const event = /^event: (.*)$/m.exec(frame)[1];
+      const data = JSON.parse(/^data: (.*)$/m.exec(frame)[1]);
+      if (event === "session") { sid = data.session_id; sessionStorage.setItem("sid", sid); }
+      else if (event === "token") answer.textContent += data.text;
+      else if (event === "reasoning") {
+        if (!thought) { thought = add("think", ""); answer.before(thought); }  // reasoning sits above the answer
+        thought.textContent += data.text;
+      }
+      else if (event === "error") { answer.className = "error"; answer.textContent = data.message; }
+    }
+  }
+}
+
+let pending = false;  // one request at a time: a second send before the session id arrives would open a second session
+
+document.getElementById("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const input = document.getElementById("m"), button = document.getElementById("b");
+  const text = input.value.trim();
+  if (pending || !text) return;
+  pending = true;
+  input.value = "";
+  input.disabled = button.disabled = true;
+  try { await send(text); }
+  catch (err) { add("error", "요청을 처리하지 못했습니다."); }
+  finally { pending = false; input.disabled = button.disabled = false; input.focus(); }
+});
+</script>
+</body>
+</html>

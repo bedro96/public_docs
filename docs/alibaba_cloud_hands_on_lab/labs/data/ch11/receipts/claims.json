@@ -1,0 +1,44 @@
+[
+ {
+  "claim_id": "C-001",
+  "employee": "김민수",
+  "file": "r1_lunch.png",
+  "category": "식대",
+  "headcount": 3
+ },
+ {
+  "claim_id": "C-002",
+  "employee": "박지훈",
+  "file": "r2_dinner.png",
+  "category": "식대",
+  "headcount": 4
+ },
+ {
+  "claim_id": "C-003",
+  "employee": "최유진",
+  "file": "r3_taxi.png",
+  "category": "교통비",
+  "headcount": 1
+ },
+ {
+  "claim_id": "C-004",
+  "employee": "정하늘",
+  "file": "r4_stationery_rotated.png",
+  "category": "사무용품",
+  "headcount": 1
+ },
+ {
+  "claim_id": "C-005",
+  "employee": "한도윤",
+  "file": "r5_cafe_blurry.png",
+  "category": "식대",
+  "headcount": 3
+ },
+ {
+  "claim_id": "C-006",
+  "employee": "이서연",
+  "file": "r1_lunch.png",
+  "category": "식대",
+  "headcount": 3
+ }
+]

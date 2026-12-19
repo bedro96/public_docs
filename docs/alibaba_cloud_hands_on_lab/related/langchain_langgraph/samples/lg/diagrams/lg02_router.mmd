@@ -1,0 +1,20 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	start(start)
+	small(small)
+	big(big)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> start;
+	start -.-> __end__;
+	start -.-> big;
+	start -.-> small;
+	big --> __end__;
+	small --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

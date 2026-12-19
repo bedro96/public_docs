@@ -1,0 +1,12 @@
+[
+  {"order_no": "DB-20261215-0001", "phone": "010-1234-5678", "status": "배송완료", "delivered_on": "2026-12-17",
+   "items": ["무선 청소기 필터 세트"], "amount": 18900, "carrier": "가나다택배", "tracking_no": "900100200301"},
+  {"order_no": "DB-20261210-0002", "phone": "010-2345-6789", "status": "배송완료", "delivered_on": "2026-12-16",
+   "items": ["1인용 전기 오븐", "오븐 장갑"], "amount": 189000, "carrier": "가나다택배", "tracking_no": "900100200302"},
+  {"order_no": "DB-20261218-0003", "phone": "010-3456-7890", "status": "배송중", "delivered_on": null,
+   "items": ["캠핑 랜턴"], "amount": 35000, "carrier": "라마바택배", "tracking_no": "800200300403"},
+  {"order_no": "DB-20261201-0004", "phone": "010-4567-8901", "status": "배송완료", "delivered_on": "2026-12-05",
+   "items": ["겨울 이불 커버"], "amount": 72000, "carrier": "가나다택배", "tracking_no": "900100200304"},
+  {"order_no": "DB-20261219-0005", "phone": "010-5678-9012", "status": "상품준비중", "delivered_on": null,
+   "items": ["텀블러 500ml"], "amount": 14500, "carrier": null, "tracking_no": null}
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="__CSP__">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="__DESCRIPTION__">
+<meta name="theme-color" content="#111e3b">
+<title>__TITLE__</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111e3b'/%3E%3Cpath d='M7 22V10h4m6 0h8M7 22h9' fill='none' stroke='%23e6ecf7' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='23' cy='22' r='3.4' fill='%23ff9a52'/%3E%3C/svg%3E">
+<style>
+/*__STYLE__*/
+</style>
+<script>
+/*__SCRIPT__*/
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<!--@SPRITE@-->
+<header class="topbar" id="topbar">
+  <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="side"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span>목차</span></button>
+  <a class="topbar-title" href="#top">Qwen × LangChain Lab</a>
+  <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false"><svg class="ico i-sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><span class="sr">어두운 테마</span></button>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="목차와 검색">
+  <div class="side-head">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-route"/></svg></span><span>Qwen Lab<small>기준일 __ASOF__</small></span></a>
+    <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false"><svg class="ico i-sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><span class="sr">어두운 테마</span></button>
+  </div>
+  <div class="search" role="search">
+    <label class="sr" for="q">제목과 코드 파일 검색</label>
+    <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+    <input id="q" type="search" placeholder="제목·코드 파일 검색 ( / )" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="results">
+    <ul class="results" id="results" hidden></ul>
+  </div>
+  <!--@TOC@-->
+</nav>
+<main id="main" tabindex="-1">
+<!--@MAIN@-->
+</main>
+</div>
+<a class="to-top" href="#top"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-up"/></svg>맨 위로</a>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+</body>
+</html>

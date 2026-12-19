@@ -1,0 +1,701 @@
+{
+  "checked_on": "2026-12-19",
+  "_readme": "Machine-readable facts for code authors. All values come from official alibabacloud.com/help/en/model-studio pages unless a 'source' says otherwise. Prices are USD per 1M tokens, Singapore 'International' deployment scope, real-time (non-batch) inference, no cache discount. Values may change; re-check before publishing. null = not verified. Labels: [R]=read in official source, [I]=inferred, [U]=unverified.",
+  "doc_base": "https://www.alibabacloud.com/help/en/model-studio/",
+  "regions": [
+    {
+      "name": "Singapore (ap-southeast-1)",
+      "base_url_openai": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "legacy_base_url_dashscope": "https://dashscope-intl.aliyuncs.com/api/v1",
+      "base_url_anthropic": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "notes": "Lab default region for Korean users: documented region with the free quota (typically 1M tokens per model, some models have none; 90 days; Singapore only) and the newest models (qwen4-max, qwen3.7-plus, qwen3.8-flash, qwen3.7-text-embedding, qwen3-rerank). Not claimed to be the closest region by distance. Legacy dashscope-intl domain still works but gets no new features after 2026-09-30, has a 600 s timeout and a 16 MiB request-body limit. Workspace domain: 3600 s timeout, 128 MiB body, 99.9% SLA, key must belong to that workspace."
+    },
+    {
+      "name": "China (Beijing) (cn-beijing)",
+      "base_url_openai": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "legacy_base_url_dashscope": "https://dashscope.aliyuncs.com/api/v1",
+      "base_url_anthropic": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/apps/anthropic",
+      "notes": "Mainland-China data location. Broadest model list (qwen3-vl-embedding, qwen3-vl-rerank, gte-rerank-v2 are Beijing only). Not recommended for Korean learners (data leaves Korea to mainland China; separate account rules). Keys are NOT interchangeable with other regions."
+    },
+    {
+      "name": "Hong Kong (cn-hongkong)",
+      "base_url_openai": "https://{WorkspaceId}.cn-hongkong.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.cn-hongkong.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": "https://cn-hongkong.dashscope.aliyuncs.com/compatible-mode/v1",
+      "legacy_base_url_dashscope": "https://cn-hongkong.dashscope.aliyuncs.com/api/v1",
+      "base_url_anthropic": "https://{WorkspaceId}.cn-hongkong.maas.aliyuncs.com/apps/anthropic",
+      "notes": "Alternative close region; model list is narrower than Singapore (check per model)."
+    },
+    {
+      "name": "Japan (Tokyo) (ap-northeast-1)",
+      "base_url_openai": "https://{WorkspaceId}.ap-northeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.ap-northeast-1.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": null,
+      "legacy_base_url_dashscope": null,
+      "base_url_anthropic": "https://{WorkspaceId}.ap-northeast-1.maas.aliyuncs.com/apps/anthropic",
+      "notes": "Workspace domain only (no legacy dashscope domain). Distance to Korea was not verified from the docs; model availability must be checked per model."
+    },
+    {
+      "name": "Germany (Frankfurt) (eu-central-1)",
+      "base_url_openai": "https://{WorkspaceId}.eu-central-1.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.eu-central-1.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": null,
+      "legacy_base_url_dashscope": null,
+      "base_url_anthropic": "https://{WorkspaceId}.eu-central-1.maas.aliyuncs.com/apps/anthropic",
+      "notes": "Workspace domain only. EU deployment scope."
+    },
+    {
+      "name": "US (Virginia) (us-east-1)",
+      "base_url_openai": "https://{WorkspaceId}.us-east-1.maas.aliyuncs.com/compatible-mode/v1",
+      "base_url_dashscope": "https://{WorkspaceId}.us-east-1.maas.aliyuncs.com/api/v1",
+      "legacy_base_url_openai": null,
+      "legacy_base_url_dashscope": null,
+      "legacy_base_url_conflict": "base-url page (Oct 11) and usa-virginia-global page still list https://dashscope-us.aliyuncs.com/compatible-mode/v1 and /api/v1, but the regions page (Dec 10) marks the US DashScope domain 'Not supported' and the Virginia deployment-mode notice moves US in-region inference to a workspace with the 'US (Virginia)' scope (models with the old -us suffix are not supported on new workspaces). The lab therefore sets no shared domain: QWEN_REGION=us requires DASHSCOPE_WORKSPACE_ID or DASHSCOPE_BASE_URL (checked 2026-12-19).",
+      "base_url_anthropic": "https://{WorkspaceId}.us-east-1.maas.aliyuncs.com/apps/anthropic",
+      "notes": "US deployment scope. Workspace host required in this lab (see legacy_base_url_conflict)."
+    }
+  ],
+  "region_facts": {
+    "seoul_region": "No Seoul/Korea Model Studio inference region exists (regions page lists Beijing, Singapore, Frankfurt, Tokyo, Hong Kong, Virginia). [R]/[U-absence]",
+    "key_region_binding": "API key, endpoint and model list are per region. Mismatch -> 401 InvalidApiKey.",
+    "region_vs_scope": "Region = access point + data-at-rest location. 'Service deployment scope' (International/Global/US/EU/Japan) = where inference runs; Global scope often has lower prices.",
+    "workspace_id_placeholder": "{WorkspaceId} is on the Workspace Details page of the Model Studio console. Labs should read it from env var (e.g. QWEN_WORKSPACE_ID) and fall back to the legacy dashscope-intl URL if unset.",
+    "trial_domain": "https://trial.{region}.maas.aliyuncs.com/compatible-mode/v1 : RPM 1000 account-wide, no SLA, evaluation only.",
+    "plan_keys": "Token Plan keys (sk-sp-..., token-plan.ap-southeast-1.maas.aliyuncs.com) and Coding Plan (https://coding-intl.dashscope.aliyuncs.com/v1) are for interactive coding tools only; using them with normal base URLs gives 401.",
+    "native_paths": {
+      "text": "POST {base}/api/v1/services/aigc/text-generation/generation",
+      "multimodal": "POST {base}/api/v1/services/aigc/multimodal-generation/generation",
+      "embedding_text": "POST {base}/api/v1/services/embeddings/text-embedding/text-embedding",
+      "rerank_native": "POST {base}/api/v1/services/rerank/text-rerank/text-rerank",
+      "rerank_openai_compatible": "POST https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-api/v1/reranks (Singapore example on the rerank page, Oct 27; the text-rerank-api page example is cn-beijing; flat body query/documents/top_n/instruct/return_documents; qwen3-rerank works, gte-rerank-v2 and qwen3-vl-rerank return model_not_supported; qwen3.7-text-rerank is named once in the API reference but is absent from tables/pricing [U]). All Singapore examples use the workspace host; whether the legacy dashscope-intl host serves /compatible-api/ is not documented [U]. (checked 2026-12-19)",
+      "openai_chat": "POST {base}/compatible-mode/v1/chat/completions",
+      "openai_embeddings": "POST {base}/compatible-mode/v1/embeddings",
+      "openai_responses": "POST {base}/compatible-mode/v1/responses",
+      "anthropic_messages": "POST {base}/apps/anthropic/v1/messages (only /v1/messages is exposed; /v1/models returns 404)"
+    }
+  },
+  "chat_models": [
+    {
+      "id": "qwen4-max",
+      "tier": "flagship (docs: 'best performance')",
+      "alias_or_snapshot": "stable name; qwen4-max-preview is retired and auto-routed to qwen4-max",
+      "context": 1000000,
+      "max_input": 991808,
+      "max_input_thinking": 983616,
+      "max_output": 131072,
+      "max_output_thinking": 262144,
+      "thinking": "hybrid (ON by default)",
+      "thinking_defaults": {"enable_thinking": true, "preserve_thinking": true, "reasoning_effort": "high", "thinking_budget": 131072},
+      "tools": "function calling + parallel tool calls + built-in tools (web search etc.)",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video input (up to 2048 images, 64 videos, 16M px/image, 2h/2GB video)",
+      "price_in_usd_per_1m": 1.5,
+      "price_out_usd_per_1m": 4.5,
+      "price_note": "Global scope 1.413/4.24; thinking tokens billed as output at the same price; flat across 0-1M",
+      "sampling": "thinking T=1.0 top_p=0.95 top_k=20; non-thinking T=0.7 top_p=0.8 top_k=20",
+      "rate_limit": "dynamic TPM by monthly spend: 5M/10M/20M (<=8k/8k-140k/>140k USD)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max ; https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.8-max",
+      "tier": "previous flagship",
+      "alias_or_snapshot": "stable name; qwen3.8-max-0902 is a dated snapshot (much lower rate limit: 150k TPM)",
+      "context": 1000000,
+      "max_output": 128000,
+      "thinking": "hybrid (ON by default)",
+      "tools": "function calling + built-in tools",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 2.0,
+      "price_out_usd_per_1m": 6.0,
+      "rate_limit": "dynamic TPM 2M/5M/10M by spend tier",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model ; model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.7-max",
+      "tier": "older max (legacy)",
+      "alias_or_snapshot": "alias of qwen3.7-max-2026-05-20 (docs also list 2026-06-08 snapshot); qwen3.7-max-preview is thinking-only",
+      "context": 1000000,
+      "max_output": null,
+      "thinking": "hybrid",
+      "tools": "yes",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 2.5,
+      "price_out_usd_per_1m": 7.5,
+      "rate_limit": "600 RPM / 1M TPM (dated snapshots 60 RPM)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; rate-limit (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.7-plus",
+      "tier": "plus (docs default choice)",
+      "alias_or_snapshot": "alias of qwen3.7-plus-2026-05-26 (snapshot has only 60 RPM / 1M TPM)",
+      "context": 1000000,
+      "max_output": 128000,
+      "thinking": "hybrid (ON by default)",
+      "tools": "function calling + parallel + built-in tools",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video (2048 images, 16M px/image, 2h video)",
+      "price_in_usd_per_1m": 0.4,
+      "price_out_usd_per_1m": 1.6,
+      "price_tiers": [
+        {"range": "0-256K", "in": 0.4, "out": 1.6},
+        {"range": "256K-1M", "in": 1.2, "out": 4.8}
+      ],
+      "price_note": "The pricing page states the table shows ORIGINAL prices; $0.4/$1.6 (0-256K) and $1.2/$4.8 (256K-1M) are list prices, next to which the page shows a 'limited-time 20% discount' label. The page says discount labels are for reference and actual discounts follow the bill, and gives no end date. Budget with the list price. Output price is identical in thinking and non-thinking mode. Global scope 0.276/1.101.",
+      "rate_limit": "15,000 RPM / 5M TPM (alias)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; text-generation-model ; rate-limit (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.8-flash",
+      "tier": "flash (docs: 'cost first')",
+      "alias_or_snapshot": "stable name",
+      "context": 1000000,
+      "max_output": 128000,
+      "thinking": "hybrid (ON by default)",
+      "tools": "function calling + built-in tools",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 0.15,
+      "price_out_usd_per_1m": 0.47,
+      "price_note": "Global scope 0.113/0.382. Flat across 0-1M.",
+      "rate_limit": "dynamic TPM 2.5M/5M/10M by spend tier; 15,000 RPM (HK/Tokyo rows)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; rate-limit (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.7-flash",
+      "tier": "flash (cheapest recent)",
+      "alias_or_snapshot": "alias of qwen3.7-flash-2026-07-15",
+      "context": 1000000,
+      "max_output": 64000,
+      "thinking": "hybrid (ON by default)",
+      "tools": "yes",
+      "structured_output": "json_object + json_schema",
+      "vision": "image + video (256 images)",
+      "price_in_usd_per_1m": 0.03,
+      "price_out_usd_per_1m": 0.13,
+      "price_tiers": [
+        {"range": "0-32K", "in": 0.03, "out": 0.13},
+        {"range": "32K-256K", "in": 0.10, "out": 0.40},
+        {"range": "256K-1M", "in": 0.20, "out": 0.80}
+      ],
+      "rate_limit": "15,000 RPM / 5M TPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.6-plus",
+      "tier": "legacy plus",
+      "context": 1000000,
+      "max_output": 64000,
+      "thinking": "hybrid",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking) ; json_schema not confirmed",
+      "vision": "image + video (256 images)",
+      "price_in_usd_per_1m": 0.5,
+      "price_out_usd_per_1m": 3.0,
+      "rate_limit": "15,000 RPM / 5M TPM; snapshot qwen3.6-plus-2026-04-02 60 RPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.6-flash",
+      "tier": "legacy flash",
+      "context": 1000000,
+      "max_output": 64000,
+      "thinking": "hybrid",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking)",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 0.25,
+      "price_out_usd_per_1m": 1.5,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.5-plus",
+      "tier": "legacy plus",
+      "context": 1000000,
+      "max_output": 64000,
+      "thinking": "hybrid",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking)",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 0.4,
+      "price_out_usd_per_1m": 2.4,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.5-flash",
+      "tier": "legacy flash",
+      "context": 1000000,
+      "max_output": 64000,
+      "thinking": "hybrid",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking)",
+      "vision": "image + video",
+      "price_in_usd_per_1m": 0.1,
+      "price_out_usd_per_1m": 0.4,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-plus",
+      "tier": "classic plus (thinking OFF by default)",
+      "alias_or_snapshot": "capabilities equal qwen-plus-2025-12-01 (snapshot has 60 RPM / 100k TPM class limits)",
+      "context": 1000000,
+      "max_output": null,
+      "thinking": "hybrid but OFF by default (set enable_thinking=true to turn on)",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking) ; docs comparison table mentions json_schema only for 'selected qwen-plus' - treat as unconfirmed",
+      "vision": "text only (per docs table for this id; unverified for image) [U]",
+      "price_in_usd_per_1m": 0.4,
+      "price_out_usd_per_1m": 1.2,
+      "price_tiers": [
+        {"range": "0-256K", "in": 0.4, "out": 1.2, "out_thinking": 4.0},
+        {"range": "256K-1M", "in": 1.2, "out": 3.6, "out_thinking": 12.0}
+      ],
+      "price_note": "Thinking output is billed at a higher price ($4.0 vs $1.2) for this classic id, unlike qwen3.7+ ids.",
+      "rate_limit": "600 RPM / 1M TPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; rate-limit (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-flash",
+      "tier": "classic flash (thinking OFF by default)",
+      "alias_or_snapshot": "equals qwen-flash-2025-07-28",
+      "context": 1000000,
+      "max_output": null,
+      "thinking": "hybrid but OFF by default",
+      "tools": "yes",
+      "structured_output": "json_object (non-thinking)",
+      "vision": "text only [U]",
+      "price_in_usd_per_1m": 0.05,
+      "price_out_usd_per_1m": 0.4,
+      "price_tiers": [
+        {"range": "0-256K", "in": 0.05, "out": 0.4},
+        {"range": "256K-1M", "in": 0.25, "out": 2.0}
+      ],
+      "rate_limit": "600 RPM / 5M TPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; rate-limit (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-max",
+      "tier": "classic max (legacy)",
+      "context": 32000,
+      "max_output": null,
+      "max_output_note": "[U] 32k context per docs table; output limit not re-verified",
+      "thinking": "no (non-thinking only)",
+      "tools": "yes",
+      "structured_output": "json_object",
+      "vision": "text only",
+      "price_in_usd_per_1m": 1.6,
+      "price_out_usd_per_1m": 6.4,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model ; model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-long",
+      "tier": "long-document specialist",
+      "context": 10000000,
+      "max_output": null,
+      "thinking": "no",
+      "tools": "NOT supported",
+      "structured_output": "not verified",
+      "vision": "text/file",
+      "price_in_usd_per_1m": null,
+      "price_out_usd_per_1m": null,
+      "price_note": "Not located in the Singapore pricing table this session [U]; file-id reference workflow",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "tier": "open-weight (Apache-2.0), hosted",
+      "context": 1048576,
+      "max_output": null,
+      "thinking": "hybrid",
+      "tools": "yes + built-in tools",
+      "structured_output": "json_object + json_schema (docs table: Supported)",
+      "vision": "natively multimodal (image/video input)",
+      "price_in_usd_per_1m": 0.06,
+      "price_out_usd_per_1m": 0.36,
+      "rate_limit": "dynamic TPM 5M/10M/20M by spend tier",
+      "license": "Apache-2.0 (Hugging Face model card)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing ; https://huggingface.co/Qwen/Qwen4-35B-A3B (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.8-27b",
+      "tier": "open-weight (Apache-2.0), hosted",
+      "context": 1000000,
+      "max_output": null,
+      "thinking": "hybrid (pricing page: non-thinking and thinking modes)",
+      "tools": "[U] not in the capability table; assume yes (cache page lists it among supported open models)",
+      "structured_output": "[U] not individually verified",
+      "vision": "[U] not individually verified",
+      "price_in_usd_per_1m": 0.5,
+      "price_out_usd_per_1m": 3.0,
+      "license": "[U] Apache-2.0 was noted during research but not re-verified against the model card - check https://huggingface.co/Qwen before citing",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.8-2.4t-a95b",
+      "tier": "open-weight giant (custom licence), hosted",
+      "context": 262144,
+      "context_note": "native 262,144, extensible to ~1.01M",
+      "max_output": null,
+      "thinking": "only (thinking cannot be disabled; enable_thinking=false -> 400)",
+      "tools": "yes",
+      "structured_output": "see docs",
+      "vision": "text only",
+      "price_in_usd_per_1m": 2.0,
+      "price_out_usd_per_1m": 6.0,
+      "license": "custom 'Qwen3.8-Max License' (HF license: other): attribution above 100M MAU / $20M monthly revenue; separate licence for MaaS / AI-work-assistant businesses above $50M revenue",
+      "source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B ; model-pricing (checked 2026-12-19)"
+    }
+  ],
+  "embedding_models": [
+    {
+      "id": "qwen3.7-text-embedding",
+      "dims": [2560, 2048, 1536, 1024, 768, 512, 256],
+      "default_dim": 1024,
+      "max_input": "128K tokens per batch (batch size 20 texts); per-text cap not verified [U]",
+      "price": "$0.07 / 1M tokens (Global 0.069)",
+      "languages": "201 languages incl. Korean",
+      "features": "instruct, sparse vectors, text_type; docs: instruction following +16.4% and sparse +8.4% vs text-embedding-v4 (vendor-reported)",
+      "rate_limit": "2,000 RPM / 1M TPM",
+      "regions": "Singapore (verified); others not verified",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/embedding ; model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "text-embedding-v4",
+      "dims": [2048, 1536, 1024, 768, 512, 256, 128, 64],
+      "default_dim": 1024,
+      "max_input": "8192 tokens per text; batch size 10",
+      "price": "$0.07 / 1M tokens (Beijing 0.072)",
+      "languages": "100+ languages incl. Korean",
+      "features": "dimension (DashScope) / dimensions (OpenAI SDK), dense + sparse (native API), text_type, instruct",
+      "rate_limit": "1,800 RPM / 1M TPM",
+      "regions": "Singapore, Beijing (and others per model list)",
+      "note": "Stable, widely documented; the embedding-rerank guide page still recommends it together with qwen3-rerank.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/embedding ; embedding-rerank-model (checked 2026-12-19)"
+    },
+    {
+      "id": "text-embedding-v3",
+      "dims": [1024, 768, 512],
+      "default_dim": 1024,
+      "max_input": "8192 tokens per text; batch size 10",
+      "price": "$0.07 / 1M tokens",
+      "languages": "50+ languages",
+      "rate_limit": "6,000 RPM / 24M TPM",
+      "note": "older generation",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/embedding (checked 2026-12-19)"
+    },
+    {
+      "id": "tongyi-embedding-vision-plus / tongyi-embedding-vision-flash",
+      "dims": null,
+      "price": "plus $0.09 ; flash image/video $0.03, text $0.09 (per 1M tokens)",
+      "languages": "multimodal (text/image/video)",
+      "note": "qwen3-vl-embedding is Beijing-only (image/video $0.258, text $0.1)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    }
+  ],
+  "rerank_models": [
+    {
+      "id": "qwen3-rerank",
+      "price": "$0.1 / 1M tokens (Singapore); Beijing $0.069",
+      "limits": "up to 500 documents, 120,000 tokens per request, over-limit -> HTTP 400 (no truncation); per document 4,000 tokens on the text-rerank-api page vs 32,768 on the rerank page (conflict; the lab assumes the stricter 4,000)",
+      "billing": "tokens = query_tokens x number_of_documents + document_tokens",
+      "languages": "100+ languages incl. Korean",
+      "rate_limit": "5,400 RPM",
+      "score": "relevance_score in 0-1, relative within one request only",
+      "endpoints": "DashScope native (nested input/parameters) ; OpenAI-compatible /compatible-api/v1/reranks (flat body). Singapore examples exist for both on the rerank page (workspace host https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com). Singapore model table lists only qwen3-rerank; free quota 1M tokens.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api ; https://www.alibabacloud.com/help/en/model-studio/rerank (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.7-text-rerank",
+      "price": null,
+      "note": "[U] named once in the OpenAI-compatible section of the API reference ('qwen3-rerank and qwen3.7-text-rerank can be called through the OpenAI-compatible API'; example endpoint cn-beijing) but absent from the model tables, the model enum and the pricing page; availability, region and price unverified - do not use in code",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api (checked 2026-12-19)"
+    },
+    {
+      "id": "gte-rerank-v2",
+      "price": "$0.115 (Beijing only)",
+      "note": "Beijing only; model_not_supported on the OpenAI-compatible rerank path. gte-rerank (v1) was scheduled for discontinuation on 2026-05-30.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3-vl-rerank",
+      "price": "text $0.1 / image $0.258 (Beijing only)",
+      "note": "multimodal rerank, native endpoint only",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    }
+  ],
+  "vision_ocr_models": [
+    {
+      "id": "qwen3.7-plus (and qwen4-max, qwen3.8-flash, qwen3.8-max)",
+      "kind": "general multimodal chat: image + video understanding in the same model",
+      "notes": "Use content parts [{type: image_url, image_url: {url: <https URL or data:image/png;base64,...>}}, {type: text, text: ...}]. No separate VL model needed for new Plus/Max/Flash.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/vision (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3-vl-plus",
+      "kind": "vision model (hybrid thinking, default OFF)",
+      "price_in_usd_per_1m": 0.2,
+      "price_out_usd_per_1m": 1.6,
+      "price_tiers": [
+        {"range": "0-32K", "in": 0.2, "out": 1.6},
+        {"range": "32K-128K", "in": 0.3, "out": 2.4},
+        {"range": "128K-256K", "in": 0.6, "out": 4.8}
+      ],
+      "rate_limit": "1,200 RPM / 1M TPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-vl-ocr",
+      "kind": "OCR specialist (Qwen3-VL based), capabilities equal qwen-vl-ocr-2025-11-20",
+      "price_in_usd_per_1m": 0.07,
+      "price_out_usd_per_1m": 0.16,
+      "features": "built-in tasks: document_parsing, text locating (coordinates), key_information_extraction, table parsing, formula recognition, general + multilingual recognition (Korean listed), rotation correction (DashScope SDK)",
+      "limits": "default max output 4096 tokens (8192 on request); image <=10 MB (20 MB for qwen3.5-ocr)",
+      "rate_limit": "60,000 RPM / 30M TPM",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-vl-ocr (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.5-ocr",
+      "kind": "newer OCR (Qwen3.5 based); multi-turn, PDF parsing via Responses API",
+      "price": "Beijing 0.069 in / 0.275 out; Singapore price not verified [U]",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-vl-ocr (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3.8-omni-flash",
+      "kind": "omni (text+image+audio+video in, text/audio out)",
+      "price_in_usd_per_1m": 0.15,
+      "price_out_usd_per_1m": 0.47,
+      "features": "audio up to 3 h, video up to 2 h, function calling, thinking, web search; input_audio parts (mp3/wav)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/omni (checked 2026-12-19)"
+    }
+  ],
+  "multimodal_input_formats": {
+    "image": "image_url part with https URL or data:image/<fmt>;base64,... Formats BMP/JPEG/PNG/TIFF/WEBP/HEIC (above 4K only JPEG/PNG). URL up to 200 MiB, Base64 up to 50 MiB, request body 128 MiB, aspect ratio <=200:1, min side >10 px. image tokens ~ h*w/(32*32)+2 for Qwen3.x; vl_high_resolution_images=true raises the cap to 16,384 tokens.",
+    "video": "{type: video_url or video, ...} URL (<=2 GB, 2 s - 2 h for qwen3.8/3.7) or list of 4-8000 frames; Base64 <10 MB; fps in [0.1,10], default 2; no audio understanding from video (use omni).",
+    "audio": "{type: input_audio, input_audio: {data: <url or base64>, format: mp3|wav}} only on omni models.",
+    "public_url_requirements": "Public URL must return Content-Length and Content-Type; internal OSS URLs do not work; local file paths only in the DashScope SDK.",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/vision (checked 2026-12-19)"
+  },
+  "coder_models": [
+    {
+      "id": "qwen3-coder-flash",
+      "tier": "coder (alias of 2025-07-28 snapshot)",
+      "context": 1000000,
+      "thinking": "supported per docs table",
+      "tools": "Function calling supported; built-in tools NOT supported",
+      "structured_output": "supported per docs table",
+      "price_in_usd_per_1m": 0.3,
+      "price_out_usd_per_1m": 1.5,
+      "price_tiers": [
+        {"range": "0-32K", "in": 0.3, "out": 1.5},
+        {"range": "32K-128K", "in": 0.5, "out": 2.5},
+        {"range": "128K-256K", "in": 0.8, "out": 4.0},
+        {"range": "256K-1M", "in": 1.6, "out": 9.6}
+      ],
+      "rate_limit": "600 RPM / 5M TPM",
+      "note": "The Qwen-Coder docs page (Dec 15) says: 'recommended to use the latest general-purpose model instead of the Qwen-Coder model'. For labs prefer qwen3.7-plus for code tasks.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-coder ; model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3-coder-plus / qwen-coder-plus / qwen3-coder-next / qwen3-coder-480b",
+      "status": "RETIRED on 2026-10-10 (see retired_models); do not use",
+      "source": "https://www.alibabacloud.com/en/notice/model_studio_notice_of_retirement_for_selected_legacy_mainline_models_79e (checked 2026-12-19)"
+    }
+  ],
+  "asr_tts_models": [
+    {
+      "id": "qwen3-asr-flash",
+      "kind": "ASR",
+      "price": "$0.000035 per second of audio",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-audio-3.1-asr-flash",
+      "kind": "ASR (token-billed)",
+      "price": "$0.15 in / $0.47 out per 1M tokens",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen3-tts-flash",
+      "kind": "TTS",
+      "price": "$0.1 per 10,000 characters (a Hangul letter counts as 1 character)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-audio-3.1-tts-plus",
+      "kind": "TTS",
+      "price": "$0.3 per 10,000 characters",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    },
+    {
+      "id": "qwen-tts / qwen-tts-realtime",
+      "status": "RETIRED 2026-10-10",
+      "source": "https://www.alibabacloud.com/en/notice/model_studio_notice_of_retirement_for_selected_legacy_mainline_models_79e"
+    },
+    {
+      "id": "qwen-mt-flash / qwen-mt-plus / qwen-mt-lite",
+      "kind": "translation (no tool calling)",
+      "price": "flash 0.16/0.49 ; plus 2.46/7.37 ; lite 0.12/0.36 (per 1M tokens in/out)",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing (checked 2026-12-19)"
+    }
+  ],
+  "retired_models": {
+    "retired_on_2026-10-10": [
+      "qwen-turbo", "qwen-turbo-realtime", "qwen3-coder-plus", "qwen-coder-plus", "qwen3-coder-next", "qwen3-coder-30b", "qwen3-coder-480b",
+      "qwen3-max", "qwen3-max-preview", "qwen3-vl-flash", "qwen-vl-max", "qwen-vl-plus", "qwq-plus",
+      "qwen3-32b", "qwen3-8b", "qwen3-235b-a22b", "deepseek-v3", "deepseek-r1", "kimi-k2-thinking",
+      "qwen-tts", "qwen-tts-realtime"
+    ],
+    "decommissioned_2026-05-13_beijing_singapore": ["qwen-max-latest", "qwen-max-2025-01-25", "qwen-turbo snapshots", "qwen-vl snapshots"],
+    "other": ["qwen4-max-preview (auto-routed to qwen4-max)", "gte-rerank v1 (scheduled 2026-05-30)"],
+    "warning": "The batch page still lists some stale ids (e.g. qwen-vl-max-latest). Trust the pricing page and notices, not old tutorials. A list may be incomplete; call GET models or check the console if a 404 model_not_found appears.",
+    "source": "https://www.alibabacloud.com/en/notice/model_studio_notice_of_retirement_for_selected_legacy_mainline_models_79e ; https://www.alibabacloud.com/en/notice/model_studio_notice_on_the_postponed_retirement_of_selected_legacy_models_7d0 (checked 2026-12-19)"
+  },
+  "api_params": {
+    "sdk_rule": "OpenAI Python SDK: non-standard params go in extra_body={...}; raw HTTP / LangChain model_kwargs-vs-extra_body must be checked per library version. In raw HTTP bodies they are top-level keys.",
+    "enable_thinking": {"type": "bool", "where": "extra_body (OpenAI SDK) / parameters (DashScope native)", "default": "true (hybrid, default ON) for qwen4-max, qwen3.8-max/flash/27b/omni-flash, qwen3.7-max/plus/flash, qwen3.6-plus/flash, qwen3.5-plus/flash; false for qwen-plus and qwen-flash (deep-thinking page, 2026-12-17) and qwen3-vl-plus (R2 vision source, not re-checked)", "notes": "Commercial hybrid models (qwen-plus, qwen-flash, qwen4-max ...) also support NON-streaming calls with thinking ON (deep-thinking FAQ). Only some open-source models (e.g. qwen3.5-27b, qwen3.5-122b-a10b) are stream-only and return 'parameter.enable_thinking only support stream call' for stream=False. The older message 'must be set to false for non-streaming calls' is not on the current page. Thinking-only models reject false with 400 InvalidParameter. Unsupported models: InvalidParameter.NotSupportEnableThinking. Disabling thinking cuts latency 60-75% (docs FAQ)."},
+    "thinking_budget": {"type": "int > 0 (0 invalid)", "notes": "Max CoT tokens. Cannot be combined with reasoning_effort on qwen4-max, qwen4-35b-a3b, qwen3.8-*, qwen3.6-flash (error). qwen4-max default 131072."},
+    "reasoning_effort": {"values": "qwen4-max: none/low/high/xhigh (default high); qwen3.8-*: default xhigh, low=4096 tokens, medium=16384", "notes": "Alternative to thinking_budget on newest models. Responses API: reasoning.effort."},
+    "preserve_thinking": {"type": "bool", "default": "true for qwen4/qwen3.8, false for qwen3.7/3.6", "notes": "Replays earlier reasoning_content; those tokens are billed as input."},
+    "reasoning_output_field": "choices[0].message.reasoning_content (streaming: choices[0].delta.reasoning_content). Thinking tokens billed as output tokens; if no thinking is produced the non-thinking price applies.",
+    "max_completion_tokens": "Preferred over max_tokens (deprecated alias). On qwen4-max it caps CoT + answer together. Thinking can exhaust it and leave content empty with finish_reason=length. Do not set with structured output (json_schema).",
+    "temperature": "[0, 2); set temperature OR top_p (not both). qwen3.8 thinking clamps <0.6 up to 0.6. Recommended: thinking 1.0/top_p 0.95, non-thinking 0.7/top_p 0.8, top_k 20.",
+    "top_k": "extra_body / native parameter; default 20 (Omni 50); not OpenAI standard.",
+    "result_format": {"native_only": true, "values": ["text", "message"], "notes": "DashScope native. Use 'message' for chat-style output and for tools. Thinking models need incremental_output=true when streaming."},
+    "incremental_output": "DashScope native streaming; must be true for thinking models; default true for Qwen3-Max/VL/open-source models.",
+    "stream": "OpenAI SDK stream=True (SSE; chunks in choices[0].delta; ends with data: [DONE]). DashScope HTTP needs header X-DashScope-SSE: enable.",
+    "stream_options": {"value": {"include_usage": true}, "notes": "Only with stream=True (passing it in non-streaming requests is an error). The last chunk has choices=[] and carries usage. Without it a streaming call has no token counts."},
+    "tools": "OpenAI format: tools=[{type:'function', function:{name, description, parameters(JSON schema)}}].",
+    "tool_choice": {"supported": ["auto", "none", "{type:function,function:{name}}"], "notes": "Qwen does NOT support 'required'. In thinking mode forcing a named function (or required) errors -> set enable_thinking=false to force a tool."},
+    "parallel_tool_calls": {"type": "bool", "default": true, "notes": "Set false to force one call at a time on models that support the switch (kimi-k3.x and MiniMax do not honour it)."},
+    "tool_stream": "bool; streams function arguments incrementally (arrays/objects) in streaming mode on supported models.",
+    "tool_message_order": "Every assistant message with tool_calls must be followed by role=tool messages with matching tool_call_id before the next user message; otherwise 400 InvalidParameter.",
+    "response_format": {
+      "json_object": "{\"type\":\"json_object\"} - the prompt MUST contain the word 'JSON' (else 400). Supported on most Qwen text models in non-thinking mode.",
+      "json_schema": "{\"type\":\"json_schema\",\"json_schema\":{\"name\":..., \"schema\":{...}, \"strict\":true}} - confirmed in the 'Supported' column for qwen4-max, qwen3.7-plus/flash/max, qwen3.8-max/flash; docs are internally inconsistent (comparison table: 'selected qwen-plus only'), so code must catch a 400 and fall back to json_object + Pydantic validation.",
+      "rejected_schema_keywords": ["multipleOf", "uniqueItems", "contains", "patternProperties", "propertyNames"],
+      "notes": "Multimodal input falls back to json_object. Responses API uses text.format. Anthropic-compatible API uses output_config (platform extension).",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-structured-output"
+    },
+    "enable_search": "extra_body enable_search=true (+ search_options {forced_search, ...}); adds tokens.",
+    "logprobs": "supported on Qwen Max/Plus/Flash/open models and qwen3-vl-plus",
+    "seed": "[0, 2^31-1]",
+    "n": "1-4",
+    "context_cache": {
+      "explicit": "content part carries \"cache_control\": {\"type\": \"ephemeral\"} (qwen4 series also ttl: \"1h\" with a manual breakpoint or prompt_cache_options.mode). Min 1,024 tokens, up to 4 markers, 20-block lookback, TTL 5 min. Creation billed 125% of input, hit 10% (exceptions for qwen4-max/qwen4-35b-a3b/qwen3.8-max/qwen3.8-flash/qwen3.8-2.4t: see pricing page).",
+      "implicit": "automatic, cannot be disabled, no hit guarantee, hit billed 20% of input, no creation fee. Explicit and implicit are mutually exclusive per request.",
+      "usage_fields": "usage.prompt_tokens_details.cached_tokens ; usage.prompt_tokens_details.cache_creation_input_tokens",
+      "batch_vs_cache": "Batch (50% off) and cache discounts do not stack.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+    },
+    "batch": {
+      "workflow": "OpenAI-compatible Files + Batches API (upload JSONL -> create batch -> poll -> download output); completion_window 24h-336h; 50,000 requests and 500 MB per file; 50% of real-time price; exempt from RPM/TPM limits; free test model 'batch-test-model' (<=100 lines, 1 MB).",
+      "gotchas": "enable_thinking must be a top-level key of the JSONL body (not in extra_body); newest models limited to 256K context in batch; endpoint documented on dashscope domains; Singapore batch models: qwen3.8-max, qwen-max, qwen3.7-plus, qwen-plus, qwen-flash.",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/batch-interfaces-compatible-with-openai"
+    },
+    "responses_api": "POST /compatible-mode/v1/responses : previous_response_id, reasoning.effort, built-in tools (web search, code interpreter, ...), header x-dashscope-session-cache: enable; input capped at ~80% of context (excess silently truncated).",
+    "anthropic_api": "/apps/anthropic/v1/messages only; temperature [0,2); x-api-key or Bearer; thinking.budget_tokens deprecating in favour of output_config.effort; do not end the base URL with /v1/.",
+    "cot_summary": "qwen4-max only: summary + encrypted full thinking; pass enable_thinking=true and preserve_thinking=true and replay the ciphertext unchanged.",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking ; qwen-api-via-openai-chat-completions ; qwen-function-calling ; qwen-structured-output (checked 2026-12-19)"
+  },
+  "error_codes": [
+    {"http": 400, "code": "InvalidParameter", "meaning": "Bad parameter value: thinking-only model with enable_thinking=false, stream-only (some open-source) thinking model called with stream=False, thinking_budget out of range, incremental_output missing for thinking model, temperature outside [0,2), top_p outside (0,1], n outside [1,4], tool message ordering.", "fix": "Read the message text; for stream-only models set stream=True (commercial hybrid models also accept non-streaming thinking)."},
+    {"http": 400, "code": "InvalidParameter.NotSupportEnableThinking", "meaning": "enable_thinking sent to a model without a thinking switch (or false sent to a thinking-only model).", "fix": "Remove enable_thinking or choose a hybrid model."},
+    {"http": 400, "code": "invalid_request_error", "meaning": "Malformed request, e.g. missing model, or json_object requested without the word JSON in the prompt.", "fix": "Check body; add 'JSON' to the prompt."},
+    {"http": 400, "code": "context_length_exceeded", "meaning": "Input + max output exceeds the context window.", "fix": "Trim history/documents; lower max_completion_tokens."},
+    {"http": 400, "code": "data_inspection_failed", "meaning": "Content moderation blocked the input or output (also for input images).", "fix": "Change the content; do not blind-retry."},
+    {"http": 400, "code": "image_size_exceeded / invalid_image_url", "meaning": "Image too large or not downloadable (needs Content-Length/Content-Type, public URL).", "fix": "Resize, use Base64 or a public URL."},
+    {"http": 401, "code": "InvalidApiKey", "meaning": "Wrong/missing key (e.g. os.getenv('sk-xxx')), key and region/endpoint mismatch, or sk-sp- plan key on a normal base URL.", "fix": "Create the key in the same region as the base URL; read it from DASHSCOPE_API_KEY."},
+    {"http": 403, "code": "AccessDenied / Model.AccessDenied / Workspace.AccessDenied", "meaning": "Not authorized for the model/workspace, or the model was retired.", "fix": "Grant access in the console; pick a current model."},
+    {"http": 403, "code": "Arrearage", "meaning": "Account overdue / insufficient balance.", "fix": "Top up the account."},
+    {"http": 403, "code": "AllocationQuota.FreeTierOnly", "meaning": "'Free Quota Only' mode is on and that model's free quota is exhausted (or expired).", "fix": "Waiting does not help: free quota is never reissued or extended and a new account gets none. Turn the mode off for that model (effect is delayed) and accept pay-as-you-go at the model's per-token price, or use another model that still has quota (no automatic switching)."},
+    {"http": 403, "code": "BudgetLimitExceeded", "meaning": "Spending limit reached.", "fix": "Raise the budget."},
+    {"http": 404, "code": "model_not_found", "meaning": "Typo, model not offered in this region, model not activated, or retired.", "fix": "Check the id spelling and the region model list."},
+    {"http": 404, "code": "model_not_supported", "meaning": "Model not supported on this API surface (e.g. gte-rerank-v2 on the OpenAI-compatible rerank path).", "fix": "Use the DashScope native endpoint."},
+    {"http": 429, "code": "Throttling.RateQuota / limit_requests", "meaning": "'Requests rate limit exceeded' - RPM exceeded.", "fix": "Backoff + jitter; smooth traffic; request quota increase."},
+    {"http": 429, "code": "Throttling.AllocationQuota / insufficient_quota", "meaning": "'Allocated quota exceeded' - TPM (tokens per minute) exceeded.", "fix": "Reduce tokens/minute or request quota."},
+    {"http": 429, "code": "Throttling.BurstRate / limit_burst_rate", "meaning": "'Request rate increased too quickly' - burst control.", "fix": "Ramp up gradually."},
+    {"http": 429, "code": "Throttling.ResourceExhausted / ServiceOverloaded", "meaning": "'Too many requests' - platform load; not billed.", "fix": "Retry later with backoff; use a fallback model."},
+    {"http": 429, "code": "Throttling.Concurrency / rate_limit_exceeded", "meaning": "'Running requests reach the limit' - concurrency cap.", "fix": "Limit concurrent calls."},
+    {"http": 500, "code": "cuda_error / not_implemented", "meaning": "Internal model-service exception, or a capability the service does not implement yet.", "fix": "Retry later; for not_implemented adjust the request per the model docs."},
+    {"http": 502, "code": "internal_error.data_inspection", "meaning": "Output content-moderation service unavailable or failed.", "fix": "Retry later."},
+    {"http": 503, "code": "ServiceUnavailable / service_unavailable", "meaning": "Server shutting down/scaling, or 'Too many requests... throttled due to system capacity limits'.", "fix": "Retry with exponential backoff."},
+    {"http": 504, "code": "timeout.data_inspection", "meaning": "Output moderation timed out (exceeded the client-configured wait).", "fix": "Retry later; use streaming and the workspace domain (3600 s timeout) for long generations."}
+  ],
+  "rate_limits": {
+    "scope": "Per model, aggregated at the primary-account level (all RAM users, workspaces and API keys share the quota). Limits are RPM and TPM (input+output tokens); service may enforce RPS=RPM/60 and TPS=TPM/60 bursts.",
+    "workspace_vs_legacy": "Workspace and legacy domains are both aggregated by account per model; trial domain RPM 1000.",
+    "singapore_international": {
+      "qwen4-max": "dynamic TPM 5M / 10M / 20M for monthly spend <=8k / 8k-140k / >140k USD",
+      "qwen4-35b-a3b": "dynamic TPM 5M / 10M / 20M",
+      "qwen3.8-max": "dynamic TPM 2M / 5M / 10M",
+      "qwen3.8-flash": "dynamic TPM 2.5M / 5M / 10M",
+      "qwen3.8-omni-flash": "dynamic TPM 2M / 5M / 10M",
+      "qwen3.8-2.4t-a95b": "TPM 5M",
+      "qwen3.7-max": "600 RPM / 1M TPM (snapshots 60 RPM)",
+      "qwen3.7-plus": "15,000 RPM / 5M TPM (snapshot qwen3.7-plus-2026-05-26: 60 RPM / 1M TPM)",
+      "qwen3.7-flash": "15,000 RPM / 5M TPM",
+      "qwen3.6/3.5 plus/flash": "15,000 RPM / 5M TPM (HK qwen3.5-flash 30,000 / 10M; dated snapshots 600 or 60 RPM)",
+      "qwen-plus": "600 RPM / 1M TPM (dated snapshot 60 RPM / 100k TPM class)",
+      "qwen-flash": "600 RPM / 5M TPM",
+      "qwen3-coder-flash": "600 RPM / 5M TPM",
+      "qwen3-vl-plus": "1,200 RPM / 1M TPM",
+      "qwen-vl-ocr": "60,000 RPM / 30M TPM",
+      "qwen3.7-text-embedding": "2,000 RPM / 1M TPM",
+      "text-embedding-v4": "1,800 RPM / 1M TPM",
+      "text-embedding-v3": "6,000 RPM / 24M TPM",
+      "qwen3-rerank": "5,400 RPM"
+    },
+    "global_scope": "qwen4-max Global: 30,000 RPM / 5M TPM (Tokyo/HK rows); Virginia 15,000 RPM / 3M TPM.",
+    "key_rule": "Dated snapshots have far lower limits than the stable alias - code should use the alias.",
+    "mitigations": ["exponential backoff with jitter on 429/5xx", "smooth the request rate / bounded concurrency", "fallback model (e.g. qwen3.7-plus -> qwen3.8-flash)", "prefer stable aliases over snapshots", "request a quota increase", "Batch API is exempt from rate limits"],
+    "free_quota": "Per-model quota, typically 1M tokens (some models such as qwen3-coder-flash have none - check the console Free quota page), 90 days after activation, Singapore only, real-time inference only (not batch / fine-tuning), never reissued/extended, account + RAM users share it. 'Free Quota Only' (default off) returns 403 AllocationQuota.FreeTierOnly after exhaustion, but the docs warn that a setting-change delay can still incur charges, it cannot be enabled on already exhausted models, and it is not recommended for production (new-free-quota, checked 2026-12-19).",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/rate-limit ; new-free-quota (checked 2026-12-19)"
+  },
+  "task_cost_usd": {
+    "assumption": "1,000 input tokens + 500 output tokens, no thinking, no cache, Singapore International list price",
+    "qwen3.7-flash": 0.000095,
+    "qwen-flash": 0.00025,
+    "qwen4-35b-a3b": 0.00024,
+    "qwen3.8-flash": 0.000385,
+    "qwen3.8-27b": 0.002,
+    "qwen-plus": 0.001,
+    "qwen3.7-plus": 0.0012,
+    "qwen3-coder-flash": 0.00105,
+    "qwen4-max": 0.00375,
+    "qwen3.8-max": 0.005,
+    "qwen3.7-max": 0.00625,
+    "qwen-vl-ocr": 0.00015,
+    "text-embedding-v4_1000_tokens": 0.00007,
+    "qwen3-rerank_20_docs_x_200_tokens_query_50": 0.0005,
+    "thinking_example_3000_thinking_tokens": {"qwen3.7-plus": 0.006, "qwen4-max": 0.01725, "qwen3.8-flash": 0.001795}
+  },
+  "recommended_defaults": {
+    "chat": "qwen3.7-plus",
+    "cheap": "qwen3.8-flash",
+    "reasoning": "qwen4-max",
+    "coder": "qwen3-coder-flash",
+    "vision": "qwen3.7-plus",
+    "ocr": "qwen-vl-ocr",
+    "embedding": "text-embedding-v4",
+    "embedding_alt_newer": "qwen3.7-text-embedding",
+    "rerank": "qwen3-rerank",
+    "region": "ap-southeast-1 (Singapore)",
+    "rationale": "chat/vision = the docs' own default (balanced), large 1M context, 15,000 RPM; cheap = docs 'cost first' with tiny price (qwen3.7-flash is cheaper for <=32K prompts but has 64k output); reasoning = flagship with hybrid thinking and effort control; coder = qwen3-coder-flash is the only coder id left in the pricing table, but the docs recommend a general model, so labs may simply use qwen3.7-plus; embedding = text-embedding-v4 chosen for the broadest docs coverage, availability in Beijing/HK too and Korean support, while qwen3.7-text-embedding is the docs' newest recommendation at the same $0.07 (both 1024 dims by default - a lab can switch by changing one env var and re-indexing); rerank = qwen3-rerank (only rerank id with Singapore price and OpenAI-compatible path).",
+    "env_overrides": "Code should read model ids from env (QWEN_CHAT_MODEL, QWEN_CHEAP_MODEL, QWEN_REASONING_MODEL, QWEN_EMBED_MODEL, QWEN_RERANK_MODEL) so that readers can swap after retirements."
+  },
+  "known_conflicts": [
+    "qwen3.5 open models: context 256k on one page vs 32k/8k in the text-generation table; verify before use.",
+    "qwen4-max max output: official 131,072 (non-thinking) / 262,144 (thinking+output) vs a third-party site's 393K - official figures used.",
+    "json_schema support: per-model table says Supported for qwen3.7+/qwen4/qwen3.8; the structured-output comparison table says only selected qwen-plus.",
+    "Embedding recommendation: embedding page (Nov 10) ranks qwen3.7-text-embedding first; embedding-rerank guide (Nov 2) still recommends text-embedding-v4.",
+    "Domain: docs recommend workspace domain; batch/get-key pages still show dashscope-intl URLs.",
+    "qwen3.7-plus: the pricing table shows ORIGINAL prices ($0.4/$1.6) with a separate 'limited-time 20% discount' label (reference only, actual discount follows the bill).",
+    "Virginia: base-url / usa-virginia-global pages still list dashscope-us.aliyuncs.com while the regions page says the US DashScope domain is Not supported; the lab requires a workspace host or full base URL for QWEN_REGION=us.",
+    "qwen3-rerank per-document token limit: rerank page 32,768 vs text-rerank-api page 4,000 (the lab uses the stricter 4,000)."
+  ]
+}

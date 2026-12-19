@@ -1,0 +1,34 @@
+{
+  "checked_on": "2026-12-19",
+  "source": "research/R2_facts.json (Model Studio model-pricing + rate-limit + context-cache + batch pages), Singapore International, real-time inference, USD per 1M tokens. A copy, so that chapter 12 stays offline.",
+  "note": "Tier = the request's INPUT token count picks the row for the whole request. qwen3.7-plus is shown with a limited-time 20% discount on the price page, so the real price may rise.",
+  "models": {
+    "qwen4-max":     {"tiers": [{"max_input": 1000000, "in": 1.5, "out": 4.5}]},
+    "qwen3.8-max":   {"tiers": [{"max_input": 1000000, "in": 2.0, "out": 6.0}]},
+    "qwen3.7-max":   {"tiers": [{"max_input": 1000000, "in": 2.5, "out": 7.5}]},
+    "qwen3.7-plus":  {"tiers": [{"max_input": 256000, "in": 0.4, "out": 1.6}, {"max_input": 1000000, "in": 1.2, "out": 4.8}]},
+    "qwen3.8-flash": {"tiers": [{"max_input": 1000000, "in": 0.15, "out": 0.47}]},
+    "qwen3.7-flash": {"tiers": [{"max_input": 32000, "in": 0.03, "out": 0.13}, {"max_input": 256000, "in": 0.1, "out": 0.4}, {"max_input": 1000000, "in": 0.2, "out": 0.8}]},
+    "text-embedding-v4": {"tiers": [{"max_input": 8192, "in": 0.07, "out": 0.0}]}
+  },
+  "cache": {
+    "implicit_hit": 0.20,
+    "explicit_create": 1.25,
+    "explicit_hit": 0.10,
+    "explicit_ttl_minutes": 5,
+    "min_tokens": 1024,
+    "batch": 0.50,
+    "ratio_unconfirmed_models": ["qwen4-max", "qwen3.8-max", "qwen3.8-flash", "qwen3.8-2.4t-a95b"],
+    "note": "Cache and batch discounts do not stack. The listed models use different ratios (region dependent) - check the price page; the code prices them without a cache discount (upper bound)."
+  },
+  "rate_limits": {
+    "qwen3.7-plus":  {"rpm": 15000, "tpm": 5000000},
+    "qwen3.7-flash": {"rpm": 15000, "tpm": 5000000},
+    "qwen3.7-max":   {"rpm": 600, "tpm": 1000000},
+    "qwen-plus":     {"rpm": 600, "tpm": 1000000},
+    "qwen-flash":    {"rpm": 600, "tpm": 5000000},
+    "qwen3.8-flash": {"rpm": null, "tpm": 2500000},
+    "qwen4-max":     {"rpm": null, "tpm": 5000000}
+  },
+  "rate_limit_note": "Per model, per main account (all keys and workspaces share). null = RPM not confirmed for Singapore. qwen4-max / qwen3.8-flash TPM depends on monthly spend tier (lowest tier shown)."
+}

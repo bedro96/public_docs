@@ -1,0 +1,25 @@
+{"id": "q01", "question": "연차휴가는 며칠 전까지 신청해야 하나요?", "source": "01_취업규칙_휴가.md", "key_phrase": "사용 희망일 3영업일 전까지", "answerable": true, "kind": "fact"}
+{"id": "q02", "question": "입사 첫 해에는 연차가 최대 며칠까지 생기나요?", "source": "01_취업규칙_휴가.md", "key_phrase": "첫 해에 발생하는 연차는 최대 11일", "also_ok": [{"source": "07_신입사원_온보딩_가이드.md", "key_phrase": "첫 해 최대 11일입니다"}], "answerable": true, "kind": "overlap"}
+{"id": "q03", "question": "쓰지 않은 연차를 다음 해로 넘길 수 있나요? 한도와 기한이 궁금합니다.", "source": "01_취업규칙_휴가.md", "key_phrase": "최대 5일까지 다음 해 3월 31일까지 이월", "answerable": true, "kind": "number"}
+{"id": "q04", "question": "회사 요청 때문에 연차를 못 썼는데 소멸되나요?", "source": "01_취업규칙_휴가.md", "key_phrase": "미사용 연차수당으로 지급", "answerable": true, "kind": "exception"}
+{"id": "q05", "question": "유급 병가는 일 년에 며칠까지 쓸 수 있나요?", "source": "01_취업규칙_휴가.md", "key_phrase": "연간 최대 10일의 유급 병가", "answerable": true, "kind": "number"}
+{"id": "q06", "question": "배우자가 출산하면 경조휴가를 며칠 받나요?", "source": "01_취업규칙_휴가.md", "key_phrase": "배우자 출산은 20일", "answerable": true, "kind": "number"}
+{"id": "q07", "question": "서울로 출장 가면 1박 숙박비 한도가 얼마예요?", "source": "02_출장_경비_규정.md", "key_phrase": "서울과 6대 광역시가 12만원", "answerable": true, "kind": "number"}
+{"id": "q08", "question": "출장 경비는 돌아온 뒤 언제까지 정산해야 하나요?", "source": "02_출장_경비_규정.md", "key_phrase": "7영업일 이내에 경비 시스템에", "answerable": true, "kind": "stale"}
+{"id": "q09", "question": "직원이 해외 출장에서 비즈니스석을 탈 수 있는 경우가 있나요?", "source": "02_출장_경비_규정.md", "key_phrase": "부사장이 승인하면 직원도 비즈니스석", "answerable": true, "kind": "exception"}
+{"id": "q10", "question": "비밀번호는 최소 몇 자 이상이어야 하나요?", "source": "03_정보보안_수칙.md", "key_phrase": "12자 이상으로 만들고", "answerable": true, "kind": "near_duplicate"}
+{"id": "q11", "question": "개인 USB를 사내 PC에 꽂아도 되나요?", "source": "03_정보보안_수칙.md", "key_phrase": "개인 USB는 어떤 경우에도", "answerable": true, "kind": "near_duplicate"}
+{"id": "q12", "question": "보안 사고를 알게 되면 얼마 안에 신고해야 하나요?", "source": "03_정보보안_수칙.md", "key_phrase": "늦어도 1시간 이내에", "answerable": true, "kind": "near_duplicate"}
+{"id": "q13", "question": "업무 중에 외부 생성형 AI에 고객 정보를 입력해도 되나요?", "source": "03_정보보안_수칙.md", "key_phrase": "외부 생성형 AI 서비스에 고객 정보나 소스 코드를 입력하는 것도 금지", "answerable": true, "kind": "fact"}
+{"id": "q14", "question": "맑음 프로 복합 필터는 얼마나 자주 교체하나요?", "source": "04_제품매뉴얼_스마트공기청정기.md", "key_phrase": "약 12개월마다 교체", "also_ok": [{"source": "05_FAQ.md", "key_phrase": "보통 12개월마다 교체"}], "answerable": true, "kind": "overlap"}
+{"id": "q15", "question": "공기청정기에 E2가 뜨는데 무슨 뜻이고 어떻게 해야 하나요?", "source": "04_제품매뉴얼_스마트공기청정기.md", "key_phrase": "E2: 먼지 센서가 오염되었습니다", "answerable": true, "kind": "fact"}
+{"id": "q16", "question": "맑음 프로가 5GHz 와이파이에도 연결되나요?", "source": "04_제품매뉴얼_스마트공기청정기.md", "key_phrase": "5GHz 와이파이에는 연결되지 않습니다", "also_ok": [{"source": "05_FAQ.md", "key_phrase": "5GHz로만 설정되어 있으면 연결할 수 없습니다"}], "answerable": true, "kind": "overlap"}
+{"id": "q17", "question": "2026년 10월에 구매한 공기청정기의 무상 보증 기간은 얼마인가요?", "source": "06_반품_AS_정책.md", "key_phrase": "본체 2년, 팬 모터 5년", "answerable": true, "kind": "stale"}
+{"id": "q18", "question": "단순 변심으로 반품하면 배송비는 누가 부담하나요?", "source": "06_반품_AS_정책.md", "key_phrase": "왕복 6,000원을 고객이 부담", "answerable": true, "kind": "exception"}
+{"id": "q19", "question": "복지포인트는 언제까지 사용해야 하나요?", "source": "08_복리후생_안내.pdf", "key_phrase": "12월 15일까지", "answerable": true, "kind": "number"}
+{"id": "q20", "question": "송년회 참석 신청은 언제까지 해야 하나요?", "source": "09_행사_공지.txt", "key_phrase": "12월 11일(금)까지", "answerable": true, "kind": "number"}
+{"id": "q21", "question": "인사평가에서 S 등급은 전체의 몇 퍼센트인가요?", "source": "10_인사평가_운영지침_관리자용.md", "key_phrase": "S 10%", "answerable": true, "kind": "access"}
+{"id": "q22", "question": "맑음 프로를 렌탈하면 월 요금이 얼마인가요?", "source": "05_FAQ.md", "key_phrase": "렌탈 서비스는 제공하지 않으며", "answerable": true, "kind": "negative_fact"}
+{"id": "q23", "question": "한빛전자의 올해 영업이익은 얼마였나요?", "source": null, "key_phrase": null, "answerable": false, "kind": "no_answer"}
+{"id": "q24", "question": "맑음 프로의 에어프라이어 모드는 어떻게 쓰나요?", "source": null, "key_phrase": null, "answerable": false, "kind": "no_answer"}
+{"id": "q25", "question": "재택근무는 일주일에 며칠까지 할 수 있나요?", "source": null, "key_phrase": null, "answerable": false, "kind": "no_answer"}

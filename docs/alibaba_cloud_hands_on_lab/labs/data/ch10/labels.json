@@ -1,0 +1,63 @@
+{
+  "_note": "Fictional documents. gold = normalised truth; raw = how the value is written in the document; anchors = text whose line is the evidence quote. The business registration numbers all start with 999 and pass the checksum.",
+  "contract_01": {"doc_type": "contract", "file": "contract_01.txt", "fields": {
+    "title": {"value": "달빛상점 모바일 앱 리뉴얼 개발", "raw": "달빛상점 모바일 앱 리뉴얼 개발", "anchors": ["용역명"]},
+    "client_name": {"value": "달빛소프트 주식회사", "raw": "달빛소프트 주식회사", "anchors": ["발주자", "갑: 달빛소프트"]},
+    "client_brn": {"value": "999-81-00015", "raw": "999-81-00015", "anchors": ["발주자"]},
+    "contractor_name": {"value": "한결데이터 주식회사", "raw": "한결데이터 주식회사", "anchors": ["수급자", "을: 한결데이터"]},
+    "contractor_brn": {"value": "999-81-00029", "raw": "999-81-00029", "anchors": ["수급자"]},
+    "signed_on": {"value": "2026-03-04", "raw": "2026년 3월 4일", "anchors": ["계약체결일"]},
+    "start_on": {"value": "2026-03-10", "raw": "2026년 3월 10일", "anchors": ["제2조"]},
+    "end_on": {"value": "2026-08-31", "raw": "2026년 8월 31일", "anchors": ["제2조"]},
+    "total_krw": {"value": 128000000, "raw": "일금 일억 이천팔백만 원정", "anchors": ["제3조"]}}},
+  "contract_02": {"doc_type": "contract", "file": "contract_02.txt", "fields": {
+    "title": {"value": "물류 관리 시스템 연간 유지보수", "raw": "물류 관리 시스템 연간 유지보수", "anchors": ["계약명"]},
+    "client_name": {"value": "보람물류 주식회사", "raw": "보람물류 주식회사", "anchors": ["갑 :", "갑 보람물류"]},
+    "client_brn": {"value": "999-82-00045", "raw": "999-82-00045", "anchors": ["갑 :"]},
+    "contractor_name": {"value": "새벽디자인 주식회사", "raw": "새벽디자인 주식회사", "anchors": ["을 :", "을 새벽디자인"]},
+    "contractor_brn": {"value": "999-82-00031", "raw": "999-82-00031", "anchors": ["을 :"]},
+    "signed_on": {"value": "2026-03-20", "raw": "2026년 3월 20일", "anchors": ["2026년 3월 20일"]},
+    "start_on": {"value": "2026-04-01", "raw": "2026년 4월 1일", "anchors": ["제2조"]},
+    "end_on": {"value": "2027-03-31", "raw": "2027. 3. 31.", "anchors": ["제2조"]},
+    "total_krw": {"value": 350000000, "raw": "3억 5천만 원", "anchors": ["제3조"]}}},
+  "contract_03": {"doc_type": "contract", "file": "contract_03.txt", "fields": {
+    "title": {"value": "인쇄 공정 디지털 전환 컨설팅", "raw": "인쇄 공정 디지털 전환 컨설팅", "anchors": ["용역명"]},
+    "client_name": {"value": "누리인쇄 주식회사", "raw": "누리인쇄 주식회사", "anchors": ["발주자(갑)", "갑 누리인쇄"]},
+    "client_brn": {"value": "999-83-00061", "raw": "999-83-00061", "anchors": ["발주자(갑)"]},
+    "contractor_name": {"value": "해솔컨설팅 주식회사", "raw": "해솔컨설팅 주식회사", "anchors": ["수행자(을)", "을 해솔컨설팅"]},
+    "contractor_brn": {"value": "999-83-00057", "raw": "999-83-00057", "anchors": ["수행자(을)"]},
+    "signed_on": {"value": "2026-04-22", "raw": "2026년 4월 22일", "anchors": ["2026년 4월 22일"]},
+    "start_on": {"value": "2026-05-01", "raw": "2026년 5월 1일", "anchors": ["제2조"]},
+    "end_on": {"value": "2026-07-31", "raw": "2026년 7월 31일", "anchors": ["제2조"]},
+    "total_krw": {"value": 45000000, "raw": "4,500만원", "anchors": ["제3조"]}}},
+  "bizreg_01": {"doc_type": "bizreg", "file": "bizreg_01.txt", "fields": {
+    "company_name": {"value": "달빛소프트 주식회사", "raw": "달빛소프트 주식회사", "anchors": ["법인명"]},
+    "brn": {"value": "999-81-00015", "raw": "999-81-00015", "anchors": ["등록번호 : 999-81"]},
+    "representative": {"value": "윤도현", "raw": "윤도현", "anchors": ["대 표 자"]},
+    "opened_on": {"value": "2019-07-01", "raw": "2019년 7월 1일", "anchors": ["개 업 연 월 일"]},
+    "address": {"value": "서울특별시 성동구 왕십리로 115, 7층", "raw": "서울특별시 성동구 왕십리로 115, 7층", "anchors": ["사업장 소재지"]}}},
+  "bizreg_02": {"doc_type": "bizreg", "file": "bizreg_02.txt", "fields": {
+    "company_name": {"value": "새벽디자인", "raw": "새벽디자인", "anchors": ["상 호"]},
+    "brn": {"value": "999-82-00031", "raw": "999-82-00031", "anchors": ["등록번호 : 999-82"]},
+    "representative": {"value": "최가온", "raw": "최가온", "anchors": ["성 명"]},
+    "opened_on": {"value": "2021-11-03", "raw": "2021년 11월 3일", "anchors": ["개 업 연 월 일"]},
+    "address": {"value": "경기도 성남시 분당구 판교역로 235, 에이동 1203호", "raw": "경기도 성남시 분당구 판교역로 235, 에이동 1203호", "anchors": ["사업장 소재지"]}}},
+  "quote_01": {"doc_type": "quote", "file": "quote_01.txt", "fields": {
+    "supplier_name": {"value": "한결데이터 주식회사", "raw": "한결데이터 주식회사", "anchors": ["공급자"]},
+    "supplier_brn": {"value": "999-81-00029", "raw": "999-81-00029", "anchors": ["공급자"]},
+    "issued_on": {"value": "2026-11-05", "raw": "2026년 11월 5일", "anchors": ["견적일자"]},
+    "valid_until": {"value": "2026-12-05", "raw": "2026년 12월 5일", "anchors": ["유효기간"]},
+    "total_krw": {"value": 4400000, "raw": "4,400,000원", "anchors": ["합계금액"]}}},
+  "quote_02": {"doc_type": "quote", "file": "quote_02.txt", "fields": {
+    "supplier_name": {"value": "새벽디자인", "raw": "새벽디자인", "anchors": ["공급자 상호"]},
+    "supplier_brn": {"value": "999-82-00031", "raw": "999-82-00031", "anchors": ["공급자 상호"]},
+    "issued_on": {"value": "2026-10-14", "raw": "2026. 10. 14.", "anchors": ["작성일"]},
+    "valid_until": {"value": "2026-11-13", "raw": "2026년 11월 13일", "anchors": ["견적 유효기간"]},
+    "total_krw": {"value": 121000000, "raw": "1억 2천 1백만 원", "anchors": ["총 견적금액"]}}},
+  "quote_03": {"doc_type": "quote", "file": "quote_03.txt", "fields": {
+    "supplier_name": {"value": "해솔컨설팅 주식회사", "raw": "해솔컨설팅 주식회사", "anchors": ["공급하는자"]},
+    "supplier_brn": {"value": "999-83-00057", "raw": "999-83-00057", "anchors": ["공급하는자"]},
+    "issued_on": {"value": "2026-12-01", "raw": "2026-12-01", "anchors": ["일자:"]},
+    "valid_until": {"value": "2026-12-31", "raw": "2026-12-31", "anchors": ["견적 유효기한"]},
+    "total_krw": {"value": 8250000, "raw": "₩ 8,250,000", "anchors": ["총액"]}}}
+}
