@@ -1,0 +1,9 @@
+{
+  "name": "vite-vs-next-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared benchmark harness for the Bookshelf validation apps",
+  "scripts": { "bench": "node bench.mjs" },
+  "dependencies": { "playwright-core": "1.66.1" }
+}

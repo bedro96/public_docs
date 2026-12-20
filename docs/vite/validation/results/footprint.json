@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-20",
+  "note": "node_modules size via du -sm; installedPackages via `npm ls --all --parseable` (excludes root); lockfilePackages counts every entry in package-lock.json including optional per-platform binaries that were not installed on linux-x64. Measured on a heavily loaded 2-CPU VM; sizes are load-independent. Node v24.22.3, npm 11.19.1.",
+  "apps": {
+    "vite-spa":            { "nodeModulesMB": 93,  "installedPackages": 32,  "lockfilePackages": 59,  "directDependencies": 12, "buildOutputKB": 400,  "buildOutputDir": "dist" },
+    "vite-ssr":            { "nodeModulesMB": 88,  "installedPackages": 102, "lockfilePackages": 129, "directDependencies": 11, "buildOutputKB": 380,  "buildOutputDir": "dist (client + server)" },
+    "vite-rr7":            { "nodeModulesMB": 115, "installedPackages": 167, "lockfilePackages": 194, "directDependencies": 12, "buildOutputKB": 456,  "buildOutputDir": "build (client + server)", "frameworkVersion": "react-router 8.5.5" },
+    "vite-tanstack-start": { "nodeModulesMB": 141, "installedPackages": 114, "lockfilePackages": 141, "directDependencies": 10, "buildOutputKB": 568,  "buildOutputDir": "dist (client + server)" },
+    "vite-rsc":            { "nodeModulesMB": 79,  "installedPackages": 38,  "lockfilePackages": 65,  "directDependencies": 10, "buildOutputKB": 2056, "buildOutputDir": "dist (rsc + ssr + client)" },
+    "checks":              { "nodeModulesMB": 41,  "installedPackages": 15,  "lockfilePackages": 42,  "directDependencies": 1,  "buildOutputKB": null, "buildOutputDir": null }
+  },
+  "nextjs16-app": "see results/nextjs16.json (owned by the Next.js validation agent)"
+}

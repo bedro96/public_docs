@@ -1,0 +1,26 @@
+== production server
+-- GET /about (head of HTML)
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookshelf (Vite SSR)</title>
+    <script type="module" crossorigin src="/assets/index-CZbbH8_Z.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DN3da0JZ.css">
+  </head>
+  <body>
+    <div id="root"><link rel="preload" as="image" href="/as
+-- GET /admin (no cookie)
+HTTP/1.1 302 Found
+location: /login
+-- GET /books/999
+404
+-- GET /api/books (count)
+12 books
+-- streaming /books/3
+status 200  transfer-encoding: chunked  content-type: text/html; charset=utf-8
+chunk 1: +134 ms, 2522 B, starts: "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <m"
+chunk 2: +275 ms, 1006 B, starts: "<div hidden id=\"S:0\"><ul data-testid=\"related\"><"
+chunk 3: +276 ms, 25 B, starts: "</div>\n  </body>\n</html>\n"
+end: +289 ms

@@ -1,0 +1,27 @@
+{
+  "name": "bookshelf-nextjs16",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bookshelf: canonical sample app implemented with Next.js 16.4 (App Router, Cache Components, proxy.ts)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

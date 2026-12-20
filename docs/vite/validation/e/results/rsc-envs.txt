@@ -1,0 +1,4 @@
+== dev environments (middlewareMode)
+rsc: consumer=server runnable=true
+ssr: consumer=server runnable=true
+client: consumer=client runnable=false

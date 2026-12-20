@@ -1,0 +1,211 @@
+===== vite =====
+$ (root) --help
+vite/8.4.4
+
+Usage:
+  $ vite [root]
+
+Commands:
+  [root]           start dev server
+  build [root]     build for production
+  optimize [root]  pre-bundle dependencies (deprecated, the pre-bundle process runs automatically and does not need to be called)
+  preview [root]   locally preview production build
+
+For more info, run any command with the `--help` flag:
+  $ vite --help
+  $ vite build --help
+  $ vite optimize --help
+  $ vite preview --help
+
+Options:
+  --host [host]            [string] specify hostname 
+  --port <port>            [number] specify port 
+  --open [path]            [boolean | string] open browser on startup 
+  --cors                   [boolean] enable CORS 
+  --strictPort             [boolean] exit if specified port is already in use 
+  --force                  [boolean] force the optimizer to ignore the cache and re-bundle 
+  --experimentalBundle     [boolean] use experimental full bundle mode (this is highly experimental) 
+  -c, --config <file>      [string] use specified config file 
+  --base <path>            [string] public base path (default: /) 
+  -l, --logLevel <level>   [string] info | warn | error | silent 
+  --clearScreen            [boolean] allow/disable clear screen when logging 
+  --configLoader <loader>  [string] use 'bundle' to bundle the config with Rolldown, or 'native' to load using the native runtime (default: bundle) 
+  --profile [name]         [boolean | string] start built-in Node.js inspector 
+  -d, --debug [feat]       [string | boolean] show debug logs 
+  -f, --filter <filter>    [string] filter debug logs 
+  -m, --mode <mode>        [string] set env mode 
+  --bypass-lock            [boolean] disable process locks 
+  -h, --help               Display this message 
+  -v, --version            Display version number 
+
+===== vite build =====
+$ build --help
+vite/8.4.4
+
+Usage:
+  $ vite build [root]
+
+Options:
+  --target <target>             [string] transpile target (default: 'baseline-widely-available') 
+  --outDir <dir>                [string] output directory (default: dist) 
+  --assetsDir <dir>             [string] directory under outDir to place assets in (default: assets) 
+  --assetsInlineLimit <number>  [number] static asset base64 inline threshold in bytes (default: 4096) 
+  --ssr [entry]                 [string] build specified entry for server-side rendering 
+  --sourcemap [output]          [boolean | "inline" | "hidden"] output source maps for build (default: false) 
+  --minify [minifier]           [boolean | "oxc" | "terser" | "esbuild"] enable/disable minification, or specify minifier to use (default: oxc) 
+  --manifest [name]             [boolean | string] emit build manifest json 
+  --ssrManifest [name]          [boolean | string] emit ssr manifest json 
+  --emptyOutDir                 [boolean] force empty outDir when it's outside of root 
+  -w, --watch                   [boolean] rebuilds when modules have changed on disk 
+  --app                         [boolean] same as `builder: {}` 
+  -c, --config <file>           [string] use specified config file 
+  --base <path>                 [string] public base path (default: /) 
+  -l, --logLevel <level>        [string] info | warn | error | silent 
+  --clearScreen                 [boolean] allow/disable clear screen when logging 
+  --configLoader <loader>       [string] use 'bundle' to bundle the config with Rolldown, or 'native' to load using the native runtime (default: bundle) 
+  --profile [name]              [boolean | string] start built-in Node.js inspector 
+  -d, --debug [feat]            [string | boolean] show debug logs 
+  -f, --filter <filter>         [string] filter debug logs 
+  -m, --mode <mode>             [string] set env mode 
+  --bypass-lock                 [boolean] disable process locks 
+  -h, --help                    Display this message 
+
+===== vite preview =====
+$ preview --help
+vite/8.4.4
+
+Usage:
+  $ vite preview [root]
+
+Options:
+  --host [host]            [string] specify hostname 
+  --port <port>            [number] specify port 
+  --strictPort             [boolean] exit if specified port is already in use 
+  --open [path]            [boolean | string] open browser on startup 
+  --outDir <dir>           [string] output directory (default: dist) 
+  -c, --config <file>      [string] use specified config file 
+  --base <path>            [string] public base path (default: /) 
+  -l, --logLevel <level>   [string] info | warn | error | silent 
+  --clearScreen            [boolean] allow/disable clear screen when logging 
+  --configLoader <loader>  [string] use 'bundle' to bundle the config with Rolldown, or 'native' to load using the native runtime (default: bundle) 
+  --profile [name]         [boolean | string] start built-in Node.js inspector 
+  -d, --debug [feat]       [string | boolean] show debug logs 
+  -f, --filter <filter>    [string] filter debug logs 
+  -m, --mode <mode>        [string] set env mode 
+  --bypass-lock            [boolean] disable process locks 
+  -h, --help               Display this message 
+
+===== next =====
+$ (root) --help
+Usage: next [options] [command]
+
+The Next.js CLI allows you to develop, build, start your application, and more.
+
+Options:
+  -v, --version                                        Outputs the Next.js version.
+  -h, --help                                           Displays this message.
+
+Commands:
+  build [directory] [options]                          Creates an optimized production build of your application. The output displays information about each route.
+  analyze [options] [command] [directory]              Analyze production bundle output with an interactive web ui. Does not produce an application build. Only compatible with Turbopack.
+  dev [directory] [options]                            Starts Next.js in development mode with hot-code reloading, error reporting, and more.
+  info [options]                                       Prints relevant details about the current system which can be used to report Next.js bugs.
+  start [directory] [options]                          Starts Next.js in production mode. The application should be compiled with `next build` first.
+  telemetry [options] [arg]                            Allows you to enable or disable Next.js' completely anonymous telemetry collection.
+  typegen [directory] [options]                        Generate TypeScript definitions for routes, pages, and layouts without running a full build.
+  upgrade [directory] [options]                        Upgrade Next.js apps to desired versions with a single command.
+  experimental-test [directory] [options]              Execute `next/experimental/testmode` tests using a specified test runner. The test runner defaults to 'playwright' if the `experimental.defaultTestRunner` configuration option or the `--test-runner` option are not set.
+  experimental-request-insights [directory] [options]  Inspect experimental Request Insights from a running Next.js dev server.
+  internal [options] [command]                         Internal debugging commands. Use with caution. Not covered by semver.
+
+===== next dev =====
+$ dev --help
+Usage: next dev [directory] [options]
+
+Starts Next.js in development mode with hot-code reloading, error reporting,
+and more.
+
+Arguments:
+  [directory]                              A directory on which to build the application. If no directory is provided, the current directory will be used.
+
+Options:
+  --inspect [[host:]port]                  Allows inspecting server-side code. See https://nextjs.org/docs/app/guides/debugging#server-side-code
+  --turbo                                  Starts development mode using Turbopack.
+  --turbopack                              Starts development mode using Turbopack.
+  --webpack                                Starts development mode using webpack.
+  -p, --port <port>                        Specify a port number on which to start the application. (default: 3000, env: PORT)
+  -H, --hostname <hostname>                Specify a hostname on which to start the application (default: 0.0.0.0).
+  --disable-source-maps                    Don't start the Dev server with `--enable-source-maps`. (default: false)
+  --experimental-https                     Starts the server with HTTPS and generates a self-signed certificate.
+  --experimental-https-key, <path>         Path to a HTTPS key file.
+  --experimental-https-cert, <path>        Path to a HTTPS certificate file.
+  --experimental-https-ca, <path>          Path to a HTTPS certificate authority file.
+  --no-server-fast-refresh                 Disable server-side Fast Refresh
+  --experimental-upload-trace, <traceUrl>  Reports a subset of the debugging trace to a remote HTTP URL. Includes sensitive data.
+  --experimental-next-config-strip-types   Use Node.js native TypeScript resolution for next.config.(ts|mts)
+  --experimental-cpu-prof                  Enable CPU profiling. Profiles are saved to .next-profiles/ on exit.
+  --internal-trace [level]                 Enable Turbopack tracing. "all" (default) enables turbo-tasks level tracing, "overview" enables overview tracing. (choices: "all", "overview", preset: "all")
+  -h, --help                               Displays this message.
+
+===== next build =====
+$ build --help
+Usage: next build [directory] [options]
+
+Creates an optimized production build of your application. The output displays
+information about each route.
+
+Arguments:
+  [directory]                              A directory on which to build the application. If no directory is provided, the current directory will be used.
+
+Options:
+  --analyze                                Analyze bundle output. Only compatible with Turbopack.
+  -d, --debug                              Enables a more verbose build output.
+  --debug-prerender                        Enables debug mode for prerendering. Not for production use!
+  --no-mangling                            Disables mangling.
+  --profile                                Enables production profiling for React.
+  --experimental-app-only                  Builds only App Router routes.
+  --turbo                                  Builds using Turbopack.
+  --turbopack                              Builds using Turbopack.
+  --webpack                                Builds using webpack.
+  --experimental-build-mode [mode]         Uses an experimental build mode. (choices: "compile", "generate", "generate-env", default: "default")
+  --experimental-debug-memory-usage        Enables memory profiling features to debug memory consumption.
+  --experimental-upload-trace, <traceUrl>  Reports a subset of the debugging trace to a remote HTTP URL. Includes sensitive data.
+  --experimental-next-config-strip-types   Use Node.js native TypeScript resolution for next.config.(ts|mts)
+  --debug-build-paths <patterns>           Comma-separated glob patterns or explicit paths for selective builds. Use "!" prefix to exclude. Examples: "app/*", "app/page.tsx", "app/**/page.tsx", "app/**,!app/[slug]/**"
+  --experimental-cpu-prof                  Enable CPU profiling. Profile is saved to .next-profiles/ on exit.
+  --internal-trace [level]                 Enable Turbopack tracing. "all" (default) enables turbo-tasks level tracing, "overview" enables overview tracing. (choices: "all", "overview", preset: "all")
+  -h, --help                               Displays this message.
+
+===== next start =====
+$ start --help
+Usage: next start [directory] [options]
+
+Starts Next.js in production mode. The application should be compiled with
+`next build` first.
+
+Arguments:
+  [directory]                             A directory on which to start the application. If no directory is provided, the current directory will be used.
+
+Options:
+  -p, --port <port>                       Specify a port number on which to start the application. (default: 3000, env: PORT)
+  -H, --hostname <hostname>               Specify a hostname on which to start the application (default: 0.0.0.0).
+  --inspect [[host:]port]                 Allows inspecting server-side code. See https://nextjs.org/docs/app/guides/debugging#server-side-code
+  --keepAliveTimeout <keepAliveTimeout>   Specify the maximum amount of milliseconds to wait before closing inactive connections.
+  --experimental-next-config-strip-types  Use Node.js native TypeScript resolution for next.config.(ts|mts)
+  --experimental-cpu-prof                 Enable CPU profiling. Profiles are saved to .next-profiles/ on exit.
+  -h, --help                              Displays this message.
+
+===== next typegen =====
+$ typegen --help
+Usage: next typegen [directory] [options]
+
+Generate TypeScript definitions for routes, pages, and layouts without running
+a full build.
+
+Arguments:
+  [directory] A directory on which to generate types. If no directory is
+              provided, the current directory will be used.
+
+Options:
+  --webpack   Use webpack when validating next.config.js
+  -h, --help  Displays this message.

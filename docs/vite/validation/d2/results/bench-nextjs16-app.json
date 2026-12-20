@@ -1,0 +1,276 @@
+{
+  "app": "nextjs16-app",
+  "startedAt": "2026-12-20T06:01:23.380Z",
+  "config": {
+    "dir": "../../nextjs16-app",
+    "port": 3210,
+    "devCmd": "npx next dev -p {port}",
+    "buildCmd": "npx next build",
+    "startCmd": "npx next start -p {port}",
+    "urls": {
+      "entry": "/",
+      "hmr": "/books/1"
+    },
+    "hmrFile": "components/LikeButton.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": [
+      ".next/dev"
+    ],
+    "cleanBuild": [
+      ".next"
+    ],
+    "outputDirs": [
+      ".next/static"
+    ]
+  },
+  "n": 3,
+  "maxLoad": 999,
+  "system": {
+    "capturedAt": "2026-12-20T06:01:23.381Z",
+    "cpuModel": "Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz",
+    "cpuCores": 2,
+    "ramGiB": 15.6,
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "os": "Linux 7.0.0-1020-azure (linux/x64)",
+    "distro": "Ubuntu 24.04.5 LTS",
+    "chrome": "Google Chrome 158.0.8127.88",
+    "playwrightCore": "1.66.1",
+    "loadavgAtCapture": [
+      5.51,
+      13.09,
+      18.95
+    ],
+    "packages": {
+      "next": "16.4.6",
+      "react": "19.2.9",
+      "react-dom": "19.2.9",
+      "@types/node": "24.19.5",
+      "@types/react": "19.2.18",
+      "@types/react-dom": "19.2.7",
+      "typescript": "5.9.3"
+    }
+  },
+  "install": {
+    "nodeModulesMiB": 368,
+    "lockfilePackages": 60,
+    "nodeModulesFiles": 10654
+  },
+  "definitions": {
+    "devListenMs": "spawn -> TCP port accepts connections (dev server process up)",
+    "devFirst200Ms": "spawn -> first HTTP 200 for urls.entry (dev server ready to serve '/'; includes any server-side compile Next does for it)",
+    "devFirstRequestMs": "duration of the first successful request for urls.entry",
+    "firstPageLoadMs": "fresh browser context, cold HTTP cache: page.goto(urls.entry) until the load event, right after devFirst200Ms (dev, cold tool caches). Includes client-side on-demand transforms for Vite",
+    "secondPageLoadMs": "same, second fresh context (warm server)",
+    "hmrMs": "file write -> new text visible in the open page (MutationObserver in page; epoch clock). hmrFirst = first edit of a session",
+    "buildWallMs": "wall time of buildCmd after removing cleanBuild dirs",
+    "startListenMs": "production server: spawn -> port open",
+    "startFirst200Ms": "production server: spawn -> first HTTP 200 for urls.entry",
+    "size": "files referenced by the HTML of urls.entry (script src, stylesheet, modulepreload, preload script/style), fetched with accept-encoding identity; gzip = zlib level 9; inline <script> bytes reported separately (Next inlines RSC payload)"
+  },
+  "runs": {
+    "dev": [
+      {
+        "rep": 1,
+        "load1Start": 5.51,
+        "devListenMs": 1411.4,
+        "devFirst200Ms": 9568.9,
+        "devFirstRequestMs": 8157.5,
+        "firstPageLoadMs": 1317.5,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1471.1,
+        "hmrSamples": [
+          {
+            "ms": 54.9,
+            "reloaded": false
+          },
+          {
+            "ms": 33.1,
+            "reloaded": false
+          },
+          {
+            "ms": 55.1,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 54.9,
+        "hmrMs": [
+          54.9,
+          33.1,
+          55.1
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 5.54
+      },
+      {
+        "rep": 2,
+        "load1Start": 5.54,
+        "devListenMs": 2869.6,
+        "devFirst200Ms": 12938.8,
+        "devFirstRequestMs": 10069.1,
+        "firstPageLoadMs": 2274.7,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 5481.7,
+        "hmrSamples": [
+          {
+            "ms": 64.1,
+            "reloaded": false
+          },
+          {
+            "ms": 34.2,
+            "reloaded": false
+          },
+          {
+            "ms": 53.4,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 64.1,
+        "hmrMs": [
+          64.1,
+          34.2,
+          53.4
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 6.32
+      },
+      {
+        "rep": 3,
+        "load1Start": 6.32,
+        "devListenMs": 2977.7,
+        "devFirst200Ms": 14303.4,
+        "devFirstRequestMs": 11325.7,
+        "firstPageLoadMs": 1343.9,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1919.7,
+        "hmrSamples": [
+          {
+            "ms": 46,
+            "reloaded": false
+          },
+          {
+            "ms": 24,
+            "reloaded": false
+          },
+          {
+            "ms": 23.7,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 46,
+        "hmrMs": [
+          46,
+          24,
+          23.7
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 5.72
+      }
+    ],
+    "build": [],
+    "start": []
+  },
+  "loadWarnings": [],
+  "summary": {
+    "devListenMs": {
+      "n": 3,
+      "median": 2869.6,
+      "min": 1411.4,
+      "max": 2977.7,
+      "samples": [
+        1411.4,
+        2869.6,
+        2977.7
+      ]
+    },
+    "devFirst200Ms": {
+      "n": 3,
+      "median": 12938.8,
+      "min": 9568.9,
+      "max": 14303.4,
+      "samples": [
+        9568.9,
+        12938.8,
+        14303.4
+      ]
+    },
+    "firstPageLoadMs": {
+      "n": 3,
+      "median": 1343.9,
+      "min": 1317.5,
+      "max": 2274.7,
+      "samples": [
+        1317.5,
+        2274.7,
+        1343.9
+      ]
+    },
+    "secondPageLoadMs": {
+      "n": 3,
+      "median": 1919.7,
+      "min": 1471.1,
+      "max": 5481.7,
+      "samples": [
+        1471.1,
+        5481.7,
+        1919.7
+      ]
+    },
+    "hmrFirstMs": {
+      "n": 3,
+      "median": 54.9,
+      "min": 46,
+      "max": 64.1,
+      "samples": [
+        54.9,
+        64.1,
+        46
+      ]
+    },
+    "hmrAllMs": {
+      "n": 9,
+      "median": 46,
+      "min": 23.7,
+      "max": 64.1,
+      "samples": [
+        54.9,
+        33.1,
+        55.1,
+        64.1,
+        34.2,
+        53.4,
+        46,
+        24,
+        23.7
+      ]
+    },
+    "buildWallMs": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": []
+    },
+    "startListenMs": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": []
+    },
+    "startFirst200Ms": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": []
+    },
+    "productionJsGzipBytes": null,
+    "productionJsRawBytes": null,
+    "productionCssGzipBytes": null,
+    "productionCssRawBytes": null,
+    "htmlInlineScriptBytes": null
+  },
+  "finishedAt": "2026-12-20T06:02:40.935Z",
+  "loadAtEnd": 5.72
+}

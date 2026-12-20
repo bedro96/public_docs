@@ -1,0 +1,54 @@
+
+--- GET /src/cover.svg?import  -> 200 text/javascript  (svg imported as module (default export = URL))
+export default "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%3e%3crect%20width='16'%20height='16'%20fill='%23646cff'/%3e%3c/svg%3e"
+
+--- GET /src/cover.svg?import&url  -> 200 text/javascript  (?url (browser form: ?import&url))
+export default "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%3e%3crect%20width='16'%20height='16'%20fill='%23646cff'/%3e%3c/svg%3e"
+
+--- GET /src/content/hello.md?raw  -> 200 text/markdown  (?raw)
+# hello
+First note on the shelf.
+
+--- GET /src/styles.css?inline  -> 200 text/javascript  (?inline css)
+export default "body {\n  font-family: system-ui, sans-serif;\n  background: white;\n}\n"
+
+--- GET /src/work.ts?worker  -> 200 text/javascript  (?worker wrapper)
+export default function WorkerWrapper(options) {
+	return new Worker("/src/work.ts?worker_file&type=module", {
+		type: "module",
+		name: options?.name
+	});
+}
+
+--- GET /src/App.module.css  -> 200 text/javascript  (CSS Module as JS (the module the browser imports))
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/App.module.css");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/home/azureuser/public_docs/docs/vite/validation/b/src/App.module.css"
+const __vite__css = "._shelf_9mxd7_1 {\n  display: grid;\n  gap: 8px;\n  color: rebeccapurple;\n}\n\n._row_9mxd7_7 {\n  padding: 4px 8px;\n  border: 1px solid #ccc;\n}\n"
+__vite__updateStyle(__vite__id, __vite__css)
+export const shelf = "_shelf_9mxd7_1";
+export const row = "_row_9mxd7_7";
+export default {
+	shelf: shelf,
+	row: row
+};
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))
+
+--- GET /src/App.module.css?direct  -> 200 text/css  (same CSS with ?direct (what <link> gets))
+._shelf_9mxd7_1 {
+  display: grid;
+  gap: 8px;
+  color: rebeccapurple;
+}
+._row_9mxd7_7 {
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+}
+
+--- GET /src/styles.css  -> 200 text/css  (plain CSS imported from <link>)
+body {
+  font-family: system-ui, sans-serif;
+  background: white;
+}
+
+--- import.meta.glob after import-analysis (src/App.tsx):
+const notes = /* #__PURE__ */ Object.assign({"./content/hello.md": () => import("/src/content/hello.md?import&raw").then(m => m["default"]),"./content/second.md": () => import("/src/content/second.md?import&raw").then(m => m["default"])

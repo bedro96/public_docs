@@ -1,0 +1,33 @@
+{
+  "name": "bookshelf-migration-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Section f lab: mechanical Next.js 16 -> React Router framework mode (Vite 8) migration of the Bookshelf app, plus pitfall reproductions",
+  "scripts": {
+    "inventory": "node inventory.mjs",
+    "migrate": "node codemod.mjs",
+    "verify": "node verify.mjs",
+    "pitfalls": "node pitfalls/run.mjs"
+  },
+  "dependencies": {
+    "@react-router/node": "8.5.5",
+    "@react-router/serve": "8.5.5",
+    "isbot": "5.2.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "react-router": "8.5.5"
+  },
+  "devDependencies": {
+    "@react-router/dev": "8.5.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

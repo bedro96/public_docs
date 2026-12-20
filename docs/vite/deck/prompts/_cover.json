@@ -1,0 +1,10 @@
+{
+  "cover": {
+    "kind": "cover",
+    "prompt": "Cinematic wide 16:9 editorial illustration for a software engineering handbook, no text, no letters, no numbers, no logos, no people. A deep midnight indigo (#15132B) background with a very subtle fine engineering grid and faint drifting particles. Compose everything strictly inside the right 50% of the frame (x from 50% to 97%), smaller in scale. On that right half: a luminous amber-yellow (#F5B400) lightning bolt striking down into a translucent isometric stack of five glowing violet (#646CFF) glass layers that look like a module dependency graph, with thin glowing ribbons of light connecting small cube nodes between the layers; to the far right a second quieter stack of slate-grey (#4A5262) glass layers represents a different framework, connected by one thin bridge of light. Soft volumetric light, gentle depth of field, refined premium look. The entire left 50% of the frame must be uniformly dark empty indigo background with no objects at all, calm, so that white title text can be placed on top."
+  },
+  "ending": {
+    "kind": "cover",
+    "prompt": "Cinematic wide 16:9 editorial illustration, no text, no letters, no numbers, no logos, no people. A calm deep midnight indigo (#15132B) background with a subtle fine engineering grid. Compose everything strictly inside the right 45% of the frame (x from 55% to 97%). On that right part: an elegant completed constellation of connected glass cube nodes in violet (#646CFF) and slate (#4A5262) joined by thin glowing lines of light, with one small amber-yellow (#F5B400) glowing spark at the centre as the focal point, as if a build has just finished successfully, a soft upward arc of light behind it like a sunrise. Refined premium look, soft volumetric glow, gentle depth of field. The entire left 55% of the frame must be uniformly dark empty indigo background with no objects at all, so that white text can be placed on top."
+  }
+}

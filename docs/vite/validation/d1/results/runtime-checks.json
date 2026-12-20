@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-20T05:08:57.643Z",
+  "node": "v24.22.3",
+  "checks": [
+    {
+      "check": "vite-rr7 prod react-router-serve plain (no env file)",
+      "secretConfigured": false,
+      "mode": "production"
+    },
+    {
+      "check": "vite-rr7 /admin without cookie (route middleware)",
+      "status": 302,
+      "location": "/login"
+    },
+    {
+      "check": "vite-rr7 /admin with cookie",
+      "status": 200
+    },
+    {
+      "check": "vite-rr7 hashed asset",
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    {
+      "check": "vite-rr7 /api/books resource route",
+      "cache-control": null,
+      "content-type": "application/json; charset=utf-8"
+    },
+    {
+      "check": "vite-rr7 /books/1 document",
+      "cache-control": null,
+      "content-type": "text/html; charset=utf-8"
+    },
+    {
+      "check": "vite-rr7 prod react-router-serve WITH node --env-file=.env",
+      "secretConfigured": true,
+      "mode": "production"
+    },
+    {
+      "check": "vite-ssr prod node server.js (loadEnv -> process.env in server.js)",
+      "secretConfigured": true
+    },
+    {
+      "check": "vite-ssr /admin without cookie (route loader, throw redirect)",
+      "status": 302,
+      "location": "/login"
+    },
+    {
+      "check": "vite-ssr hashed asset (express.static default)",
+      "cache-control": "public, max-age=0"
+    },
+    {
+      "check": "vite-spa vite preview GET /admin (SPA fallback, no server guard)",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "check": "vite-spa API (Hono started by plugin hook) reads secret",
+      "secretConfigured": true
+    }
+  ]
+}

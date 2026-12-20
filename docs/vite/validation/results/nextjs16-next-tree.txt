@@ -1,0 +1,56 @@
+.next/app-path-routes-manifest.json  286 B
+.next/BUILD_ID  21 B
+.next/build-manifest.json  2930 B
+.next/cache/  33483 KiB, 24 files
+  .next/cache/.previewinfo  262 B
+  .next/cache/.rscinfo  102 B
+  .next/cache/.tsbuildinfo  111690 B
+  .next/cache/images/  6 KiB, 1 files
+  .next/cache/turbopack/  33368 KiB, 20 files
+.next/diagnostics/  3 KiB, 3 files
+  .next/diagnostics/build-diagnostics.json  93 B
+  .next/diagnostics/framework.json  37 B
+  .next/diagnostics/route-bundle-stats.json  2797 B
+.next/export-marker.json  111 B
+.next/fallback-build-manifest.json  366 B
+.next/images-manifest.json  1193 B
+.next/next-minimal-server.js.nft.json  9778 B
+.next/next-server.js.nft.json  90410 B
+.next/package.json  20 B
+.next/prerender-manifest.json  26886 B
+.next/required-server-files.js  10642 B
+.next/required-server-files.json  10613 B
+.next/routes-manifest.json  2873 B
+.next/server/  10417 KiB, 400 files
+  .next/server/app/  671 KiB, 190 files
+  .next/server/app-paths-manifest.json  386 B
+  .next/server/chunks/  9451 KiB, 126 files
+  .next/server/functions-config-manifest.json  364 B
+  .next/server/interception-route-rewrite-manifest.js  48 B
+  .next/server/middleware/  0 KiB, 1 files
+  .next/server/middleware-build-manifest.js  2962 B
+  .next/server/middleware-manifest.json  83 B
+  .next/server/middleware.js  233 B
+  .next/server/middleware.js.map  53 B
+  .next/server/middleware.js.nft.json  9969 B
+  .next/server/next-font-manifest.js  135 B
+  .next/server/next-font-manifest.json  94 B
+  .next/server/pages/  18 KiB, 2 files
+  .next/server/pages-manifest.json  58 B
+  .next/server/prefetch-hints.json  1547 B
+  .next/server/preview-props.json  250 B
+  .next/server/route-cache/  257 KiB, 66 files
+  .next/server/server-reference-manifest.js  1976 B
+  .next/server/server-reference-manifest.json  1754 B
+.next/static/  606 KiB, 20 files
+  .next/static/8sLeWW-t-PNBH49IgMoaK/  1 KiB, 3 files
+  .next/static/chunks/  598 KiB, 15 files
+  .next/static/media/  8 KiB, 2 files
+.next/trace  7951 B
+.next/trace-build  1839 B
+.next/turbopack  0 B
+.next/types/  15 KiB, 4 files
+  .next/types/cache-life.d.ts  4597 B
+  .next/types/root-params.d.ts  101 B
+  .next/types/routes.d.ts  2051 B
+  .next/types/validator.ts  8325 B

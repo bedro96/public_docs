@@ -1,0 +1,24 @@
+{
+  "name": "vite-architecture-captures",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Section b (Vite architecture): a tiny Bookshelf-style app plus capture scripts whose real output is pasted into slides b02-b16",
+  "scripts": {
+    "capture": "node run-all.mjs",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "lodash-es": "4.18.1",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.4"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

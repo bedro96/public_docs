@@ -1,0 +1,15 @@
+node_modules
+.next/
+dist/
+build/
+.react-router/
+.output/
+.vinxi/
+.nitro/
+deck/out/
+deck/images/raw/
+deck/images_ph/
+deck/gen*.log
+*.log
+__pycache__/
+.DS_Store

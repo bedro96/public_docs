@@ -1,0 +1,603 @@
+{
+  "app": "nextjs16-app",
+  "startedAt": "2026-12-20T08:55:48.791Z",
+  "config": {
+    "dir": "../nextjs16-app",
+    "port": 3200,
+    "devCmd": "npx next dev -p {port}",
+    "buildCmd": "npx next build",
+    "startCmd": "npx next start -p {port}",
+    "urls": {
+      "entry": "/",
+      "hmr": "/books/1"
+    },
+    "hmrFile": "components/LikeButton.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": [
+      ".next/dev"
+    ],
+    "cleanBuild": [
+      ".next"
+    ],
+    "outputDirs": [
+      ".next/static"
+    ]
+  },
+  "n": 5,
+  "maxLoad": 3,
+  "system": {
+    "capturedAt": "2026-12-20T08:55:48.792Z",
+    "cpuModel": "Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz",
+    "cpuCores": 2,
+    "ramGiB": 15.6,
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "os": "Linux 7.0.0-1020-azure (linux/x64)",
+    "distro": "Ubuntu 24.04.5 LTS",
+    "chrome": "Google Chrome 158.0.8127.88",
+    "playwrightCore": "1.66.1",
+    "loadavgAtCapture": [
+      1.17,
+      0.59,
+      1.2
+    ],
+    "packages": {
+      "next": "16.4.6",
+      "react": "19.2.9",
+      "react-dom": "19.2.9",
+      "@types/node": "24.19.5",
+      "@types/react": "19.2.18",
+      "@types/react-dom": "19.2.7",
+      "typescript": "5.9.3"
+    }
+  },
+  "install": {
+    "nodeModulesMiB": 368,
+    "lockfilePackages": 60,
+    "nodeModulesFiles": 10654
+  },
+  "definitions": {
+    "devListenMs": "spawn -> TCP port accepts connections (dev server process up)",
+    "devFirst200Ms": "spawn -> first HTTP 200 for urls.entry (dev server ready to serve '/'; includes any server-side compile Next does for it)",
+    "devFirstRequestMs": "duration of the first successful request for urls.entry",
+    "firstPageLoadMs": "fresh browser context, cold HTTP cache: page.goto(urls.entry) until the load event, right after devFirst200Ms (dev, cold tool caches). Includes client-side on-demand transforms for Vite",
+    "secondPageLoadMs": "same, second fresh context (warm server)",
+    "hmrMs": "file write -> new text visible in the open page (MutationObserver in page; epoch clock). hmrFirst = first edit of a session",
+    "buildWallMs": "wall time of buildCmd after removing cleanBuild dirs",
+    "startListenMs": "production server: spawn -> port open",
+    "startFirst200Ms": "production server: spawn -> first HTTP 200 for urls.entry",
+    "size": "files referenced by the HTML of urls.entry (script src, stylesheet, modulepreload, preload script/style), fetched with accept-encoding identity; gzip = zlib level 9; inline <script> bytes reported separately (Next inlines RSC payload)"
+  },
+  "runs": {
+    "dev": [
+      {
+        "rep": 1,
+        "load1Start": 1.17,
+        "devListenMs": 2759.1,
+        "devFirst200Ms": 14380.4,
+        "devFirstRequestMs": 11621.3,
+        "firstPageLoadMs": 1836.1,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 2018,
+        "hmrSamples": [
+          {
+            "ms": 62.5,
+            "reloaded": false
+          },
+          {
+            "ms": 40.2,
+            "reloaded": false
+          },
+          {
+            "ms": 36.3,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 62.5,
+        "hmrMs": [
+          62.5,
+          40.2,
+          36.3
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 3.49
+      },
+      {
+        "rep": 2,
+        "load1Start": 2.8,
+        "devListenMs": 1615.2,
+        "devFirst200Ms": 12326,
+        "devFirstRequestMs": 10710.8,
+        "firstPageLoadMs": 1957,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1633.8,
+        "hmrSamples": [
+          {
+            "ms": 56,
+            "reloaded": false
+          },
+          {
+            "ms": 33.8,
+            "reloaded": false
+          },
+          {
+            "ms": 40.9,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 56,
+        "hmrMs": [
+          56,
+          33.8,
+          40.9
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 2.7
+      },
+      {
+        "rep": 3,
+        "load1Start": 2.7,
+        "devListenMs": 1814.9,
+        "devFirst200Ms": 12362.8,
+        "devFirstRequestMs": 10548,
+        "firstPageLoadMs": 1901.7,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1624.2,
+        "hmrSamples": [
+          {
+            "ms": 114.1,
+            "reloaded": false
+          },
+          {
+            "ms": 53.8,
+            "reloaded": false
+          },
+          {
+            "ms": 47,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 114.1,
+        "hmrMs": [
+          114.1,
+          53.8,
+          47
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 3.02
+      },
+      {
+        "rep": 4,
+        "load1Start": 2.64,
+        "devListenMs": 1535.1,
+        "devFirst200Ms": 11638,
+        "devFirstRequestMs": 10102.8,
+        "firstPageLoadMs": 2327.5,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1696.9,
+        "hmrSamples": [
+          {
+            "ms": 60.7,
+            "reloaded": false
+          },
+          {
+            "ms": 79.1,
+            "reloaded": false
+          },
+          {
+            "ms": 184.9,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 60.7,
+        "hmrMs": [
+          60.7,
+          79.1,
+          184.9
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 4.15
+      },
+      {
+        "rep": 5,
+        "load1Start": 2.9,
+        "devListenMs": 1406.5,
+        "devFirst200Ms": 11427.5,
+        "devFirstRequestMs": 10021.1,
+        "firstPageLoadMs": 1931.2,
+        "firstPageRequests": 20,
+        "secondPageLoadMs": 1707.1,
+        "hmrSamples": [
+          {
+            "ms": 95.4,
+            "reloaded": false
+          },
+          {
+            "ms": 53.9,
+            "reloaded": false
+          },
+          {
+            "ms": 32.5,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 95.4,
+        "hmrMs": [
+          95.4,
+          53.9,
+          32.5
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 3.64
+      }
+    ],
+    "build": [
+      {
+        "rep": 1,
+        "load1Start": 2.83,
+        "buildWallMs": 28912,
+        "buildCpuMs": 31170,
+        "exitCode": 0,
+        "load1End": 3.48,
+        "outputBytes": {
+          ".next/static": {
+            "bytes": 620995,
+            "files": 20
+          }
+        }
+      },
+      {
+        "rep": 2,
+        "load1Start": 2.97,
+        "buildWallMs": 33346,
+        "buildCpuMs": 32440,
+        "exitCode": 0,
+        "load1End": 3.6,
+        "outputBytes": {
+          ".next/static": {
+            "bytes": 620995,
+            "files": 20
+          }
+        }
+      },
+      {
+        "rep": 3,
+        "load1Start": 2.72,
+        "buildWallMs": 28627.9,
+        "buildCpuMs": 31370,
+        "exitCode": 0,
+        "load1End": 2.93,
+        "outputBytes": {
+          ".next/static": {
+            "bytes": 620995,
+            "files": 20
+          }
+        }
+      },
+      {
+        "rep": 4,
+        "load1Start": 2.93,
+        "buildWallMs": 29715,
+        "buildCpuMs": 31380,
+        "exitCode": 0,
+        "load1End": 3.39,
+        "outputBytes": {
+          ".next/static": {
+            "bytes": 620995,
+            "files": 20
+          }
+        }
+      },
+      {
+        "rep": 5,
+        "load1Start": 2.95,
+        "buildWallMs": 28992.6,
+        "buildCpuMs": 31360,
+        "exitCode": 0,
+        "load1End": 3.34,
+        "outputBytes": {
+          ".next/static": {
+            "bytes": 620995,
+            "files": 20
+          }
+        }
+      }
+    ],
+    "start": [
+      {
+        "rep": 1,
+        "load1Start": 2.78,
+        "startListenMs": 1566.2,
+        "startFirst200Ms": 2241.8,
+        "startFirstRequestMs": 675.6,
+        "load1End": 2.78
+      },
+      {
+        "rep": 2,
+        "load1Start": 2.78,
+        "startListenMs": 1054.1,
+        "startFirst200Ms": 1741.5,
+        "startFirstRequestMs": 687.4,
+        "load1End": 2.78
+      },
+      {
+        "rep": 3,
+        "load1Start": 2.78,
+        "startListenMs": 1276,
+        "startFirst200Ms": 2002,
+        "startFirstRequestMs": 726,
+        "load1End": 3.04
+      },
+      {
+        "rep": 4,
+        "load1Start": 2.58,
+        "startListenMs": 1017.1,
+        "startFirst200Ms": 2005.5,
+        "startFirstRequestMs": 988.4,
+        "load1End": 2.58
+      },
+      {
+        "rep": 5,
+        "load1Start": 2.58,
+        "startListenMs": 1068.8,
+        "startFirst200Ms": 1778.3,
+        "startFirstRequestMs": 709.5,
+        "load1End": 2.61
+      }
+    ]
+  },
+  "loadWarnings": [],
+  "size": {
+    "route": "/",
+    "gzipLevel": 9,
+    "html": {
+      "raw": 27797,
+      "gzip": 4739,
+      "inlineScriptRaw": 22859
+    },
+    "js": {
+      "files": 9,
+      "raw": 579833,
+      "gzip": 178396
+    },
+    "css": {
+      "files": 2,
+      "raw": 1137,
+      "gzip": 715
+    },
+    "files": [
+      {
+        "url": "/_next/static/chunks/3t6i_3lvi_934.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 27913,
+        "gzip": 8734
+      },
+      {
+        "url": "/_next/static/chunks/2r7ur97a3yhy8.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 137003,
+        "gzip": 36685
+      },
+      {
+        "url": "/_next/static/chunks/3iz8_hoapa1o_.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 229082,
+        "gzip": 71542
+      },
+      {
+        "url": "/_next/static/chunks/07hyzbqh0nng1.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 34986,
+        "gzip": 9106
+      },
+      {
+        "url": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 9974,
+        "gzip": 3905
+      },
+      {
+        "url": "/_next/static/chunks/3l5l8-x2c57rc.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 21991,
+        "gzip": 6408
+      },
+      {
+        "url": "/_next/static/chunks/0fm1kgnjdew0_.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 690,
+        "gzip": 467
+      },
+      {
+        "url": "/_next/static/chunks/0cz1d0mv5g_q7.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 112594,
+        "gzip": 39520
+      },
+      {
+        "url": "/_next/static/chunks/1pcw6gskne7pf.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 5600,
+        "gzip": 2029
+      },
+      {
+        "url": "/_next/static/chunks/07y6xff2pqtis.css",
+        "kind": "css",
+        "status": 200,
+        "raw": 709,
+        "gzip": 422
+      },
+      {
+        "url": "/_next/static/chunks/1_5_c40-m_a-b.css",
+        "kind": "css",
+        "status": 200,
+        "raw": 428,
+        "gzip": 293
+      }
+    ],
+    "outputDirs": {
+      ".next/static": {
+        "bytes": 620995,
+        "files": 20
+      }
+    }
+  },
+  "summary": {
+    "devListenMs": {
+      "n": 5,
+      "median": 1615.2,
+      "min": 1406.5,
+      "max": 2759.1,
+      "samples": [
+        2759.1,
+        1615.2,
+        1814.9,
+        1535.1,
+        1406.5
+      ]
+    },
+    "devFirst200Ms": {
+      "n": 5,
+      "median": 12326,
+      "min": 11427.5,
+      "max": 14380.4,
+      "samples": [
+        14380.4,
+        12326,
+        12362.8,
+        11638,
+        11427.5
+      ]
+    },
+    "firstPageLoadMs": {
+      "n": 5,
+      "median": 1931.2,
+      "min": 1836.1,
+      "max": 2327.5,
+      "samples": [
+        1836.1,
+        1957,
+        1901.7,
+        2327.5,
+        1931.2
+      ]
+    },
+    "secondPageLoadMs": {
+      "n": 5,
+      "median": 1696.9,
+      "min": 1624.2,
+      "max": 2018,
+      "samples": [
+        2018,
+        1633.8,
+        1624.2,
+        1696.9,
+        1707.1
+      ]
+    },
+    "hmrFirstMs": {
+      "n": 5,
+      "median": 62.5,
+      "min": 56,
+      "max": 114.1,
+      "samples": [
+        62.5,
+        56,
+        114.1,
+        60.7,
+        95.4
+      ]
+    },
+    "hmrAllMs": {
+      "n": 15,
+      "median": 53.9,
+      "min": 32.5,
+      "max": 184.9,
+      "samples": [
+        62.5,
+        40.2,
+        36.3,
+        56,
+        33.8,
+        40.9,
+        114.1,
+        53.8,
+        47,
+        60.7,
+        79.1,
+        184.9,
+        95.4,
+        53.9,
+        32.5
+      ]
+    },
+    "buildWallMs": {
+      "n": 5,
+      "median": 28992.6,
+      "min": 28627.9,
+      "max": 33346,
+      "samples": [
+        28912,
+        33346,
+        28627.9,
+        29715,
+        28992.6
+      ]
+    },
+    "buildCpuMs": {
+      "n": 5,
+      "median": 31370,
+      "min": 31170,
+      "max": 32440,
+      "samples": [
+        31170,
+        32440,
+        31370,
+        31380,
+        31360
+      ]
+    },
+    "startListenMs": {
+      "n": 5,
+      "median": 1068.8,
+      "min": 1017.1,
+      "max": 1566.2,
+      "samples": [
+        1566.2,
+        1054.1,
+        1276,
+        1017.1,
+        1068.8
+      ]
+    },
+    "startFirst200Ms": {
+      "n": 5,
+      "median": 2002,
+      "min": 1741.5,
+      "max": 2241.8,
+      "samples": [
+        2241.8,
+        1741.5,
+        2002,
+        2005.5,
+        1778.3
+      ]
+    },
+    "productionJsGzipBytes": 178396,
+    "productionJsRawBytes": 579833,
+    "productionCssGzipBytes": 715,
+    "productionCssRawBytes": 1137,
+    "htmlInlineScriptBytes": 22859
+  },
+  "finishedAt": "2026-12-20T09:04:30.335Z",
+  "loadAtEnd": 2.61
+}

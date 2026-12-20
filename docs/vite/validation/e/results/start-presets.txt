@@ -1,0 +1,39 @@
+== preset switch: same source, different NITRO_PRESET
+-- NITRO_PRESET=node-server
+   [nitro] ◐ Building [Nitro] (preset: node-server, compatibility: 2026-12-20)
+   [nitro] ✔ Generated public .output/public
+   ℹ Generated .output/nitro.json
+   dirs created: .output 
+   .output (depth 2, no assets):
+     ./nitro.json
+     ./public
+     ./server
+     ./server/index.mjs
+-- NITRO_PRESET=vercel
+   [nitro] ◐ Building [Nitro] (preset: vercel, compatibility: 2026-12-20)
+   [nitro] ✔ Generated public .vercel/output/static
+   ℹ Generated .vercel/output/nitro.json
+   dirs created: .vercel 
+   .vercel/output (depth 2, no assets):
+     ./config.json
+     ./functions
+     ./functions/__server.func
+     ./nitro.json
+     ./static
+-- NITRO_PRESET=cloudflare_module
+   [nitro] ◐ Building [Nitro] (preset: cloudflare-module, compatibility: 2026-12-20)
+   [nitro] ✔ Generated public .output/public
+   [nitro] ℹ Using auto generated worker name: bedro96-public-docs-docs-vite-validation-e--work-start
+   ℹ Generated .output/server/wrangler.json
+   ℹ Generated .wrangler/deploy/config.json
+   ℹ Generated .output/public/_headers
+   ℹ Generated .output/nitro.json
+   dirs created: .output .wrangler 
+   .output (depth 2, no assets):
+     ./nitro.json
+     ./package-lock.json
+     ./package.json
+     ./public
+     ./server
+     ./server/index.mjs
+     ./server/wrangler.json

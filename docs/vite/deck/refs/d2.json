@@ -1,0 +1,134 @@
+[
+  {
+    "n": 1,
+    "u": "https://vite.dev/config/shared-options",
+    "t": "Shared Options | Vite",
+    "d": "확인 2026-12-20 · fetch · resolve.tsconfigPaths 기본값 false, base 기본 '/', css.modules, css.transformer 'lightningcss', define 옵션 [문서] — d12·d13·d14 인용"
+  },
+  {
+    "n": 2,
+    "u": "https://vite.dev/config/server-options",
+    "t": "Server Options (server.proxy) | Vite",
+    "d": "확인 2026-12-20 · d1.json n=2 와 동일 문서 재인용 · server.proxy 는 개발 서버(·preview) 전용 프록시 규칙 [문서] — d12 인용"
+  },
+  {
+    "n": 3,
+    "u": "https://vite.dev/guide/assets",
+    "t": "Static Asset Handling | Vite",
+    "d": "확인 2026-12-20 · fetch · import 한 asset 은 해시 파일명, assetsInlineLimit 미만은 base64 인라인, plugin 으로 최적화 처리 가능 [문서] — d15 인용"
+  },
+  {
+    "n": 4,
+    "u": "https://vite.dev/guide/static-deploy",
+    "t": "Deploying a Static Site | Vite",
+    "d": "확인 2026-12-20 · fetch · 기본 빌드 출력 위치는 dist, build.outDir 로 변경 [문서] — d12·d21 인용"
+  },
+  {
+    "n": 5,
+    "u": "https://vite.dev/guide/api-hmr",
+    "t": "HMR API | Vite",
+    "d": "확인 2026-12-20 · R1.json n=8 재인용(본문 미재열람) · import.meta.hot.accept 로 boundary 수락 [문서] — d19 인용"
+  },
+  {
+    "n": 6,
+    "u": "https://vite.dev/guide/build",
+    "t": "Building for Production | Vite",
+    "d": "확인 2026-12-20 · R1.json n=6 재인용 · build.rolldownOptions·청크 분할 설정 위치 [문서] — d20 인용; 실제 동작은 validation/checks/h-chunking.mjs [실측]"
+  },
+  {
+    "n": 7,
+    "u": "https://tailwindcss.com/docs/installation/using-vite",
+    "t": "Install Tailwind CSS with Vite",
+    "d": "확인 2026-12-20 · fetch · @tailwindcss/vite 플러그인 + CSS 에 @import \"tailwindcss\" [문서] — d14 인용 (두 앱 모두 Tailwind 미사용 → 앱 실행 [미검증])"
+  },
+  {
+    "n": 8,
+    "u": "https://react.dev/reference/react-dom/components/title",
+    "t": "<title> – React",
+    "d": "확인 2026-12-20 · fetch · 어느 컴포넌트에서 렌더한 <title> 도 React 가 document <head> 에 둠 [문서] — d16 인용"
+  },
+  {
+    "n": 9,
+    "u": "https://reactrouter.com/start/framework/route-module",
+    "t": "Route Module | React Router",
+    "d": "확인 2026-12-20 · fetch · route module 내보내기 목록에 meta·ErrorBoundary·middleware 포함 [문서] — d16·d17·d18 인용; 앱의 라우트별 meta 는 실행 [미검증]"
+  },
+  {
+    "n": 10,
+    "u": "https://nextjs.org/blog/next-16",
+    "t": "Next.js 16 | Next.js",
+    "d": "확인 2026-12-20 · fetch · 벤더 주장: Turbopack 빌드 2–5× · Fast Refresh 최대 5–10× (webpack 대비) — d22 '벤더 주장' 열에만 인용, 재현하지 않음"
+  },
+  {
+    "n": 11,
+    "u": "https://nextjs.org/docs/app/getting-started/css",
+    "t": "Getting Started: CSS | Next.js",
+    "d": "확인 2026-12-20 · 설치본 validation/nextjs16-app/node_modules/next/dist/docs/01-app/01-getting-started/11-css.md (v16.4.6) · Tailwind 는 @tailwindcss/postcss + postcss 설정 [문서] — d14"
+  },
+  {
+    "n": 12,
+    "u": "https://nextjs.org/docs/app/getting-started/fonts",
+    "t": "Getting Started: Fonts | Next.js",
+    "d": "확인 2026-12-20 · 설치본 docs 13-fonts.md (v16.4.6) · next/font/google·local 은 빌드 시 self-host, 외부 요청 없음 [문서] — d15"
+  },
+  {
+    "n": 13,
+    "u": "https://nextjs.org/docs/app/guides/static-exports",
+    "t": "Guides: Static Exports | Next.js",
+    "d": "확인 2026-12-20 · 설치본 docs 02-guides/static-exports.md (v16.4.6) · output:'export' → 정적 HTML; next/image 는 custom loader 필요, Cache Components·Partial Prefetching·rewrites·redirects·headers·proxy·Server Actions 는 미지원 [문서] — d12·d15·d21; export 는 실행 [미검증]"
+  },
+  {
+    "n": 14,
+    "u": "https://nextjs.org/docs/app/api-reference/file-conventions/error",
+    "t": "File-system conventions: error.js | Next.js",
+    "d": "확인 2026-12-20 · 설치본 docs error.md (v16.4.6) · error 컴포넌트는 { error, retry }, retry 는 16.3.0 에서 stable [문서] — d17; error.tsx 는 앱에 없어 실행 [미검증]"
+  },
+  {
+    "n": 15,
+    "u": "https://nextjs.org/docs/app/guides/internationalization",
+    "t": "Guides: Internationalization | Next.js",
+    "d": "확인 2026-12-20 · 설치본 docs 02-guides/internationalization.md (v16.4.6) · proxy 의 로케일 협상 + app/[lang]/ [문서] — d18; 실행 [미검증]"
+  },
+  {
+    "n": 16,
+    "u": "https://rolldown.rs/guide/introduction",
+    "t": "Rolldown Introduction",
+    "d": "확인 2026-12-20 · R1.json n=36 재인용 · 벤더 주장: Rollup 대비 10–30× — d22 '벤더 주장' 에만 인용, 재현하지 않음"
+  },
+  {
+    "n": 17,
+    "u": "https://focusreactive.com/blog/vite-vs-nextjs-when-to-use-which-an-honest-comparison/",
+    "t": "Vite vs Next.js in 2026: Benchmarked, Not Guessed (FocusReactive)",
+    "d": "확인 2026-12-20 · R3.json n=42 재인용(본문 재열람 없음) · 독립 벤치: Vite 8.2.1 vs Next 16.3.1, 300페이지 dev 2.9 s vs 4.6 s, HMR 258 vs 264 ms; 작성자 환경·React Compiler 차이 — d22 [독립·2차]"
+  },
+  {
+    "n": 18,
+    "u": "https://www.npmjs.com/package/vite-imagetools",
+    "t": "vite-imagetools (npm)",
+    "d": "확인 2026-12 · npm view vite-imagetools version = 12.0.2 · 빌드 시 ?w=&format= 이미지 변환 plugin — d15 [문서], 프로브 실행은 validation/d2 참고"
+  },
+  {
+    "n": 19,
+    "u": "validation/results/nextjs16.md",
+    "t": "Next.js 16.4.6 검증 기록 (validation/nextjs16-app)",
+    "d": "확인 2026-12-20 · 로컬 [실측] · 빌드/dev 시간(load 3.5·9·27), Fast Refresh 39 ms/187 ms, first-load JS 579,833 B / gzip 178,396 B, next/image webp 6,326 B vs PNG 7,834 B, CSS Module 클래스 E0kJGG_card"
+  },
+  {
+    "n": 20,
+    "u": "validation/results/vite-spa.json · vite-ssr.json · vite-rr7.json · checks.md · bench-*.json",
+    "t": "Vite 앱 3종 + checks + 벤치 하네스 결과",
+    "d": "확인 2026-12-20 · 로컬 [실측] · 빌드 로그·dist 자산 크기·streaming 지연·HMR WS 프레임·환경 라인 — d17·d19·d20·d22 (streaming 표는 vite-ssr.json·vite-rr7.json 의 streaming 배열을 빌드 때 읽음)"
+  },
+  {
+    "n": 21,
+    "u": "validation/d2/results/{config,alias,css,assets,size}.json · validation/d2/probe-*.mjs",
+    "t": "d2 프로브 5종 (Vite 8.4.4 기본값·별칭·CSS·자산·번들 크기)",
+    "d": "확인 2026-12-20 · 로컬 [실측] · d12·d13·d14·d15·d20 — README: validation/d2/README.md"
+  },
+  {
+    "n": 22,
+    "u": "validation/results/bench-summary.json (← validation/bench/summarize.mjs ← validation/results/bench-*.json)",
+    "t": "벤치 요약 — 빌드 때 d19·d20·d22·d23 이 읽는 유일한 시간·크기 출처",
+    "d": "확인 2026-12-20 · 로컬 [실측] · 시작 load1 ≤ 게이트이고 오류 없는 반복만 집계, 유효 반복 < 최소 횟수면 미측정 · 바이트는 결정적 (d2/results/bench-*.json 은 바이트 fallback 전용, 시간 출처 아님) — 작은 앱 1개, 일반화 금지"
+  }
+]

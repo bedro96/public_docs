@@ -1,0 +1,40 @@
+server.listen() returned after 119 ms (cold cache, includes dep scan start)
+
+## node_modules/.vite/deps (after first page load)
+  _metadata.json                         1327 bytes
+  lodash-es.js                         502932 bytes
+  lodash-es.js.map                     801041 bytes
+  package.json                             23 bytes
+  react-DBXyscYJ.js                     38279 bytes
+  react-DBXyscYJ.js.map                 68796 bytes
+  react-dom-DnnextDG.js                 14419 bytes
+  react-dom-DnnextDG.js.map             25607 bytes
+  react-dom.js                            102 bytes
+  react-dom_client.js                  820623 bytes
+  react-dom_client.js.map             1498952 bytes
+  react.js                                 90 bytes
+  react_jsx-dev-runtime.js              10386 bytes
+  react_jsx-dev-runtime.js.map          18066 bytes
+  react_jsx-runtime.js                  10663 bytes
+  react_jsx-runtime.js.map              18634 bytes
+
+_metadata.json keys: hash, configHash, lockfileHash, browserHash, optimized, chunks
+hash/lockfileHash/configHash/browserHash: c883bb3e 96833fef 14bb216b c046cf20
+  optimized[lodash-es] -> lodash-es.js  needsInterop=false
+  optimized[react-dom] -> react-dom.js  needsInterop=true
+  optimized[react-dom/client] -> react-dom_client.js  needsInterop=true
+  optimized[react] -> react.js  needsInterop=true
+  optimized[react/jsx-dev-runtime] -> react_jsx-dev-runtime.js  needsInterop=true
+  optimized[react/jsx-runtime] -> react_jsx-runtime.js  needsInterop=true
+
+## dep response /node_modules/.vite/deps/react.js?v=a1545650
+status 200 | cache-control: max-age=31536000,immutable | etag: W/"7c-r58KfTso7wNmUrIJAoS8fdzG9+o"
+source module cache-control: no-cache
+
+## late dependency: request /src/_late.ts (imports react-dom/server, not seen by the initial scan)
+status 200 | rewritten import: const renderToString = __vite__cjsImport0_reactDom_server["renderToString"];import __vite__cjsImport0_reactDom_server from "/node_modules/.vite/deps/react-dom_server.js?v=84262e25";
+dep URL /node_modules/.vite/deps/react-dom_server.js?v=84262e25 -> 200 after 800 ms | 2151657 bytes
+WebSocket frames received since the request (waited for the optimizer, then 4 s more): 0
+vite logger output:
+  [vite] dependency optimized: react-dom/server
+optimized after: lodash-es, react-dom, react-dom/client, react-dom/server, react, react/jsx-dev-runtime, react/jsx-runtime | _metadata.json browserHash on disk: c046cf20 -> ef05ddff

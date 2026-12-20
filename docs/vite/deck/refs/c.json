@@ -1,0 +1,110 @@
+[
+  {
+    "n": "Next.js 16 (블로그, 2025-10-21)",
+    "u": "https://nextjs.org/blog/next-16",
+    "t": "문서",
+    "d": "2026-12 확인 · Turbopack 기본, Cache Components, proxy.ts, layout dedup·incremental prefetch, updateTag·revalidateTag, 비동기 params"
+  },
+  {
+    "n": "Next.js 16.2 (블로그, 2026-03-18)",
+    "u": "https://nextjs.org/blog/next-16-2",
+    "t": "문서",
+    "d": "2026-12 확인 · dev 시작 단축, RSC payload 역직렬화 개선, Server Function 로깅 (c02·c03 배경)"
+  },
+  {
+    "n": "Upgrading: Version 16",
+    "u": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+    "t": "문서",
+    "d": "2026-12 확인 · 동기 params·cookies() 완전 제거, Node 20.9, next lint 제거, --turbopack/--webpack 동작, App Router 의 React canary"
+  },
+  {
+    "n": "File conventions: proxy.ts",
+    "u": "https://nextjs.org/docs/app/api-reference/file-conventions/proxy",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-12-01) · Node 런타임 고정, matcher 가 Server Function POST 에도 적용, static export 미지원, 실행 순서"
+  },
+  {
+    "n": "next.config.js: cacheComponents",
+    "u": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheComponents",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-10-12) · partialPrefetching 짝 설정(미설정 시 경고), Node 런타임 전용, runtime export 제거, 다음 major 에서 기본"
+  },
+  {
+    "n": "Directives: use cache",
+    "u": "https://nextjs.org/docs/app/api-reference/directives/use-cache",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-12-04) · async 필수, cookies 는 캐시 범위 밖에서 읽어 인자로 전달, use cache: remote·private"
+  },
+  {
+    "n": "next.config.js: cacheLife",
+    "u": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheLife",
+    "t": "문서",
+    "d": "2026-12 확인 · stale·revalidate·expire 프로필과 내장 이름(default·seconds·minutes·hours·days·weeks·max)"
+  },
+  {
+    "n": "Functions: updateTag",
+    "u": "https://nextjs.org/docs/app/api-reference/functions/updateTag",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-11-11) · Server Action 에서만 호출, 즉시 만료(read-your-own-writes), 현재 route 재렌더·클라이언트 캐시 비움"
+  },
+  {
+    "n": "Functions: revalidateTag",
+    "u": "https://nextjs.org/docs/app/api-reference/functions/revalidateTag",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-11-16) · 두 번째 인자 profile 필수, max 는 stale-while-revalidate, 단일 인자는 deprecated"
+  },
+  {
+    "n": "next.config.js: adapterPath",
+    "u": "https://nextjs.org/docs/app/api-reference/config/next-config-js/adapterPath",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-09-29) · adapterPath, NEXT_ADAPTER_PATH, 참조 구현 nextjs/adapter-vercel"
+  },
+  {
+    "n": "next.config.js: output",
+    "u": "https://nextjs.org/docs/app/api-reference/config/next-config-js/output",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-12-01) · standalone 은 public·.next/static 을 복사하지 않음, .env 복사 주의, @vercel/nft 추적"
+  },
+  {
+    "n": "Guides: Static Exports",
+    "u": "https://nextjs.org/docs/app/guides/static-exports",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-12-02) · output: 'export' 는 Cache Components·Proxy·Server Actions·ISR 미지원, route handler 는 force-static"
+  },
+  {
+    "n": "next.config.js: turbopackFileSystemCache",
+    "u": "https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopackFileSystemCache",
+    "t": "문서",
+    "d": "2026-12 확인 (lastUpdated 2026-12-07) · dev·build 둘 다 기본 true, .next/cache/turbopack, 컨테이너 빌드는 .next/cache 를 복원해야 웜"
+  },
+  {
+    "n": "Why Vite",
+    "u": "https://vite.dev/guide/why",
+    "t": "문서",
+    "d": "2026-12 확인 · 의존성 사전 번들 + 요청 시 변환하는 native ESM dev, 운영은 번들 유지 (Vite 쪽 대비의 근거)"
+  },
+  {
+    "n": "검증 앱 validation/nextjs16-app (next 16.4.6)",
+    "u": "validation/nextjs16-app",
+    "t": "실측",
+    "d": "2026-12 확인 · c04–c09 의 코드 발췌 원본 (proxy.ts, app/actions.ts, app/page.tsx, components/Reviews.tsx, next.config.ts)"
+  },
+  {
+    "n": "validation/results/nextjs16-build.log · nextjs16-next-tree.txt · nextjs16.json · nextjs16.md",
+    "u": "validation/results/nextjs16-build.log",
+    "t": "실측",
+    "d": "2026-12 확인 · 빌드 로그(Turbopack 헤더·route 표 ○ ◐ ƒ), dev 에러 instant-shell-url-data (nextjs16.md §1.3), .next 구조, verify 37항목(35 통과·2 실패)"
+  },
+  {
+    "n": "validation/c (probe.mjs · traps.mjs · results/c-*)",
+    "u": "validation/c/README.md",
+    "t": "실측",
+    "d": "2026-12 확인 · RSC/Flight·proxy·route handler 헤더 프로브, --webpack·stale dev types·standalone·export·env 누출 재현 로그"
+  },
+  {
+    "n": "설치 소스 next@16.4.6 — server/app-render/action-handler.js · encryption.js",
+    "u": "https://unpkg.com/next@16.4.6/dist/server/app-render/action-handler.js",
+    "t": "실측",
+    "d": "2026-12 확인 · Origin 검사(isCsrfOriginAllowed), 1 MB 본문 제한 413, 클로저 인자 AES-GCM 암호화 (설치본 next/dist 와 같은 파일을 unpkg 에서 공개 확인)"
+  }
+]

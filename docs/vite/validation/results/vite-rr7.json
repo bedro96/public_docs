@@ -1,0 +1,341 @@
+{
+  "app": "vite-rr7",
+  "date": "2026-12-20T05:57:05.348Z",
+  "node": "v24.22.3",
+  "total": 53,
+  "failed": 0,
+  "results": [
+    {
+      "check": "react-router typegen && tsc --noEmit passes (generated Route types)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "react-router build exits 0 (client + ssr environments)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "client bundle has no server secret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server bundle has no secret value (read via process.env at runtime)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server data never reaches the client bundle (no book titles in build/client JS)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server bundle has the data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "client route chunks carry no loader/middleware code",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "one client chunk per route module (home/book/about/login/admin/shell/root)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "resource routes ship empty client chunks (api.books-*.js is 0 kB of code)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: GET / SSR html has 12 book rows (no JS needed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: server state serialized (window.__reactRouterContext)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: modulepreload + hashed entry in html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: VITE_APP_NAME inlined in SSR html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /books/3 SSR (title + 2 reviews)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: streaming -> shell first with Suspense fallback",
+      "pass": true,
+      "detail": "3 chunks at 241ms, 298ms, 298ms"
+    },
+    {
+      "check": "prod: streaming -> late chunk carries the related list",
+      "pass": true,
+      "detail": "delta 57 ms"
+    },
+    {
+      "check": "prod: single-fetch endpoint /books/3.data (turbo-stream) used by client navigations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: unknown book -> 404 status + ErrorBoundary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /admin without cookie -> 302 /login (route middleware)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: middleware also guards client navigations (/admin.data -> SingleFetchRedirect)",
+      "pass": true,
+      "detail": "[[\"SingleFetchRedirect\",1],{\"_2\":3,\"_4\":5,\"_6\":7,\"_8\":7,\"_9\":7},\"redirect\",\"/log"
+    },
+    {
+      "check": "prod: /admin with cookie -> 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: no-JS <form method=post> -> action runs (status 2xx/3xx)",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "check": "prod: new review visible in next SSR response",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: POST /login action -> 302 /admin + Set-Cookie",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: resource route /api/books -> JSON (12), no HTML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: resource route /api/books/:id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: server reads API_SECRET from process.env, client bundle never contains it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "prod app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (React Router framework mode)"
+    },
+    {
+      "check": "prod detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "prod client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "prod mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "prod /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "prod login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "prod guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod no console/page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: without API_SECRET in the process env, the server does NOT see .env (secretConfigured=false)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: SSR html + 12 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: html has no /@vite/client tag; framework injects its own HMR runtime (virtual:react-router/inject-hmr-runtime) + per-route /app/*.tsx imports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: route module served as native ESM by Vite (/app/routes/about.tsx)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: edit route module -> next SSR request shows it (no restart)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: /admin middleware redirect works in dev too",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "dev app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (React Router framework mode)"
+    },
+    {
+      "check": "dev detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "dev client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "dev mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "dev /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "dev login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "dev guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev no console/page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "buildLog": [
+    "vite v8.4.4 building client environment for production...",
+    "✓ 117 modules transformed.",
+    "build/client/.vite/manifest.json                3.55 kB │ gzip:  0.59 kB",
+    "build/client/assets/cover-BgdRU4ac.png         41.55 kB",
+    "build/client/assets/home-DGcORHHM.css           0.36 kB │ gzip:  0.25 kB",
+    "build/client/assets/root-BvH4PDhe.css           0.49 kB │ gzip:  0.29 kB",
+    "build/client/assets/api.book-BvRk9kiK.js        0.00 kB │ gzip:  0.02 kB",
+    "build/client/assets/api.books-BvRk9kiK.js       0.00 kB │ gzip:  0.02 kB",
+    "build/client/assets/api.config-BvRk9kiK.js      0.00 kB │ gzip:  0.02 kB",
+    "build/client/assets/admin-BJIwMwHm.js           0.27 kB │ gzip:  0.22 kB",
+    "build/client/assets/login-DyuIqzZo.js           0.37 kB │ gzip:  0.26 kB",
+    "build/client/assets/about-B4jBX2Ix.js           0.38 kB │ gzip:  0.28 kB",
+    "build/client/assets/home-B_axjyEP.js            0.67 kB │ gzip:  0.41 kB",
+    "build/client/assets/shell-DjKm9OZa.js           0.79 kB │ gzip:  0.43 kB",
+    "build/client/assets/root-r7OeFsyZ.js            0.81 kB │ gzip:  0.45 kB",
+    "build/client/assets/book-CFJxOzI_.js            1.42 kB │ gzip:  0.69 kB",
+    "build/client/assets/lib-BeXwLWcg.js            10.22 kB │ gzip:  4.10 kB",
+    "build/client/assets/jsx-runtime-CRrMHInv.js   128.18 kB │ gzip: 41.65 kB",
+    "build/client/assets/entry.client-BWVQKCGv.js  193.41 kB │ gzip: 60.87 kB",
+    "✓ built in 11.65s",
+    "vite v8.4.4 building ssr environment for production...",
+    "✓ 19 modules transformed.",
+    "build/client/assets/cover-BgdRU4ac.png",
+    "build/server/assets/server-build-CQeVYdeh.css",
+    "build/server/.vite/manifest.json                0.39 kB │ gzip: 0.19 kB",
+    "build/server/assets/cover-BgdRU4ac.png         41.55 kB",
+    "build/server/assets/server-build-CQeVYdeh.css   0.86 kB │ gzip: 0.45 kB",
+    "build/server/index.js                          23.99 kB │ gzip: 5.95 kB",
+    "✓ built in 2.74s"
+  ],
+  "clientAssets": [
+    "about-B4jBX2Ix.js",
+    "admin-BJIwMwHm.js",
+    "api.book-BvRk9kiK.js",
+    "api.books-BvRk9kiK.js",
+    "api.config-BvRk9kiK.js",
+    "book-CFJxOzI_.js",
+    "cover-BgdRU4ac.png",
+    "entry.client-BWVQKCGv.js",
+    "home-B_axjyEP.js",
+    "home-DGcORHHM.css",
+    "jsx-runtime-CRrMHInv.js",
+    "lib-BeXwLWcg.js",
+    "login-DyuIqzZo.js",
+    "manifest-e943e660.js",
+    "root-BvH4PDhe.css",
+    "root-r7OeFsyZ.js",
+    "shell-DjKm9OZa.js"
+  ],
+  "streaming": [
+    {
+      "ms": 241,
+      "bytes": 7579,
+      "head": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/>"
+    },
+    {
+      "ms": 298,
+      "bytes": 909,
+      "head": "<div hidden id=\"S:0\"><ul data-testid=\"related\"><li>Hydration"
+    },
+    {
+      "ms": 298,
+      "bytes": 144,
+      "head": "<div hidden id=\"S:3\"><script>window.__reactRouterContext.str"
+    }
+  ]
+}

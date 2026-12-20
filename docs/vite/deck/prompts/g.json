@@ -1,0 +1,37 @@
+{
+  "g01_cli_cheatsheet": {
+    "kind": "panel",
+    "boxes": ["next dev\n(Turbopack)", "next build\n(.next/)", "next start\n(Node 서버)", "vite\n(dev server)", "vite build\n(dist/)", "vite preview\n(정적 확인)"],
+    "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all slate dark grey; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are all violet. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Every box carries the same small terminal-window pictogram (a tiny window with a chevron prompt) in its lower-right corner; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "g02_config_core": {
+    "kind": "panel",
+    "boxes": ["공통\nroot·base·mode", "resolve\nalias·dedupe", "css·json\nmodules", "env\ndefine·envPrefix"],
+    "prompt": "Four equal blank rounded rectangles in a two-by-two grid (each about 40% of the panel width and 28% of its height; the left column spans x 6%-46% and the right column x 54%-94%; the top row spans y 8%-36% and the bottom row y 64%-92%). Box 1 is top-left, box 2 top-right, box 3 bottom-left, box 4 bottom-right. In the exact centre of the panel (x 50%, y 50%) sits one small round navy node (about 12% of the panel width) with a tiny white gear pictogram inside it; four thin navy straight lines connect that centre node to the nearest inner corner of each of the four boxes. Colours: box 1 violet, box 2 violet, box 3 light grey-blue, box 4 amber. A small pictogram sits in the lower-right corner of each box: box 1 a gear, box 2 a signpost, box 3 a paint-brush, box 4 a key. The upper 55% of every box stays empty for a caption. Exactly 4 boxes plus the one small centre node. No text, no letters, no numbers."
+  },
+  "g03_config_server_build": {
+    "kind": "panel",
+    "boxes": ["server (dev)\nport·proxy·fs", "build (prod)\noutDir·target", "optimizeDeps\ninclude·exclude", "ssr·preview\nnoExternal·port"],
+    "prompt": "Four blank rounded rectangles in a block layout. Box 1 (top-left) spans x 6%-47%, y 7%-33%; box 2 (top-right) spans x 53%-94%, y 7%-33%; box 3 is a wide box spanning x 6%-94%, y 40%-64%; box 4 is a wide box spanning x 6%-94%, y 71%-93%. A short thin navy vertical connector joins each of box 1 and box 2 down to box 3, and a short thin navy vertical connector joins box 3 down to box 4 at the centre. Colours: box 1 amber, box 2 green, box 3 violet, box 4 light grey-blue. A small pictogram sits in the lower-right corner of each box: box 1 a server, box 2 a package-box, box 3 a puzzle-piece, box 4 a crescent moon. The upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "g04_plugin_hooks_table": {
+    "kind": "panel",
+    "boxes": ["설정 단계\nconfig 계열", "서버 단계\n서버·HTML", "모듈 단계\nresolve·load", "HMR 단계\nhot update"],
+    "prompt": "Four equal blank rounded rectangles arranged as a descending staircase from the top-left to the bottom-right, each box about 58% of the panel width and 17% of its height, each one shifted 10% of the panel width to the right of the previous one: box 1 spans x 6%-64%, y 7%-24%; box 2 spans x 16%-74%, y 30%-47%; box 3 spans x 26%-84%, y 53%-70%; box 4 spans x 36%-94%, y 76%-93%. A small navy downward arrow sits in each gap below boxes 1 to 3, near the right part of the upper box, pointing into the next step. Box 1 light grey-blue with a small gear pictogram, box 2 amber with a small server pictogram, box 3 violet with a small chain-link pictogram, box 4 green with a small lightning-bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "g05_env_modes_table": {
+    "kind": "panel",
+    "boxes": [".env.[mode]\n.local", ".env.local", ".env.[mode]", ".env"],
+    "prompt": "Four equal blank rounded rectangles stacked vertically (each about 76% of the panel width, from x 16% to x 92%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small thin navy lines in the gaps. A tall thick amber arrow runs along the left edge (x 5%-11%) from y 91% up to y 9%, pointing UP, to show that the top box has the highest priority. Box 1 at the top amber with a small file-with-key pictogram, boxes 2, 3 and 4 violet each with a small file-with-key pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "g06_glossary_terms": {
+    "kind": "panel",
+    "boxes": ["영어 용어\n코드·문서 표기", "한국어 설명\n한 줄 정의", "상세 슬라이드\nb05 등 id"],
+    "prompt": "Three equal blank rounded rectangles stacked vertically (each about 76% of the panel width, from x 12% to x 88%, and 22% of its height; box 1 spans y 8%-30%, box 2 y 39%-61%, box 3 y 70%-92%), joined by thick navy downward arrows in the two gaps. Box 1 violet with a small open-book pictogram, box 2 amber with a small speech-bubble pictogram, box 3 green with a small link pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 3 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "g07_glossary_howto": {
+    "kind": "panel",
+    "boxes": ["용어집 (2/2)\nNext.js·SSR", "npm ci\n(lock 기준)", "checks/\nrun_all.sh", "results/\n*.json 확인"],
+    "prompt": "Four blank rounded rectangles in one centred column, a top box separated from a three-step sequence. Box 1 is a wide violet box at the top (x 12%-88%, y 6%-22%) with a small open-book pictogram. A thin dotted navy separator line runs across at y 27%. Below it, three equal boxes (each x 12%-88% and 16% of the height; box 2 spans y 32%-48%, box 3 y 54%-70%, box 4 y 76%-92%) joined by small navy downward chevrons in the gaps: box 2 light grey-blue with a small terminal-window pictogram, box 3 amber with a small play-triangle pictogram, box 4 green with a small check-mark pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  }
+}

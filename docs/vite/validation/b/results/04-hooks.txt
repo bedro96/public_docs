@@ -1,0 +1,39 @@
+## dev (vite server): hook calls in order (consecutive duplicates squashed)
+  1 config
+  2 configResolved
+  3 options
+  4 configureServer
+  5 buildStart
+  6 transformIndexHtml
+  7 resolveId ./App.tsx
+  8 resolveId ./books.ts
+  9 resolveId /home/azureuser/public_docs/docs/vite/validation/b/src/App.tsx
+ 10 load src/books.ts
+ 11 transform src/books.ts
+ 12 hotUpdate (per-environment) books.ts
+ 13 buildEnd
+ 14 closeBundle
+
+Not called in dev: moduleParsed, renderStart, renderChunk, augmentChunkHash, generateBundle, writeBundle
+
+## vite build: hook calls in order (consecutive duplicates squashed; per-module hooks shown for books.ts only)
+  1 config
+  2 configResolved
+  3 options
+  4 buildStart
+  5 resolveId ./App.tsx
+  6 resolveId ./books.ts
+  7 load src/books.ts
+  8 transform src/books.ts
+  9 resolveId ./books.ts
+ 10 moduleParsed src/books.ts
+ 11 buildEnd
+ 12 renderStart
+ 13 renderChunk
+ 14 augmentChunkHash
+ 15 generateBundle
+ 16 transformIndexHtml
+ 17 writeBundle
+ 18 closeBundle
+
+Not called in build: configureServer, hotUpdate, handleHotUpdate

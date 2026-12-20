@@ -1,0 +1,20 @@
+== production server
+-- GET / (title, li count)
+<title>Bookshelf (TanStack Start)</title>
+2
+-- GET /books/1
+<h1>Dune</h1>
+-- GET /books/99
+404
+-- GET /admin (no cookie)
+HTTP/1.1 307 
+location: /login
+-- GET /admin (cookie session=u1)
+admin ok: <!-- -->u1<!-- --> / secret length <!-- -->15
+-- GET /api/books
+[{"id":"1","title":"Dune","author":"Frank Herbert","year":1965,"reviews":[{"id":1,"text":"Classic"}]},{"id":"2","title":"Neuromancer","author":"William Gibson",
+-- POST /_serverFn/x without Origin
+403
+-- secret / data not in client bundle
+lab-only-secret: 0
+Neuromancer: 0

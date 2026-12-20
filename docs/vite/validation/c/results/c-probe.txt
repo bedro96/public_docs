@@ -1,0 +1,210 @@
+{
+  "versions": {
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "vendoredReact": "19.3.0-canary-278794d7-20261002"
+  },
+  "probes": {
+    "html": {
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "s-maxage=60, stale-while-revalidate=3540",
+      "x-nextjs-cache": "STALE",
+      "x-nextjs-prerender": "1, 1",
+      "x-nextjs-stale-time": "300",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "nextFPushes": 9,
+      "actionInputNames": [
+        "name=\"$ACTION_REF_1\"",
+        "name=\"$ACTION_1:0\"",
+        "name=\"$ACTION_1:1\"",
+        "name=\"$ACTION_KEY\""
+      ],
+      "formMethodPost": true,
+      "formEnctype": true
+    },
+    "rsc": {
+      "status": 200,
+      "finalUrl": "/books/1?_rsc",
+      "content-type": "text/x-component",
+      "cache-control": "s-maxage=60, stale-while-revalidate=3540",
+      "x-nextjs-cache": "STALE",
+      "x-nextjs-prerender": "1, 1",
+      "x-nextjs-stale-time": "300",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "bytes": 6105,
+      "head": [
+        "#1:\"$Sreact.fragment\"",
+        "2:\"/_next/static/chunks/3l5l8-x2c57rc.js\"",
+        "3:I[22016,[\"$2\"],\"\"]",
+        "4:I[39756,[\"$2\"],\"default\"]",
+        "5:I[37457,[\"$2\"],\"default\"]",
+        "c:I[97367,[\"$2\"],\"OutletBoundary\"]",
+        "d:\"$Sreact.suspense\"",
+        "10:\"ViewportBoundary\"",
+        "11:I[97367,[\"$2\"],\"$10\"]",
+        "13:\"MetadataBoundary\"",
+        "14:I[97367,[\"$2\"],\"$13\"]",
+        "17:I[68027,[\"$2\"],\"default\",1]"
+      ]
+    },
+    "segmentPrefetchTree": {
+      "status": 200,
+      "finalUrl": "/books/1?_rsc=_i_aeImnuN6u1u1r",
+      "content-type": "text/x-component",
+      "cache-control": "s-maxage=60, stale-while-revalidate=3540",
+      "x-nextjs-cache": "STALE",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-postponed": "2",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "body": ":HL[\"/_next/static/chunks/07y6xff2pqtis.css\",\"style\"]\n3:[[\"children\",{\"s\":\"__PAGE__\",\"h\":49314}]]\n2:[[\"children\",{\"s\":{\"n\":\"id\",\"t\":\"d\",\"k\":null,\"s\":[]},\"h\":49250,\"c\":\"$Q3\"}]]\n1:[[\"children\",{\"s\":\"books\",\"h\":49250,\"c\":\"$Q2\"}]]\n0:{\"b\":\"8_v-_iOi3SiN5a2PWPN0z\",\"t\":{\"t\":{\"s\":\"\",\"h\":49234,\"c\":\"$Q1\"}}}\n"
+    },
+    "proxyNoCookie": {
+      "status": 307,
+      "location": "/login"
+    },
+    "proxyWithCookie": {
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-postponed": "1",
+      "x-nextjs-stale-time": "300",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "routeHandlerGet": {
+      "status": 200,
+      "content-type": "application/json",
+      "cache-control": "s-maxage=31536000",
+      "x-nextjs-cache": "HIT",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "routeHandlerPost": {
+      "status": 405
+    },
+    "about": {
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "s-maxage=31536000",
+      "x-nextjs-cache": "HIT",
+      "x-nextjs-prerender": "1, 1",
+      "x-nextjs-stale-time": "300",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "home": {
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-postponed": "1",
+      "x-nextjs-stale-time": "300",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "disk": {
+      "functionsConfig": "nodejs",
+      "middlewareJs": true,
+      "booksDir": [
+        "1.html",
+        "1.meta",
+        "1.rsc",
+        "1.segments",
+        "10.html",
+        "10.meta",
+        "10.rsc",
+        "10.segments",
+        "11.html",
+        "11.meta",
+        "11.rsc",
+        "11.segments",
+        "12.html",
+        "12.meta",
+        "12.rsc",
+        "12.segments",
+        "2.html",
+        "2.meta",
+        "2.rsc",
+        "2.segments",
+        "3.html",
+        "3.meta",
+        "3.rsc",
+        "3.segments",
+        "4.html",
+        "4.meta",
+        "4.rsc",
+        "4.segments",
+        "5.html",
+        "5.meta",
+        "5.rsc",
+        "5.segments",
+        "6.html",
+        "6.meta",
+        "6.rsc",
+        "6.segments",
+        "7.html",
+        "7.meta",
+        "7.rsc",
+        "7.segments",
+        "8.html",
+        "8.meta",
+        "8.rsc",
+        "8.segments",
+        "9.html",
+        "9.meta",
+        "9.rsc",
+        "9.segments",
+        "[id]",
+        "[id].html",
+        "[id].meta",
+        "[id].segments"
+      ],
+      "books1Segments": [
+        "_full.segment.rsc",
+        "_tree.segment.rsc",
+        "books"
+      ],
+      "books1Meta": {
+        "status": 200,
+        "headers": {
+          "x-nextjs-stale-time": "300",
+          "x-nextjs-prerender": "1",
+          "x-next-cache-tags": "_N_T_/layout,_N_T_/books/layout,_N_T_/books/[id]/layout,_N_T_/books/[id]/page,_N_T_/books/1,reviews-1"
+        },
+        "segmentPaths": [
+          "/_tree",
+          "/_full",
+          "/books/$d$id/__PAGE__"
+        ],
+        "prefetchHints": {
+          "hints": 49216,
+          "slots": {
+            "children": {
+              "hints": 49248,
+              "slots": {
+                "children": {
+                  "hints": 49248,
+                  "slots": {
+                    "children": {
+                      "hints": 49312,
+                      "slots": null
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "routeCache": {
+          "key": "/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/1",
+          "owner": {
+            "kind": "APP_PAGE",
+            "sourceRoute": "/books/[id]/page"
+          },
+          "isFallback": false
+        }
+      },
+      "serverReferenceManifest": true,
+      "buildId": true,
+      "devDirExists": false
+    }
+  }
+}

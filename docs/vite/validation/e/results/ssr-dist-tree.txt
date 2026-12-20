@@ -1,0 +1,7 @@
+== dist tree
+4450	./client/.vite/ssr-manifest.json
+41555	./client/assets/cover-BgdRU4ac.png
+290037	./client/assets/index-CZbbH8_Z.js
+860	./client/assets/index-DN3da0JZ.css
+422	./client/index.html
+13092	./server/entry-server.js

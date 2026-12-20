@@ -1,0 +1,20 @@
+{
+  "name": "vite-d2-probes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small probes behind deck section d2 (config defaults, path alias, CSS/Tailwind, assets/fonts/images) - Vite 8.4.4",
+  "scripts": {
+    "probe": "node probe-config.mjs && node probe-alias.mjs && node probe-css.mjs && node probe-assets.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.4",
+    "vite-imagetools": "12.0.2"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

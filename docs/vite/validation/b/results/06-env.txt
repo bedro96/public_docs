@@ -1,0 +1,22 @@
+## loadEnv(mode, dir, prefix): files in this folder: .env, .env.local, .env.production, .env.production.local
+loadEnv('production', dir, 'VITE_') => {"VITE_A":".env","VITE_B":".env.local","VITE_C":".env.production","VITE_D":".env.production.local"}
+loadEnv('development', dir, 'VITE_') => {"VITE_A":".env","VITE_B":".env.local","VITE_C":".env.local","VITE_D":".env.local"}
+loadEnv('production', dir, '')      => keys incl. DB_PASSWORD: true | total keys 63 (prefix '' also pulls in real process.env; values not printed)
+with process.env.VITE_A='from-shell' => from-shell (real environment variable wins over every file)
+envPrefix: '' => throws: envPrefix option contains value '', which could lead unexpected exposure of sensitive information.
+
+## dev: what the browser receives (src/App.tsx) and the global define shim (/@vite/env)
+import.meta.env literal : {"BASE_URL": "/", "DEV": true, "MODE": "development", "PROD": false, "SSR": false, "VITE_APP_NAME": "Bookshelf"}
+contains SECRET_TOKEN in dev module? false | contains do-not-leak? false
+App.tsx still has the identifier __APP_VERSION__ in dev: true
+/@vite/env (env.mjs) define lines:
+   const defines = {"__APP_VERSION__": "1.2.3"};
+   Object.keys(defines).forEach((key) => {
+   if (i === segments.length - 1) target[segment] = defines[key];
+
+## build (mode=production): same app, output inspected in memory
+contains BookshelfProd (.env.production wins over .env): true
+contains "Bookshelf" from .env only: false
+contains do-not-leak-canary (SECRET_TOKEN, no VITE_ prefix): false
+contains identifier __APP_VERSION__ / import.meta.env: false false
+define replaced statically: found string 1.2.3 -> 1.2.3

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20T05:57:30.524Z",
+  "node": "v24.22.3",
+  "results": [
+    {
+      "id": "P1",
+      "title": "top-level `window` in a shared component: build OK, SSR server dies when it loads the route modules",
+      "expected": "build exit 0; server start fails with \"window is not defined\"",
+      "observed": "build exit 0; server crashed on start: true; ReferenceError: window is not defined",
+      "pass": true
+    },
+    {
+      "id": "P1b",
+      "title": "fix: `typeof window` guard (or move into useEffect) -> 200",
+      "expected": "HTTP 200",
+      "observed": "GET /books/1 -> 200",
+      "pass": true
+    },
+    {
+      "id": "P2",
+      "title": "`process.env.X` / unprefixed `import.meta.env.X` in client code",
+      "expected": "SSR may work, browser throws or gets \"undefined\"",
+      "observed": "build exit 0; SSR status 200, html has \"undefined\" for APP_SECRET: true; in-browser errors: [\"Failed to load resource: the server responded with a status of 404 (Not Found)\"]",
+      "pass": true
+    },
+    {
+      "id": "P2b",
+      "title": "client component importing a *.server.ts module",
+      "expected": "build error",
+      "observed": "build exit 1; Error: Server-only module referenced by client",
+      "pass": true
+    },
+    {
+      "id": "P3",
+      "title": "same selector in two CSS files: winner follows import order, not file name",
+      "expected": "colors differ between import orders",
+      "observed": "import a,b -> rgb(0, 0, 255); import b,a -> rgb(255, 0, 0)",
+      "pass": true
+    },
+    {
+      "id": "P4",
+      "title": "\"@/*\" alias lives only in tsconfig paths: Vite 8.4.4 reads it (no option needed) but fails when tsconfig is not in the build context",
+      "expected": "tsconfig present -> build 0; tsconfig removed -> build != 0; explicit resolve.alias -> build 0",
+      "observed": "tsconfig present: build exit 0; tsconfig removed: build exit 1 (✗ Build failed in 2.16s); resolve.alias without tsconfig: build exit 0",
+      "pass": true
+    },
+    {
+      "id": "P5",
+      "title": "server `process.env.APP_SECRET`: only set when the process is started with env",
+      "expected": "prod without --env-file -> false; with --env-file -> true",
+      "observed": "prod no env file = false; prod --env-file = true; react-router dev = true",
+      "pass": true
+    },
+    {
+      "id": "P6",
+      "title": "`__dirname` (CJS global) in server module of an ESM build",
+      "expected": "build OK, then \"__dirname is not defined\"",
+      "observed": "build exit 0; ReferenceError: __dirname is not defined in ES module scope | side note: require('node:crypto') build exit 0, GET /api/books -> 200 (bundler shims require for Node builtins)",
+      "pass": true
+    }
+  ]
+}

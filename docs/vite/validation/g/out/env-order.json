@@ -1,0 +1,70 @@
+{
+  "vite": {
+    "development": {
+      "VITE_A": "env",
+      "VITE_B": "local",
+      "VITE_C": "development",
+      "VITE_D": "development.local",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    },
+    "production": {
+      "VITE_A": "env",
+      "VITE_B": "local",
+      "VITE_C": "production",
+      "VITE_D": "local",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    },
+    "test": {
+      "VITE_A": "env",
+      "VITE_B": "local",
+      "VITE_C": "test",
+      "VITE_D": "local",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    }
+  },
+  "next": {
+    "next dev (development)": {
+      "VITE_A": "env",
+      "VITE_B": "local",
+      "VITE_C": "local",
+      "VITE_D": "development.local",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    },
+    "next build/start (production)": {
+      "VITE_A": "env",
+      "VITE_B": "local",
+      "VITE_C": "local",
+      "VITE_D": "local",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    },
+    "NODE_ENV=test": {
+      "VITE_A": "env",
+      "VITE_B": "env",
+      "VITE_C": "test",
+      "VITE_D": "env",
+      "VITE_E": "shell",
+      "PLAIN_X": "env"
+    }
+  },
+  "keys": [
+    "VITE_A",
+    "VITE_B",
+    "VITE_C",
+    "VITE_D",
+    "VITE_E",
+    "PLAIN_X"
+  ],
+  "files": {
+    ".env": "VITE_A=env\nVITE_B=env\nVITE_C=env\nVITE_D=env\nVITE_E=env\nPLAIN_X=env\n",
+    ".env.local": "VITE_B=local\nVITE_C=local\nVITE_D=local\n",
+    ".env.development": "VITE_C=development\nVITE_D=development\n",
+    ".env.development.local": "VITE_D=development.local\n",
+    ".env.production": "VITE_C=production\n",
+    ".env.test": "VITE_C=test\n"
+  }
+}

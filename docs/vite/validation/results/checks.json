@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-20T04:55:12.107Z",
+  "node": "v24.22.3",
+  "vite": "8.4.4",
+  "cpus": 2,
+  "total": 11,
+  "passed": 11,
+  "checks": [
+    {
+      "id": "a-on-demand-transform",
+      "title": "dev server transforms on demand",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 819,
+      "passed": 8,
+      "failed": 0,
+      "output": "CHECK a-on-demand-transform: dev server transforms on demand\n  PASS index.html request transforms no source module  [transformed=[]]\n  PASS after GET /src/main.ts only main.ts was transformed  [[\"/src/main.ts\"]]\n  PASS a.ts is already a node in the module graph (found via import analysis)\n  PASS ...but a.ts has NOT been transformed yet (transformResult is null)\n  PASS after GET /src/a.ts it is transformed  [[\"/src/main.ts\",\"/src/a.ts\"]]\n  PASS b.ts (imported by a.ts) still not transformed\n  PASS unused.ts never transformed\n  PASS unused.ts has no module-graph node at all\n  INFO transform order: /src/main.ts -> /src/a.ts\n  INFO module graph size (urlToModuleMap): 8\nRESULT a-on-demand-transform PASS\n"
+    },
+    {
+      "id": "b-url-shapes",
+      "title": "/@vite/client, /@id/, /@fs/ URL shapes",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1882,
+      "passed": 7,
+      "failed": 0,
+      "output": "CHECK b-url-shapes: /@vite/client, /@id/, /@fs/ URL shapes\n  PASS index.html injects <script type=\"module\" src=\"/@vite/client\">\n  PASS /@vite/client is served as JS (HMR client)\n  PASS virtual module import rewritten to /@id/__x00__virtual:demo  [/@id/__x00__virtual:demo]\n  PASS GET /@id/__x00__virtual:demo returns the load() output\n  PASS import outside root rewritten to /@fs/<absolute path>  [/@fs/home/azureuser/public_docs/docs/vite/validation/checks/shared/ext.ts]\n  PASS GET /@fs/<abs>/shared/ext.ts -> 200 (outside root, allowed via server.fs.allow)\n  PASS bare import rewritten to /node_modules/.vite/deps/*.js?v=\n  INFO sample rewritten imports:\n    import __vite__cjsImport1_react from \"/node_modules/.vite/deps/react.js?v=6e04ed5d\";\n    import { chunk } from \"/node_modules/.vite/deps/lodash-es.js?v=0539161a\";\n    import ext from \"/@fs/home/azureuser/public_docs/docs/vite/validation/checks/shared/ext.ts\";\nRESULT b-url-shapes PASS\n"
+    },
+    {
+      "id": "c-prebundle",
+      "title": "dependency pre-bundling (optimizeDeps)",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 2770,
+      "passed": 7,
+      "failed": 0,
+      "output": "CHECK c-prebundle: dependency pre-bundling (optimizeDeps)\n  PASS node_modules/.vite/deps exists after first start  [fixture/node_modules/.vite/deps]\n  PASS _metadata.json lists react and lodash-es  [lodash-es, react]\n  PASS _metadata.json has browserHash + lockfileHash  [browserHash=20fac0f2]\n  PASS deps/*.js bundles written  [lodash-es.js, react.js]\n  PASS bare imports rewritten to /node_modules/.vite/deps/*.js?v=<hash>  [/node_modules/.vite/deps/lodash-es.js?v=5083eec7]\n  PASS lodash-es: many source files collapsed into one pre-bundled file  [644 files in package -> deps/lodash-es.js (506531 B)]\n  PASS pre-bundled dep served with immutable cache header  [max-age=31536000,immutable]\n  INFO the ?v= value is the in-memory per-dep browserHash (5dbbc262); _metadata.json top-level browserHash=20fac0f2 can differ between runs, do not rely on it\n  INFO cold first request incl. dep optimization: 743 ms (environment-specific; not a benchmark)\nRESULT c-prebundle PASS\n"
+    },
+    {
+      "id": "d-env-define",
+      "title": "import.meta.env exposure + define in dev vs build",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1654,
+      "passed": 9,
+      "failed": 0,
+      "output": "CHECK d-env-define: import.meta.env exposure + define in dev vs build\n  INFO dev import.meta.env keys: BASE_URL, DEV, MODE, PROD, SSR, VITE_PUBLIC\n  PASS dev: import.meta.env contains VITE_PUBLIC\n  PASS dev: import.meta.env does NOT contain SECRET_KEY\n  PASS dev: built-in keys MODE/DEV/PROD/BASE_URL/SSR present\n  PASS dev: define key kept as a free identifier in the module (not textually replaced)  [export const version = __APP_VERSION__;]\n  PASS dev: /@vite/env assigns the define value to globalThis at runtime  [const defines = {\"__APP_VERSION__\": \"1.2.3-demo\"};]\n  INFO build output of env.ts (minify:false):\n    // fixture/src/env.ts\n    console.log(\"hello\", void 0, \"1.2.3-demo\");\n    \n  PASS build: VITE_PUBLIC replaced statically with \"hello\"\n  PASS build: SECRET_KEY value absent from the bundle\n  PASS build: SECRET_KEY lookup became undefined (no value)\n  PASS build: define replaced with the literal 1.2.3-demo\nRESULT d-env-define PASS\n"
+    },
+    {
+      "id": "e-hmr",
+      "title": "HMR websocket frames and accept() boundaries",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 2854,
+      "passed": 6,
+      "failed": 0,
+      "output": "CHECK e-hmr: HMR websocket frames and accept() boundaries\n  PASS first frame is {type:\"connected\"}  [{\"type\":\"connected\"}]\n  INFO self-accepting edit -> update:js-update|/src/hmr/accepting.ts|/src/hmr/accepting.ts\n  PASS self-accepting module: js-update with path === acceptedPath\n  INFO dependency edit (boundary accepts it) -> update:js-update|/src/hmr/boundary.ts|/src/hmr/inner.ts\n  PASS boundary.ts accepts inner.ts: js-update path=boundary.ts acceptedPath=inner.ts\n  INFO no-boundary edit -> full-reload:\n  PASS module with no accepter in its importer chain: full-reload\n  INFO css imported from JS edit -> update:js-update|/src/hmr/style.css|/src/hmr/style.css\n  PASS CSS imported from JS: js-update of the style.css proxy module (not css-update)\n  INFO css referenced by <link> in index.html edit -> update:css-update|/src/hmr/linked.css?direct|/src/hmr/linked.css?direct\n  PASS CSS referenced from HTML <link>: update frame with css-update (swaps <link> href, no JS re-run)\n  INFO all frames: [\"connected\",\"update\",\"update\",\"full-reload\",\"update\",\"update\"]\nRESULT e-hmr PASS\n"
+    },
+    {
+      "id": "f-plugin-hooks",
+      "title": "plugin hook order and virtual module",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1739,
+      "passed": 7,
+      "failed": 0,
+      "output": "CHECK f-plugin-hooks: plugin hook order and virtual module\n  INFO dev order: config -> configResolved -> configureServer -> buildStart -> transformIndexHtml -> transform(/src/virtual.ts) -> resolveId(virtual:demo) -> load(\\0virtual:demo) -> transform(\\0virtual:demo) -> handleHotUpdate(/src/unused.ts) -> handleHotUpdate(/src/unused.ts) -> closeBundle -> closeBundle\n  PASS config < configResolved < configureServer\n  PASS transformIndexHtml runs on the GET / request\n  PASS virtual module: resolveId -> load -> transform\n  PASS handleHotUpdate fires for the touched file\n  PASS virtual module is served at /@id/__x00__virtual:demo\n  INFO build order: config -> configResolved -> buildStart -> transform(/src/virtual.ts) -> resolveId(virtual:demo) -> load(\\0virtual:demo) -> transform(\\0virtual:demo) -> generateBundle -> closeBundle\n  PASS build order: config < configResolved < buildStart < resolveId(virtual:demo) < load(\\0virtual:demo) < generateBundle < closeBundle  [0,1,2,4,5,7,8]\n  PASS configureServer / handleHotUpdate never run in build\nRESULT f-plugin-hooks PASS\n"
+    },
+    {
+      "id": "g-build-output",
+      "title": "production build: chunks, hashes, modulepreload, manifest",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1023,
+      "passed": 14,
+      "failed": 0,
+      "output": "CHECK g-build-output: production build: chunks, hashes, modulepreload, manifest\n  INFO dist/assets:\n    index-BNrpcNtI.css  22 B\n    index-By8tsJZv.js  6599 B\n    lazy-DRij0aeN.js  84 B\n    lazy2-DCmY8n9p.js  85 B\n    shuffle-B5IrOQHc.js  2761 B\n  PASS every file name carries an 8-char content hash\n  PASS entry chunk index-<hash>.js exists\n  PASS lazy.ts and lazy2.ts became separate chunks\n  PASS the lodash code shared by both lazy chunks was hoisted into a shared chunk  [index-By8tsJZv.js, lazy-DRij0aeN.js, lazy2-DCmY8n9p.js, shuffle-B5IrOQHc.js]\n  PASS index.html <script type=\"module\" crossorigin> points at the hashed entry  [/assets/index-By8tsJZv.js]\n  INFO modulepreload links in index.html: []\n  INFO entry static imports: []\n  PASS modulepreload links == the entry's static chunk imports (none here: react+lodash are inlined into the entry; see check h for a vendor chunk)\n  PASS lazy chunks are NOT modulepreloaded in the HTML (loaded on demand)\n  INFO __vite__mapDeps table injected into the entry: [\"assets/lazy-DRij0aeN.js\",\"assets/shuffle-B5IrOQHc.js\",\"assets/lazy2-DCmY8n9p.js\"]\n  PASS dynamic imports are wrapped by the preload helper: helper(() => import(\"./lazy-<hash>.js\"), __vite__mapDeps([..]))  [.all([Q(()=>import(`./lazy-DRij0aeN.js`),__vite__mapDeps([0,1])),Q(()=]\n  PASS the preload deps of lazy.ts include the shared shuffle-<hash>.js chunk\n  PASS shared chunk imports back from the entry chunk (Rolldown keeps shared modules where their owner lives)\n  PASS modulepreload polyfill is bundled into the entry (feature-detects relList.supports)\n  PASS build.manifest writes .vite/manifest.json\n  INFO manifest entry: {\"file\":\"assets/index-By8tsJZv.js\",\"name\":\"index\",\"src\":\"index.html\",\"isEntry\":true,\"dynamicImports\":[\"src/lazy.ts\",\"src/lazy2.ts\"],\"css\":[\"assets/index-BNrpcNtI.css\"]}\n  PASS manifest entry has file + dynamicImports (lazy chunks) + isEntry\n  PASS manifest maps source keys like src/lazy.ts to hashed files\nRESULT g-build-output PASS\n"
+    },
+    {
+      "id": "h-chunking",
+      "title": "manualChunks vs output.codeSplitting (Rolldown)",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1159,
+      "passed": 6,
+      "failed": 0,
+      "output": "CHECK h-chunking: manualChunks vs output.codeSplitting (Rolldown)\n  INFO codeSplitting.groups -> files=index-BBP4KGr0.js, lazy-KlgxjVYx.js, lazy2-CbIz1cF0.js, vendor-Dg8nh2wR.js | preload=vendor-Dg8nh2wR.js | warnings=[]\n  PASS output.codeSplitting.groups creates vendor-<hash>.js\n  PASS the vendor chunk is <link rel=\"modulepreload\">ed from index.html (it is a static import of the entry)\n  PASS no warnings for the supported option\n  INFO manualChunks(function) -> files=index-BBP4KGr0.js, lazy-KlgxjVYx.js, lazy2-CbIz1cF0.js, vendor-Dg8nh2wR.js | warnings=[] | failure=null\n  PASS manualChunks as a function: still produces a vendor chunk (compat shim)\n  INFO runtime warning for the deprecated function form: NONE emitted in 8.4.4 (deprecation is only a type-level @deprecated in rolldown's OutputOptions: \"Please use output.codeSplitting instead\"; ignored if codeSplitting is also set)\n  INFO manualChunks(object) -> files= | warnings=[\"error: ✗ Build failed in 20ms\"] | failure=Invalid value for \"output.manualChunks\": the object form is not supported. Use \"output.codeSplitting.groups\" instead. See https://rolldown.rs/in-depth/manual-code-splitting\n  PASS manualChunks OBJECT form (Rollup style) is rejected by Rolldown with an explicit \"use output.codeSplitting.groups\" error  [Invalid value for \"output.manualChunks\": the object form is not supported. Use \"output.cod]\n  INFO rollupOptions alias (deprecated name) -> files=index-BBP4KGr0.js, lazy-KlgxjVYx.js, lazy2-CbIz1cF0.js, vendor-Dg8nh2wR.js | warnings=[]\n  PASS build.rollupOptions is still accepted as an alias of build.rolldownOptions\nRESULT h-chunking PASS\n"
+    },
+    {
+      "id": "i-fs-strict",
+      "title": "server.fs.strict blocks outside-root reads; extended mode",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 2852,
+      "passed": 9,
+      "failed": 0,
+      "output": "CHECK i-fs-strict: server.fs.strict blocks outside-root reads; extended mode\nThe request id \"/etc/passwd\" is outside of Vite serving allow list.\nThe request id \"/home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts?raw\" is outside of Vite serving allow list.\nThe request id \"/home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts\" is outside of Vite serving allow list.\nThe request id \"/home/azureuser/public_docs/docs/vite/validation/checks/fixture/.env\" is outside of Vite serving allow list.\n  INFO default strict: /@fs/etc/passwd=403, outside ?raw=403, outside plain=403, inside=200, .env=403\n  PASS strict (default): curl /@fs/etc/passwd -> 403  [ <body> <h1>403 Restricted</h1> <p>The request id &quot;/etc/pas]\n  PASS strict (default): file outside root and outside allow list -> 403\n  PASS strict (default): file inside the root -> 200\n  PASS strict (default): server.fs.deny blocks .env even inside root -> 403\n  PASS path traversal /src/../../../etc/passwd does not leak (no 200)\n  INFO strict:false: /@fs/etc/passwd=200 (starts with: \"root:x:0:0:root:/roo\"), outside plain=200\n  PASS strict:false: /@fs/etc/passwd -> 200 (this is why strict must stay on when the server is exposed)\nThe request id \"/home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts\" is outside of Vite serving allow list.\nThe request id \"/home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts\" is outside of Vite serving allow list.\n  INFO strict:true -> programmatic transformRequest(outside)={\"ok\":false,\"err\":\"Failed to load url /home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts (resolved id: /home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts). Does the file exist?\"} http=403\n  INFO strict:'extended' -> programmatic transformRequest(outside)={\"ok\":false,\"err\":\"Denied ID /home/azureuser/public_docs/docs/vite/validation/checks/shared/not-imported.ts\"} http=403\n  PASS 'extended': programmatic transformRequest(outside) is rejected up front with \"Denied ID <path>\" (checked before any plugin load hook)  [Denied ID /home/azureuser/public_docs/docs/vite/validation/c]\n  PASS strict:true: same call fails later with the generic 'Failed to load url' (no up-front id check)  [Failed to load url /home/azureuser/public_docs/docs/vite/val]\n  PASS 'extended' still returns 403 over HTTP for the outside file\n  INFO NOTE: 'extended' = also run the allow-list check on every module id before plugin load hooks (vite/dist/node/chunks/node.js: isServerAccessDeniedForTransform, safeModulePaths); plain HTTP requests behave the same as strict:true\nRESULT i-fs-strict PASS\n"
+    },
+    {
+      "id": "j-environment-api",
+      "title": "Environment API: environments + module runner",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 1361,
+      "passed": 10,
+      "failed": 0,
+      "output": "CHECK j-environment-api: Environment API: environments + module runner\n  INFO environment names: client, ssr, edge\n  PASS client, ssr and custom edge environments exist\n  PASS client is NOT runnable (code goes to the browser); ssr and edge are runnable\n  PASS per-environment config: resolve.conditions differ  [edge=[\"edge-light\",\"worker\"] ssr=[\"module\",\"node\",\"development|production\"]]\n  PASS every environment has its own module graph instance\n  INFO ssr module -> {\"ssr\":true,\"name\":\"ssr\",\"counter\":1} ; edge module -> {\"ssr\":true,\"name\":\"edge\",\"counter\":2}\n  PASS runner.import() executed TS in the Node process with import.meta.env.SSR === true\n  PASS per-environment define applied: ssr -> \"ssr\", edge -> \"edge\"\n  PASS same file = two independent module instances (state is not shared between environments)\n  PASS importing again in the same runner returns the cached instance\n  PASS legacy server.ssrLoadModule still works in 8.4.4\n  INFO captured while calling ssrLoadModule with future.removeSsrLoadModule:'warn': \"[vite future] The `server.ssrLoadModule` is replaced with Environment Runner.\\n  ├─── https://vite.dev/changes/ssr-using-modulerunner\\n  └ at file:///home/azureuser/public_docs/docs/vite/validation/chec\"\n  PASS future.removeSsrLoadModule:'warn' prints a message saying ssrLoadModule is replaced with the Environment Runner\nRESULT j-environment-api PASS\n"
+    },
+    {
+      "id": "k-target-minify",
+      "title": "default build.target / minifier and what they output",
+      "pass": true,
+      "exitCode": 0,
+      "durationMs": 615,
+      "passed": 9,
+      "failed": 0,
+      "output": "CHECK k-target-minify: default build.target / minifier and what they output\n  INFO client build.minify=\"oxc\" target=[\"chrome111\",\"edge111\",\"firefox114\",\"safari16.4\",\"ios16.4\"] cssMinify=true\n  PASS default client minifier is 'oxc' (not esbuild/terser)\n  PASS default build.target 'baseline-widely-available' is resolved to a concrete browser list  [[\"chrome111\",\"edge111\",\"firefox114\",\"safari16.4\",\"ios16.4\"]]\n  PASS SSR builds are NOT minified by default (readable multi-line output)  [19 lines]\n  INFO default (minified, 315 B):\n    import{createElement as e}from\"react\";import{jsx as t,jsxs as n}from\"react/jsx-runtime\";(class e{static#e=0;static{e.#e+=1}static get count(){return e.#e}}),e(function({items:e}){let r=e[0]?.label??`none`;return n(`ul`,{children:[e.map(e=>t(`li`,{children:e.label},e.id)),t(`li`,{children:r})]})},{items:[{id:1}]});\n  INFO minify:false, default target:\n    import { createElement } from \"react\";\n    import { jsx, jsxs } from \"react/jsx-runtime\";\n    // fixture/src/jsx.tsx\n    function App({ items }) {\n    \tconst first = items[0]?.label ?? \"none\";\n    \treturn /* @__PURE__ */ jsxs(\"ul\", { children: [items.map((i) => /* @__PURE__ */ jsx(\"li\", { children: i.label }, i.id)), /* @__PURE__ */ jsx(\"li\", { children: first })] });\n    }\n    (class Counter {\n    \tstatic #count = 0;\n    \tstatic {\n    \t\tCounter.#count += 1;\n    \t}\n    \tstatic get count() {\n    \t\treturn Counter.#count;\n    \t}\n    });\n    createElement(App, { items: [{ id: 1 }] });\n  PASS TypeScript types are stripped\n  PASS JSX is compiled by Oxc to the automatic runtime (react/jsx-runtime import, jsx()/jsxs() calls, no React.createElement for JSX)\n  PASS default target keeps ?. and ?? untouched (baseline-widely-available supports them)\n  PASS default target keeps the class static block\n  PASS with target 'es2015' optional chaining / nullish coalescing are lowered (no ?. / ??)  [\tvar _items$0$label, _items$;]\n  INFO es2015 output (excerpt):\n    import { createElement } from \"react\";\n    import { jsx, jsxs } from \"react/jsx-runtime\";\n    // fixture/src/jsx.tsx\n    function App({ items }) {\n    \tvar _items$0$label, _items$;\n    \tconst first = (_items$0$label = (_items$ = items[0]) === null || _items$ === void 0 ? void 0 : _items$.label) !== null && _items$0$label !== void 0 ? _items$0$label : \"none\";\n    \treturn /* @__PURE__ */ jsxs(\"ul\", { children: [items.map((i) => /* @__PURE__ */ jsx(\"li\", { children: i.label }, i.id)), /* @__PURE__ */ jsx(\"li\", { children: first })] });\n    }\n    var _count = { _: 0 };\n    _count._ = _count._ + 1;\n    createElement(App, { items: [{ id: 1 }] });\n  PASS minified output is smaller than unminified  [315 < 524]\nRESULT k-target-minify PASS\n"
+    }
+  ]
+}

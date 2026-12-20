@@ -1,0 +1,101 @@
+{
+ "c01_one_line": {
+  "kind": "panel",
+  "boxes": [
+   "Next.js 16\n올인원 번들",
+   "서버 런타임\n+ 배포",
+   "cache\n('use cache')",
+   "renderer\nRSC·streaming",
+   "router\nApp Router",
+   "compiler\nTurbopack"
+  ],
+  "prompt": "Exactly six blank rounded rectangles stacked vertically in one centred column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-19.5%; box 2 spans x 10%-90%, y 22.5%-34%; box 3 spans x 10%-90%, y 37%-48.5%; box 4 spans x 10%-90%, y 51.5%-63%; box 5 spans x 10%-90%, y 66%-77.5%; box 6 spans x 10%-90%, y 80.5%-92%. No arrows and no connectors: the boxes are stacked like layers of a cake, separated only by thin gaps. Box colours: box 1 (top) slate dark grey with a small package pictogram, box 2 (top) slate dark grey with a small server pictogram, box 3 (middle) slate dark grey with a small database cylinder pictogram, box 4 (middle) slate dark grey with a small cube pictogram, box 5 (bottom) slate dark grey with a small folder pictogram, box 6 (bottom) amber-yellow with a small lightning bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c02_turbopack": {
+  "kind": "panel",
+  "boxes": [
+   "entry에서\nmodule graph",
+   "dev: 요청 시\nESM 변환",
+   "함수 단위\n증분 계산",
+   "pre-bundle\n캐시",
+   "filesystem\n캐시 저장",
+   "build:\nRolldown"
+  ],
+  "prompt": "Exactly six blank rounded rectangles in a regular grid of 3 rows and 2 columns. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 8%-31.3%; box 2 spans x 54%-90%, y 8%-31.3%; box 3 spans x 10%-46%, y 38.3%-61.7%; box 4 spans x 54%-90%, y 38.3%-61.7%; box 5 spans x 10%-46%, y 68.7%-92%; box 6 spans x 54%-90%, y 68.7%-92%. A short deep-ink arrow pointing DOWN sits in each gap between vertically adjacent boxes inside each column, and a thin dashed vertical divider line runs down the gap between the two columns. The left column (Turbopack) is slate except its middle box which is amber, and the right column (Vite) is all Vite violet. Box colours: box 1 (top-left) slate dark grey with a small cube pictogram, box 2 (top-right) Vite violet with a small browser window pictogram, box 3 (middle-left) amber-yellow with a small lightning bolt pictogram, box 4 (middle-right) Vite violet with a small package pictogram, box 5 (bottom-left) slate dark grey with a small database cylinder pictogram, box 6 (bottom-right) Vite violet with a small package pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c03_rsc_flow": {
+  "kind": "panel",
+  "boxes": [
+   "Server\nComponents",
+   "RSC payload\n(Flight)",
+   "HTML stream\n(SSR)",
+   "hydration\n'use client'"
+  ],
+  "prompt": "Exactly four blank rounded rectangles stacked vertically in one centred column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-23.8%; box 2 spans x 10%-90%, y 30.8%-46.5%; box 3 spans x 10%-90%, y 53.5%-69.2%; box 4 spans x 10%-90%, y 76.2%-92%. Short deep-ink arrows pointing DOWN sit in the gaps between consecutive boxes. Box colours: box 1 (top) slate dark grey with a small server pictogram, box 2 (middle) amber-yellow with a small file pictogram, box 3 (middle) slate dark grey with a small stack of layers pictogram, box 4 (bottom) Vite violet with a small browser window pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c04_cache_components": {
+  "kind": "panel",
+  "boxes": [
+   "static shell\n(미리 렌더)",
+   "'use cache'\n캐시된 조각",
+   "dynamic hole\n(Suspense)",
+   "요청 시\nstream 채움"
+  ],
+  "prompt": "Exactly four blank rounded rectangles in a regular grid of 2 rows and 2 columns. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 14%-44%; box 2 spans x 54%-90%, y 14%-44%; box 3 spans x 10%-46%, y 56%-86%; box 4 spans x 54%-90%, y 56%-86%. No arrows. A thin dashed deep-ink horizontal divider line runs across the gap between the rows. The top row (prerendered) is green and the bottom row (at request time) is amber; all four boxes are the same size. Box colours: box 1 (top-left) green with a small stack of layers pictogram, box 2 (top-right) green with a small database cylinder pictogram, box 3 (bottom-left) amber-yellow with a small clock pictogram, box 4 (bottom-right) amber-yellow with a small lightning bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c05_use_cache_api": {
+  "kind": "panel",
+  "boxes": [
+   "cacheLife\n(수명)",
+   "cacheTag\n(태그 부착)",
+   "'use cache'\n지시어",
+   "updateTag\n(즉시 갱신)",
+   "revalidateTag\n(stale 재검증)"
+  ],
+  "prompt": "Exactly five blank rounded rectangles as a hub: one wide centre box with two narrow boxes above it and two narrow boxes below it. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 8%-26%; box 2 spans x 54%-90%, y 8%-26%; box 3 spans x 14%-86%, y 38%-62%; box 4 spans x 10%-46%, y 74%-92%; box 5 spans x 54%-90%, y 74%-92%. Four short deep-ink double-headed arrows (vertical, at x 28% and x 72%) join the centre box to each of the four outer boxes. Box colours: box 1 (top-left) amber-yellow with a small clock pictogram, box 2 (top-right) slate dark grey with a small database cylinder pictogram, box 3 (middle) slate dark grey with a small database cylinder pictogram, box 4 (bottom-left) green with a small arrow-loop pictogram, box 5 (bottom-right) green with a small arrow-loop pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c06_proxy_ts": {
+  "kind": "panel",
+  "boxes": [
+   "proxy.ts\n(Node runtime)",
+   "redirect\n/ rewrite",
+   "next()\n그대로 통과",
+   "page·route\nhandler"
+  ],
+  "prompt": "Exactly four blank rounded rectangles as a diamond: one wide box at the top, two narrow boxes side by side in the middle row, one wide box at the bottom. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-26%; box 2 spans x 10%-46%, y 39%-61%; box 3 spans x 54%-90%, y 39%-61%; box 4 spans x 10%-90%, y 74%-92%. Two short deep-ink arrows point DOWN from the top box into the two middle boxes (at x 28% and x 72%), and two short deep-ink arrows point DOWN from the middle boxes into the bottom box. Box colours: box 1 (top) slate dark grey with a small shield pictogram, box 2 (middle-left) amber-yellow with a small arrow-loop pictogram, box 3 (middle-right) green with a small arrow-loop pictogram, box 4 (bottom) slate dark grey with a small server pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c07_actions_handlers": {
+  "kind": "panel",
+  "boxes": [
+   "client\nform·fetch",
+   "Server Action\nPOST 호출",
+   "route.ts\nHTTP 메서드",
+   "암호화 closure\n+ 서버 함수",
+   "Response\n(JSON·stream)"
+  ],
+  "prompt": "Exactly five blank rounded rectangles as a fork into two lanes: one wide box at the top, then two lanes (left column and right column) of two narrow boxes each. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-26%; box 2 spans x 10%-46%, y 38%-62%; box 3 spans x 54%-90%, y 38%-62%; box 4 spans x 10%-46%, y 72%-92%; box 5 spans x 54%-90%, y 72%-92%. Two short deep-ink arrows point DOWN from the top box into the first box of each lane (at x 28% and x 72%), and a short deep-ink arrow points DOWN inside each lane from its first box to its second box. The left lane (Server Action) and the right lane (route handler) are slate except the bottom-right box which is green. Box colours: box 1 (top) Vite violet with a small browser window pictogram, box 2 (middle-left) slate dark grey with a small gear pictogram, box 3 (middle-right) slate dark grey with a small plug pictogram, box 4 (bottom-left) slate dark grey with a small shield pictogram, box 5 (bottom-right) green with a small file pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c08_build_output_runtime": {
+  "kind": "panel",
+  "boxes": [
+   "next build\n→ .next/",
+   "next start\nNode 서버",
+   "standalone\nnode server.js",
+   "export\n정적 파일",
+   "adapter\n(플랫폼별)"
+  ],
+  "prompt": "Exactly five blank rounded rectangles as a fan-out: one box in the left column centred vertically, and 4 equal boxes stacked in the right column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 8%-40%, y 36%-64%; box 2 spans x 54%-92%, y 12.5%-27.5%; box 3 spans x 54%-92%, y 32.5%-47.5%; box 4 spans x 54%-92%, y 52.5%-67.5%; box 5 spans x 54%-92%, y 72.5%-87.5%. A short deep-ink line runs from the left box to a thin vertical trunk line at x 47%, and from the trunk a short deep-ink arrow points RIGHT into each of the 4 right boxes. Box colours: box 1 (middle-left) slate dark grey with a small package pictogram, box 2 (top-right) slate dark grey with a small server pictogram, box 3 (middle-right) slate dark grey with a small cube pictogram, box 4 (middle-right) light grey-blue with a small folder pictogram, box 5 (bottom-right) light grey-blue with a small plug pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "c09_config_async_apis": {
+  "kind": "panel",
+  "boxes": [
+   "params.id\n(동기 접근)",
+   "await params\n(async)",
+   "cookies()\n동기 호출",
+   "await\ncookies()",
+   "next.config.js\n(옵션 정리)",
+   "next.config.ts\nReact Compiler"
+  ],
+  "prompt": "Exactly six blank rounded rectangles in 3 rows of two boxes (left box and right box). Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 9%-44%, y 11%-31%; box 2 spans x 56%-91%, y 11%-31%; box 3 spans x 9%-44%, y 40%-60%; box 4 spans x 56%-91%, y 40%-60%; box 5 spans x 9%-44%, y 69%-89%; box 6 spans x 56%-91%, y 69%-89%. A short deep-ink arrow pointing RIGHT sits in the gap between the left box and the right box of every row. The left column boxes are orange or light grey-blue (old way) and the right column boxes are green or slate (new way). Box colours: box 1 (top-left) terracotta orange with a small warning triangle pictogram, box 2 (top-right) green with a small arrow-loop pictogram, box 3 (middle-left) terracotta orange with a small warning triangle pictogram, box 4 (middle-right) green with a small arrow-loop pictogram, box 5 (bottom-left) light grey-blue with a small gear pictogram, box 6 (bottom-right) slate dark grey with a small gear pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ }
+}

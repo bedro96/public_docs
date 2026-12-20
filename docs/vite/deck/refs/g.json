@@ -1,0 +1,19 @@
+[
+  {"n":1,"u":"https://vite.dev/guide/cli","t":"Vite CLI","d":"확인 2026-12-20 · vite/build/preview 플래그 표, --bypass-lock 프로세스 lock, 설치본 --help 와 대조"},
+  {"n":2,"u":"https://nextjs.org/docs/app/api-reference/cli/next","t":"next CLI","d":"확인 2026-12-20 · dev/build/start/typegen 옵션, -p/-H 기본값, --webpack/--turbopack, 설치본 --help 와 대조"},
+  {"n":3,"u":"https://vite.dev/guide/static-deploy","t":"Deploying a Static Site","d":"확인 2026-12-20 · vite preview 는 로컬 확인용이며 운영 서버가 아니라는 안내, 포트 4173"},
+  {"n":4,"u":"https://vite.dev/config/shared-options","t":"Shared Options","d":"확인 2026-12-20 · root, base, mode, define, plugins, publicDir, cacheDir, resolve.*, css, envPrefix, appType 기본값"},
+  {"n":5,"u":"https://vite.dev/config/server-options","t":"Server Options","d":"확인 2026-12-20 · server.host/port/allowedHosts/proxy/fs.strict 기본값과 DNS rebinding 경고"},
+  {"n":6,"u":"https://vite.dev/config/build-options","t":"Build Options","d":"확인 2026-12-20 · build.target(baseline-widely-available), outDir, minify, sourcemap, manifest, assetsInlineLimit"},
+  {"n":7,"u":"https://vite.dev/guide/api-plugin","t":"Plugin API","d":"확인 2026-12-20 · Rolldown 호환 hook, Vite 전용 hook, enforce/apply, dev 에서 호출되는 hook 범위, 실행 순서"},
+  {"n":8,"u":"https://vite.dev/guide/api-environment-plugins","t":"Environment API for Plugins","d":"확인 2026-12-20 · 전역 hook 과 환경별 hook 구분, hotUpdate, perEnvironmentStartEndDuringDev"},
+  {"n":9,"u":"https://vite.dev/guide/env-and-mode","t":"Env Variables and Modes","d":"확인 2026-12-20 · .env 파일 우선순위, VITE_ 접두사, import.meta.env 기본 상수, 모드"},
+  {"n":10,"u":"https://nextjs.org/docs/app/guides/environment-variables","t":"Next.js Environment Variables","d":"확인 2026-12-20 · .env 로딩 순서, NEXT_PUBLIC_ 인라인, test 환경에서 .env.local 제외, $VAR 확장"},
+  {"n":11,"u":"validation/checks/node_modules/vite/dist/node/chunks/node.js","t":"vite 8.4.4 설치본 소스","d":"확인 2026-12-20 · configDefaults, resolveConfig, resolveServerOptions, resolveBuildEnvironmentOptions, resolvePreviewOptions, getEnvFilesForMode, loadEnv, definePlugin"},
+  {"n":12,"u":"validation/checks/node_modules/vite/dist/node/index.d.ts","t":"vite 8.4.4 타입 정의","d":"확인 2026-12-20 · Plugin 인터페이스(hook 목록, enforce/apply/applyToEnvironment 속성)"},
+  {"n":13,"u":"validation/nextjs16-app/node_modules/@next/env/dist/index.js","t":"@next/env 설치본 소스","d":"확인 2026-12-20 · loadEnvConfig 의 파일 순서와 test 환경 처리, next/dist/bin/next 의 NODE_ENV 결정, setup-dev-bundler 의 env 재로드"},
+  {"n":14,"u":"validation/g/config-defaults.mjs","t":"config 기본값 검증 스크립트","d":"확인 2026-12-20 · resolveConfig 로 30개 옵션의 기본값을 읽고 32개 항목을 단언, 모두 PASS"},
+  {"n":15,"u":"validation/g/env-order.mjs","t":"env 우선순위 검증 스크립트","d":"확인 2026-12-20 · Vite loadEnv 와 @next/env loadEnvConfig 를 임시 폴더에서 호출, 13개 항목 PASS, 가운데 두 파일 순서가 반대임을 확인"},
+  {"n":16,"u":"validation/g/cli-help.mjs","t":"CLI --help 검증 스크립트","d":"확인 2026-12-20 · 설치된 vite·next 의 --help 출력에서 플래그 존재·부재를 10개 항목으로 단언"},
+  {"n":17,"u":"validation/checks/f-plugin-hooks.mjs","t":"plugin hook 순서 검증","d":"확인 2026-12-20 · dev 와 build 의 hook 호출 순서를 로그로 기록, results/checks.md 에 결과 7/7"}
+]

@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+build
+out
+next-env.d.ts
+*.tsbuildinfo
+.env.local
+.verify-tmp

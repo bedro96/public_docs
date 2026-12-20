@@ -1,0 +1,57 @@
+{
+  "f01_one_line": {
+    "kind": "panel",
+    "boxes": ["Next.js\n서버 경계", "Next.js\nTurbopack", "Vite\n서버 경계 직접", "Vite\nRolldown"],
+    "prompt": "Four equal blank rounded rectangles in a before-and-after 2x2 grid (each about 36% of the panel width and 34% of its height; top-left box 1 spans x 8%-44%, y 10%-44%; bottom-left box 2 spans x 8%-44%, y 56%-90%; top-right box 3 spans x 56%-92%, y 10%-44%; bottom-right box 4 spans x 56%-92%, y 56%-90%). The two LEFT boxes (box 1 top, box 2 bottom) are slate dark grey and mean before. The top-right box 3 is terracotta orange (the hard part that has to be redesigned) and the bottom-right box 4 is green (the easy swap). One thick navy arrow points from box 1 to box 3 and another thick navy arrow points from box 2 to box 4 across the 12% gap, both pointing right. Pictograms: box 1 a small server, box 2 a small gear, box 3 a small server with a warning-triangle, box 4 a small check-mark. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f02_migration_paths": {
+    "kind": "panel",
+    "boxes": ["Next.js 앱", "SPA 전환\nVite + Router", "framework 전환\nRR7·Start", "점진 전환\nstrangler"],
+    "prompt": "Four blank rounded rectangles in a tree fan-out layout. Box 1 is a wide slate dark grey box at the top (x 8%-92%, y 6%-22%) with a small server pictogram. A thin navy vertical trunk line runs down at x 10% from the bottom of box 1 to y 84%, with three short horizontal navy arrows branching to the right, each ending at the left edge of one of three boxes stacked below: box 2 (violet, x 18%-92%, y 30%-46.5%) with a small browser-window pictogram, box 3 (amber, x 18%-92%, y 53%-69.5%) with a small layered-stack pictogram, box 4 (green, x 18%-92%, y 76%-92.5%) with a small two-way-arrows pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f03_playbook_spa": {
+    "kind": "panel",
+    "boxes": ["서버 경계\n파악", "Vite + React\n프로젝트 생성", "라우팅·데이터\n교체", "env·alias\nnext/* 치환", "build·배포\n검증"],
+    "prompt": "Five equal blank rounded rectangles arranged as a descending staircase from the top-left to the bottom-right, each box about 44% of the panel width and 14% of its height, each one shifted 11% of the panel width to the right of the previous one: box 1 spans x 6%-50%, y 7%-21%; box 2 spans x 17%-61%, y 25%-39%; box 3 spans x 28%-72%, y 43%-57%; box 4 spans x 39%-83%, y 61%-75%; box 5 spans x 50%-94%, y 79%-93%. A small navy downward arrow sits in each gap below boxes 1 to 4, near the right part of the upper box, pointing into the next step. Box 1 slate dark grey with a small magnifier pictogram, boxes 2, 3 and 4 violet with a small package, a small signpost and a small wrench pictogram respectively, box 5 green with a small check-mark pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f04_api_mapping": {
+    "kind": "panel",
+    "boxes": ["1:1 대응\nLink·navigate", "라이브러리\nimage·font", "직접 구현\nheaders·cache", "재설계\nServer Actions"],
+    "prompt": "Four equal blank rounded rectangles stacked vertically in one centred column like a difficulty ladder from easy at the top to hard at the bottom (each about 76% of the panel width, from x 12% to x 88%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small navy downward chevrons in the gaps. Box 1 green with a small check-mark pictogram, box 2 violet with a small package pictogram, box 3 amber with a small wrench pictogram, box 4 terracotta orange with a small warning-triangle pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f05_before_after_code": {
+    "kind": "panel",
+    "boxes": ["Link\n이동", "데이터\nfetch", "mutation\nAction→API", "env\n변수", "metadata\nSEO", "Image·font\n최적화"],
+    "prompt": "Six equal blank violet rounded rectangles in a two-column, three-row grid of pattern cards (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). Box 1, box 2, box 3 are the left column from top to bottom and box 4, box 5, box 6 are the right column from top to bottom. There are no connectors between the cards. Every card has the same small pictogram in its lower-right corner: two tiny squares side by side joined by a small arrow, the left square slate dark grey and the right square violet (before to after). Every box also has a second tiny distinct pictogram in its lower-left corner: box 1 a link-chain, box 2 a database-cylinder, box 3 a form-field, box 4 a key, box 5 a tag, box 6 a picture-frame. The upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f06_pitfalls": {
+    "kind": "panel",
+    "boxes": ["SSR 환경 차이", "env 경계", "CSS 순서", "alias·paths", "process.env", "ESM / CJS"],
+    "prompt": "Six equal blank rounded rectangles stacked vertically in one centred column like a warning list (each about 76% of the panel width, from x 12% to x 88%, and 11.8% of its height; box 1 spans y 7%-18.8%, box 2 y 21.8%-33.7%, box 3 y 36.7%-48.5%, box 4 y 51.5%-63.3%, box 5 y 66.3%-78.2%, box 6 y 81.2%-93%), joined by one thin navy vertical line with small round nodes in the gaps. Boxes 1, 3 and 5 are terracotta orange and boxes 2, 4 and 6 are amber. Each box has a small caution-triangle pictogram at its right end, vertically centred; the left 65% of every box stays empty for a one-line caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f07_gain_lose": {
+    "kind": "panel",
+    "boxes": ["빠른 dev·HMR\n단순한 build", "서버 선택 자유\n정적 배포", "RSC·Cache\nComponents", "image·font\n내장 최적화", "작성자 평가·제안\n(공정 비교)"],
+    "prompt": "Five blank rounded rectangles arranged around a balance scale. At the top, a thin navy horizontal balance beam at y 11% spanning x 14%-86% with a small triangular fulcrum under its centre at the top, and two thin vertical hanging lines from the beam ends at x 27% and x 73% down to the tops of two stacks. Left stack (x 8%-47%): box 1 (y 20%-40%) and box 2 (y 44%-64%), both green, box 1 with a small check-mark pictogram and box 2 with a small open-padlock pictogram. Right stack (x 53%-92%): box 3 (y 20%-40%) and box 4 (y 44%-64%), both terracotta orange, box 3 with a small minus-sign pictogram and box 4 with a small warning-triangle pictogram. Box 5 is a wide amber box at the bottom (x 8%-92%, y 74%-92%) with a small balance-scale pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f08_decision_matrix": {
+    "kind": "panel",
+    "boxes": ["SEO·SSR 필요\n→ Next.js", "내부 도구·SPA\n→ Vite SPA", "SSR + 구성 자유\n→ RR7·Start", "기존 앱 점진\n→ strangler"],
+    "prompt": "Four equal blank rounded rectangles in a 2x2 decision-matrix grid (each about 39% of the panel width and 38% of its height; top-left box 1 spans x 8%-47%, y 8%-46%; bottom-left box 2 spans x 8%-47%, y 54%-92%; top-right box 3 spans x 53%-92%, y 8%-46%; bottom-right box 4 spans x 53%-92%, y 54%-92%). A thin navy plus-shaped cross runs through the gaps between the four boxes (one vertical line at x 50% and one horizontal line at y 50%). Box 1 slate dark grey with a small server pictogram, box 2 green with a small browser-window pictogram, box 3 violet with a small layered-stack pictogram, box 4 amber with a small two-way-arrows pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f09_team_org": {
+    "kind": "panel",
+    "boxes": ["역량\nReact·Vite 숙련", "채용\n인력 풀", "팀·조직\n의사결정", "운영\nSSR 서버 책임", "벤더\n종속·선택권"],
+    "prompt": "Five blank rounded rectangles in an hourglass layout (two top boxes converge into one centre box which then diverges into two bottom boxes). Top row: box 1 on the left (violet, x 8%-47%, y 6%-26%) with a small graduation-cap pictogram and box 2 on the right (violet, x 53%-92%, y 6%-26%) with a small id-badge pictogram. Two thin navy arrows run down and inward from the bottoms of box 1 and box 2 into box 3, a wide amber box in the centre (x 12%-88%, y 38%-58%) with a small balance-scale pictogram. Two thin navy arrows run down and outward from the bottom of box 3 into the bottom row: box 4 on the left (slate dark grey, x 8%-47%, y 70%-90%) with a small server-rack pictogram and box 5 on the right (slate dark grey, x 53%-92%, y 70%-90%) with a small contract-document pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f10_risks_unknowns": {
+    "kind": "panel",
+    "boxes": ["RSC 성숙도\n(plugin-rsc)", "SSR 환경 차이", "운영 책임 증가", "[미검증]\n대규모 앱 실측", "[미검증]\n캐시 대응 방식", "[미검증]\n배포 범위"],
+    "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all terracotta orange and mean known risks, each with a small warning-triangle pictogram; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are all amber and mean unverified items, each with a small question-mark-in-a-magnifier pictogram. A thin vertical dotted navy divider line runs down the gap between the two columns; no horizontal connectors. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "f11_checklist_faq": {
+    "kind": "panel",
+    "boxes": ["사전\n서버 경계 목록화", "전환\nrouter·data 교체", "검증\ntest·build·성능", "배포\nrollback 준비", "FAQ 10\n개발자 Q&A"],
+    "prompt": "Five equal blank rounded rectangles stacked vertically in one centred column (each about 76% of the panel width, from x 12% to x 88%, and 14.8% of its height; box 1 spans y 7%-21.8%, box 2 y 24.8%-39.6%, box 3 y 42.6%-57.4%, box 4 y 60.4%-75.2%, box 5 y 78.2%-93%), joined by small navy downward chevrons in the gaps. Boxes 1 to 4 are green, each with a small check-mark-in-a-checkbox pictogram; box 5 is violet with a small speech-bubble-with-question-mark pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  }
+}

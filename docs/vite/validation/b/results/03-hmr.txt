@@ -1,0 +1,28 @@
+client WebSocket line : new WebSocket(`${socketProtocol}://${socketHost}?token=${wsToken}`, "vite-hmr")
+negotiated subprotocol: "vite-hmr"
+first frame on connect : {"type":"connected"}
+graph: /src/LikeButton.tsx    selfAccepting=true importers=[/src/App.tsx, /src/LikeButton.tsx]
+graph: /src/App.tsx           selfAccepting=true importers=[/src/main.tsx, /src/App.tsx]
+graph: /src/books.ts          selfAccepting=false importers=[/src/App.tsx]
+graph: /src/main.tsx          selfAccepting=false importers=[]
+
+--- edit src/LikeButton.tsx (component-only file = Fast Refresh boundary)
+{"type":"update","updates":[{"type":"js-update","timestamp":1797743851114,"path":"/src/LikeButton.tsx","acceptedPath":"/src/LikeButton.tsx","explicitImportRequired":false,"isWithinCircularImport":false}]}
+
+--- edit src/books.ts (data file; importers: App.tsx, LikeButton? -> walk up)
+{"type":"update","updates":[{"type":"js-update","timestamp":1797743853282,"path":"/src/App.tsx","acceptedPath":"/src/App.tsx","explicitImportRequired":false,"isWithinCircularImport":false}]}
+
+--- edit src/main.tsx (entry: nobody imports it, not self-accepting)
+{"type":"full-reload","triggeredBy":"/home/azureuser/public_docs/docs/vite/validation/b/src/main.tsx","path":"*"}
+
+--- edit src/App.module.css (CSS module imported from JS)
+{"type":"update","updates":[{"type":"js-update","timestamp":1797743857685,"path":"/src/App.tsx","acceptedPath":"/src/App.tsx","explicitImportRequired":false,"isWithinCircularImport":false}]}
+
+--- edit src/styles.css (plain CSS, linked from index.html)
+{"type":"update","updates":[{"type":"css-update","timestamp":1797743859898,"path":"/src/styles.css?direct","acceptedPath":"/src/styles.css?direct","explicitImportRequired":false,"isWithinCircularImport":false}]}
+
+--- edit src/content/hello.md (plugin hotUpdate -> custom event)
+{"type":"custom","event":"note-changed","data":{"file":"/home/azureuser/public_docs/docs/vite/validation/b/src/content/hello.md"}}
+
+--- edit src/Details.tsx (lazy module never requested yet)
+(no frame)

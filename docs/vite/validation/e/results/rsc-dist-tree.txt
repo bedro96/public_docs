@@ -1,0 +1,8 @@
+== dist tree
+229	./client/assets/entry.rsc-Bx8MqwUY.js
+248893	./client/assets/index-BX0SV1BF.js
+362	./rsc/__vite_rsc_assets_manifest.js
+373066	./rsc/index.js
+63	./ssr/__vite_rsc_assets_manifest.js
+589	./ssr/assets/entry.rsc-dSGF5s5v.js
+1434236	./ssr/index.js

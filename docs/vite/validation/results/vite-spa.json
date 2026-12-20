@@ -1,0 +1,252 @@
+{
+  "app": "vite-spa",
+  "date": "2026-12-20T04:40:51.565Z",
+  "node": "v24.22.3",
+  "total": 43,
+  "failed": 0,
+  "results": [
+    {
+      "check": "vite build exits 0",
+      "pass": true,
+      "detail": "7917 ms wall"
+    },
+    {
+      "check": "code splitting: >= 3 JS chunks",
+      "pass": true,
+      "detail": "Admin-DHhRL_jg.js, about-D4wQTrcy.js, colophon-CLjPKLWr.js, index-D6GmCRAt.js"
+    },
+    {
+      "check": "dynamic import() chunk for Admin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "import.meta.glob lazy chunks (about, colophon)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "image import is hashed asset (cover-<hash>.png)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "CSS extracted + hashed (index-<hash>.css)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server secret (non-VITE_) NOT in dist",
+      "pass": true,
+      "detail": "not found in any file"
+    },
+    {
+      "check": "VITE_APP_NAME inlined into dist",
+      "pass": true,
+      "detail": "assets/index-D6GmCRAt.js,index.html"
+    },
+    {
+      "check": "API_SECRET key not referenced in dist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "build.manifest lists dynamic entries",
+      "pass": true,
+      "detail": "index.html, src/assets/cover.png, src/content/about.md?raw, src/content/colophon.md?raw, src/pages/Admin.tsx"
+    },
+    {
+      "check": "preview: GET / 200 with #root",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: SPA fallback /books/3 -> index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: <title> from VITE_APP_NAME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: /api/books via proxy (12 books)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: server sees secret, client never does",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: POST review -> 201",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: review persisted in list",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview: unknown book -> 404",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "preview app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (Vite SPA)"
+    },
+    {
+      "check": "preview detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "preview client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "preview mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "preview /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "preview login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "preview guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "preview no console/page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: index.html injects /@vite/client",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: /src/main.tsx served as unbundled ESM (imports /src/router.tsx)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: bare imports rewritten to pre-bundled deps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: module gets import.meta.hot + VITE_* only env",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: /api/books via server.proxy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "dev app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (Vite SPA)"
+    },
+    {
+      "check": "dev detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "dev client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "dev mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "dev /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "dev login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "dev guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev no console/page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "buildWallMs": 7917,
+  "distAssets": [
+    {
+      "file": "Admin-DHhRL_jg.js",
+      "bytes": 375
+    },
+    {
+      "file": "about-D4wQTrcy.js",
+      "bytes": 251
+    },
+    {
+      "file": "colophon-CLjPKLWr.js",
+      "bytes": 93
+    },
+    {
+      "file": "cover-BgdRU4ac.png",
+      "bytes": 41555
+    },
+    {
+      "file": "index-D6GmCRAt.js",
+      "bytes": 326801
+    },
+    {
+      "file": "index-DN3da0JZ.css",
+      "bytes": 860
+    }
+  ],
+  "devReadyMs": 290
+}

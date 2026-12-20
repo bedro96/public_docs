@@ -1,0 +1,101 @@
+{
+ "a01_one_line": {
+  "kind": "panel",
+  "boxes": [
+   "Vite\n(도구)",
+   "Next.js\n(프레임워크)",
+   "dev server\n+ 번들러",
+   "라우터·렌더러\n·캐시",
+   "plugin\n시스템",
+   "서버 런타임\n·배포"
+  ],
+  "prompt": "Exactly six blank rounded rectangles in a regular grid of 3 rows and 2 columns. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 9%-25%; box 2 spans x 54%-90%, y 9%-25%; box 3 spans x 10%-46%, y 32%-56%; box 4 spans x 54%-90%, y 32%-56%; box 5 spans x 10%-46%, y 63%-87%; box 6 spans x 54%-90%, y 63%-87%. A short deep-ink arrow pointing DOWN sits in each gap between vertically adjacent boxes inside each column, and a thin dashed vertical divider line runs down the gap between the two columns. The header-row boxes (top row) are shorter than the two lower rows. Box colours: box 1 (top-left) Vite violet with a small lightning bolt pictogram, box 2 (top-right) slate dark grey with a small stack of layers pictogram, box 3 (middle-left) Vite violet with a small browser window pictogram, box 4 (middle-right) slate dark grey with a small folder pictogram, box 5 (bottom-left) Vite violet with a small plug pictogram, box 6 (bottom-right) slate dark grey with a small server pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a02_history_why": {
+  "kind": "panel",
+  "boxes": [
+   "bundle-first\n개발 서버",
+   "브라우저\nnative ESM",
+   "esbuild\npre-bundling",
+   "Rollup\n프로덕션 build",
+   "Vite 8\nRolldown + Oxc"
+  ],
+  "prompt": "Exactly five blank rounded rectangles stacked vertically in a column on the right, with a vertical timeline on the left. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 22%-92%, y 8%-21.6%; box 2 spans x 22%-92%, y 25.6%-39.2%; box 3 spans x 22%-92%, y 43.2%-56.8%; box 4 spans x 22%-92%, y 60.8%-74.4%; box 5 spans x 22%-92%, y 78.4%-92%. A thin deep-ink vertical timeline line at x 10% runs from the top box to the bottom box, with one filled round node on the line level with the centre of each box and a short horizontal tick from each node to its box; no arrowheads except one small arrowhead at the bottom of the line. Box colours: box 1 (top) terracotta orange with a small clock pictogram, box 2 (top) green with a small browser window pictogram, box 3 (middle) amber-yellow with a small lightning bolt pictogram, box 4 (bottom) light grey-blue with a small package pictogram, box 5 (bottom) Vite violet with a small lightning bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a03_vite8_rolldown_oxc": {
+  "kind": "panel",
+  "boxes": [
+   "esbuild\n(dev)",
+   "Rollup\n(build)",
+   "Rolldown\n통합 번들러",
+   "Oxc\n파서·transform",
+   "벤더 주장 vs\n이 저장소 실측"
+  ],
+  "prompt": "Exactly five blank rounded rectangles as a funnel: two narrow boxes side by side in the top row, then 3 wide boxes stacked below them in one centred column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 8%-26%; box 2 spans x 54%-90%, y 8%-26%; box 3 spans x 10%-90%, y 34%-49.3%; box 4 spans x 10%-90%, y 55.3%-70.7%; box 5 spans x 10%-90%, y 76.7%-92%. Two short deep-ink arrows point DOWN, one from each top box (at x 28% and x 72%) into the top edge of the first wide box (they converge); then short deep-ink arrows point DOWN in the gaps between consecutive wide boxes. Box colours: box 1 (top-left) light grey-blue with a small gear pictogram, box 2 (top-right) light grey-blue with a small package pictogram, box 3 (middle) Vite violet with a small lightning bolt pictogram, box 4 (middle) Vite violet with a small gear pictogram, box 5 (bottom) amber-yellow with a small magnifier pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a04_voidzero_toolchain": {
+  "kind": "panel",
+  "boxes": [
+   "Vite+\n통합 toolchain",
+   "Vitest\n테스트 러너",
+   "Vite\n개발 서버·빌드",
+   "Rolldown\n번들러 (Rust)",
+   "Oxc\n파서·변환·린트"
+  ],
+  "prompt": "Exactly five blank rounded rectangles stacked vertically in one centred column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-20.8%; box 2 spans x 10%-90%, y 25.8%-38.6%; box 3 spans x 10%-90%, y 43.6%-56.4%; box 4 spans x 10%-90%, y 61.4%-74.2%; box 5 spans x 10%-90%, y 79.2%-92%. Short deep-ink arrows pointing UP sit in the gaps between consecutive boxes (the flow runs from the bottom box to the top box). Box colours: box 1 (top) light grey-blue with a small stack of layers pictogram, box 2 (top) green with a small shield pictogram, box 3 (middle) Vite violet with a small lightning bolt pictogram, box 4 (bottom) amber-yellow with a small package pictogram, box 5 (bottom) amber-yellow with a small magnifier pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly five boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a05_versions_state": {
+  "kind": "panel",
+  "boxes": [
+   "Vite 8.0\nRolldown 통합",
+   "8.1 (exp.)\nbundled dev",
+   "8.4\nfs.strict 보안",
+   "Node 요구사항\n·다운로드 수치"
+  ],
+  "prompt": "Exactly four blank rounded rectangles stacked vertically as a descending staircase: every box is the same size and is shifted 6% further to the right than the box above it. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 8%-72%, y 8%-24.5%; box 2 spans x 14%-78%, y 30.5%-47%; box 3 spans x 20%-84%, y 53%-69.5%; box 4 spans x 26%-90%, y 75.5%-92%. A short deep-ink arrow points DOWN in each gap, joining each box to the next one. Box colours: box 1 (top) Vite violet with a small lightning bolt pictogram, box 2 (middle) amber-yellow with a small clock pictogram, box 3 (middle) green with a small shield pictogram, box 4 (bottom) light grey-blue with a small magnifier pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a06_next16_bundle": {
+  "kind": "panel",
+  "boxes": [
+   "Turbopack\n번들러",
+   "App Router\n+ RSC",
+   "Cache\nComponents",
+   "proxy.ts\n네트워크 경계",
+   "서버\n런타임",
+   "이미지·폰트\n·metadata"
+  ],
+  "prompt": "Exactly six blank rounded rectangles in a regular grid of 3 rows and 2 columns. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-46%, y 8%-32%; box 2 spans x 54%-90%, y 8%-32%; box 3 spans x 10%-46%, y 38%-62%; box 4 spans x 54%-90%, y 38%-62%; box 5 spans x 10%-46%, y 68%-92%; box 6 spans x 54%-90%, y 68%-92%. No arrows. A thin dashed deep-ink horizontal divider line runs across the gap between the rows. All six boxes are the same size (cards). Box colours: box 1 (top-left) amber-yellow with a small lightning bolt pictogram, box 2 (top-right) slate dark grey with a small folder pictogram, box 3 (middle-left) slate dark grey with a small database cylinder pictogram, box 4 (middle-right) slate dark grey with a small shield pictogram, box 5 (bottom-left) slate dark grey with a small server pictogram, box 6 (bottom-right) slate dark grey with a small file pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a07_layer_matrix": {
+  "kind": "panel",
+  "boxes": [
+   "배포\nhost·adapter",
+   "서버 런타임\n·캐시",
+   "라우팅·렌더링\n·데이터",
+   "번들러\n·dev server"
+  ],
+  "prompt": "Exactly four blank rounded rectangles stacked vertically in one centred column. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-26.8%; box 2 spans x 10%-90%, y 29.8%-48.5%; box 3 spans x 10%-90%, y 51.5%-70.2%; box 4 spans x 10%-90%, y 73.2%-92%. No arrows and no connectors: the boxes are stacked like layers of a cake, separated only by thin gaps. Box colours: box 1 (top) light grey-blue with a small server pictogram, box 2 (middle) light grey-blue with a small database cylinder pictogram, box 3 (middle) light grey-blue with a small folder pictogram, box 4 (bottom) Vite violet with a small lightning bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a08_concept_map": {
+  "kind": "panel",
+  "boxes": [
+   "파일 기반\nrouting",
+   "React Router\n/ TanStack",
+   "Server\nActions",
+   "loader·action\n+ API",
+   "next/image\n·next/font",
+   "asset import\n+ plugin"
+  ],
+  "prompt": "Exactly six blank rounded rectangles in 3 rows of two boxes (left box and right box). Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 9%-44%, y 11%-31%; box 2 spans x 56%-91%, y 11%-31%; box 3 spans x 9%-44%, y 40%-60%; box 4 spans x 56%-91%, y 40%-60%; box 5 spans x 9%-44%, y 69%-89%; box 6 spans x 56%-91%, y 69%-89%. A short deep-ink arrow pointing RIGHT sits in the gap between the left box and the right box of every row. The left column boxes are all slate and the right column boxes are all Vite violet. Box colours: box 1 (top-left) slate dark grey with a small folder pictogram, box 2 (top-right) Vite violet with a small folder pictogram, box 3 (middle-left) slate dark grey with a small server pictogram, box 4 (middle-right) Vite violet with a small plug pictogram, box 5 (bottom-left) slate dark grey with a small file pictogram, box 6 (bottom-right) Vite violet with a small package pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly six boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "a09_when_how_to_read": {
+  "kind": "panel",
+  "boxes": [
+   "앱 요구사항\n한눈에",
+   "Vite 계열\nSPA·직접 SSR",
+   "Next.js\n풀스택·RSC",
+   "validation/\n으로 직접 재현"
+  ],
+  "prompt": "Exactly four blank rounded rectangles as a diamond: one wide box at the top, two narrow boxes side by side in the middle row, one wide box at the bottom. Positions as percentages of the panel (x from the left edge, y from the top edge): box 1 spans x 10%-90%, y 8%-26%; box 2 spans x 10%-46%, y 39%-61%; box 3 spans x 54%-90%, y 39%-61%; box 4 spans x 10%-90%, y 74%-92%. Two short deep-ink arrows point DOWN from the top box into the two middle boxes (at x 28% and x 72%), and two short deep-ink arrows point DOWN from the middle boxes into the bottom box. Box colours: box 1 (top) light grey-blue with a small magnifier pictogram, box 2 (middle-left) Vite violet with a small browser window pictogram, box 3 (middle-right) slate dark grey with a small server pictogram, box 4 (bottom) green with a small shield pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly four boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ }
+}

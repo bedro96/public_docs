@@ -1,0 +1,54 @@
+## server.environments (middlewareMode, default config)
+  client  class=DevEnvironment consumer=client runnable=false plugins=32
+          resolve.conditions=["module","browser","development|production"]
+          resolve.externalConditions=["node","module-sync"] noDiscovery=false
+  ssr     class=RunnableDevEnvironment consumer=server runnable=true plugins=27
+          resolve.conditions=["module","node","development|production"]
+          resolve.externalConditions=["node","module-sync"] noDiscovery=true
+
+## same virtual module, different environment: virtual:build-info `env` (plugin reads this.environment.name)
+ssr.runner.import("/src/entry-server.tsx").render() ->
+<main class="_shelf_9mxd7_1"><h1><img src="data:…" alt=""/> Bookshelf (ssr) v1.2.3</h1><div class="_row_9mxd7_7">The Pragmatic Shelf - A. Reader (2019) <button>♥ 0</button></div><div class="_row_9mxd7_7">Modules All the Way Down - B. Bundler (2021) <button>♥ 0 …
+h1 shows (ssr): true | shows (client): false
+
+ssr module graph URLs: /src/entry-server.tsx, /src/App.tsx, /src/cover.svg, /src/App.module.css, /src/books.ts, /src/LikeButton.tsx, /src/Details.tsx, /src/content/hello.md?raw, /src/content/second.md?raw
+client module graph size (nobody requested anything): 0
+ssrLoadModule still exists in 8.4.4: function
+ssrLoadModule result has render(): function
+
+## production: vite build --ssr src/entry-server.tsx --outDir dist-ssr
+vite v8.4.4 building ssr environment for production...
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-ssr/assets/hello-C_umi0bt.js    0.12 kB │ gzip: 0.11 kB
+dist-ssr/assets/second-B9oCUY8g.js   0.12 kB │ gzip: 0.11 kB
+dist-ssr/assets/Details-B-Hz-Iwv.js  0.34 kB │ gzip: 0.23 kB
+dist-ssr/entry-server.js             2.29 kB │ gzip: 1.04 kB
+
+✓ built in 3.16s
+  assets/Details-B-Hz-Iwv.js           340 B
+  assets/hello-C_umi0bt.js             124 B
+  assets/second-B9oCUY8g.js            129 B
+  entry-server.js                      2294 B
+
+dist-ssr/entry-server.js: first import lines (deps stay external):
+   import { renderToString } from "react-dom/server";
+   import { Suspense, lazy, useState } from "react";
+   import { jsx, jsxs } from "react/jsx-runtime";
+lines in file: 97 (minify off for SSR build)
+node import("dist-ssr/entry-server.js").render() -> <main class="_shelf_9mxd7_1"><h1><img src="data:…" alt=""/> BookshelfProd (ssr) v1.2.3</h1><div class="_row_9mxd7_7">The Pragmatic Shelf - A. Reader (2019) <button>♥ 0</button></div><div class="_row_9 …
+
+## build every environment: createBuilder({ builder: {} }) (vite build --app)
+builder.environments: client, ssr
+  client/assets/Details-D27rB6GX.js
+  client/assets/hello-siK0YbRw.js
+  client/assets/index-Ce0CBPVp.js
+  client/assets/index-maF2niZn.css
+  client/assets/second-V595NfLW.js
+  client/index.html
+  server/assets/Details-B-Hz-Iwv.js
+  server/assets/hello-C_umi0bt.js
+  server/assets/second-B9oCUY8g.js
+  server/entry-server.js

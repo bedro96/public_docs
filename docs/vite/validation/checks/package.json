@@ -1,0 +1,17 @@
+{
+  "name": "vite-claims-checks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small standalone scripts that reproduce claims about Vite 8.4 (dev server, HMR, plugins, build, Environment API)",
+  "scripts": {
+    "postinstall": "npm --prefix fixture ci --no-audit --no-fund",
+    "check": "bash run_all.sh"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

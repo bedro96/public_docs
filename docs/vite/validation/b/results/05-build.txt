@@ -1,0 +1,89 @@
+$ vite build --manifest   (vite 8.4.4 / rolldown 1.5.1, Node v24.22.3)
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 665 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.38 kB │ gzip:  0.26 kB
+dist/.vite/manifest.json           0.83 kB │ gzip:  0.29 kB
+dist/assets/index-maF2niZn.css     0.15 kB │ gzip:  0.15 kB
+dist/assets/hello-siK0YbRw.js      0.06 kB │ gzip:  0.08 kB
+dist/assets/second-V595NfLW.js     0.06 kB │ gzip:  0.08 kB
+dist/assets/Details-D27rB6GX.js   16.57 kB │ gzip:  5.98 kB
+dist/assets/index-Ce0CBPVp.js    192.20 kB │ gzip: 60.81 kB
+
+✓ built in 5.31s
+wall clock incl. node start: 9204 ms (first run)
+2 more runs, wall clock ms: 8950, 10953
+
+## dist/ tree
+.vite/
+  manifest.json                         834 B
+assets/
+  Details-D27rB6GX.js                 16574 B
+  hello-siK0YbRw.js                      63 B
+  index-Ce0CBPVp.js                  192208 B
+  index-maF2niZn.css                    155 B
+  second-V595NfLW.js                     65 B
+index.html                              385 B
+
+## dist/index.html
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bookshelf (b-section captures)</title>
+    <script type="module" crossorigin src="/assets/index-Ce0CBPVp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-maF2niZn.css">
+    <meta name="built-by" content="bookshelf">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+
+## dist/.vite/manifest.json (keys -> file, isEntry, isDynamicEntry, imports, css)
+  index.html                   -> assets/index-Ce0CBPVp.js entry   css=["assets/index-maF2niZn.css"]
+  src/Details.tsx              -> assets/Details-D27rB6GX.js  dynamic imports=["index.html"] 
+  src/content/hello.md?raw     -> assets/hello-siK0YbRw.js  dynamic  
+  src/content/second.md?raw    -> assets/second-V595NfLW.js  dynamic  
+
+## entry chunk index-Ce0CBPVp.js: dynamic import wrapper / glob / define / env
+  /[A-Za-z_$]{1,12}\(\(\)=>import\(`\.\/Details[^)]{0,40}\)[^;]{0,60}/ => te(()=>import(`./Details-D27rB6GX.js`),[])),re=Object.assign({"./content/hello.md":()=>te(()=>impo
+  /\.\/content\/hello\.md[^,]{0,40}/ => ./content/hello.md":()=>te(()=>import(`./hello-siK0YbRw.js
+  /v?1\.2\.3/                        => 1.2.3
+  /BookshelfProd/                    => BookshelfProd
+  /rebeccapurple|#639/               (not found)
+  secret canary "do-not-leak-canary" in any dist file: false
+  dist css: body{background:#fff;font-family:system-ui,sans-serif}._shelf_9mxd7_1{color:#639;gap:8px;display:grid}._row_9mxd7_7{border:1px solid #ccc;padding:4px 8px}
+
+## vendor split: vite build --config vite.config.split.ts (build.rolldownOptions.output.codeSplitting.groups)
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 665 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-split/index.html                    0.46 kB │ gzip:  0.29 kB
+dist-split/.vite/manifest.json           1.00 kB │ gzip:  0.32 kB
+dist-split/assets/index-maF2niZn.css     0.15 kB │ gzip:  0.15 kB
+dist-split/assets/hello-siK0YbRw.js      0.06 kB │ gzip:  0.08 kB
+dist-split/assets/second-V595NfLW.js     0.06 kB │ gzip:  0.08 kB
+dist-split/assets/Details-CQpYNraU.js    0.21 kB │ gzip:  0.18 kB
+dist-split/assets/index-MF0RCw9O.js      3.89 kB │ gzip:  1.93 kB
+dist-split/assets/vendor-C8VnELKV.js   205.14 kB │ gzip: 64.95 kB
+
+✓ built in 7.24s
+
+## dist-split/ tree
+Details-CQpYNraU.js                     215 B
+hello-siK0YbRw.js                        63 B
+index-MF0RCw9O.js                      3891 B
+index-maF2niZn.css                      155 B
+second-V595NfLW.js                       65 B
+vendor-C8VnELKV.js                   205140 B
+
+## object-form manualChunks via the deprecated rollupOptions alias: vite build --config vite.config.manual.ts
+vite v8.4.4 building client environment for production...
+✗ Build failed in 220ms
+error during build:
+  Invalid value for "output.manualChunks": the object form is not supported. Use "output.codeSplitting.groups" instead. See https://rolldown.rs/in-depth/manual-code-splitting

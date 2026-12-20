@@ -1,0 +1,218 @@
+{
+  "app": "vite-rsc",
+  "date": "2026-12-20T05:54:16.966Z",
+  "node": "v24.22.3",
+  "total": 36,
+  "failed": 0,
+  "results": [
+    {
+      "check": "vite build exits 0 (rsc + ssr + client environments)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "build emitted the rsc environment (dist/rsc)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "build emitted the ssr environment (dist/ssr)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "build emitted the client environment (dist/client)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server secret value is in no output (process.env read at runtime)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "book data lives only in dist/rsc (+ none in the browser bundle)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server action body is not shipped to the browser",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "client bundle contains the Client Component (LikeButton)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: GET / SSR html has 12 book rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: VITE_APP_NAME inlined in the server component",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: html embeds the flight payload for hydration (rsc-html-stream)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: hashed client entry script",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: <path>_.rsc returns the RSC flight payload (text/x-component)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /books/3 SSR (title + 2 reviews)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: server action form carries $ACTION_* hidden fields (progressive enhancement)",
+      "pass": true,
+      "detail": "$ACTION_REF_0,$ACTION_0:1,$ACTION_0:0"
+    },
+    {
+      "check": "prod: no-JS form POST runs the server action and re-renders",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "check": "prod: /about renders; secret flag is a runtime server-side value",
+      "pass": true,
+      "detail": "false"
+    },
+    {
+      "check": "prod home lists 12 books",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod app name from import.meta.env.VITE_APP_NAME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod detail route /books/3 is rendered by the server",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod client component works (state is hydrated)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "prod server action adds a review",
+      "pass": true,
+      "detail": "3->4"
+    },
+    {
+      "check": "prod server action did not reload the document (RSC payload merged in place)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod no console/page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: SSR html + 12 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: html imports the browser entry through /@id/ virtual modules",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: editing a Server Component is reflected in the next SSR response (no restart)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev home lists 12 books",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev app name from import.meta.env.VITE_APP_NAME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev detail route /books/3 is rendered by the server",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev client component works (state is hydrated)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "dev server action adds a review",
+      "pass": true,
+      "detail": "2->3"
+    },
+    {
+      "check": "dev server action did not reload the document (RSC payload merged in place)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev no console/page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "buildLog": [
+    "vite v8.4.4 building rsc environment for production...",
+    "✓ built in 4.13s",
+    "vite v8.4.4 building ssr environment for production...",
+    "✓ built in 989ms",
+    "vite v8.4.4 building rsc environment for production...",
+    "dist/rsc/assets/cover-BgdRU4ac.png   41.55 kB",
+    "dist/rsc/assets/index-DYjv9028.css    0.68 kB │ gzip:  0.38 kB",
+    "dist/rsc/index.js                   378.59 kB │ gzip: 79.23 kB",
+    "✓ built in 15.64s",
+    "vite v8.4.4 building client environment for production...",
+    "dist/client/assets/cover-BgdRU4ac.png      41.55 kB",
+    "dist/client/assets/index-DYjv9028.css       0.68 kB │ gzip:  0.38 kB",
+    "dist/client/assets/entry.rsc-BXTo5WtX.js    0.26 kB │ gzip:  0.23 kB",
+    "dist/client/assets/index-Bro72ngR.js      219.58 kB │ gzip: 69.12 kB",
+    "✓ built in 6.28s",
+    "vite v8.4.4 building ssr environment for production...",
+    "dist/ssr/assets/entry.rsc-C1xObObY.js      0.64 kB │ gzip:   0.40 kB",
+    "dist/ssr/index.js                      1,358.75 kB │ gzip: 275.66 kB",
+    "✓ built in 7.67s"
+  ],
+  "flightSample": "1:I[\"9b3f98c55e19\",[],\"LikeButton\",1]\n:HL[\"/assets/index-DYjv9028.css\",\"style\",{\"crossOrigin\":\"anonymous\"}]\n2:{\"id\":\"1b65654b4e6a#addReview\",\"bound\":\"$@3\"}\n0:{\"root\":[[[\"$\",\"link\",\"css:/assets/index-DYjv9028.css\",{\"rel\":\"stylesheet\",\"crossOrigin\":\"anonymous\",\"precedence\":\"vite-rsc/importer-resources\",\"href\":\"/assets/index-DYjv9028.css\",\"data-rsc-css-href\":\"/assets/index-DYjv9028.css\"}],\"$undefined",
+  "devHeadScripts": [
+    "<script id=\"_R_\">",
+    "<script>",
+    "<script>",
+    "<script>",
+    "<script>"
+  ]
+}

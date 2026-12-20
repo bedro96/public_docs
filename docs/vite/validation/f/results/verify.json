@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-20T05:29:09.544Z",
+  "node": "v24.22.3",
+  "versions": {
+    "vite": "8.4.4",
+    "react-router": "8.5.5",
+    "react": "19.2.9"
+  },
+  "total": 37,
+  "failed": 0,
+  "summary": {
+    "prodNoEnvFile": {
+      "adminNoCookie": {
+        "status": 302,
+        "location": "/login"
+      },
+      "adminSecret": "false"
+    },
+    "prodEnvFile": "true",
+    "dev": "true"
+  },
+  "results": [
+    {
+      "check": "build: react-router build exits 0",
+      "pass": true,
+      "detail": "20216 ms (1 run, shared 2-core VM; do not generalize)"
+    },
+    {
+      "check": "typecheck: tsc --noEmit (typegen route types) passes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "env: VITE_APP_NAME inlined in client bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "env: APP_SECRET value absent from client bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "env: APP_SECRET value not baked into server bundle either",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "build: histogram code is a separate chunk",
+      "pass": true,
+      "detail": "histogram-6zVD1kBj.js"
+    },
+    {
+      "check": "build: CSS Module class names are hashed in the CSS asset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): GET / 200 with 12 book links and <title>",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "prod (no --env-file): meta() gives \"<book title> | Bookshelf\" (generateMetadata + title template)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): /books/999 -> HTTP 404 (Next sample streams not-found with 200)",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "check": "prod (no --env-file): POST form without JS runs the route action",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "prod (no --env-file): GET after action shows the new review (loader runs per request, no cache layer)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): /admin without cookie -> middleware redirect() status is 302",
+      "pass": true,
+      "detail": "{\"status\":302,\"location\":\"/login\"}"
+    },
+    {
+      "check": "prod (no --env-file): /admin with cookie -> 200",
+      "pass": true,
+      "detail": "secret configured on server = false"
+    },
+    {
+      "check": "prod (no --env-file): resource route /api/books JSON + Cache-Control + custom header",
+      "pass": true,
+      "detail": "public, s-maxage=60"
+    },
+    {
+      "check": "prod (no --env-file): POST /api/books (resource route has only loader) -> 405",
+      "pass": true,
+      "detail": "status=405"
+    },
+    {
+      "check": "prod (no --env-file): /about sends route headers() Cache-Control (ISR-like CDN caching is manual)",
+      "pass": true,
+      "detail": "public, s-maxage=60, stale-while-revalidate=600"
+    },
+    {
+      "check": "prod (no --env-file): <img> from static import is a plain asset URL",
+      "pass": true,
+      "detail": "/assets/shelf-DQYGDTsm.png"
+    },
+    {
+      "check": "prod (no --env-file): browser: useLocation().pathname / useParams().id / useSearchParams().get",
+      "pass": true,
+      "detail": "('/lab/1', '1', 'first')"
+    },
+    {
+      "check": "prod (no --env-file): browser: React.lazy + Suspense widget renders after mount (next/dynamic ssr:false)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): browser: useNavigate(): push /lab/2?q=pushed updates param + query",
+      "pass": true,
+      "detail": "('http://localhost:5481/lab/2?q=pushed', '2', 'pushed')"
+    },
+    {
+      "check": "prod (no --env-file): browser: setSearchParams({q}) updates URL without reload",
+      "pass": true,
+      "detail": "http://localhost:5481/lab/2?q=set"
+    },
+    {
+      "check": "prod (no --env-file): browser: useRevalidator().revalidate() (router.refresh) runs without error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): browser: navigate('/about', {replace:true})",
+      "pass": true,
+      "detail": "http://localhost:5481/about"
+    },
+    {
+      "check": "prod (no --env-file): browser: <img src> from static import is a hashed asset URL, not /_next/image",
+      "pass": true,
+      "detail": "/assets/shelf-DQYGDTsm.png"
+    },
+    {
+      "check": "prod (no --env-file): browser: import.meta.env.VITE_APP_NAME inlined in client component",
+      "pass": true,
+      "detail": "Like Quiet Machines on Bookshelf-RR8"
+    },
+    {
+      "check": "prod (no --env-file): browser: client state works (like button)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod (no --env-file): browser: action + automatic loader revalidation: list updates, same document (no full reload)",
+      "pass": true,
+      "detail": "0->1"
+    },
+    {
+      "check": "prod (no --env-file): browser: dynamic import(): histogram chunk requested only after click",
+      "pass": true,
+      "detail": "before=0 after=1"
+    },
+    {
+      "check": "prod (no --env-file): browser: no console/page errors during the happy path",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "prod (no --env-file): browser: /books/999: HTTP 404 + ErrorBoundary UI",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "check": "prod (no --env-file): browser: /admin without cookie lands on /login",
+      "pass": true,
+      "detail": "http://localhost:5481/login"
+    },
+    {
+      "check": "prod (no --env-file): browser: login action sets HttpOnly cookie and redirects to /admin",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "prod (no --env-file): browser: no unexpected console errors after login (the 404 resource log is expected)",
+      "pass": true,
+      "detail": "['console: Failed to load resource: the server responded with a status of 404 (Not Found)']"
+    },
+    {
+      "check": "prod (no --env-file): browser script ran (16 checks)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "env: with `node --env-file=.env` server process.env.APP_SECRET is set",
+      "pass": true,
+      "detail": "configured=true"
+    },
+    {
+      "check": "env (dev): `react-router dev` loads .env into server process.env?",
+      "pass": true,
+      "detail": "configured=true (observation, recorded either way)"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "app": "vite-ssr",
+  "date": "2026-12-20T04:46:03.391Z",
+  "node": "v24.22.3",
+  "total": 45,
+  "failed": 0,
+  "results": [
+    {
+      "check": "npm run build (client + ssr) exits 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "client bundle has no server secret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server bundle has no secret value either (read via process.env at runtime)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server-only data tree-shaken from client (no book titles in dist/client JS)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "server bundle contains the data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "ssr-manifest emitted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: GET / SSR html has 12 book rows (no JS needed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: hydration state serialized (__staticRouterHydrationData)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: client entry script + hashed css in <head>",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /books/3 SSR (title + 2 reviews in HTML)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: streaming -> shell first with Suspense fallback",
+      "pass": true,
+      "detail": "3 chunks at 92ms, 237ms, 241ms"
+    },
+    {
+      "check": "prod: streaming -> late chunk carries the related list",
+      "pass": true,
+      "detail": "delta 149 ms"
+    },
+    {
+      "check": "prod: unknown book -> 404 status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /admin without cookie -> 302 /login (server guard)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /admin with cookie -> 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: no-JS <form method=post> -> action -> 302 back",
+      "pass": true,
+      "detail": "status 302"
+    },
+    {
+      "check": "prod: new review visible in next SSR response",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: /api/books JSON (12)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod: server reads secret, client never sees it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "prod app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (Vite SSR)"
+    },
+    {
+      "check": "prod detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "prod client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "prod mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "prod /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "prod login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "prod guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "prod no console/page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: SSR html + 12 rows via runner.import",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: transformIndexHtml injected /@vite/client + react-refresh preamble",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: loaders ran on the server (state serialized)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: client modules served by Vite middleware (/src/*.tsx)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: edit SSR module -> next request re-renders new code (no restart)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev: no ssrLoadModule deprecation warning (future.removeSsrLoadModule=warn)",
+      "pass": true,
+      "detail": "log has no mention"
+    },
+    {
+      "check": "dev home lists 12 books",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "dev app name rendered",
+      "pass": true,
+      "detail": "Bookshelf (Vite SSR)"
+    },
+    {
+      "check": "dev detail route /books/:id",
+      "pass": true,
+      "detail": "/books/1"
+    },
+    {
+      "check": "dev client widget works (like x2)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "check": "dev mutation: review appears in list",
+      "pass": true,
+      "detail": "1->2"
+    },
+    {
+      "check": "dev /about renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev /admin without cookie redirects to /login",
+      "pass": true,
+      "detail": "/login"
+    },
+    {
+      "check": "dev login -> /admin accessible",
+      "pass": true,
+      "detail": "/admin"
+    },
+    {
+      "check": "dev guard cookie set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dev no console/page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "buildLog": [
+    "> vite build --outDir dist/client --ssrManifest",
+    "dist/client/index.html                   0.42 kB │ gzip:  0.29 kB",
+    "dist/client/.vite/ssr-manifest.json      4.45 kB │ gzip:  0.51 kB",
+    "dist/client/assets/cover-BgdRU4ac.png   41.55 kB",
+    "dist/client/assets/index-DN3da0JZ.css    0.86 kB │ gzip:  0.45 kB",
+    "dist/client/assets/index-CZbbH8_Z.js   290.03 kB │ gzip: 91.95 kB",
+    "✓ built in 1.66s",
+    "> vite build --outDir dist/server --ssr src/entry-server.tsx",
+    "dist/server/entry-server.js  13.09 kB │ gzip: 4.43 kB",
+    "✓ built in 423ms",
+    "[INEFFECTIVE_DYNAMIC_IMPORT] src/server/books.ts is dynamically imported by src/lib/data.ts but also statically imported by src/server/api.ts, dynamic import will not move module into another chunk.",
+    "[INEFFECTIVE_DYNAMIC_IMPORT] src/server/api.ts is dynamically imported by src/lib/data.ts but also statically imported by src/entry-server.tsx, dynamic import will not move module into another chunk."
+  ],
+  "streaming": [
+    {
+      "ms": 92,
+      "bytes": 2522,
+      "head": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset="
+    },
+    {
+      "ms": 237,
+      "bytes": 1006,
+      "head": "<div hidden id=\"S:0\"><ul data-testid=\"related\"><li>Hydration"
+    },
+    {
+      "ms": 241,
+      "bytes": 25,
+      "head": "</div>\n  </body>\n</html>\n"
+    }
+  ]
+}

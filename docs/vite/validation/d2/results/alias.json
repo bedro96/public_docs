@@ -1,0 +1,30 @@
+{
+  "vite": "8.4.4",
+  "node": "v24.22.3",
+  "variants": [
+    {
+      "label": "A-no-config",
+      "buildOk": true,
+      "buildFailure": null,
+      "devOk": false,
+      "devFailure": "Failed to resolve import \"@/lib/greet\" from \"fixture-basic/src/main.ts\". Does the file exist?",
+      "files": 1
+    },
+    {
+      "label": "B-tsconfigPaths",
+      "buildOk": true,
+      "buildFailure": null,
+      "devOk": true,
+      "devFailure": null,
+      "files": 1
+    },
+    {
+      "label": "C-alias",
+      "buildOk": true,
+      "buildFailure": null,
+      "devOk": true,
+      "devFailure": null,
+      "files": 1
+    }
+  ]
+}

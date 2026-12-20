@@ -1,0 +1,128 @@
+{
+ "d01_one_line_same_app": {
+  "kind": "panel",
+  "boxes": [
+   "Bookshelf 앱\n(같은 기능)",
+   "Next.js\napp/ 라우팅",
+   "Next.js\nServer Action",
+   "Vite\nReact Router",
+   "Vite\nAPI + fetch",
+   "같은 화면\n같은 동작"
+  ],
+  "prompt": "Six blank rounded rectangles in a split-and-merge layout. Box 1 is a wide box at the top (x 12%-88%, y 6%-20%), light grey-blue, with a small open-book pictogram. Two thin navy downward arrows run from box 1, one into the left column and one into the right column. Left column (x 8%-47%): box 2 (y 27%-47%) and box 3 (y 53%-73%), both slate dark grey, box 2 with a small folder-tree pictogram and box 3 with a small server pictogram, joined by a small navy downward arrow. Right column (x 53%-92%): box 4 (y 27%-47%) and box 5 (y 53%-73%), both violet, box 4 with a small signpost pictogram and box 5 with a small browser-window pictogram, joined by a small navy downward arrow. A short thin navy horizontal connector line links box 2 to box 4 and another links box 3 to box 5. Two navy arrows run from the bottoms of box 3 and box 5 down into box 6, a wide green box at the bottom (x 12%-88%, y 80%-94%) with a small check-mark pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d02_project_structure": {
+  "kind": "panel",
+  "boxes": [
+   "app/\n(라우트·layout)",
+   "public/\n(정적 파일)",
+   "next.config.ts",
+   "proxy.ts\n(루트)",
+   "src/\n(라우트·컴포넌트)",
+   "public/\n(정적 파일)",
+   "vite.config.ts",
+   "server/\n(직접 구성)"
+  ],
+  "prompt": "Eight equal blank rounded rectangles in a two-column, four-row grid (each about 39% of the panel width and 18.5% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 7%-25.5%, row 2 y 29.5%-48%, row 3 y 52%-70.5%, row 4 y 74.5%-93%). The four LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3, box 4 row 4) are all slate dark grey; the four RIGHT boxes (box 5 row 1, box 6 row 2, box 7 row 3, box 8 row 4) are violet, except box 8 which is amber. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Pictograms: row 1 pair a small folder, row 2 pair a small picture-frame, row 3 pair a small gear, row 4 pair a small document with a folded corner. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 8 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d03_entry_html": {
+  "kind": "panel",
+  "boxes": [
+   "layout.tsx\n<html> 소유",
+   "page.tsx\n(Server Comp.)",
+   "서버가\nHTML 생성",
+   "index.html\n<html> 정적",
+   "main.tsx\ncreateRoot",
+   "브라우저가\nmount"
+  ],
+  "prompt": "Six equal blank rounded rectangles arranged as two vertical flow chains side by side (each box about 39% of the panel width and 24% of its height; the left chain spans x 8%-47% and the right chain x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). Left chain: boxes 1, 2, 3 from top to bottom, all slate dark grey, joined by small navy downward chevrons in the gaps; box 1 with a small code-brackets pictogram, box 2 with a small page pictogram, box 3 with a small server pictogram. Right chain: boxes 4, 5, 6 from top to bottom, all violet, joined by small navy downward chevrons in the gaps; box 4 with a small web-document pictogram, box 5 with a small script-file pictogram, box 6 with a small browser-window pictogram. No connectors between the two chains. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d04_routing": {
+  "kind": "panel",
+  "boxes": [
+   "Next.js\n파일 기반",
+   "Vite\n설정 기반",
+   "URL 매칭\n/books/42",
+   "화면 렌더"
+  ],
+  "prompt": "Four blank rounded rectangles in a converging funnel layout. Box 1 (left, slate dark grey, x 8%-47%, y 7%-30%) with a small folder-tree pictogram and box 2 (right, violet, x 53%-92%, y 7%-30%) with a small signpost pictogram sit side by side at the top. A short thin navy downward arrow runs from the bottom of each of them into box 3, a wide light grey-blue box (x 12%-88%, y 40%-62%) with a small link-chain pictogram. A navy downward arrow runs from box 3 into box 4, a wide green box (x 12%-88%, y 72%-93%) with a small browser-window pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d05_layouts_params": {
+  "kind": "panel",
+  "boxes": [
+   "Root layout",
+   "Nested layout\n/books",
+   "page\n/books/[id]",
+   "params\nid = 42"
+  ],
+  "prompt": "Four blank rounded rectangles stacked vertically and visibly nested like frames getting smaller, all horizontally centred on the panel, joined by small navy downward chevrons in the gaps. Box 1 is the widest (x 8%-92%, y 7%-24%), violet, with a small window-frame pictogram. Box 2 is narrower (x 15%-85%, y 29%-46%), violet, with a small window-frame pictogram. Box 3 is narrower still (x 22%-78%, y 51%-68%), violet, with a small page pictogram. Box 4 is the narrowest (x 29%-71%, y 74%-91%), amber, with a small key-tag pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d06_data_fetching": {
+  "kind": "panel",
+  "boxes": [
+   "Next.js\nasync 컴포넌트",
+   "서버에서\nawait getBooks()",
+   "React Router\nloader",
+   "서버에서\nloaderData",
+   "vite-spa\nuseQuery",
+   "브라우저 fetch\n→ 별도 API",
+   "같은 목록 화면"
+  ],
+  "prompt": "Seven blank rounded rectangles: three horizontal lanes (rows) of two boxes each, plus one wide box below. Each lane has a left box (x 7%-46%) and a right box (x 54%-93%), joined by a small navy arrow pointing RIGHT across the gap. Lane 1 (slate dark grey boxes): left box y 4%-21%, right box y 4%-21%; left with a small cube pictogram, right with a small database-cylinder pictogram. Lane 2 (violet boxes): both y 26%-43%; left with a small plug pictogram, right with a small database-cylinder pictogram. Lane 3 (lighter violet boxes): both y 48%-65%; left with a small browser-window pictogram, right with a small globe pictogram. Thin dashed deep-ink horizontal divider lines run through the gaps between the three lanes to show they are independent alternatives. Below, one wide green box (x 12%-88%, y 76%-95%) with a small check-mark pictogram, with a small navy downward chevron above it. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 7 boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "d07_mutations": {
+  "kind": "panel",
+  "boxes": [
+   "Form 제출\n(브라우저)",
+   "UI 갱신",
+   "Server Action\n또는 POST API",
+   "revalidate\ninvalidate"
+  ],
+  "prompt": "Four equal blank rounded rectangles in a 2x2 grid connected as a clockwise loop (each box about 36% of the panel width and 28% of its height; top-left box 1 spans x 8%-44%, y 12%-40%; bottom-left box 2 spans x 8%-44%, y 56%-84%; top-right box 3 spans x 56%-92%, y 12%-40%; bottom-right box 4 spans x 56%-92%, y 56%-84%). Four straight navy arrows form the loop with generous gaps: top-left box 1 to top-right box 3 pointing right, box 3 down to bottom-right box 4, box 4 to bottom-left box 2 pointing left, box 2 up to box 1. Box 1 violet with a small form-field-with-cursor pictogram, box 2 violet with a small browser-window pictogram, box 3 slate dark grey with a small server pictogram, box 4 amber with a small circular-refresh-arrows pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d08_route_handlers_api": {
+  "kind": "panel",
+  "boxes": [
+   "브라우저\n(Client)",
+   "Next.js\nroute.ts",
+   "별도 API 서버\n(Hono 등)",
+   "DB / 외부 API"
+  ],
+  "prompt": "Four blank rounded rectangles in a diamond-shaped three-tier layout. Tier 1: box 1, a wide violet box at the top (x 12%-88%, y 7%-23%) with a small browser-window pictogram. Two thin navy downward arrows run from it to tier 2. Tier 2: box 2 on the left (slate dark grey, x 8%-47%, y 37%-62%) with a small server pictogram, and box 3 on the right (light grey-blue with a DASHED outline to show it is a separate process, x 53%-92%, y 37%-62%) with a small server-with-gear pictogram. Two thin navy downward arrows run from box 2 and box 3 into tier 3: box 4, a wide light grey-blue box at the bottom (x 12%-88%, y 76%-93%) with a small database-cylinder pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d09_proxy_vs_guard": {
+  "kind": "panel",
+  "boxes": [
+   "요청\n(Request)",
+   "Next.js\nproxy.ts (서버)",
+   "307 → /login\n또는 통과",
+   "Vite 서버\nmiddleware",
+   "302 → /login\n또는 통과",
+   "Vite 브라우저\n라우터 가드",
+   "화면만 차단\nAPI 는 별도"
+  ],
+  "prompt": "Seven blank rounded rectangles: one wide request box on top and three horizontal lanes (rows) of two boxes each. Top box (x 12%-88%, y 3%-15%), light grey-blue with a small inbound-arrow pictogram. A thin navy vertical trunk line runs down the far left edge at x 3% from the top box to the third lane, with a short navy arrow pointing RIGHT from the trunk into the left box of each lane. Each lane has a left box (x 8%-46%) and a right box (x 54%-93%), joined by a small navy arrow pointing RIGHT. Lane 1 (y 21%-40%): left box slate dark grey with a small shield pictogram, right box green with a small check-mark pictogram. Lane 2 (y 45%-64%): left box amber with a small server-with-gear pictogram, right box green with a small check-mark pictogram. Lane 3 (y 69%-88%): left box violet with a small padlock pictogram, right box orange with a small warning-triangle pictogram. Thin dashed deep-ink horizontal divider lines run through the gaps between the three lanes to show they are alternative paths, not a sequence. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 7 boxes, no more, no fewer, none overlapping. No text, no letters, no numbers."
+ },
+ "d10_caching": {
+  "kind": "panel",
+  "boxes": [
+   "서버 측 캐시",
+   "'use cache'\ncacheLife",
+   "cacheTag\nupdateTag",
+   "브라우저·CDN\nHTTP cache",
+   "Cache-Control\nstaleTime",
+   "invalidate\nQueries"
+  ],
+  "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all slate dark grey; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are all violet. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Pictograms: row 1 pair a small database-cylinder on the left and a small globe on the right, row 2 pair a small clock, row 3 pair a small circular-refresh-arrows. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "d11_env_vars": {
+  "kind": "panel",
+  "boxes": [
+   "NEXT_PUBLIC_*\n브라우저 노출",
+   "접두사 없음\n서버 전용",
+   "VITE_*\n브라우저 노출",
+   "VITE_ 없음\n클라이언트 비노출"
+  ],
+  "prompt": "Four equal blank rounded rectangles in a 2x2 grid split by a horizontal barrier (each about 39% of the panel width and 28% of its height; top-left box 1 spans x 8%-47%, y 7%-35%; bottom-left box 2 spans x 8%-47%, y 65%-93%; top-right box 3 spans x 53%-92%, y 7%-35%; bottom-right box 4 spans x 53%-92%, y 65%-93%). The two LEFT boxes (box 1 top, box 2 bottom) are slate dark grey; the two RIGHT boxes (box 3 top, box 4 bottom) are violet. Between the top row and the bottom row, across the full width at y 50%, runs one thick terracotta-orange dashed horizontal barrier line with a small padlock pictogram in its centre. The two top boxes carry a small amber eye pictogram (public, exposed to the browser); the two bottom boxes carry a small green lock pictogram (private, server only). Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ }
+}

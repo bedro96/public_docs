@@ -1,0 +1,91 @@
+{
+  "viteVersion": "8.4.4",
+  "envKeys": {
+    "serve": [
+      "VITE_SHOWN",
+      "BASE_URL",
+      "MODE",
+      "DEV",
+      "PROD"
+    ],
+    "build": [
+      "VITE_SHOWN",
+      "BASE_URL",
+      "MODE",
+      "DEV",
+      "PROD"
+    ]
+  },
+  "sample": {
+    "mode": [
+      "development",
+      "production"
+    ],
+    "base": "/",
+    "publicDir": "/home/azureuser/public_docs/docs/vite/validation/g/.cfg-fixture/public",
+    "cacheDir": "/home/azureuser/public_docs/docs/vite/validation/g/.cfg-fixture/node_modules/.vite",
+    "appType": "spa",
+    "resolve": {
+      "conditions": [
+        "module",
+        "browser",
+        "development|production"
+      ],
+      "extensions": [
+        ".mjs",
+        ".js",
+        ".mts",
+        ".ts",
+        ".jsx",
+        ".tsx",
+        ".json"
+      ],
+      "tsconfigPaths": false
+    },
+    "server": {
+      "port": 5173,
+      "fs": {
+        "strict": true,
+        "deny": [
+          ".env",
+          ".env.*",
+          "*.{crt,pem,key,p12,pfx,cer,der}",
+          ".npmrc",
+          ".yarnrc.yml",
+          "**/.git/**"
+        ],
+        "allow": [
+          "/home/azureuser/public_docs/docs/vite/validation/g/.cfg-fixture",
+          "/home/azureuser/public_docs/docs/vite/validation/checks/node_modules/vite/dist/client"
+        ]
+      }
+    },
+    "preview": {
+      "port": 4173
+    },
+    "build": {
+      "target": [
+        "chrome111",
+        "edge111",
+        "firefox114",
+        "safari16.4",
+        "ios16.4"
+      ],
+      "outDir": "dist",
+      "minifyClient": "oxc",
+      "minifySsr": false,
+      "cssMinifyClient": true,
+      "cssMinifySsr": "lightningcss",
+      "assetsInlineLimit": 4096
+    },
+    "ssr": {
+      "target": "node",
+      "optimizeDeps": {
+        "esbuildOptions": {
+          "preserveSymlinks": false
+        }
+      },
+      "resolve": {}
+    }
+  }
+}

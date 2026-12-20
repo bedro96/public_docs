@@ -1,0 +1,184 @@
+{
+  "auto": [
+    {
+      "file": "app/globals.css",
+      "to": "app/app.css",
+      "note": "copied as is"
+    },
+    {
+      "file": "app/page.module.css",
+      "to": "app/routes/home.module.css",
+      "note": "copied as is"
+    },
+    {
+      "file": "assets/shelf.png",
+      "to": "app/assets/shelf.png",
+      "note": "copied as is"
+    },
+    {
+      "file": "components/LikeButton.tsx",
+      "to": "app/components/LikeButton.tsx",
+      "rules": [
+        "R1",
+        "R2"
+      ],
+      "lines": 19
+    },
+    {
+      "file": "components/RatingHistogram.tsx",
+      "to": "app/components/RatingHistogram.tsx",
+      "rules": [
+        "R1"
+      ],
+      "lines": 30
+    },
+    {
+      "file": "lib/books.ts",
+      "to": "app/lib/books.ts",
+      "rules": [],
+      "lines": 32
+    },
+    {
+      "file": "lib/histogram.ts",
+      "to": "app/lib/histogram.ts",
+      "rules": [],
+      "lines": 9
+    },
+    {
+      "file": "lib/reviews.ts",
+      "to": "app/lib/reviews.ts",
+      "rules": [],
+      "lines": 37
+    },
+    {
+      "file": "lib/secret.ts",
+      "to": "app/lib/secret.server.ts",
+      "rules": [
+        "R4"
+      ],
+      "lines": 14
+    }
+  ],
+  "manual": [
+    {
+      "file": "app/about/page.tsx",
+      "why": [
+        "next/* import left",
+        "Next metadata export",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": []
+    },
+    {
+      "file": "app/actions.ts",
+      "why": [
+        "next/* import left",
+        "\"use server\"/\"use cache\" directive"
+      ],
+      "rulesThatWouldApply": [
+        "R5"
+      ]
+    },
+    {
+      "file": "app/admin/page.tsx",
+      "why": [
+        "next/* import left",
+        "imports a Server Action",
+        "Next metadata export",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": [
+        "R5"
+      ]
+    },
+    {
+      "file": "app/api/books/route.ts",
+      "why": [
+        "no target mapping"
+      ],
+      "rulesThatWouldApply": [
+        "R5"
+      ]
+    },
+    {
+      "file": "app/books/[id]/page.tsx",
+      "why": [
+        "next/* import left",
+        "Next route convention",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": []
+    },
+    {
+      "file": "app/layout.tsx",
+      "why": [
+        "next/* import left",
+        "Next metadata export",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "file": "app/login/page.tsx",
+      "why": [
+        "imports a Server Action",
+        "Next metadata export",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": []
+    },
+    {
+      "file": "app/page.tsx",
+      "why": [
+        "next/* import left",
+        "App Router page/layout (needs loader/route module)"
+      ],
+      "rulesThatWouldApply": [
+        "R3"
+      ]
+    },
+    {
+      "file": "components/RecentReviews.tsx",
+      "why": [
+        "next/* import left",
+        "\"use server\"/\"use cache\" directive"
+      ],
+      "rulesThatWouldApply": []
+    },
+    {
+      "file": "components/ReviewForm.tsx",
+      "why": [
+        "imports a Server Action"
+      ],
+      "rulesThatWouldApply": [
+        "R1"
+      ]
+    },
+    {
+      "file": "components/Reviews.tsx",
+      "why": [
+        "next/* import left",
+        "\"use server\"/\"use cache\" directive"
+      ],
+      "rulesThatWouldApply": []
+    },
+    {
+      "file": "proxy.ts",
+      "why": [
+        "next/* import left"
+      ],
+      "rulesThatWouldApply": []
+    }
+  ],
+  "ruleHits": {
+    "R1 remove \"use client\" (no server/client split in a Vite app)": 3,
+    "R2 process.env.NEXT_PUBLIC_X -> import.meta.env.VITE_X": 2,
+    "R3 next/link <Link href> -> react-router <Link to>": 2,
+    "R4 remove import \"server-only\" (file renamed *.server.ts instead)": 1,
+    "R5 @/lib/secret -> @/lib/secret.server": 3
+  },
+  "changedLines": 61
+}

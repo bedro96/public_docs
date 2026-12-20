@@ -1,0 +1,51 @@
+{
+  "webpack": {
+    "exit": 0,
+    "wallMs": 433639,
+    "header": "▲ Next.js 16.4.6 (webpack)",
+    "routeLines": 8
+  },
+  "staleTypes": {
+    "devTypesMentionErr1": true,
+    "buildExit": 1,
+    "errorLines": [
+      ".next/dev/types/validator.ts(108,52): error TS2344: Type '\"/err1\"' does not satisfy the constraint 'AppRoutes'.",
+      ".next/dev/types/validator.ts(109,39): error TS2307: Cannot find module '../../../app/err1/page.js' or its corresponding type declarations.",
+      ".next/dev/types/validator.ts(115,88): error TS2339: Property '/err1' does not exist on type 'ParamMap'.",
+      "\u001b[31mFailed to type check."
+    ],
+    "afterRmDevExit": 0
+  },
+  "standalone": {
+    "exit": 0,
+    "wallMs": 343618,
+    "topLevel": [
+      ".env",
+      ".next",
+      "node_modules",
+      "package.json",
+      "server.js"
+    ],
+    "hasDotNextStatic": false,
+    "hasServerJs": true,
+    "chunkBeforeCopy": 404,
+    "pageBeforeCopy": 200,
+    "chunkAfterCopyRestart": 200
+  },
+  "export": {
+    "exit": 1,
+    "wallMs": 348651,
+    "errorLines": [
+      "Error: export const dynamic = \"force-static\"/export const revalidate not configured on route \"/api/books\" with \"output: export\". See more info here: https://nextjs.org/docs/advanced-features/static-html-export",
+      "Error: Failed to collect page data for /api/books",
+      "type: 'Error'"
+    ]
+  },
+  "envLeak": {
+    "exit": 0,
+    "secretLength": 33,
+    "secretInPrerenderedHtml": true,
+    "staticFilesContainingSecret": 0,
+    "routeLeakSymbol": "├ ○ /leak"
+  }
+}

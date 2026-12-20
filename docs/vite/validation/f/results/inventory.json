@@ -1,0 +1,92 @@
+{
+  "app": "nextjs16-app",
+  "sourceFiles": 19,
+  "routeFiles": [
+    "app/about/page.tsx",
+    "app/admin/page.tsx",
+    "app/api/books/route.ts",
+    "app/books/[id]/page.tsx",
+    "app/layout.tsx",
+    "app/login/page.tsx",
+    "app/page.tsx",
+    "proxy.ts"
+  ],
+  "nextImportTotal": 17,
+  "imports": {
+    "next": {
+      "count": 4,
+      "files": [
+        "app/about/page.tsx",
+        "app/books/[id]/page.tsx",
+        "app/layout.tsx",
+        "next.config.ts"
+      ]
+    },
+    "next/image": {
+      "count": 1,
+      "files": [
+        "app/about/page.tsx"
+      ]
+    },
+    "next/headers": {
+      "count": 2,
+      "files": [
+        "app/actions.ts",
+        "app/admin/page.tsx"
+      ]
+    },
+    "next/navigation": {
+      "count": 3,
+      "files": [
+        "app/actions.ts",
+        "app/admin/page.tsx",
+        "app/books/[id]/page.tsx"
+      ]
+    },
+    "next/cache": {
+      "count": 3,
+      "files": [
+        "app/actions.ts",
+        "components/RecentReviews.tsx",
+        "components/Reviews.tsx"
+      ]
+    },
+    "next/link": {
+      "count": 2,
+      "files": [
+        "app/layout.tsx",
+        "app/page.tsx"
+      ]
+    },
+    "next/server": {
+      "count": 2,
+      "files": [
+        "app/page.tsx",
+        "proxy.ts"
+      ]
+    }
+  },
+  "directives": {
+    "use client": [
+      "components/LikeButton.tsx",
+      "components/RatingHistogram.tsx",
+      "components/ReviewForm.tsx"
+    ],
+    "use server": [
+      "app/actions.ts"
+    ],
+    "use cache": [
+      "components/RecentReviews.tsx",
+      "components/Reviews.tsx"
+    ]
+  },
+  "env": {
+    "NEXT_PUBLIC_APP_NAME": [
+      "app/layout.tsx",
+      "components/LikeButton.tsx"
+    ],
+    "APP_SECRET": [
+      "lib/secret.ts"
+    ]
+  }
+}

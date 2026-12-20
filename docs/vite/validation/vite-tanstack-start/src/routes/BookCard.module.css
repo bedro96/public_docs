@@ -1,0 +1,13 @@
+.card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 1rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #d9d4f0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.title { font-weight: 600; color: #4b2fc4; text-decoration: none; }
+.meta { grid-column: 1; color: #5b5870; font-size: 0.9rem; }
+.rating { grid-row: 1 / span 2; grid-column: 2; align-self: center; color: #b45309; font-weight: 600; }

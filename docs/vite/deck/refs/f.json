@@ -1,0 +1,116 @@
+[
+  {
+    "n": 1,
+    "u": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+    "t": "GHSA-p4f5-76q4-ffq7 / CVE-2026-140097: Vite network-exposed dev server RCE (GitHub Advisory Database, API 응답 원문 확인)",
+    "d": "확인 2026-12-20. severity critical, CVSS v4 9.1, CWE-116. 영향: 개발 서버를 네트워크에 노출(--host/server.host)한 경우만. 패치: 8.3.7 / 8.2.5 / 8.1.7 / 7.3.8 / 6.4.6. 재현: validation/f/security_check.mjs → results/security.json"
+  },
+  {
+    "n": 2,
+    "u": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "t": "CISA Known Exploited Vulnerabilities Catalog (JSON feed, catalogVersion 2026.12.18)",
+    "d": "확인 2026-12-20. CVE-2026-140097 dateAdded 2026-12-11, dueDate 2026-12-14. CVE-2025-31125(Vite 구버전 결함)도 2026-01-22 등재. 연구 노트의 '2026-11-10 / 악용 보고' 표기는 KEV 날짜와 달라 사용하지 않음"
+  },
+  {
+    "n": 3,
+    "u": "https://nextjs.org/blog/december-2026-security-release",
+    "t": "December 2026 Security Release | Next.js (2026-12-15)",
+    "d": "확인 2026-12-20. 16.5.2 / 15.5.31 패치. High: Server Action 리다이렉트 체인의 플랫폼 자격 증명 노출, distDir 오설정, 스트리밍 Route Handler HEAD DoS, Image Optimization DoS(TIFF/PNG) 등. 'Proxy(middleware) 우회는 더 이상 취약점으로 분류하지 않으며 Proxy는 인가 경계가 아니다' 명시"
+  },
+  {
+    "n": 4,
+    "u": "https://api.github.com/advisories?ecosystem=npm&affects=next&published=2026-01-01..2026-12-31",
+    "t": "GitHub Advisory Database: npm 'next' advisories published in 2026 (API)",
+    "d": "확인 2026-12-20. 51건, critical 5건(use cache 타입 배열 RCE, Image Optimization SVG/AVIF RCE, next/og RCE, Windows 호스팅 RCE). 건수는 안전성 순위가 아님. 재현: validation/f/security_check.mjs"
+  },
+  {
+    "n": 5,
+    "u": "https://tanstack.com/start/latest/docs/framework/react/migrate-from-next-js",
+    "t": "Migrate from Next.js | TanStack Start 공식 문서",
+    "d": "확인 2026-12-20. 'Start는 Next 라우트 규칙을 해석하지 않는다', 마이그레이션 전 인벤토리, Next 앱을 실행 가능한 채로 병행 유지, app/→src/routes 매핑표, RSC는 실험적·opt-in"
+  },
+  {
+    "n": 6,
+    "u": "https://reactrouter.com/start/modes",
+    "t": "Picking a Mode | React Router 공식 문서",
+    "d": "확인 2026-12-20. Declarative/Data/Framework 3모드, 'Framework Mode … are migrating from Next.js' 권장 대상, Framework Mode = Data Mode를 Vite 플러그인으로 감싼 것"
+  },
+  {
+    "n": 7,
+    "u": "https://react.dev/learn/creating-a-react-app",
+    "t": "Creating a React App | react.dev",
+    "d": "확인 2026-12-20. 새 앱은 프레임워크로 시작을 권장(Next.js App Router, React Router, Expo). 프레임워크가 맞지 않으면 from scratch 가능. 본문의 React Router 버전 표기(v7)는 현재(v8)보다 오래됨"
+  },
+  {
+    "n": 8,
+    "u": "https://nextjs.org/docs/app/guides/migrating/from-vite",
+    "t": "How to migrate from Vite to Next.js | Next.js 공식 문서 (lastUpdated 2026-09-28)",
+    "d": "확인 2026-12-20. Vite→Next 방향의 공식 가이드는 존재. 반대 방향(Next→Vite)의 Vite 공식 가이드는 확인되지 않음. 문서의 '이유'는 Next 쪽 관점"
+  },
+  {
+    "n": 9,
+    "u": "https://voidzero.dev/posts/voidzero-cloudflare",
+    "t": "VoidZero is Joining Cloudflare (VoidZero 공식 블로그)",
+    "d": "확인 2026-12-20. Vite·Vitest·Rolldown·Oxc·Vite+ 는 MIT 오픈소스로 유지, Evan You 팀이 계속 리드, 'Vite alone is downloaded more than 100 million times a week'(작성자 주장, 연구 노트 npm API 값은 3억 건대로 의존성 포함)"
+  },
+  {
+    "n": 10,
+    "u": "https://blog.cloudflare.com/vinext-nextjs-on-vite/",
+    "t": "Next.js applications, powered by Vite: introducing Vinext 1.0 (Cloudflare 블로그)",
+    "d": "확인 2026-12-20. 벤더 주장: 호환 테스트 99% 초과(cache components 제외). `npx vinext check` / `npx vinext init`. npm 레지스트리 최신 vinext 1.4.9 (2026-12-20)"
+  },
+  {
+    "n": 11,
+    "u": "https://nextjs.org/blog/nextjs-across-platforms",
+    "t": "Next.js Across Platforms: Adapters, OpenNext, and Our Commitments (2026-03-25)",
+    "d": "확인 2026-12-20. Next 16.2 안정 Adapter API, OpenNext/Netlify/Cloudflare/AWS/Google Cloud 협업, 검증된 어댑터. Vercel 외 배포의 '구속' 완화 근거(완전 동일성은 별도 검증 필요)"
+  },
+  {
+    "n": 12,
+    "u": "https://focusreactive.com/blog/vite-vs-nextjs-when-to-use-which-an-honest-comparison/",
+    "t": "Vite vs. Next.js: When to Use Which? (FocusReactive, 2026-08-20, verified December 2026)",
+    "d": "확인 2026-12-20. 독립 3자 측정(중앙값 5회): 소형 앱 dev 첫 화면 Vite 3.5s vs Next 5.8s, HMR 60ms vs 111–157ms, cold build 3.5s vs 8.3s; 콘텐츠 페이지 LCP는 Next가 네트워크 조건에서 2.3–2.4배 빠름; 300페이지에서 빌드 동률, SPA 클라이언트 JS 2.6MB vs 7KB. 'RSC 프로덕션 구현은 Next.js뿐'"
+  },
+  {
+    "n": 13,
+    "u": "https://vite.dev/guide/env-and-mode",
+    "t": "Env Variables and Modes | Vite 공식 문서",
+    "d": "확인 2026-12-20. VITE_ 접두사만 클라이언트 코드에 노출, 값은 빌드 시 번들에 정적 치환, 비밀값 금지, import.meta.env.SSR/DEV/PROD"
+  },
+  {
+    "n": 14,
+    "u": "https://vite.dev/guide/ssr",
+    "t": "Server-Side Rendering (SSR) | Vite 공식 문서",
+    "d": "확인 2026-12-20. Vite SSR은 프레임워크/라이브러리 저작자용 저수준 API이며 앱 작성자는 상위 SSR 도구를 먼저 보라고 안내"
+  },
+  {
+    "n": 15,
+    "u": "https://registry.npmjs.org/next/latest",
+    "t": "npm registry: next / react / vite / react-router / @tanstack/react-start / vinext 최신 버전",
+    "d": "확인 2026-12-20. next 16.5.3, react 19.3.1, vite 8.4.4, react-router 8.5.5, @tanstack/react-start 1.170.1, vinext 1.4.9 (모두 MIT). 검증 앱은 재현성을 위해 next 16.4.6 / react 19.2.9 로 고정"
+  },
+  {
+    "n": 16,
+    "u": "validation/f/results/verify.json",
+    "t": "rr-lab 검증 결과: Next Bookshelf → React Router 8 framework mode (Vite 8.4.4) 마이그레이션",
+    "d": "실측 2026-12-20. node verify.mjs: 빌드·타입체크·HTTP·Chrome 점검. 재현: cd validation/f && npm ci && node codemod.mjs && node verify.mjs"
+  },
+  {
+    "n": 17,
+    "u": "validation/f/results/pitfalls.json",
+    "t": "함정 6종 재현 결과 (복제 앱에 변경 1개씩 적용)",
+    "d": "실측 2026-12-20. 재현: node pitfalls/run.mjs"
+  },
+  {
+    "n": 18,
+    "u": "validation/f/pitfalls/p4b.mjs",
+    "t": "함정 ④ alias: tsconfig 삭제 시 빌드 실패 재현 (RR 샘플)",
+    "d": "실측 2026-12-20. 결과: results/pitfalls-p4b.json"
+  },
+  {
+    "n": 19,
+    "u": "https://vike.dev/pricing",
+    "t": "Vike 가격 정책 (대규모 팀 키 정책 예정, 미구현)",
+    "d": "문서 확인 2026-12-20"
+  }
+]

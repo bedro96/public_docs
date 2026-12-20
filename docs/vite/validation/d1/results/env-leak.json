@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-12-20T05:06:36.669Z",
+  "node": "v24.22.3",
+  "note": "secret value never printed; counts only",
+  "results": [
+    {
+      "app": "nextjs16-app",
+      "stack": "Next.js 16.4.6",
+      "dirs": {
+        ".next/static": {
+          "exists": true,
+          "files": 20,
+          "kiB": 606
+        },
+        ".next/server": {
+          "exists": true,
+          "files": 392,
+          "kiB": 10376
+        }
+      },
+      "secretValueFiles": 0,
+      "secretIdentifierFiles": [
+        ".next/server/chunks/_1ht2miupv2yoz._.js",
+        ".next/server/chunks/_1ht2miupv2yoz._.js.map",
+        ".next/server/chunks/ssr/[root-of-the-server]__109dx-cyaabv9._.js",
+        ".next/server/chunks/ssr/[root-of-the-server]__109dx-cyaabv9._.js.map",
+        ".next/server/chunks/ssr/_1sk2gir6s96-u._.js",
+        ".next/server/chunks/ssr/_1sk2gir6s96-u._.js.map"
+      ],
+      "publicValueFiles": [
+        ".next/static/chunks/2vnuvp9lbx8b7.js",
+        ".next/server/app/_not-found.html",
+        ".next/server/app/_not-found.rsc",
+        ".next/server/app/_not-found.segments/_full.segment.rsc",
+        ".next/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc",
+        ".next/server/app/about.html",
+        ".next/server/app/about.rsc",
+        ".next/server/app/about.segments/_full.segment.rsc",
+        ".next/server/app/about.segments/about/__PAGE__.segment.rsc",
+        ".next/server/app/admin.html",
+        ".next/server/app/admin.segments/_full.segment.rsc",
+        ".next/server/app/admin.segments/admin/__PAGE__.segment.rsc",
+        ".next/server/app/books/1.html",
+        ".next/server/app/books/1.rsc",
+        ".next/server/app/books/1.segments/_full.segment.rsc",
+        ".next/server/app/books/1.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/10.html",
+        ".next/server/app/books/10.rsc",
+        ".next/server/app/books/10.segments/_full.segment.rsc",
+        ".next/server/app/books/10.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/11.html",
+        ".next/server/app/books/11.rsc",
+        ".next/server/app/books/11.segments/_full.segment.rsc",
+        ".next/server/app/books/11.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/12.html",
+        ".next/server/app/books/12.rsc",
+        ".next/server/app/books/12.segments/_full.segment.rsc",
+        ".next/server/app/books/12.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/2.html",
+        ".next/server/app/books/2.rsc",
+        ".next/server/app/books/2.segments/_full.segment.rsc",
+        ".next/server/app/books/2.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/3.html",
+        ".next/server/app/books/3.rsc",
+        ".next/server/app/books/3.segments/_full.segment.rsc",
+        ".next/server/app/books/3.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/4.html",
+        ".next/server/app/books/4.rsc",
+        ".next/server/app/books/4.segments/_full.segment.rsc",
+        ".next/server/app/books/4.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/5.html",
+        ".next/server/app/books/5.rsc",
+        ".next/server/app/books/5.segments/_full.segment.rsc",
+        ".next/server/app/books/5.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/6.html",
+        ".next/server/app/books/6.rsc",
+        ".next/server/app/books/6.segments/_full.segment.rsc",
+        ".next/server/app/books/6.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/7.html",
+        ".next/server/app/books/7.rsc",
+        ".next/server/app/books/7.segments/_full.segment.rsc",
+        ".next/server/app/books/7.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/8.html",
+        ".next/server/app/books/8.rsc",
+        ".next/server/app/books/8.segments/_full.segment.rsc",
+        ".next/server/app/books/8.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/9.html",
+        ".next/server/app/books/9.rsc",
+        ".next/server/app/books/9.segments/_full.segment.rsc",
+        ".next/server/app/books/9.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/books/[id].segments/_full.segment.rsc",
+        ".next/server/app/books/[id].segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/app/index.html",
+        ".next/server/app/index.segments/__PAGE__.segment.rsc",
+        ".next/server/app/index.segments/_full.segment.rsc",
+        ".next/server/app/login.html",
+        ".next/server/app/login.rsc",
+        ".next/server/app/login.segments/_full.segment.rsc",
+        ".next/server/app/login.segments/login/__PAGE__.segment.rsc",
+        ".next/server/chunks/ssr/[root-of-the-server]__1tu65v423gm5b._.js",
+        ".next/server/chunks/ssr/_054raxyopnf8f._.js",
+        ".next/server/pages/404.html",
+        ".next/server/route-cache/APP_PAGE/16d1ab46157a868f438fa01e04bf53e805c71cddec593ea1535905c59625cd42/$/login.html",
+        ".next/server/route-cache/APP_PAGE/16d1ab46157a868f438fa01e04bf53e805c71cddec593ea1535905c59625cd42/$/login.rsc",
+        ".next/server/route-cache/APP_PAGE/16d1ab46157a868f438fa01e04bf53e805c71cddec593ea1535905c59625cd42/$/login.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/16d1ab46157a868f438fa01e04bf53e805c71cddec593ea1535905c59625cd42/$/login.segments/login/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/1.html",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/1.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/1.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/1.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/2.html",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/2.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/2.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/2.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/3.html",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/3.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/3.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/3.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/999.html",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/999.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/999.segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/[id].segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/2e36d8a118bdc2f3f59343d86f99f2a651b33aba67846346bae6363c5c909297/$/books/[id].segments/books/$d$id/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found.html",
+        ".next/server/route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found.rsc",
+        ".next/server/route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found.segments/_not-found/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about.html",
+        ".next/server/route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about.rsc",
+        ".next/server/route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about.segments/about/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/a775f4000299ecfdc97bcc6375a505db2ead639732908faf10ab8b0f682833fc/$/admin.html",
+        ".next/server/route-cache/APP_PAGE/a775f4000299ecfdc97bcc6375a505db2ead639732908faf10ab8b0f682833fc/$/admin.segments/_full.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/a775f4000299ecfdc97bcc6375a505db2ead639732908faf10ab8b0f682833fc/$/admin.segments/admin/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/c6377dd9ce6a1c2cd100eb4344e843eb4639b9ed26f84643f77680e9eb454c4b/$/index.html",
+        ".next/server/route-cache/APP_PAGE/c6377dd9ce6a1c2cd100eb4344e843eb4639b9ed26f84643f77680e9eb454c4b/$/index.segments/__PAGE__.segment.rsc",
+        ".next/server/route-cache/APP_PAGE/c6377dd9ce6a1c2cd100eb4344e843eb4639b9ed26f84643f77680e9eb454c4b/$/index.segments/_full.segment.rsc"
+      ],
+      "secretIdentifierInClient": 0,
+      "secretIdentifierInServer": 6,
+      "publicValueInClient": 1
+    },
+    {
+      "app": "vite-spa",
+      "stack": "Vite 8.4.4 + React Router 8 (library) + Hono API",
+      "dirs": {
+        "dist": {
+          "exists": true,
+          "files": 8,
+          "kiB": 363
+        }
+      },
+      "secretValueFiles": 0,
+      "secretIdentifierFiles": [],
+      "publicValueFiles": [
+        "dist/assets/index-D6GmCRAt.js",
+        "dist/index.html"
+      ],
+      "secretIdentifierInClient": 0,
+      "secretIdentifierInServer": 0,
+      "publicValueInClient": 2
+    },
+    {
+      "app": "vite-ssr",
+      "stack": "Vite 8.4.4 hand-rolled SSR (middlewareMode)",
+      "dirs": {
+        "dist/client": {
+          "exists": true,
+          "files": 5,
+          "kiB": 329
+        },
+        "dist/server": {
+          "exists": true,
+          "files": 1,
+          "kiB": 13
+        }
+      },
+      "secretValueFiles": 0,
+      "secretIdentifierFiles": [
+        "dist/server/entry-server.js"
+      ],
+      "publicValueFiles": [
+        "dist/client/assets/index-CZbbH8_Z.js",
+        "dist/client/index.html",
+        "dist/server/entry-server.js"
+      ],
+      "secretIdentifierInClient": 0,
+      "secretIdentifierInServer": 1,
+      "publicValueInClient": 2
+    },
+    {
+      "app": "vite-rr7",
+      "stack": "Vite 8.4.4 + React Router 8.5.5 framework mode",
+      "dirs": {
+        "build/client": {
+          "exists": true,
+          "files": 17,
+          "kiB": 374
+        },
+        "build/server": {
+          "exists": true,
+          "files": 1,
+          "kiB": 23
+        }
+      },
+      "secretValueFiles": 0,
+      "secretIdentifierFiles": [
+        "build/server/index.js"
+      ],
+      "publicValueFiles": [
+        "build/client/assets/root-r7OeFsyZ.js",
+        "build/client/assets/shell-DjKm9OZa.js",
+        "build/server/index.js"
+      ],
+      "secretIdentifierInClient": 0,
+      "secretIdentifierInServer": 1,
+      "publicValueInClient": 2
+    }
+  ]
+}

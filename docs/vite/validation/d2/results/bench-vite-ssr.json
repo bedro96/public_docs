@@ -1,0 +1,366 @@
+{
+  "app": "vite-ssr",
+  "startedAt": "2026-12-20T06:04:07.233Z",
+  "config": {
+    "dir": "../../vite-ssr",
+    "port": 3212,
+    "devCmd": "PORT={port} node server.js",
+    "buildCmd": "npm run build",
+    "startCmd": "NODE_ENV=production PORT={port} node server.js",
+    "urls": {
+      "entry": "/",
+      "hmr": "/books/1"
+    },
+    "hmrFile": "src/pages/BookDetail.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": [
+      "node_modules/.vite"
+    ],
+    "cleanBuild": [
+      "dist"
+    ],
+    "outputDirs": [
+      "dist/client"
+    ]
+  },
+  "n": 3,
+  "maxLoad": 999,
+  "system": {
+    "capturedAt": "2026-12-20T06:04:07.234Z",
+    "cpuModel": "Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz",
+    "cpuCores": 2,
+    "ramGiB": 15.6,
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "os": "Linux 7.0.0-1020-azure (linux/x64)",
+    "distro": "Ubuntu 24.04.5 LTS",
+    "chrome": "Google Chrome 158.0.8127.88",
+    "playwrightCore": "1.66.1",
+    "loadavgAtCapture": [
+      3.51,
+      9.41,
+      16.61
+    ],
+    "packages": {
+      "express": "5.3.0",
+      "react": "19.2.9",
+      "react-dom": "19.2.9",
+      "react-router": "8.5.5",
+      "@types/express": "5.0.6",
+      "@types/node": "24.19.5",
+      "@types/react": "19.2.18",
+      "@types/react-dom": "19.2.7",
+      "@vitejs/plugin-react": "6.3.1",
+      "typescript": "5.9.3",
+      "vite": "8.4.4"
+    }
+  },
+  "install": {
+    "nodeModulesMiB": 87.4,
+    "lockfilePackages": 129,
+    "nodeModulesFiles": 1729
+  },
+  "definitions": {
+    "devListenMs": "spawn -> TCP port accepts connections (dev server process up)",
+    "devFirst200Ms": "spawn -> first HTTP 200 for urls.entry (dev server ready to serve '/'; includes any server-side compile Next does for it)",
+    "devFirstRequestMs": "duration of the first successful request for urls.entry",
+    "firstPageLoadMs": "fresh browser context, cold HTTP cache: page.goto(urls.entry) until the load event, right after devFirst200Ms (dev, cold tool caches). Includes client-side on-demand transforms for Vite",
+    "secondPageLoadMs": "same, second fresh context (warm server)",
+    "hmrMs": "file write -> new text visible in the open page (MutationObserver in page; epoch clock). hmrFirst = first edit of a session",
+    "buildWallMs": "wall time of buildCmd after removing cleanBuild dirs",
+    "startListenMs": "production server: spawn -> port open",
+    "startFirst200Ms": "production server: spawn -> first HTTP 200 for urls.entry",
+    "size": "files referenced by the HTML of urls.entry (script src, stylesheet, modulepreload, preload script/style), fetched with accept-encoding identity; gzip = zlib level 9; inline <script> bytes reported separately (Next inlines RSC payload)"
+  },
+  "runs": {
+    "dev": [
+      {
+        "rep": 1,
+        "load1Start": 3.51,
+        "devListenMs": 564.5,
+        "devFirst200Ms": 1239.3,
+        "devFirstRequestMs": 674.8,
+        "firstPageLoadMs": 1218.7,
+        "firstPageRequests": 26,
+        "secondPageLoadMs": 624.7,
+        "hmrSamples": [
+          {
+            "ms": 120.1,
+            "reloaded": false
+          },
+          {
+            "ms": 56.7,
+            "reloaded": false
+          },
+          {
+            "ms": 48.9,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 120.1,
+        "hmrMs": [
+          120.1,
+          56.7,
+          48.9
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 4.3
+      },
+      {
+        "rep": 2,
+        "load1Start": 4.3,
+        "devListenMs": 467.2,
+        "devFirst200Ms": 1052.7,
+        "devFirstRequestMs": 585.5,
+        "firstPageLoadMs": 906.6,
+        "firstPageRequests": 26,
+        "secondPageLoadMs": 707.4,
+        "hmrSamples": [
+          {
+            "ms": 101.6,
+            "reloaded": false
+          },
+          {
+            "ms": 50.4,
+            "reloaded": false
+          },
+          {
+            "ms": 49.4,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 101.6,
+        "hmrMs": [
+          101.6,
+          50.4,
+          49.4
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 4.44
+      },
+      {
+        "rep": 3,
+        "load1Start": 4.44,
+        "devListenMs": 1027.4,
+        "devFirst200Ms": 1777,
+        "devFirstRequestMs": 749.6,
+        "firstPageLoadMs": 713.1,
+        "firstPageRequests": 26,
+        "secondPageLoadMs": 1185.6,
+        "hmrSamples": [
+          {
+            "ms": 57.9,
+            "reloaded": false
+          },
+          {
+            "ms": 66.4,
+            "reloaded": false
+          },
+          {
+            "ms": 48.1,
+            "reloaded": false
+          }
+        ],
+        "hmrFirstMs": 57.9,
+        "hmrMs": [
+          57.9,
+          66.4,
+          48.1
+        ],
+        "hmrFullReloads": 0,
+        "load1End": 4.71
+      }
+    ],
+    "build": [
+      {
+        "rep": 1,
+        "load1Start": 10.13,
+        "buildWallMs": 4819.4,
+        "exitCode": 0,
+        "load1End": 9.72,
+        "outputBytes": {
+          "dist/client": {
+            "bytes": 337324,
+            "files": 5
+          }
+        }
+      },
+      {
+        "rep": 2,
+        "load1Start": 9.72,
+        "buildWallMs": 5226.9,
+        "exitCode": 0,
+        "load1End": 9.62,
+        "outputBytes": {
+          "dist/client": {
+            "bytes": 337324,
+            "files": 5
+          }
+        }
+      },
+      {
+        "rep": 3,
+        "load1Start": 9.62,
+        "buildWallMs": 7007,
+        "exitCode": 0,
+        "load1End": 9.41,
+        "outputBytes": {
+          "dist/client": {
+            "bytes": 337324,
+            "files": 5
+          }
+        }
+      }
+    ],
+    "start": []
+  },
+  "loadWarnings": [],
+  "size": {
+    "route": "/",
+    "gzipLevel": 9,
+    "html": {
+      "raw": 6439,
+      "gzip": 1772,
+      "inlineScriptRaw": 2144
+    },
+    "js": {
+      "files": 1,
+      "raw": 290037,
+      "gzip": 90820
+    },
+    "css": {
+      "files": 1,
+      "raw": 860,
+      "gzip": 455
+    },
+    "files": [
+      {
+        "url": "/assets/index-CZbbH8_Z.js",
+        "kind": "js",
+        "status": 200,
+        "raw": 290037,
+        "gzip": 90820
+      },
+      {
+        "url": "/assets/index-DN3da0JZ.css",
+        "kind": "css",
+        "status": 200,
+        "raw": 860,
+        "gzip": 455
+      }
+    ],
+    "outputDirs": {
+      "dist/client": {
+        "bytes": 337324,
+        "files": 5
+      }
+    }
+  },
+  "merged": true,
+  "summary": {
+    "devListenMs": {
+      "n": 3,
+      "median": 564.5,
+      "min": 467.2,
+      "max": 1027.4,
+      "samples": [
+        564.5,
+        467.2,
+        1027.4
+      ]
+    },
+    "devFirst200Ms": {
+      "n": 3,
+      "median": 1239.3,
+      "min": 1052.7,
+      "max": 1777,
+      "samples": [
+        1239.3,
+        1052.7,
+        1777
+      ]
+    },
+    "firstPageLoadMs": {
+      "n": 3,
+      "median": 906.6,
+      "min": 713.1,
+      "max": 1218.7,
+      "samples": [
+        1218.7,
+        906.6,
+        713.1
+      ]
+    },
+    "secondPageLoadMs": {
+      "n": 3,
+      "median": 707.4,
+      "min": 624.7,
+      "max": 1185.6,
+      "samples": [
+        624.7,
+        707.4,
+        1185.6
+      ]
+    },
+    "hmrFirstMs": {
+      "n": 3,
+      "median": 101.6,
+      "min": 57.9,
+      "max": 120.1,
+      "samples": [
+        120.1,
+        101.6,
+        57.9
+      ]
+    },
+    "hmrAllMs": {
+      "n": 9,
+      "median": 56.7,
+      "min": 48.1,
+      "max": 120.1,
+      "samples": [
+        120.1,
+        56.7,
+        48.9,
+        101.6,
+        50.4,
+        49.4,
+        57.9,
+        66.4,
+        48.1
+      ]
+    },
+    "buildWallMs": {
+      "n": 3,
+      "median": 5226.9,
+      "min": 4819.4,
+      "max": 7007,
+      "samples": [
+        4819.4,
+        5226.9,
+        7007
+      ]
+    },
+    "startListenMs": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": []
+    },
+    "startFirst200Ms": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": []
+    },
+    "productionJsGzipBytes": 90820,
+    "productionJsRawBytes": 290037,
+    "productionCssGzipBytes": 455,
+    "productionCssRawBytes": 860,
+    "htmlInlineScriptBytes": 2144
+  },
+  "finishedAt": "2026-12-20T06:04:33.097Z",
+  "loadAtEnd": 4.71
+}

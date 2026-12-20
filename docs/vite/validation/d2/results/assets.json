@@ -1,0 +1,36 @@
+{
+  "sourceBytes": {
+    "small.png": 201,
+    "big.png": 814193
+  },
+  "smallInlinedAsDataUri": true,
+  "emittedPng": [
+    [
+      "big-D3yj0Wfk.png",
+      814193
+    ]
+  ],
+  "emittedWebp": [
+    [
+      "big-DzMM4Hkb.webp",
+      12064
+    ]
+  ],
+  "woff2Count": 7,
+  "woff2Sample": [
+    [
+      "inter-cyrillic-ext-wght-normal-msQlbvh4.woff2",
+      25988
+    ],
+    [
+      "inter-cyrillic-wght-normal-2agz58b6.woff2",
+      18780
+    ],
+    [
+      "inter-greek-ext-wght-normal-B3KD7d9_.woff2",
+      11332
+    ]
+  ],
+  "fontFaceBlocks": 7,
+  "fontFaceUsesHashedUrl": true
+}

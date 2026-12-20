@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "u": "https://vite.dev/guide/env-and-mode",
+  "t": "Env Variables and Modes | Vite",
+  "d": "확인 2026-12-20 · fetch · VITE_ 접두사만 클라이언트 노출, DB_PASSWORD 는 undefined, 빌드 시 정적 치환, 이미 존재하는 환경 변수가 .env 보다 우선"
+ },
+ {
+  "n": 2,
+  "u": "https://vite.dev/config/server-options",
+  "t": "Server Options (server.proxy) | Vite",
+  "d": "확인 2026-12-20 · fetch · server.proxy 는 개발 서버 전용 프록시 규칙(예: '/api' → target)"
+ },
+ {
+  "n": 3,
+  "u": "https://vite.dev/guide/ssr",
+  "t": "Server-Side Rendering | Vite",
+  "d": "확인 2026-12-20 · fetch · SSR 은 low-level API(라이브러리·프레임워크 작성자용), index.html + server.js + entry-client/entry-server 구조"
+ },
+ {
+  "n": 4,
+  "u": "https://reactrouter.com/start/modes",
+  "t": "Picking a Mode | React Router",
+  "d": "확인 2026-12-20 · fetch · Declarative / Data(createBrowserRouter) / Framework(Vite 플러그인) 3모드, 'migrating from Next.js' 는 Framework 권장"
+ },
+ {
+  "n": 5,
+  "u": "https://reactrouter.com/start/framework/routing",
+  "t": "Routing (framework mode) | React Router",
+  "d": "확인 2026-12-20 · fetch · app/routes.ts 의 route/index/layout, root.tsx 가 모든 라우트의 부모, 파일 규칙은 @react-router/fs-routes 선택"
+ },
+ {
+  "n": 6,
+  "u": "https://reactrouter.com/start/framework/data-loading",
+  "t": "Data Loading (framework mode) | React Router",
+  "d": "확인 2026-12-20 · fetch · loader 는 클라이언트 번들에서 제거, 부모 loader 는 자식 loader 를 보호하지 못함(미들웨어 또는 loader 별 인증)"
+ },
+ {
+  "n": 7,
+  "u": "https://reactrouter.com/start/framework/actions",
+  "t": "Actions (framework mode) | React Router",
+  "d": "확인 2026-12-20 · fetch · action 은 서버 전용, 완료 후 모든 loader 자동 재검증"
+ },
+ {
+  "n": 8,
+  "u": "https://reactrouter.com/how-to/middleware",
+  "t": "Middleware | React Router",
+  "d": "확인 2026-12-20 · fetch · 서버 middleware 에서 throw redirect('/login'), 부모→자식 중첩 체인, framework/data 모드 지원"
+ },
+ {
+  "n": 9,
+  "u": "https://reactrouter.com/api/utils/redirect",
+  "t": "redirect | React Router",
+  "d": "확인 2026-12-20 · fetch · redirect() 기본 상태 코드는 302 Found"
+ },
+ {
+  "n": 10,
+  "u": "https://tanstack.com/query/latest/docs/framework/react/guides/important-defaults",
+  "t": "Important Defaults | TanStack Query",
+  "d": "확인 2026-12-20 · fetch · 기본 staleTime 0(항상 stale), staleTime 동안 fresh, invalidateQueries 로 수동 무효화, 마운트·포커스·재연결 시 재조회"
+ },
+ {
+  "n": 11,
+  "u": "https://nextjs.org/docs/app/guides/environment-variables",
+  "t": "Environment Variables | Next.js",
+  "d": "확인 2026-12-20 · fetch · .env* 를 process.env 로 자동 로드, NEXT_PUBLIC_ 접두사만 브라우저 번들, lastUpdated 2026-12-15"
+ },
+ {
+  "n": 12,
+  "u": "https://nextjs.org/docs/app/api-reference/file-conventions/proxy",
+  "t": "proxy.js | Next.js",
+  "d": "확인 2026-12-20 · fetch · middleware 는 deprecated 이고 proxy 로 이름 변경, matcher 없으면 모든 요청(정적 파일 포함)에 실행, lastUpdated 2026-12-01"
+ },
+ {
+  "n": 13,
+  "u": "https://nextjs.org/docs/app/api-reference/directives/use-cache",
+  "t": "use cache | Next.js",
+  "d": "확인 2026-12-20 · fetch · cacheComponents 설정 필요, async 컴포넌트·함수에 적용, 런타임 데이터는 인자로 전달, lastUpdated 2026-12-04"
+ },
+ {
+  "n": 14,
+  "u": "https://nextjs.org/docs/app/api-reference/file-conventions/route",
+  "t": "route.js | Next.js",
+  "d": "확인 2026-12-20 · fetch · Route Handler 는 Web Request/Response, GET·POST 등 메서드별 export"
+ },
+ {
+  "n": 15,
+  "u": "https://nextjs.org/docs/app/getting-started/mutating-data",
+  "t": "Mutating Data | Next.js",
+  "d": "확인 2026-12-20 · fetch · Server Action 은 POST 만, 직접 POST 로도 호출되므로 모든 함수 안에서 인증·인가 확인"
+ },
+ {
+  "n": 16,
+  "u": "https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes",
+  "t": "Dynamic Route Segments | Next.js",
+  "d": "확인 2026-12-20 · fetch · params 는 Promise, 서버 컴포넌트는 await params, 클라이언트 페이지는 use(params)"
+ },
+ {
+  "n": 17,
+  "u": "https://nextjs.org/docs/app/getting-started/layouts-and-pages",
+  "t": "Layouts and Pages | Next.js",
+  "d": "확인 2026-12-20 · fetch · 파일 시스템 라우팅, layout 은 children 을 받고 이동 시 상태 유지"
+ },
+ {
+  "n": 18,
+  "u": "validation/d1/results/env-leak.json",
+  "t": "[실측] 빌드 산출물 환경 변수 누출 grep (4개 스택)",
+  "d": "측정 2026-12-20 · validation/d1/env-leak-check.mjs · 서버 비밀 값 0건, 공개 이름은 클라이언트 번들에 인라인"
+ },
+ {
+  "n": 19,
+  "u": "validation/d1/results/runtime-checks.json",
+  "t": "[실측] Vite 쪽 프로덕션 서버 런타임 점검",
+  "d": "측정 2026-12-20 · validation/d1/runtime-checks.mjs · rr7 .env 미로드, 리다이렉트 302, 캐시 헤더, SPA /admin 200"
+ },
+ {
+  "n": 20,
+  "u": "validation/results/nextjs16.json",
+  "t": "[실측] Next.js 16.4.6 검증 37/37",
+  "d": "측정 2026-12-20 · proxy 307, POST 405, s-maxage 헤더, updateTag, envLeak 0"
+ }
+]

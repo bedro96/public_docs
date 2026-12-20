@@ -1,0 +1,23 @@
+[
+  {"n":1,"u":"https://vite.dev/guide/why","t":"Why Vite","d":"확인 2026-12-20 · bundle-first dev 의 한계, pre-bundling + native ESM, 운영은 번들 유지 (a01·a02)"},
+  {"n":2,"u":"https://vite.dev/guide/philosophy","t":"Project Philosophy","d":"확인 2026-12-20 · Vite 는 도구이며 프레임워크가 그 위에 얹힌다는 범위 설명 (a01·a07)"},
+  {"n":3,"u":"https://vite.dev/guide/","t":"Getting Started","d":"확인 2026-12-20 · Node.js 20.19+ / 22.12+ 요구 버전 (a05)"},
+  {"n":4,"u":"https://vite.dev/blog/announcing-vite8","t":"Announcing Vite 8","d":"확인 2026-12-20 · Rolldown 통합, esbuild+Rollup → 단일 번들러, 벤더 성능 수치(10–30×, Linear 46s→6s)와 주간 65M 문구 (a02·a03·a05)"},
+  {"n":5,"u":"https://vite.dev/blog/announcing-vite8-1","t":"Announcing Vite 8.1","d":"확인 2026-12-20 · bundled dev mode(experimental), 41.6M 은 Vite 8 버전만의 다운로드라는 범위 (a05)"},
+  {"n":6,"u":"https://vite.dev/blog/announcing-vite8-4","t":"Announcing Vite 8.4","d":"확인 2026-12-20 · server.fs.strict 'extended' opt-in, 2026-11-26 릴리스 (a05)"},
+  {"n":7,"u":"https://vite.dev/blog/announcing-vite6","t":"Announcing Vite 6","d":"확인 2026-12-20 · 'Experimental Environment API' 최초 공개(6.0) 확인 (a02)"},
+  {"n":8,"u":"https://vite.dev/releases","t":"Releases","d":"확인 2026-12-20 · patch 매주·minor 약 2개월·major 약 1년 정책, 지원 버전(8.4 regular, 7.3·8.3 important, 6.4·8.2 security) (a05)"},
+  {"n":9,"u":"https://registry.npmjs.org/vite","t":"npm registry: vite","d":"확인 2026-12-20 · time 필드의 major·minor 발행일(1.0.0-beta.1 … 8.4.4), engines, 의존(rolldown ~1.5.0) (a02·a03·a05)"},
+  {"n":10,"u":"https://registry.npmjs.org/rolldown","t":"npm registry: rolldown / vitest / vite-plus / oxc-parser / tsdown / next","d":"확인 2026-12-20 · 각 패키지의 latest 버전(rolldown 1.5.1, vitest 5.1.2, vite-plus 1.11.1, oxc-parser 0.163.0, tsdown 0.23.11, next 16.5.3)과 vitest 의 peer vite 범위 (a04·a06)"},
+  {"n":11,"u":"https://api.npmjs.org/downloads/range/2026-01-01:2026-12-18/vite","t":"npm downloads API (range / point): vite·next·rolldown·vitest·react-router","d":"확인 2026-12-20 · 주간 다운로드 03-06~03-12 75.3M, 06-17~06-23 141.1M, 12-12~12-18 322.8M(vite), next 96.2M 등 시점별 재조회 (a05)"},
+  {"n":12,"u":"https://voidzero.dev/posts/voidzero-cloudflare","t":"VoidZero is Joining Cloudflare","d":"확인 2026-12-20 · 2026-06-04 합류, Vite·Vitest·Rolldown·Oxc·Vite+ 오픈소스 MIT 유지, 'Vite alone … more than 100 million times a week' (a04·a05)"},
+  {"n":13,"u":"https://voidzero.dev/posts/announcing-vite-plus-1-0","t":"Announcing Vite+ 1.0","d":"확인 2026-12-20 · 2026-09-28 1.0, MIT, vp CLI 와 단일 vite.config.ts, Vite 대체가 아님 (a04)"},
+  {"n":14,"u":"https://voidzero.dev/posts/announcing-vite-plus","t":"Announcing Vite+","d":"확인 2026-12-20 · 2025-10-13 최초 발표, 라이브러리 번들(vp pack)은 tsdown + Rolldown 기반 (a04)"},
+  {"n":15,"u":"https://github.com/advisories/GHSA-p4f5-76q4-ffq7","t":"GHSA-p4f5-76q4-ffq7 — Vite: Network-exposed development server permits remote code execution","d":"확인 2026-12-20 · CVE-2026-140097 critical, 영향 범위·수정 버전(8.1.7·8.2.5·8.3.7·7.3.8·6.4.6), --host 노출 조건. gh api 로 직접 조회 (a05)"},
+  {"n":16,"u":"https://labs.beazley.security/advisories/BSL-A1264","t":"Beazley Labs BSL-A1264","d":"확인 2026-12-20 · 제3자의 악용 보고(2026-12-10). 벤더 권고가 아닌 추가 정보이며, CISA KEV 등재(2026-12-11)는 KEV JSON 으로 별도 확인함 (a05)"},
+  {"n":17,"u":"https://nextjs.org/blog/next-16","t":"Next.js 16","d":"확인 2026-12-20 · Turbopack 기본, Cache Components, proxy.ts, React 19.2 등 16.0 번들 구성 (a06)"},
+  {"n":18,"u":"https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json","t":"CISA Known Exploited Vulnerabilities (JSON feed)","d":"확인 2026-12-20 · CVE-2026-140097 dateAdded 2026-12-11, vendor Vite, CWE-116 직접 조회 (a05)"},
+  {"n":19,"u":"https://nextjs.org/blog/december-2026-security-release","t":"Next.js December 2026 security release","d":"확인 2026-12-20 · 16.5.2·15.5.31 보안 릴리스(2026-12-15) — 양쪽 모두 위험이 없지 않다는 근거 (a05)"},
+  {"n":20,"u":"https://vite.dev/guide/cli","t":"Vite CLI: vite preview","d":"확인 2026-12-20 · vite preview 는 로컬 미리보기이며 운영 서버로 쓰지 말라는 문구 (a08)"},
+  {"n":21,"u":"validation/d2/results/alias.json","t":"[실측] tsconfig paths 별칭 변형 (A-no-config)","d":"2026-12 실행 · 설정 없이 build 는 통과하나 dev 는 resolve 실패, tsconfigPaths:true 필요 (a08)"}
+]

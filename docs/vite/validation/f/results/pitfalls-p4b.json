@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20T06:54:21.152Z",
+  "node": "v24.22.3",
+  "results": [
+    {
+      "variant": "a-as-is",
+      "buildExit": 0,
+      "firstErrorLine": null
+    },
+    {
+      "variant": "b-no-tsconfigPaths-option",
+      "buildExit": 0,
+      "firstErrorLine": null
+    },
+    {
+      "variant": "c-no-tsconfig-json",
+      "buildExit": 1,
+      "firstErrorLine": "Build failed with 1 error: | Error: [vite]: Rolldown failed to resolve import \"@/components/Widget\" from \"/home/azureuser/public_docs/docs/vite/validation/f/pitfalls/.work/p4b-c-no-tsconfig-json/app/routes/lab.tsx\". | at aggregateBindingErrorsIntoJsError (file:///home/azureuser/public_docs/docs/vite"
+    }
+  ]
+}

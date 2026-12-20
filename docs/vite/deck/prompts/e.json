@@ -1,0 +1,132 @@
+{
+ "e01_one_line": {
+  "kind": "panel",
+  "boxes": [
+   "배포 대상\nNode·Edge·정적",
+   "서버 런타임\nNitro 등",
+   "프레임워크\nRR7·Start 등",
+   "Vite\ndev·bundler"
+  ],
+  "prompt": "Four equal blank rounded rectangles stacked vertically in one centred column as a layered stack with the foundation at the bottom (each about 76% of the panel width, from x 12% to x 88%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small navy UPWARD chevrons in the gaps pointing from the bottom box up to the top box (each layer is built on the one below). Box 1 at the top green with a small rocket pictogram, box 2 slate dark grey with a small server-rack pictogram, box 3 slate dark grey with a small puzzle-layers pictogram, box 4 at the bottom violet with a small lightning-bolt pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e02_landscape_table": {
+  "kind": "panel",
+  "boxes": [
+   "SSR 풀스택\nRR7·Start·Vike",
+   "RSC 계열\nWaku 등",
+   "콘텐츠 중심\nAstro",
+   "서버 엔진\nNitro",
+   "Vite\n(공통 기반)"
+  ],
+  "prompt": "Five blank rounded rectangles: a 2x2 grid of cards sitting on a wide base bar. The four cards are equal (each about 39% of the panel width and 24% of its height; top-left box 1 spans x 8%-47%, y 6%-30%; bottom-left box 2 spans x 8%-47%, y 36%-60%; top-right box 3 spans x 53%-92%, y 6%-30%; bottom-right box 4 spans x 53%-92%, y 36%-60%). Boxes 1, 2 and 3 are slate dark grey, box 4 is light grey-blue; pictograms in the lower-right corner: box 1 a small layered-stack, box 2 a small cube, box 3 a small document-with-folded-corner, box 4 a small server-rack. Box 5 is a wide violet base bar at the bottom (x 8%-92%, y 74%-93%) with a small lightning-bolt pictogram. Two short navy upward arrows rise from box 5 into the left cards and the right cards (at x 27% and x 73%, y 62%-72%). The upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e02b_landscape_infra": {
+  "kind": "panel",
+  "boxes": [
+   "Waku\nRSC 프레임워크",
+   "Next.js 16\n(기준점)",
+   "plugin-rsc\nRSC 빌드 기반",
+   "Nitro\n서버·배포 엔진",
+   "Vite\n(공통 기반)"
+  ],
+  "prompt": "Five blank rounded rectangles: a 2x2 grid of cards sitting on a wide base bar. The four cards are equal (each about 39% of the panel width and 24% of its height; top-left box 1 spans x 8%-47%, y 6%-30%; top-right box 2 spans x 53%-92%, y 6%-30%; bottom-left box 3 spans x 8%-47%, y 36%-60%; bottom-right box 4 spans x 53%-92%, y 36%-60%). Boxes 1 and 3 are violet, box 2 is slate dark grey, box 4 is moss green; pictograms in the lower-right corner: box 1 a small cube, box 2 a small layered-stack, box 3 a small plug, box 4 a small server-rack. Box 5 is a wide violet base bar at the bottom (x 8%-92%, y 74%-93%) with a small lightning-bolt pictogram. Three short navy upward arrows: one from box 5 into box 3 (x 27%, y 62%-72%), one from box 3 up into box 1 (x 27%, y 31%-35%), one from box 5 into box 4 (x 73%, y 62%-72%). The upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e03_rr7_routes_loader": {
+  "kind": "panel",
+  "boxes": [
+   "routes.ts\n(route 설정)",
+   "route module\nloader·default",
+   "SSR 렌더\n(서버)",
+   "hydration\n(브라우저)"
+  ],
+  "prompt": "Four equal blank rounded rectangles stacked vertically in one centred column (each about 76% of the panel width, from x 12% to x 88%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small navy downward chevrons in the gaps. Box 1 violet with a small folder-tree pictogram, box 2 violet with a small cube-module pictogram, box 3 slate dark grey with a small server pictogram, box 4 violet with a small browser-window pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e04_rr7_actions_build": {
+  "kind": "panel",
+  "boxes": [
+   "route module\naction·loader",
+   "react-router\nbuild",
+   "build/client\n정적 asset",
+   "build/server\nSSR 번들",
+   "react-router\nserve"
+  ],
+  "prompt": "Five blank rounded rectangles in a fork-and-merge layout. Box 1 is a wide violet box at the top (x 12%-88%, y 6%-19%) with a small cube-module pictogram. A navy downward arrow leads to box 2, a wide amber box (x 12%-88%, y 25%-38%) with a small hammer pictogram. Two navy arrows fork from the bottom of box 2 into box 3 on the left (violet, x 8%-47%, y 46%-67%) with a small package pictogram and box 4 on the right (slate dark grey, x 53%-92%, y 46%-67%) with a small server pictogram. Two navy arrows merge from the bottoms of box 3 and box 4 into box 5, a wide green box at the bottom (x 12%-88%, y 76%-93%) with a small play-triangle pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e05_tanstack_start": {
+  "kind": "panel",
+  "boxes": [
+   "file route\n(파일 라우트)",
+   "route loader",
+   "컴포넌트\nhydration",
+   "SSR 렌더\n(서버)",
+   "createServerFn\n(서버 전용)",
+   "DB · 외부 API"
+  ],
+  "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all violet and represent the browser side; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are all slate dark grey and represent the server side. A short thin navy double-headed horizontal arrow joins each left box to the right box of the same row, with a thin vertical dotted navy line running down the gap between the two columns. Pictograms: box 1 a small signpost, box 2 a small plug, box 3 a small browser-window, box 4 a small server, box 5 a small cube with a bolt, box 6 a small database-cylinder. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e06_handrolled_ssr": {
+  "kind": "panel",
+  "boxes": [
+   "server.js\nmiddlewareMode",
+   "HTML 응답\n+ entry-client",
+   "Vite\nmiddlewares",
+   "entry-server\nrender()"
+  ],
+  "prompt": "Four equal blank rounded rectangles in a 2x2 grid connected by a U-shaped path (each box about 36% of the panel width and 28% of its height; top-left box 1 spans x 8%-44%, y 12%-40%; bottom-left box 2 spans x 8%-44%, y 56%-84%; top-right box 3 spans x 56%-92%, y 12%-40%; bottom-right box 4 spans x 56%-92%, y 56%-84%). Three straight navy arrows form the path with generous gaps and the loop is NOT closed: top-left box 1 to top-right box 3 pointing right, box 3 down to bottom-right box 4, box 4 to bottom-left box 2 pointing left. Box 1 slate dark grey with a small server pictogram, box 2 violet with a small browser-window pictogram, box 3 violet with a small lightning-bolt pictogram, box 4 slate dark grey with a small gear pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e07_ssr_env_api": {
+  "kind": "panel",
+  "boxes": [
+   "Dev:\ncreateServer()",
+   "ssr runner\n.import(entry)",
+   "Prod:\nvite build ×2",
+   "node server.js\n(dist 사용)",
+   "streaming\nHTML 응답"
+  ],
+  "prompt": "Five blank rounded rectangles: two vertical chains side by side and one wide box below. Left chain (x 8%-47%): box 1 (y 7%-27%) and box 2 (y 37%-57%), both violet, joined by a small navy downward arrow; box 1 with a small lightning-bolt pictogram and box 2 with a small cube-with-play pictogram. Right chain (x 53%-92%): box 3 (violet, y 7%-27%) with a small package pictogram and box 4 (slate dark grey, y 37%-57%) with a small server pictogram, joined by a small navy downward arrow. Two navy arrows run down from the bottoms of box 2 and box 4 into box 5, a wide green box (x 12%-88%, y 70%-92%) with a small flowing-wave-lines pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e08_rsc_plugin": {
+  "kind": "panel",
+  "boxes": [
+   "plugin-rsc\n(Vite plugin)",
+   "rsc\nRSC 생성",
+   "ssr\nHTML 생성",
+   "client\nhydration",
+   "Environment\nAPI"
+  ],
+  "prompt": "Five blank rounded rectangles in a wide-narrow-wide layout. Box 1 is a wide violet box at the top (x 8%-92%, y 6%-20%) with a small plug pictogram. Below it, a row of three equal tall narrow boxes side by side (each about 26% of the panel width and 30% of its height, y 31%-61%): box 2 spans x 6%-32% (slate dark grey, small cube pictogram), box 3 spans x 37%-63% (slate dark grey, small server pictogram), box 4 spans x 68%-94% (violet, small browser-window pictogram). Small navy arrows point right between box 2 and box 3 and between box 3 and box 4 across the 5% gaps. Three short thin navy downward lines run from the bottom of box 1 to the tops of boxes 2, 3 and 4. Three short thin navy lines run from the bottoms of boxes 2, 3 and 4 down into box 5, a wide light grey-blue box at the bottom (x 8%-92%, y 74%-92%) with a small three-layers pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e09_streaming_hydration": {
+  "kind": "panel",
+  "boxes": [
+   "HTML shell\n즉시 전송",
+   "Suspense\nfallback 표시",
+   "streamed chunk\n도착",
+   "hydration\n(브라우저)"
+  ],
+  "prompt": "Four equal blank rounded rectangles stacked vertically in one centred column like a timeline (each about 76% of the panel width, from x 12% to x 88%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small navy downward chevrons in the gaps. Box 1 slate dark grey with a small document-with-folded-corner pictogram, box 2 amber with a small hourglass pictogram, box 3 slate dark grey with a small flowing-wave-lines pictogram, box 4 violet with a small browser-window pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e10_deploy_adapters": {
+  "kind": "panel",
+  "boxes": [
+   "Vite build\n산출물",
+   "Nitro preset\nadapter",
+   "Node 서버",
+   "서버리스\nEdge",
+   "정적 호스팅"
+  ],
+  "prompt": "Five blank rounded rectangles in a left-stack-to-right-stack fan-out layout. Left column (x 6%-42%): box 1 (violet, y 18%-42%) with a small package pictogram, and box 2 (slate dark grey, y 56%-80%) with a small plug pictogram, joined by a navy downward arrow. Right column (x 54%-94%): three equal boxes stacked vertically with generous gaps (box 3 green, y 8%-30%, small server-rack pictogram; box 4 amber, y 39%-61%, small cloud-with-lightning pictogram; box 5 light grey-blue, y 70%-92%, small folder-of-files pictogram). Three straight navy arrows fan out from the right edge of box 2 to the left edges of boxes 3, 4 and 5 without crossing any box. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+ },
+ "e11_get_vs_own": {
+  "kind": "panel",
+  "boxes": [
+   "routing·SSR\n프레임워크 제공",
+   "data loading\n관례 제공",
+   "배포 preset\n제공",
+   "서버 경계\n직접 설계",
+   "caching·보안\n직접 구현",
+   "업그레이드\n호환 관리"
+  ],
+  "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all green and mean what you get; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are all amber and mean what you are responsible for. A thin vertical dotted navy divider line runs down the gap between the two columns; no horizontal connectors. Pictograms: left boxes a small gift-box, a small check-mark, a small rocket; right boxes a small wrench, a small shield, a small circular-refresh-arrows. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+ }
+}

@@ -1,0 +1,16 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1c1a2e;
+  background: #f6f4ff;
+}
+
+body { margin: 0; }
+.shell { max-width: 760px; margin: 0 auto; padding: 1rem; }
+header { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+header h1 { font-size: 1.3rem; margin: 0; flex: 1; }
+nav { display: flex; gap: 0.8rem; }
+nav a { color: #4b2fc4; }
+nav a.active { font-weight: 700; }
+.book-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
+footer { margin-top: 2rem; color: #5b5870; font-size: 0.85rem; }
+form { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; }

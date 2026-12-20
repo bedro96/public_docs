@@ -1,0 +1,57 @@
+
+## defaults (fs.strict: true, allowedHosts: [] )
+  403 /@fs/<repo>/SPEC.md (outside project root)
+  200 /@fs/<root>/package.json (inside root)
+  403 /@fs/<root>/.env (fs.deny pattern)
+  403 /.env?raw
+  200 /src/books.ts, Host: localhost
+  200 /src/books.ts, Host: 127.0.0.1 (IP literal)
+  403 /src/books.ts, Host: evil.example.com
+  CORS access-control-allow-origin: Origin localhost:3000 -> http://localhost:3000 | Origin evil.example.com -> null
+  WS upgrade, no Origin, no token (curl/node client)      -> 101 upgraded
+  WS upgrade, Origin: evil.example.com, no token (browser) -> 400
+
+## server.fs.strict: false
+  200 /@fs/<repo>/SPEC.md (outside project root)
+  200 /@fs/<root>/package.json (inside root)
+  200 /@fs/<root>/.env (fs.deny pattern)
+  200 /.env?raw
+  200 /src/books.ts, Host: localhost
+  200 /src/books.ts, Host: 127.0.0.1 (IP literal)
+  403 /src/books.ts, Host: evil.example.com
+  CORS access-control-allow-origin: Origin localhost:3000 -> http://localhost:3000 | Origin evil.example.com -> null
+  WS upgrade, no Origin, no token (curl/node client)      -> 101 upgraded
+  WS upgrade, Origin: evil.example.com, no token (browser) -> 400
+
+## server.allowedHosts: ['evil.example.com']
+  403 /@fs/<repo>/SPEC.md (outside project root)
+  200 /@fs/<root>/package.json (inside root)
+  403 /@fs/<root>/.env (fs.deny pattern)
+  403 /.env?raw
+  200 /src/books.ts, Host: localhost
+  200 /src/books.ts, Host: 127.0.0.1 (IP literal)
+  200 /src/books.ts, Host: evil.example.com
+  CORS access-control-allow-origin: Origin localhost:3000 -> http://localhost:3000 | Origin evil.example.com -> null
+  WS upgrade, no Origin, no token (curl/node client)      -> 101 upgraded
+  WS upgrade, Origin: evil.example.com, no token (browser) -> 400
+
+## server.allowedHosts: true (checks off)
+  403 /@fs/<repo>/SPEC.md (outside project root)
+  200 /@fs/<root>/package.json (inside root)
+  403 /@fs/<root>/.env (fs.deny pattern)
+  403 /.env?raw
+  200 /src/books.ts, Host: localhost
+  200 /src/books.ts, Host: 127.0.0.1 (IP literal)
+  200 /src/books.ts, Host: evil.example.com
+  CORS access-control-allow-origin: Origin localhost:3000 -> http://localhost:3000 | Origin evil.example.com -> null
+  WS upgrade, no Origin, no token (curl/node client)      -> 101 upgraded
+  WS upgrade, Origin: evil.example.com, no token (browser) -> 400
+
+## experimental.bundledDev: true (Vite 8.1+, experimental)
+GET / -> 200 | fallback page: false
+<meta name="vite-bundled-dev-generation" content="0">
+<script type="module" src="/bundledDevClient.mjs"></script>
+<meta charset="UTF-8" />
+<script type="module" crossorigin src="/assets/index.js"></script>
+<meta name="built-by" content="bookshelf">
+GET /bundledDevClient.mjs -> 200 text/javascript | bytes 60497 | modules in one file: 0

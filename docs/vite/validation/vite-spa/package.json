@@ -1,0 +1,33 @@
+{
+  "name": "bookshelf-vite-spa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bookshelf: canonical sample app as a Vite 8 + React + TypeScript SPA (React Router library mode, TanStack Query, Hono API)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.13",
+    "@tanstack/react-query": "5.108.9",
+    "hono": "5.0.3",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "react-router": "8.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

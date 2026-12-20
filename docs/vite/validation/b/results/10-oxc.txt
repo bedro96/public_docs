@@ -1,0 +1,19 @@
+src/_bad.ts contains: const n: number = 'not a number'  (a type error) + an interface + annotations
+GET /src/_bad.ts -> 200 text/javascript
+export const n = "not a number";
+export const f = (a) => a.length;
+
+client environment plugins that touch TS/JSX/CSS:
+   vite:react-babel
+   vite:react-refresh-fbm
+   vite:react-refresh
+   vite:css
+   builtin:oxc-runtime
+   vite:oxc
+   builtin:vite-react-refresh-wrapper
+   vite:react-virtual-preamble
+   vite:css-post
+   vite:react:config-post
+   vite:css-analysis
+   vite:import-analysis
+total plugins in client environment: 33

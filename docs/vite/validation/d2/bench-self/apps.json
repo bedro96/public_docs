@@ -1,0 +1,55 @@
+{
+  "_doc": "Same app entries as ../../bench/apps.json (Next.js + the three Vite apps), with dir relative to this folder. bench.mjs is a symlink to ../../bench/bench.mjs (run with --preserve-symlinks-main) so results land in ../results/bench-<app>.json (validation/d2/results), not in validation/results.",
+  "nextjs16-app": {
+    "dir": "../../nextjs16-app",
+    "port": 3210,
+    "devCmd": "npx next dev -p {port}",
+    "buildCmd": "npx next build",
+    "startCmd": "npx next start -p {port}",
+    "urls": { "entry": "/", "hmr": "/books/1" },
+    "hmrFile": "components/LikeButton.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": [".next/dev"],
+    "cleanBuild": [".next"],
+    "outputDirs": [".next/static"]
+  },
+  "vite-spa": {
+    "dir": "../../vite-spa",
+    "port": 3211,
+    "devCmd": "npx vite --port {port} --strictPort",
+    "buildCmd": "npx vite build",
+    "startCmd": "npx vite preview --port {port} --strictPort",
+    "urls": { "entry": "/", "hmr": "/books/1" },
+    "hmrFile": "src/pages/BookDetail.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": ["node_modules/.vite"],
+    "cleanBuild": ["dist"],
+    "outputDirs": ["dist"]
+  },
+  "vite-ssr": {
+    "dir": "../../vite-ssr",
+    "port": 3212,
+    "devCmd": "PORT={port} node server.js",
+    "buildCmd": "npm run build",
+    "startCmd": "NODE_ENV=production PORT={port} node server.js",
+    "urls": { "entry": "/", "hmr": "/books/1" },
+    "hmrFile": "src/pages/BookDetail.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": ["node_modules/.vite"],
+    "cleanBuild": ["dist"],
+    "outputDirs": ["dist/client"]
+  },
+  "vite-rr7": {
+    "dir": "../../vite-rr7",
+    "port": 3213,
+    "devCmd": "npx react-router dev --port {port}",
+    "buildCmd": "npx react-router build",
+    "startCmd": "NODE_ENV=production PORT={port} npx react-router-serve ./build/server/index.js",
+    "urls": { "entry": "/", "hmr": "/books/1" },
+    "hmrFile": "app/routes/book.tsx",
+    "hmrFind": "♥ Like",
+    "cleanDev": ["node_modules/.vite", ".react-router"],
+    "cleanBuild": ["build"],
+    "outputDirs": ["build/client"]
+  }
+}

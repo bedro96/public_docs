@@ -1,0 +1,30 @@
+{
+  "name": "bookshelf-vite-rsc",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "dev": "vite --port 5591",
+    "build": "vite build",
+    "start": "vite preview --port 5592 --strictPort",
+    "verify": "node verify.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-rsc": "0.5.41",
+    "rsc-html-stream": "0.0.8",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  }
+}

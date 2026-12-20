@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-20T05:22:52.635Z",
+  "viteAdvisory": {
+    "ghsa": "GHSA-p4f5-76q4-ffq7",
+    "cve": "CVE-2026-140097",
+    "summary": "Vite: Network-exposed development server permits remote code execution",
+    "severity": "critical",
+    "cvss": null,
+    "cwes": [
+      "CWE-116"
+    ],
+    "published": "2026-12-16T17:26:37Z",
+    "vulnerabilities": [
+      {
+        "pkg": "vite",
+        "range": ">= 8.3.0, < 8.3.7",
+        "patched": "8.3.7"
+      },
+      {
+        "pkg": "vite",
+        "range": ">= 8.2.0, < 8.2.5",
+        "patched": "8.2.5"
+      },
+      {
+        "pkg": "vite",
+        "range": ">= 8.0.0, < 8.1.7",
+        "patched": "8.1.7"
+      },
+      {
+        "pkg": "vite",
+        "range": ">= 7.0.0, < 7.3.8",
+        "patched": "7.3.8"
+      },
+      {
+        "pkg": "vite",
+        "range": ">= 4.0.0, < 6.4.6",
+        "patched": "6.4.6"
+      },
+      {
+        "pkg": "vite-plus",
+        "range": "< 1.5.1",
+        "patched": "1.5.1"
+      }
+    ]
+  },
+  "kev": {
+    "catalogVersion": "2026.12.18",
+    "entries": [
+      {
+        "cve": "CVE-2026-140097",
+        "vendor": "Vite",
+        "product": "Vite",
+        "dateAdded": "2026-12-11",
+        "dueDate": "2026-12-14",
+        "name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+      },
+      {
+        "cve": "CVE-2025-31125",
+        "vendor": "Vite",
+        "product": "Vitejs",
+        "dateAdded": "2026-01-22",
+        "dueDate": "2026-02-12",
+        "name": "Vite Vitejs Improper Access Control Vulnerability"
+      }
+    ]
+  },
+  "next": {
+    "count2026": 51,
+    "critical": [
+      {
+        "ghsa": "GHSA-673q-mjm6-r5xr",
+        "cve": null,
+        "summary": "Next.js: Unauthenticated Remote Code Execution in `use cache` functions returning typed arrays",
+        "published": "2026-10-22"
+      },
+      {
+        "ghsa": "GHSA-2464-fhr4-w9xw",
+        "cve": null,
+        "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files are used",
+        "published": "2026-10-22"
+      },
+      {
+        "ghsa": "GHSA-vcvr-r3jv-pc5j",
+        "cve": null,
+        "summary": "Next.js: Remote Code Execution in next/og ImageResponse",
+        "published": "2026-09-30"
+      },
+      {
+        "ghsa": "GHSA-2xp9-vwfh-vxw4",
+        "cve": null,
+        "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used",
+        "published": "2026-09-08"
+      },
+      {
+        "ghsa": "GHSA-p293-qw3h-jr36",
+        "cve": "CVE-2026-75604",
+        "summary": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers",
+        "published": "2026-09-08"
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "app": "nextjs16-app",
+  "startedAt": "2026-12-20T05:10:23.399Z",
+  "checks": [
+    {
+      "name": "build: exit 0 and Cache Components enabled",
+      "pass": true,
+      "detail": "wall 300334 ms"
+    },
+    {
+      "name": "build: route table has expected symbols",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prod: server starts and / returns 200",
+      "pass": true,
+      "detail": "listen 19964 ms, first 200 32456 ms"
+    },
+    {
+      "name": "GET / 200, 12 book links, static shell + streamed request clock",
+      "pass": true,
+      "detail": "links=12 cache-control=\"private, no-cache, no-store, max-age=0, must-revalidate\" x-nextjs-postponed=1 prerender=1"
+    },
+    {
+      "name": "GET / contains RSC payload in HTML (self.__next_f) and CSS Module class",
+      "pass": true,
+      "detail": "__next_f pushes=2"
+    },
+    {
+      "name": "GET /books/1 200 (generateStaticParams, async params) with cached reviews",
+      "pass": true,
+      "detail": "x-nextjs-cache=HIT cache-control=\"s-maxage=60, stale-while-revalidate=3540\""
+    },
+    {
+      "name": "/books/1 served from cache: identical \"cached render\" timestamp across requests",
+      "pass": true,
+      "detail": "2026-12-20T05:15:00.973Z"
+    },
+    {
+      "name": "GET /books/999 (not in generateStaticParams) renders not-found UI with noindex",
+      "pass": true,
+      "detail": "status=200 (documented: 200 once streaming started, else 404); cache-control=\"private, no-cache, no-store, max-age=0, must-revalidate\"",
+      "info": "see README \"notFound() status\" note"
+    },
+    {
+      "name": "GET /about is fully static (HIT, long s-maxage, no postpone, same bytes)",
+      "pass": true,
+      "detail": "x-nextjs-cache=HIT cache-control=\"s-maxage=31536000\""
+    },
+    {
+      "name": "next/image: /about uses /_next/image and the optimizer returns webp",
+      "pass": true,
+      "detail": "{\"src\":\"/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fshelf.0oa_duotgfl-t.png&w=3840&q=75\",\"status\":200,\"contentType\":\"image/webp\",\"bytes\":6326,\"originalPngBytes\":7834,\"cacheControl\":\"public, max-age=315360000, immutable\"}"
+    },
+    {
+      "name": "GET /api/books route handler returns 12 books + server-signed header",
+      "pass": true,
+      "detail": "content-type=application/json cache-control=\"s-maxage=31536000\" x-nextjs-cache=HIT"
+    },
+    {
+      "name": "POST /api/books -> 405 (only GET exported)",
+      "pass": true,
+      "detail": "status=405"
+    },
+    {
+      "name": "GET /login static page",
+      "pass": true,
+      "detail": "x-nextjs-cache=HIT"
+    },
+    {
+      "name": "unknown path -> 404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "proxy.ts: /admin without cookie -> 307 /login",
+      "pass": true,
+      "detail": "status=307 location=/login"
+    },
+    {
+      "name": "proxy.ts: /admin with session cookie -> 200 (page content streamed)",
+      "pass": true,
+      "detail": "cache-control=\"private, no-cache, no-store, max-age=0, must-revalidate\""
+    },
+    {
+      "name": "admin page shows secret is configured but never its value",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "proxy runtime recorded as nodejs in .next/server/functions-config-manifest.json",
+      "pass": true,
+      "detail": "\"nodejs\""
+    },
+    {
+      "name": "RSC payload: <Link> prefetch requests return text/x-component (flight format)",
+      "pass": true,
+      "detail": "{\"url\":\"/?_rsc=Be7yTWvRkTRUoG9n\",\"status\":200,\"contentType\":\"text/x-component\",\"xNextjsCache\":\"HIT\",\"prefetch\":\"1\",\"segment\":\"/_tree\",\"body\":\":HL[\\\"/_next/static/chunks/07y6xff2pqtis.css\\\",\\\"style\\\"]\\n:HL[\\\"/_next/static/chunks/\"}"
+    },
+    {
+      "name": "client widget: like button increments (hydrated)",
+      "pass": true,
+      "detail": "♥ Like (2)"
+    },
+    {
+      "name": "server action addReview + updateTag: list updates in place (read-your-own-writes)",
+      "pass": true,
+      "detail": "count 2->3, 1847 ms, cached render : 2026-12-20T05:15:00.973Z -> : 2026-12-20T05:16:24.430Z"
+    },
+    {
+      "name": "after the 2nd reload the new review is there (1st full-page request after updateTag may still be stale)",
+      "pass": true,
+      "detail": "first reload had new review: false"
+    },
+    {
+      "name": "plain HTTP GET /books/1 also returns the new review (cache entry regenerated)",
+      "pass": true,
+      "detail": "x-nextjs-cache=HIT"
+    },
+    {
+      "name": "revalidateTag('recent-reviews','max'): home widget becomes fresh (SWR)",
+      "pass": true,
+      "detail": "fresh-per-poll=[false,true] (false first = stale served once)"
+    },
+    {
+      "name": "server action works without JavaScript (progressive enhancement)",
+      "pass": true,
+      "detail": "http://localhost:3100/books/2"
+    },
+    {
+      "name": "dynamic import(): extra JS chunk fetched only after click",
+      "pass": true,
+      "detail": "[\"/_next/static/chunks/3kv327mv0gcx8.js\",\"/_next/static/chunks/3pyr20ze8dk__.js\"]"
+    },
+    {
+      "name": "no console/page errors in browser (hydration etc.)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "login flow: /admin -> /login -> server action sets httpOnly cookie -> /admin",
+      "pass": true,
+      "detail": "redirected to /login, cookie httpOnly=true"
+    },
+    {
+      "name": "env: secret value NOT in .next/static",
+      "pass": true,
+      "detail": "files with secret=0"
+    },
+    {
+      "name": "env: secret value not in any HTTP response body seen during this run",
+      "pass": true,
+      "detail": "13 bodies checked"
+    },
+    {
+      "name": "env: secret value not baked into .next/server either (read at runtime)",
+      "pass": true,
+      "detail": "files=0"
+    },
+    {
+      "name": "env: NEXT_PUBLIC_APP_NAME inlined into .next/static",
+      "pass": true,
+      "detail": ".next/static/chunks/3kv327mv0gcx8.js"
+    },
+    {
+      "name": ".next tree recorded (2 levels)",
+      "pass": true,
+      "detail": "56 lines -> results/nextjs16-next-tree.txt"
+    },
+    {
+      "name": "dev: server starts; first request compiles on demand (second is faster)",
+      "pass": true,
+      "detail": "ready 26205 ms; / first 54708 ms, second 6684 ms; /books/1 first 44653 ms, second 6520 ms"
+    },
+    {
+      "name": "dev: Fast Refresh latency (client component, 10 edits)",
+      "pass": true,
+      "detail": "median 313.7 ms, min 248.7, max 973.1, full reloads 0"
+    },
+    {
+      "name": "dev: client component state survives edit (Fast Refresh, no full reload)",
+      "pass": true,
+      "detail": "♥ Like (1)"
+    },
+    {
+      "name": "dev: server component edit visible without manual reload (5 edits)",
+      "pass": true,
+      "detail": "median 2553.1 ms, min 1448.4, max 12280.9, full reloads 0"
+    },
+    {
+      "name": "dev: server log has no errors/warnings (incl. instant-navigation validation of params)",
+      "pass": true,
+      "detail": "clean"
+    }
+  ],
+  "data": {
+    "system": {
+      "capturedAt": "2026-12-20T05:10:23.400Z",
+      "cpuModel": "Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz",
+      "cpuCores": 2,
+      "ramGiB": 15.6,
+      "node": "v24.22.3",
+      "npm": "11.19.1",
+      "os": "Linux 7.0.0-1020-azure (linux/x64)",
+      "distro": "Ubuntu 24.04.5 LTS",
+      "chrome": "Google Chrome 158.0.8127.88",
+      "playwrightCore": "1.66.1",
+      "loadavgAtCapture": [
+        17.14,
+        15.58,
+        10.91
+      ],
+      "packages": {
+        "next": "16.4.6",
+        "react": "19.2.9",
+        "react-dom": "19.2.9",
+        "@types/node": "24.19.5",
+        "@types/react": "19.2.18",
+        "@types/react-dom": "19.2.7",
+        "typescript": "5.9.3"
+      }
+    },
+    "install": {
+      "nodeModulesMiB": 368,
+      "lockfilePackages": 60,
+      "nodeModulesFiles": 10654
+    },
+    "loadAtStart": 17.14,
+    "buildWallMs": 300334,
+    "buildExit": 0,
+    "routeTable": [
+      "Route (app)             Revalidate  Expire",
+      "┌ ◐ /                           1m      1h",
+      "├ ○ /_not-found",
+      "├ ○ /about",
+      "├ ◐ /admin",
+      "├ ○ /api/books",
+      "├   /books/[id]",
+      "│ ├ ◐ /books/[id]",
+      "│ ├ ○ /books/1                  1m      1h",
+      "│ ├ ○ /books/2                  1m      1h",
+      "│ └ ◐ [+10 more paths]",
+      "├ ○ /icon.svg",
+      "└ ○ /login",
+      "",
+      "",
+      "ƒ Proxy (Middleware)",
+      "",
+      "○  (Static)             prerendered as static content",
+      "◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content"
+    ],
+    "prodStart": {
+      "listenMs": 19963.67888199998,
+      "first200Ms": 32455.96702099999,
+      "firstRequestMs": 12492.286138999974
+    },
+    "home": {
+      "status": 200,
+      "headers": {
+        "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 05:16:00 GMT",
+        "keep-alive": "timeout=5",
+        "transfer-encoding": "chunked",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "x-nextjs-postponed": "1",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-powered-by": "Next.js"
+      }
+    },
+    "image": {
+      "src": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fshelf.0oa_duotgfl-t.png&w=3840&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 6326,
+      "originalPngBytes": 7834,
+      "cacheControl": "public, max-age=315360000, immutable"
+    },
+    "proxyManifest": {
+      "version": 1,
+      "functions": {
+        "/_middleware": {
+          "runtime": "nodejs",
+          "matchers": [
+            {
+              "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?\\/admin(?:\\/((?:[^\\/#\\?]+?)(?:\\/(?:[^\\/#\\?]+?))*))?(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
+              "originalSource": "/admin/:path*"
+            }
+          ]
+        }
+      }
+    },
+    "rscPrefetch": {
+      "url": "/?_rsc=Be7yTWvRkTRUoG9n",
+      "status": 200,
+      "contentType": "text/x-component",
+      "xNextjsCache": "HIT",
+      "prefetch": "1",
+      "segment": "/_tree",
+      "body": ":HL[\"/_next/static/chunks/07y6xff2pqtis.css\",\"style\"]\n:HL[\"/_next/static/chunks/"
+    },
+    "serverAction": {
+      "countBefore": 2,
+      "countAfter": 3,
+      "roundTripMs": 1847,
+      "cachedRenderBefore": "cached render: 2026-12-20T05:15:00.973Z",
+      "cachedRenderAfter": "cached render: 2026-12-20T05:16:24.430Z"
+    },
+    "firstReloadAfterUpdateTagHasNew": false,
+    "recentReviewsSWR": {
+      "polls": [
+        false,
+        true
+      ],
+      "firstPollFresh": false
+    },
+    "dynamicImport": {
+      "chunksBeforeClick": 9,
+      "chunkRequestedOnClick": [
+        "/_next/static/chunks/3kv327mv0gcx8.js",
+        "/_next/static/chunks/3pyr20ze8dk__.js"
+      ]
+    },
+    "envLeak": {
+      "staticSecretFiles": 0,
+      "serverSecretFiles": 0,
+      "httpBodiesWithSecret": 0,
+      "publicNameFilesInStatic": [
+        ".next/static/chunks/3kv327mv0gcx8.js"
+      ],
+      "appSecretIdentifierInStatic": 0
+    },
+    "nextTree": [
+      ".next/app-path-routes-manifest.json  286 B",
+      ".next/BUILD_ID  21 B",
+      ".next/build-manifest.json  2930 B",
+      ".next/cache/  33483 KiB, 24 files",
+      "  .next/cache/.previewinfo  262 B",
+      "  .next/cache/.rscinfo  102 B",
+      "  .next/cache/.tsbuildinfo  111690 B",
+      "  .next/cache/images/  6 KiB, 1 files",
+      "  .next/cache/turbopack/  33368 KiB, 20 files",
+      ".next/diagnostics/  3 KiB, 3 files",
+      "  .next/diagnostics/build-diagnostics.json  93 B",
+      "  .next/diagnostics/framework.json  37 B",
+      "  .next/diagnostics/route-bundle-stats.json  2797 B",
+      ".next/export-marker.json  111 B",
+      ".next/fallback-build-manifest.json  366 B",
+      ".next/images-manifest.json  1193 B",
+      ".next/next-minimal-server.js.nft.json  9778 B",
+      ".next/next-server.js.nft.json  90410 B",
+      ".next/package.json  20 B",
+      ".next/prerender-manifest.json  26886 B",
+      ".next/required-server-files.js  10642 B",
+      ".next/required-server-files.json  10613 B",
+      ".next/routes-manifest.json  2873 B",
+      ".next/server/  10417 KiB, 400 files",
+      "  .next/server/app/  671 KiB, 190 files",
+      "  .next/server/app-paths-manifest.json  386 B",
+      "  .next/server/chunks/  9451 KiB, 126 files",
+      "  .next/server/functions-config-manifest.json  364 B",
+      "  .next/server/interception-route-rewrite-manifest.js  48 B",
+      "  .next/server/middleware/  0 KiB, 1 files",
+      "  .next/server/middleware-build-manifest.js  2962 B",
+      "  .next/server/middleware-manifest.json  83 B",
+      "  .next/server/middleware.js  233 B",
+      "  .next/server/middleware.js.map  53 B",
+      "  .next/server/middleware.js.nft.json  9969 B",
+      "  .next/server/next-font-manifest.js  135 B",
+      "  .next/server/next-font-manifest.json  94 B",
+      "  .next/server/pages/  18 KiB, 2 files",
+      "  .next/server/pages-manifest.json  58 B",
+      "  .next/server/prefetch-hints.json  1547 B",
+      "  .next/server/preview-props.json  250 B",
+      "  .next/server/route-cache/  257 KiB, 66 files",
+      "  .next/server/server-reference-manifest.js  1976 B",
+      "  .next/server/server-reference-manifest.json  1754 B",
+      ".next/static/  606 KiB, 20 files",
+      "  .next/static/8sLeWW-t-PNBH49IgMoaK/  1 KiB, 3 files",
+      "  .next/static/chunks/  598 KiB, 15 files",
+      "  .next/static/media/  8 KiB, 2 files",
+      ".next/trace  7951 B",
+      ".next/trace-build  1839 B",
+      ".next/turbopack  0 B",
+      ".next/types/  15 KiB, 4 files",
+      "  .next/types/cache-life.d.ts  4597 B",
+      "  .next/types/root-params.d.ts  101 B",
+      "  .next/types/routes.d.ts  2051 B",
+      "  .next/types/validator.ts  8325 B"
+    ],
+    "nextDirSizes": {
+      "total": {
+        "bytes": 45758286,
+        "files": 467
+      },
+      "static": {
+        "bytes": 620995,
+        "files": 20
+      },
+      "server": {
+        "bytes": 10666577,
+        "files": 400
+      }
+    },
+    "prerenderRoutes": {
+      "/": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/_global-error": {
+        "initialRevalidateSeconds": false,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/_not-found": {
+        "initialRevalidateSeconds": false,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/about": {
+        "initialRevalidateSeconds": false,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/admin": {
+        "initialRevalidateSeconds": false,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/api/books": {
+        "initialRevalidateSeconds": false,
+        "renderingMode": "STATIC"
+      },
+      "/books/1": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/10": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/11": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/12": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/2": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/3": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/4": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/5": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/6": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      },
+      "/books/7": {
+        "initialRevalidateSeconds": 60,
+        "initialExpireSeconds": 3600,
+        "renderingMode": "PARTIALLY_STATIC"
+      }
+    },
+    "dev": {
+      "loadAtStart": 25.34,
+      "listenMs": 26205,
+      "firstRequestHomeMs": 54708,
+      "firstHttp200FromSpawnMs": 200959,
+      "secondRequestHomeMs": 6684,
+      "firstBooks1Ms": 44653,
+      "secondBooks1Ms": 6520,
+      "firstAboutMs": 21372,
+      "browserFirstLoadBooks1Ms": 15593,
+      "hmrClientComponent": {
+        "file": "components/LikeButton.tsx",
+        "n": 10,
+        "median": 313.7,
+        "min": 248.7,
+        "max": 973.1,
+        "samples": [
+          973.1,
+          313.5,
+          251.1,
+          351.2,
+          600.5,
+          332.6,
+          313.9,
+          257.8,
+          292.5,
+          248.7
+        ],
+        "reloads": 0,
+        "firstEditMs": 973.1
+      },
+      "fastRefreshKeptState": true,
+      "hmrServerComponent": {
+        "file": "app/about/page.tsx",
+        "n": 5,
+        "median": 2553.1,
+        "min": 1448.4,
+        "max": 12280.9,
+        "samples": [
+          12280.9,
+          2553.1,
+          2971.2,
+          1448.4,
+          2213.9
+        ],
+        "reloads": 0
+      }
+    },
+    "loadAtEnd": 25.62
+  },
+  "finishedAt": "2026-12-20T05:23:00.433Z",
+  "summary": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0
+  }
+}

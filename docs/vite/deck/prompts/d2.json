@@ -1,0 +1,133 @@
+{
+  "d12_config": {
+    "kind": "panel",
+    "boxes": [
+      "rewrites\nredirects",
+      "env\n(next.config)",
+      "output:\n'export'",
+      "turbopack\n옵션",
+      "server.proxy",
+      "define\nenvPrefix",
+      "build.outDir\nbase",
+      "plugins[]\nresolve.alias"
+    ],
+    "prompt": "Eight equal blank rounded rectangles in a two-column, four-row grid (each about 39% of the panel width and 18.5% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 7%-25.5%, row 2 y 29.5%-48%, row 3 y 52%-70.5%, row 4 y 74.5%-93%). The four LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3, box 4 row 4) are all slate dark grey; the four RIGHT boxes (box 5 row 1, box 6 row 2, box 7 row 3, box 8 row 4) are all violet. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Pictograms: row 1 pair a small two-way-shuffle-arrows, row 2 pair a small key, row 3 pair a small package-box, row 4 pair a small gear. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 8 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d13_ts_alias": {
+    "kind": "panel",
+    "boxes": [
+      "import 경로\n'@/lib/db'",
+      "tsconfig.json\npaths (타입용)",
+      "Vite resolver\nalias · paths",
+      "실제 파일\n/src/lib/db.ts"
+    ],
+    "prompt": "Four equal blank rounded rectangles stacked vertically in one centred column (each about 76% of the panel width, from x 12% to x 88%, and 19.2% of its height; box 1 spans y 7%-26.2%, box 2 y 29.2%-48.5%, box 3 y 51.5%-70.8%, box 4 y 73.8%-93%), joined by small navy downward chevrons in the gaps. Box 1 light grey-blue with a small code-brackets pictogram, box 2 light grey-blue with a small gear-on-a-file pictogram, box 3 violet with a small signpost pictogram, box 4 green with a small document-with-folded-corner pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d14_css_tailwind": {
+    "kind": "panel",
+    "boxes": [
+      "CSS Modules\n*.module.css",
+      "Tailwind v4\nvite 플러그인",
+      "전역 CSS\n(import)",
+      "Vite CSS\npipeline"
+    ],
+    "prompt": "Four blank rounded rectangles in a fan-in layout from left to right. On the left, three equal light grey-blue boxes stacked vertically (each about 44% of the panel width, x 6%-50%, and 22% of its height; box 1 spans y 8%-30%, box 2 y 39%-61%, box 3 y 70%-92%), with small pictograms: box 1 a small interlocking-tiles pictogram, box 2 a small wind-wave-lines pictogram, box 3 a small curly-braces pictogram. On the right, one tall violet box 4 (x 62%-94%, y 25%-75%) with a large gear pictogram in its lower-right corner. Three straight navy arrows point from the right edges of boxes 1, 2 and 3 into the left edge of box 4, converging on it without crossing any box. Every pictogram of the three left boxes sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d15_images_fonts": {
+    "kind": "panel",
+    "boxes": [
+      "next/image\n자동 최적화",
+      "next/font\nself-host 자동",
+      "asset import\n+ imagetools",
+      "@fontsource\n또는 @font-face",
+      "리사이즈·포맷 변환은\n빌드 plugin 몫"
+    ],
+    "prompt": "Five blank rounded rectangles: a two-column, two-row grid and one wide box below. Left column (x 8%-47%): box 1 (y 8%-30%) and box 2 (y 38%-60%), both slate dark grey, box 1 with a small picture-frame pictogram and box 2 with a small letter-A glyph-tile pictogram (no real letters, just an abstract glyph). Right column (x 53%-92%): box 3 (y 8%-30%) and box 4 (y 38%-60%), both violet, box 3 with a small picture-frame pictogram and box 4 with a small abstract glyph-tile pictogram. A short thin navy double-headed horizontal connector line joins box 1 to box 3 and box 2 to box 4. Box 5 is a wide amber box at the bottom (x 12%-88%, y 72%-92%) with a small caution-triangle pictogram; a thin navy vertical line drops from the middle of the gap between the two rows into box 5. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d16_metadata_seo": {
+    "kind": "panel",
+    "boxes": [
+      "검색 크롤러\n<head> 요구",
+      "Next.js 서버\nMetadata API",
+      "SPA 클라이언트\n<title>·Helmet",
+      "Vite + SSR\nhead API"
+    ],
+    "prompt": "Four blank rounded rectangles in a tree fan-out layout. Box 1 is a wide light grey-blue box at the top (x 8%-92%, y 6%-22%) with a small magnifier pictogram. A thin navy vertical trunk line runs down at x 10% from the bottom of box 1 to y 84%, with three short horizontal navy arrows branching to the right, each ending at the left edge of one of three boxes stacked below: box 2 (slate dark grey, x 18%-92%, y 30%-46.5%) with a small server pictogram, box 3 (violet, x 18%-92%, y 53%-69.5%) with a small browser-window pictogram, box 4 (green, x 18%-92%, y 76%-92.5%) with a small layered-stack pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d17_errors_streaming": {
+    "kind": "panel",
+    "boxes": [
+      "error.tsx",
+      "loading.tsx\n+ Suspense",
+      "서버 streaming\n기본 제공",
+      "ErrorBoundary\nerrorElement",
+      "Suspense\nfallback",
+      "프레임워크가\nstreaming 제공"
+    ],
+    "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all slate dark grey; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are violet, except box 6 which is amber. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Pictograms: row 1 pair a small warning-triangle, row 2 pair a small spinner-ring, row 3 pair a small flowing-wave-lines. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d18_auth_i18n": {
+    "kind": "panel",
+    "boxes": [
+      "인증\nproxy.ts·쿠키",
+      "i18n\n[locale] 세그먼트",
+      "인증\n라우터 가드",
+      "i18n\ni18next 등"
+    ],
+    "prompt": "Four equal blank rounded rectangles in a 2x2 grid (each about 39% of the panel width and 34% of its height; top-left box 1 spans x 8%-47%, y 10%-44%; bottom-left box 2 spans x 8%-47%, y 56%-90%; top-right box 3 spans x 53%-92%, y 10%-44%; bottom-right box 4 spans x 53%-92%, y 56%-90%). The two LEFT boxes (box 1 top, box 2 bottom) are slate dark grey; the two RIGHT boxes (box 3 top, box 4 bottom) are violet. A short thin navy double-headed horizontal connector line with small round nodes joins box 1 to box 3 and box 2 to box 4. Pictograms: box 1 and box 3 (the TOP row) each get a small padlock; box 2 and box 4 (the BOTTOM row) each get a small globe. Left and right boxes of the same row show the SAME pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d19_dev_experience": {
+    "kind": "panel",
+    "boxes": [
+      "파일 저장",
+      "화면 갱신\nstate 유지",
+      "변경 모듈\n변환·전송",
+      "HMR boundary\n수락"
+    ],
+    "prompt": "Four equal blank rounded rectangles in a 2x2 grid connected as a clockwise edit loop (each box about 36% of the panel width and 28% of its height; top-left box 1 spans x 8%-44%, y 12%-40%; bottom-left box 2 spans x 8%-44%, y 56%-84%; top-right box 3 spans x 56%-92%, y 12%-40%; bottom-right box 4 spans x 56%-92%, y 56%-84%). Four straight navy arrows form the loop with generous gaps: top-left box 1 to top-right box 3 pointing right, box 3 down to bottom-right box 4, box 4 to bottom-left box 2 pointing left, box 2 up to box 1. Box 1 violet with a small file-with-pencil pictogram, box 2 violet with a small browser-window pictogram, box 3 amber with a small lightning-bolt pictogram, box 4 green with a small check-mark pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d20_build_chunking": {
+    "kind": "panel",
+    "boxes": [
+      "vite build\n(Rolldown)",
+      "entry\nchunk",
+      "vendor\nchunk",
+      "async chunk\ndynamic import"
+    ],
+    "prompt": "Four blank rounded rectangles in a left-to-right fan-out layout. On the left, one tall violet box 1 (x 6%-40%, y 30%-70%) with a large hammer-and-gear pictogram in its lower-right corner. On the right, three equal boxes stacked vertically (each x 55%-94% and 22% of the panel height; box 2 spans y 8%-30%, box 3 y 39%-61%, box 4 y 70%-92%): box 2 and box 3 light grey-blue with a small package-cube pictogram, box 4 amber with a small lightning-bolt pictogram. Three straight navy arrows fan out from the right edge of box 1 to the left edges of boxes 2, 3 and 4 without crossing any box. Every pictogram of the three right boxes sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 4 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d21_deploy_shapes": {
+    "kind": "panel",
+    "boxes": [
+      "next start\nNode 서버",
+      "export\n정적 out/",
+      "standalone\n최소 Node 번들",
+      "node server.js\n직접 SSR",
+      "vite build\n정적 dist/",
+      "Nitro preset\n서버리스·Edge"
+    ],
+    "prompt": "Six equal blank rounded rectangles in a two-column, three-row grid (each about 39% of the panel width and 24% of its height; the left column spans x 8%-47% and the right column x 53%-92%; row 1 spans y 8%-32%, row 2 y 38%-62%, row 3 y 68%-92%). The three LEFT boxes (box 1 row 1, box 2 row 2, box 3 row 3) are all slate dark grey; the three RIGHT boxes (box 4 row 1, box 5 row 2, box 6 row 3) are violet, except box 4 which is amber. A short thin navy double-headed horizontal connector line with small round nodes joins each left box to the right box of the same row. Pictograms: row 1 pair a small server-rack, row 2 pair a small package-box, row 3 pair a small cloud. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 6 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d22_measured_results": {
+    "kind": "panel",
+    "boxes": [
+      "cold start",
+      "production\nbuild",
+      "HMR\n업데이트",
+      "bundle\nsize",
+      "작은 앱 1개 결과\n일반화 금지"
+    ],
+    "prompt": "Five blank rounded rectangles: a 2x2 grid of metric tiles and one wide box below. The four tiles are equal amber boxes (each about 39% of the panel width and 27% of its height; top-left box 1 spans x 8%-47%, y 6%-33%; bottom-left box 2 spans x 8%-47%, y 40%-67%; top-right box 3 spans x 53%-92%, y 6%-33%; bottom-right box 4 spans x 53%-92%, y 40%-67%), with these pictograms in the lower-right corner: box 1 a small stopwatch, box 2 a small hammer, box 3 a small lightning-bolt, box 4 a small package-cube. In the lower-left corner of each of the four tiles sit two tiny round dots side by side, one slate dark grey and one violet. Box 5 is a wide terracotta-orange box at the bottom (x 8%-92%, y 76%-93%) with a small caution-triangle pictogram in its lower-right corner. The upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  },
+  "d23_compare_summary": {
+    "kind": "panel",
+    "boxes": [
+      "구조·라우팅",
+      "데이터·서버 기능",
+      "dev·build 경험",
+      "배포·운영",
+      "작성자 평가·제안"
+    ],
+    "prompt": "Five equal blank rounded rectangles stacked vertically in one centred column (each about 76% of the panel width, from x 12% to x 88%, and 14.8% of its height; box 1 spans y 7%-21.8%, box 2 y 24.8%-39.6%, box 3 y 42.6%-57.4%, box 4 y 60.4%-75.2%, box 5 y 78.2%-93%), joined by one thin navy vertical line with small round nodes in the gaps. Boxes 1 to 4 are light grey-blue with a small pictogram each: box 1 a small folder-tree, box 2 a small database-cylinder, box 3 a small lightning-bolt, box 4 a small cloud. Box 5 is green with a small balance-scale pictogram. Every pictogram sits in the lower-right corner of its box; the upper 55% of every box stays empty for a caption. Exactly 5 boxes, no more, no fewer. No text, no letters, no numbers."
+  }
+}

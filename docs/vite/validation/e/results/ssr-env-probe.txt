@@ -1,0 +1,8 @@
+== env probe (dev, middlewareMode)
+vite 8.4.4
+environments: client, ssr
+  client: runnable=false consumer=client
+  ssr: runnable=true consumer=server
+ssr.runner.import -> handleApi, render (6184 ms, first import incl. transform)
+render(/about) -> stream status 200
+module graph (ssr) size: 14 | (client): 0

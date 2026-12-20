@@ -1,0 +1,29 @@
+{
+  "cssFiles": [
+    "index-C1HnSRy4.css"
+  ],
+  "cssBytes": 4976,
+  "hashedModuleClass": "._card_1446x_1",
+  "unusedModuleClassKept": true,
+  "tailwindUtilitiesPresent": [
+    [
+      ".p-4",
+      true
+    ],
+    [
+      ".text-2xl",
+      true
+    ],
+    [
+      ".font-bold",
+      true
+    ],
+    [
+      ".text-indigo-600",
+      true
+    ]
+  ],
+  "tailwindUnusedUtilityAbsent": true,
+  "jsMapsModuleClass": true,
+  "configFilesNeeded": "none (no postcss.config / tailwind.config)"
+}

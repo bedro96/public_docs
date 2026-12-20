@@ -1,0 +1,446 @@
+[
+ {
+  "n": 1,
+  "u": "https://remix.run/blog/react-router-v8.md",
+  "t": "React Router v8 (Remix 블로그)",
+  "d": "2026-06-17 · 확인 2026-12-20 · fetch · v8 baseline(Node 22.22+/React 19.2.7+/Vite 7+), future flag 기본화, react-router-dom 제거, 연 1회 major, RSC unstable"
+ },
+ {
+  "n": 2,
+  "u": "https://reactrouter.com/start/modes",
+  "t": "Picking a Mode | React Router",
+  "d": "확인 2026-12-20 · fetch · declarative/data/framework 3모드, framework mode 에 'migrating from Next.js' 언급"
+ },
+ {
+  "n": 3,
+  "u": "https://reactrouter.com/how-to/react-server-components.md",
+  "t": "React Server Components | React Router",
+  "d": "확인 2026-12-20 · fetch · 'experimental and subject to breaking changes in minor/patch releases', unstable_reactRouterRSC + @vitejs/plugin-rsc"
+ },
+ {
+  "n": 4,
+  "u": "https://reactrouter.com/start/framework/deploying.md",
+  "t": "Deploying | React Router (framework mode)",
+  "d": "확인 2026-12-20 · fetch · Node+Docker 템플릿, Vercel/Cloudflare/Netlify/EdgeOne 는 각 벤더 템플릿, 정적 호스팅"
+ },
+ {
+  "n": 5,
+  "u": "https://remix.run/blog/merging-remix-and-react-router",
+  "t": "Merging Remix and React Router",
+  "d": "2024 · 확인 2026-12-20 · 검색 발췌 · Remix v2→React Router v7 통합 경위"
+ },
+ {
+  "n": 6,
+  "u": "https://tanstack.com/blog/tanstack-start-1-0",
+  "t": "TanStack Start 1.0",
+  "d": "2026-10-13 · 확인 2026-12-20 · fetch · stable 발표, RSC 에 시간을 많이 썼다는 서술, Vite+Nitro 로 배포 어댑터 유지 회피"
+ },
+ {
+  "n": 7,
+  "u": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/",
+  "t": "TanStack Start v1 stable (InfoQ)",
+  "d": "2026-12 · 확인 2026-12-20 · fetch · Vite 8 필요, nitro/vite 로 전환, .validator, 팀 자체 벤치 5.5× SSR(벤더 주장), Platformatic 벤치(이해관계 있는 호스팅사)"
+ },
+ {
+  "n": 8,
+  "u": "https://tanstack.com/start/latest/docs/framework/react/migrate-from-next-js",
+  "t": "Migrate from Next.js | TanStack Start",
+  "d": "확인 2026-12-20 · fetch · 공식 Next→Start 이전 가이드, __root.tsx, generateStaticParams→prerender, next/image→Unpic"
+ },
+ {
+  "n": 9,
+  "u": "https://tanstack.com/start/latest/docs/framework/react/guide/server-functions",
+  "t": "Server Functions | TanStack Start",
+  "d": "확인 2026-12-20 · fetch · createServerFn, same-origin RPC, CSRF 미들웨어, .functions.ts/.server.ts 관례"
+ },
+ {
+  "n": 10,
+  "u": "https://tanstack.com/start/latest/docs/framework/react/guide/hosting.md",
+  "t": "Hosting | TanStack Start",
+  "d": "확인 2026-12-20 · fetch · 배포 타깃(cloudflare-workers, netlify, railway, nitro, vercel, node-server, bun, appwrite-sites), 공식 파트너 3곳"
+ },
+ {
+  "n": 11,
+  "u": "https://tanstack.com/start/latest/docs/framework/react/guide/server-components.md",
+  "t": "Server Components | TanStack Start",
+  "d": "확인 2026-12-20 · fetch · 'Server Components are experimental!', rsc.enabled + @vitejs/plugin-rsc"
+ },
+ {
+  "n": 12,
+  "u": "https://react.dev/learn/creating-a-react-app",
+  "t": "Creating a React App – React",
+  "d": "확인 2026-12-20 · fetch · 'we recommend starting with a framework', Next.js/React Router v7/Expo 권장, TanStack Start (Beta) 표기(낡음)"
+ },
+ {
+  "n": 13,
+  "u": "https://react.dev/learn/build-a-react-app-from-scratch",
+  "t": "Build a React app from Scratch – React",
+  "d": "확인 2026-12-20 · fetch · 빌드 도구 Vite/Parcel/Rsbuild 가이드"
+ },
+ {
+  "n": 14,
+  "u": "https://react.dev/blog/2025/02/14/sunsetting-create-react-app",
+  "t": "Sunsetting Create React App",
+  "d": "2025-02-14 · 확인 2026-12-20 · fetch · CRA 신규 앱 deprecate, 프레임워크 또는 Vite/Parcel/RSBuild 로 이전 권장; 페이지 헤더 React v19.3"
+ },
+ {
+  "n": 15,
+  "u": "https://nextjs.org/docs/app/guides/migrating/from-vite.md",
+  "t": "How to migrate from Vite to Next.js (v16 docs)",
+  "d": "lastUpdated 2026-09-28 · 확인 2026-12-20 · fetch · Why Switch: SPA 초기 로딩, 코드분할, 네트워크 워터폴"
+ },
+ {
+  "n": 16,
+  "u": "https://nextjs.org/docs/15/app/guides/migrating/from-vite",
+  "t": "How to migrate from Vite to Next.js (v15 docs)",
+  "d": "2025-04-15 · 확인 2026-12-20 · fetch · output:'export' 로 SPA 먼저 구동 후 점진 전환"
+ },
+ {
+  "n": 17,
+  "u": "https://nextjs.org/blog/nextjs-across-platforms",
+  "t": "Next.js Across Platforms: Adapters, OpenNext, and Our Commitments",
+  "d": "확인 2026-12-20 · 검색 발췌 · Next 16.2 Adapter API stable, verified adapters, OpenNext 협업"
+ },
+ {
+  "n": 18,
+  "u": "https://nextjs.org/blog/december-2026-security-release",
+  "t": "December 2026 Security Release | Next.js",
+  "d": "2026-12 · 확인 2026-12-20 · 검색 발췌 · Proxy 우회, 데이터 근처 인가 권고"
+ },
+ {
+  "n": 19,
+  "u": "https://nextjs.org/blog/nextjs-security-update-october-14-2026",
+  "t": "Next.js Security Update: October 14, 2026",
+  "d": "2026-10-14 · 확인 2026-12-20 · 검색 발췌 · Cache Components(use cache) RCE, sharp/glibc"
+ },
+ {
+  "n": 20,
+  "u": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+  "t": "Vite: Network-exposed development server permits remote code execution (CVE-2026-140097)",
+  "d": "공개 2026-11-10, 갱신 2026-12-16 · 확인 2026-12-20 · 검색 발췌 · Critical, 패치 8.3.7/8.2.5/8.1.7/7.3.8/6.4.6, 실제 악용"
+ },
+ {
+  "n": 21,
+  "u": "https://github.com/advisories/GHSA-g7cv-rxg3-hmpx",
+  "t": "Malware in @tanstack/* packages (CVE-2026-45321)",
+  "d": "2026-05-11 · 확인 2026-12-20 · 검색 발췌 · 42개 패키지 84개 악성 버전, GitHub Actions OIDC 공급망 웜"
+ },
+ {
+  "n": 22,
+  "u": "https://github.com/advisories/GHSA-QX66-FV34-FJM8",
+  "t": "TanStack Start reflected XSS in server-function responses (CVE-2026-102989)",
+  "d": "확인 2026-12-20 · 검색 발췌 · CVSS 9.3, react-start >=1.143.12 <1.168.60"
+ },
+ {
+  "n": 23,
+  "u": "https://ar.react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components",
+  "t": "Critical Security Vulnerability in React Server Components (react.dev 미러)",
+  "d": "2025-12-03 · 확인 2026-12-20 · 검색 발췌 · CVE-2025-55182 CVSS 10, 영향 패키지 19.0~19.2.0"
+ },
+ {
+  "n": 24,
+  "u": "https://tri.opswat.com/research-hub/vulnerability-anatomy/cve-2025-55182",
+  "t": "react2shell: CVE-2025-55182 (MetaDefender)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 하위 영향: next, react-router, waku, @parcel/rsc, @vitejs/plugin-rsc, rwsdk"
+ },
+ {
+  "n": 25,
+  "u": "https://github.com/advisories/GHSA-43fc-v873-qw85",
+  "t": "Waku open redirect via unstable_redirect (CVE-2026-49456)",
+  "d": "확인 2026-12-20 · 검색 발췌"
+ },
+ {
+  "n": 26,
+  "u": "https://cvefeed.io/vuln/detail/CVE-2026-49455",
+  "t": "Waku: Cross-Origin CSRF on RSC Server Action Dispatch (CVE-2026-49455)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 1.0.0-beta.1 이전 Origin 미검증"
+ },
+ {
+  "n": 27,
+  "u": "https://github.com/advisories/GHSA-cj9f-h6r6-4cx2",
+  "t": "Astro SSRF via remote image inferSize (CVE-2026-27829)",
+  "d": "확인 2026-12-20 · 검색 발췌"
+ },
+ {
+  "n": 28,
+  "u": "https://www.sentinelone.com/vulnerability-database/cve-2026-114128/",
+  "t": "Astro XSS in JSX/MDX rendering (CVE-2026-114128)",
+  "d": "확인 2026-12-20 · 검색 발췌 · Astro < 7.3.2 · (URL 은 봇 차단 응답 429/403 이나 검색 결과로 존재 확인)"
+ },
+ {
+  "n": 29,
+  "u": "https://blog.cloudflare.com/vinext-nextjs-on-vite/",
+  "t": "Next.js applications, powered by Vite: introducing Vinext 1.0 | Cloudflare Blog",
+  "d": "2026-09-28 · 확인 2026-12-20 · fetch · vinext 1.0, ISR/prerender, Pages+App Router, Workers/Netlify/Lambda"
+ },
+ {
+  "n": 30,
+  "u": "https://github.com/cloudflare/vinext",
+  "t": "cloudflare/vinext README",
+  "d": "확인 2026-12-20 · fetch · Next API 표면 재구현, 알려진 격차(use cache/PPR 부분, 빌드타임 이미지·폰트), OpenNext 가 더 성숙하다는 README 서술"
+ },
+ {
+  "n": 31,
+  "u": "https://blog.cloudflare.com/vinext/",
+  "t": "How we rebuilt Next.js with AI in one week | Cloudflare Blog",
+  "d": "2026-02 · 확인 2026-12-20 · 검색 발췌 · 벤더 벤치(빌드 최대 4×, 번들 57%↓), 측정 조건 공개(TS/ESLint off, force-dynamic)"
+ },
+ {
+  "n": 32,
+  "u": "https://vinext.dev/benchmarks",
+  "t": "Performance benchmarks — vinext",
+  "d": "확인 2026-12-20 · 검색 발췌 · 벤더 수치: dev 콜드 Next 1.61s vs vinext 14.23s, 빌드 3.55s vs 2.25s"
+ },
+ {
+  "n": 33,
+  "u": "https://v3.nitro.build/docs/vite",
+  "t": "Vite Integration | Nitro",
+  "d": "확인 2026-12-20 · 검색 발췌 · nitro/vite 플러그인, vite dev/build 통합, .output"
+ },
+ {
+  "n": 34,
+  "u": "https://v3.nitro.build/deploy",
+  "t": "Deploy | Nitro",
+  "d": "확인 2026-12-20 · fetch · 기본 node-server 프리셋, zero-config 자동 감지 목록, NITRO_PRESET"
+ },
+ {
+  "n": 35,
+  "u": "https://voidzero.dev/posts/voidzero-cloudflare",
+  "t": "VoidZero is Joining Cloudflare",
+  "d": "2026-06-04 · 확인 2026-12-20 · fetch · Vite/Vitest/Rolldown/Oxc/Vite+ 는 MIT·오픈소스 유지, Vite 주 1억+ 다운로드(당시)"
+ },
+ {
+  "n": 36,
+  "u": "https://blog.cloudflare.com/astro-joins-cloudflare/",
+  "t": "Astro is joining Cloudflare",
+  "d": "2026-01-16 · 확인 2026-12-20 · 검색 발췌 · Astro 팀 합류, 오픈소스 유지, Astro 6 의 Vite 기반 dev 서버"
+ },
+ {
+  "n": 37,
+  "u": "https://vike.dev/pricing",
+  "t": "Open Source Pricing | Vike",
+  "d": "확인 2026-12-20 · fetch+검색 발췌 · MIT 코드 + 대규모 팀/기업 라이선스 키 정책, 소규모 무료"
+ },
+ {
+  "n": 38,
+  "u": "https://vike.dev/nextjs",
+  "t": "Next.js Comparison | Vike",
+  "d": "확인 2026-12-20 · 검색 발췌 · 벤더(자사) 관점의 Next 비교"
+ },
+ {
+  "n": 39,
+  "u": "https://waku.gg/blog/waku-v1-rc",
+  "t": "Waku 1.0 (RC)",
+  "d": "2026-08-25 · 확인 2026-12-20 · fetch(제목/날짜) · 공개 API 고정, unstable 명시, RSC 퍼스트, type-safe 라우팅"
+ },
+ {
+  "n": 40,
+  "u": "https://waku.gg/guides/building-for-production",
+  "t": "Building for Production | Waku",
+  "d": "확인 2026-12-20 · 검색 발췌 · 기본 Node 어댑터, Vercel/Netlify/Cloudflare 자동 전환, Lambda/Deno/Bun 어댑터"
+ },
+ {
+  "n": 41,
+  "u": "https://docs.astro.build/en/guides/on-demand-rendering/",
+  "t": "On-demand rendering | Astro Docs",
+  "d": "확인 2026-12-20 · fetch+검색 발췌 · 기본 정적, 어댑터(Node/Netlify/Vercel/Cloudflare) 추가 시 on-demand, islands 개념 문서"
+ },
+ {
+  "n": 42,
+  "u": "https://focusreactive.com/blog/vite-vs-nextjs-when-to-use-which-an-honest-comparison/",
+  "t": "Vite vs Next.js in 2026: Benchmarked, Not Guessed (FocusReactive)",
+  "d": "2026-08 · 확인 2026-12-20 · fetch · 독립 측정: Vite 8.2.1 vs Next 16.3.1, Ryzen 5 5600H, dev 2.9s vs 4.6s, HMR 258 vs 264ms, 300페이지 빌드 비슷"
+ },
+ {
+  "n": 43,
+  "u": "https://developers.cloudflare.com/workers/framework-guides/web-apps/redwoodsdk/",
+  "t": "RedwoodSDK · Cloudflare Workers docs",
+  "d": "확인 2026-12-20 · 검색 발췌 · SSR/RSC/서버함수/realtime Vite 플러그인, Workers 전용"
+ },
+ {
+  "n": 44,
+  "u": "https://vite.dev/guide/ssr",
+  "t": "Server-Side Rendering (SSR) | Vite",
+  "d": "v8.4.2 사이드바 · 확인 2026-12-20 · fetch · SSR/Backend Integration/Environment API(Frameworks, Runtimes), Next 이전 가이드 부재 확인"
+ },
+ {
+  "n": 45,
+  "u": "https://api.npmjs.org/downloads/point/last-week/vite",
+  "t": "npm downloads API (last-week)",
+  "d": "기간 2026-12-12~12-18 · 확인 2026-12-20 · API 호출 · vite/next/react-router/@tanstack/react-start 등 전 패키지 동일 엔드포인트"
+ },
+ {
+  "n": 46,
+  "u": "https://registry.npmjs.org/vite",
+  "t": "npm registry (npm view version/license)",
+  "d": "확인 2026-12-20 · CLI 실측 · 전 패키지 최신 버전·MIT 라이선스 확인"
+ },
+ {
+  "n": 47,
+  "u": "https://www.heise.de/en/news/Toolchain-for-web-development-Vite-becomes-open-source-11212433.html",
+  "t": "Vite+ becomes open source (heise)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 유료 계획 철회, MIT"
+ },
+ {
+  "n": 48,
+  "u": "https://developers.cloudflare.com/workers/vite-plugin/reference/vite-environments/",
+  "t": "Vite Environments · Cloudflare Workers docs",
+  "d": "확인 2026-12-20 · 검색 발췌 · @cloudflare/vite-plugin 이 Worker 를 별도 Vite 환경으로 실행, TanStack Start/React Router v8 통합"
+ },
+ {
+  "n": 49,
+  "u": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-rsc",
+  "t": "@vitejs/plugin-rsc README",
+  "d": "v0.5.41 · 확인 2026-12-20 · 설치된 패키지 README 열람 + starter 코드 실행 · rsc/ssr/client 3환경, entries, serverHandler:false"
+ },
+ {
+  "n": 50,
+  "u": "https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/nextjs/",
+  "t": "Migrate Next.js from Vercel to Cloudflare Workers with vinext",
+  "d": "확인 2026-12-20 · 검색 발췌 · vinext check/init, cloudflare.config.ts, next/image 주의"
+ },
+ {
+  "n": 51,
+  "u": "https://vike.dev/blog/vike-server",
+  "t": "Introducing vike-server | Vike",
+  "d": "확인 2026-12-20 · 검색 발췌 · 'We expect Vike to stay on 1.x.x for a (very) long time'"
+ },
+ {
+  "n": 52,
+  "u": "https://w.prince.sh/blog/nextjs-vs-vite-performance-comparison",
+  "t": "Next.js vs Vite Performance: Real Dev and Build Data — Prince Jain",
+  "d": "확인 2026-12-20 · 검색 발췌 · 개인 블로그, 작은 앱 dev 콜드 183ms vs 1.31s 등(방법론 미검증)"
+ },
+ {
+  "n": 53,
+  "u": "https://www.kunalganglani.com/blog/vite-turbopack-rspack-benchmark",
+  "t": "Rspack vs Vite vs Turbopack: Build Speed Benchmarks",
+  "d": "확인 2026-12-20 · 검색 발췌 · 개인 블로그(방법론 미검증) · (URL 은 봇 차단 응답 429/403 이나 검색 결과로 존재 확인)"
+ },
+ {
+  "n": 54,
+  "u": "https://codebumble.net/insights/vite-8-rolldown-vs-rspack-2-turbopack-2026",
+  "t": "Vite 8 Rolldown vs. Rspack 2.3 & Turbopack | Codebumble",
+  "d": "확인 2026-12-20 · 검색 발췌 · Rspack 1.36s vs Vite 6.50s 콜드 등(방법론 미검증)"
+ },
+ {
+  "n": 55,
+  "u": "https://sachinsharma.dev/blogs/nextjs-16-turbopack-vs-vite-6-bundler-benchmarks-2026",
+  "t": "Next.js 16 Turbopack vs Vite 6 benchmarks | Sachin Sharma",
+  "d": "확인 2026-12-20 · 검색 발췌 · 합성 12만 모듈 설정, 저신뢰(인용 금지)"
+ },
+ {
+  "n": 56,
+  "u": "https://dev.to/apollo_ag/nextjs-vs-vite-in-2026-what-you-should-actually-use-4jbh",
+  "t": "Next.js vs Vite in 2026 (DEV Community, apollo_ag)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 근거 불명 수치, 저신뢰(인용 금지)"
+ },
+ {
+  "n": 57,
+  "u": "https://tanstack.com/intent/registry/%2540tanstack%252Freact-start/migrate-from-nextjs",
+  "t": "migrate-from-nextjs | TanStack Intent Agent Skills",
+  "d": "확인 2026-12-20 · 검색 발췌 · 에이전트용 Next→Start 이전 스킬"
+ },
+ {
+  "n": 58,
+  "u": "https://fonghehe.github.io/blog/en/posts/2026/08/react-router-7-framework-mode.html",
+  "t": "React Router 7 Framework Mode Migration (Frontend Growth Blog)",
+  "d": "2026-08 · 확인 2026-12-20 · 검색 발췌 · 커뮤니티 RR7 framework mode 이전 글"
+ },
+ {
+  "n": 59,
+  "u": "https://devencyclopedia.com/blog/nextjs-to-tanstack-start-migration",
+  "t": "Migrate Next.js to TanStack Start (Dev Encyclopedia)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 구식 vinxi 언급(낡음)"
+ },
+ {
+  "n": 60,
+  "u": "https://blog.qualys.com/product-tech/2025/12/10/react2shell-decoding-cve-2025-55182-the-silent-threat-in-react-server-components",
+  "t": "React2Shell: Decoding CVE-2025-55182 (Qualys)",
+  "d": "2025-12-10 · 확인 2026-12-20 · 검색 발췌 · CISA KEV 등재, 악용 중 · (URL 은 봇 차단 응답 429/403 이나 검색 결과로 존재 확인)"
+ },
+ {
+  "n": 61,
+  "u": "https://waku.gg/guides/cloudflare",
+  "t": "Run Waku on Cloudflare | Waku",
+  "d": "확인 2026-12-20 · 검색 발췌 · @cloudflare/vite-plugin 통합, waku/adapters/cloudflare"
+ },
+ {
+  "n": 62,
+  "u": "https://vike.dev/migration/cli",
+  "t": "CLI Migration | Vike",
+  "d": "확인 2026-12-20 · 검색 발췌 · Vite CLI deprecated(vike@0.4.213~), vike dev/build/preview"
+ },
+ {
+  "n": 63,
+  "u": "https://labs.beazley.security/advisories/BSL-A1264",
+  "t": "Critical RCE in Vite under active exploitation (Beazley Labs)",
+  "d": "2026-12-10 · 확인 2026-12-20 · 검색 발췌 · CVE-2026-140097 실제 악용"
+ },
+ {
+  "n": 64,
+  "u": "https://techsy.io/en/blog/turbopack-vs-webpack-vs-vite",
+  "t": "Turbopack vs Webpack vs Vite 2026: Real Benchmarks | TECHSY",
+  "d": "확인 2026-12-20 · 검색 발췌 · 블로그급(방법론 미검증)"
+ },
+ {
+  "n": 65,
+  "u": "https://nicolaschiong.com/writing/vite-8-vs-turbopack-a-head-to-head-for-react-developers",
+  "t": "Vite 8 vs Turbopack: a head-to-head for React developers",
+  "d": "확인 2026-12-20 · 검색 발췌 · 개인 블로그(방법론 미검증)"
+ },
+ {
+  "n": 66,
+  "u": "https://empire-ui.com/blog/vite-vs-turbopack-2026",
+  "t": "Vite vs Turbopack in 2026: Which Bundler Is Actually Faster?",
+  "d": "확인 2026-12-20 · 검색 발췌 · 블로그급(방법론 미검증)"
+ },
+ {
+  "n": 67,
+  "u": "https://vike.dev/why",
+  "t": "Why Vike",
+  "d": "확인 2026-12-20 · 검색 발췌 · 'unopinionated, agnostic, and stable core'"
+ },
+ {
+  "n": 68,
+  "u": "https://www.tenable.com/cve/CVE-2026-42211",
+  "t": "CVE-2026-42211 (React Router) | Tenable",
+  "d": "확인 2026-12-20 · 검색 발췌 · 프로토타입 오염 연쇄 RCE, 7.0.0~7.14.1"
+ },
+ {
+  "n": 69,
+  "u": "https://cve.armis.com/CVE-2026-139996",
+  "t": "CVE-2026-139996 (React Router turbo-stream prototype pollution) | Armis",
+  "d": "확인 2026-12-20 · 검색 발췌 · 7.0.0~7.18.4, 8.0.0~8.5.0, CVSS 7.4"
+ },
+ {
+  "n": 70,
+  "u": "https://advisories.gitlab.com/npm/react-router/CVE-2026-139995/",
+  "t": "React Router unauthenticated DoS via route-manifest path expansion (CVE-2026-139995)",
+  "d": "확인 2026-12-20 · 검색 발췌 · 7.18.5/8.5.1 수정"
+ },
+ {
+  "n": 71,
+  "u": "https://vercel.com/changelog/next-js-may-2026-security-release",
+  "t": "Next.js May 2026 Security Release | Vercel Changelog",
+  "d": "2026-05 · 확인 2026-12-20 · 제목만 확인(본문 미정독) · Next 5월 보안 릴리스"
+ },
+ {
+  "n": 72,
+  "u": "https://nextjs.org/blog/september-2026-security-release",
+  "t": "September 2026 Security Release | Next.js",
+  "d": "2026-09-30 · 확인 2026-12-20 · 제목/날짜만 확인(본문 미정독) · Next 9월 보안 릴리스"
+ },
+ {
+  "n": 73,
+  "u": "https://nextjs.org/blog/july-2026-security-release",
+  "t": "July 2026 Security Release | Next.js",
+  "d": "2026-07-20 · 확인 2026-12-20 · 제목/날짜만 확인(본문 미정독) · Next 7월 보안 릴리스"
+ },
+ {
+  "n": 74,
+  "u": "https://blog.openreplay.com/waku-react-server-components-without-nextjs/",
+  "t": "Waku: React Server Components Without Next.js (OpenReplay)",
+  "d": "확인 2026-12-20 · 제목만 확인 · Waku RSC 소개 블로그(OpenReplay)"
+ }
+]

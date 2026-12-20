@@ -1,0 +1,17 @@
+== preview server
+-- GET / (title, li)
+<title>Bookshelf (Vite RSC)</title>
+<li>Dune (1 reviews)
+<li>Neuromancer (0 reviews)
+-- GET /_.rsc (content-type, first 300 bytes of Flight payload)
+content-type: text/x-component;charset=utf-8
+0:{"root":["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"UTF-8"}],["$","title",null,{"children":"Bookshelf (Vite RSC)"}]]}],["$","body",null,{"children":"$L1"}]]}],"formState":"$undefined","returnValue":"$undefined"}
+2:I["9b3f98c55e19",[],"LikeBu
+-- who contains the book data? (files per bundle)
+client: 0
+rsc: 1
+ssr: 0
+-- no-JS server action
+hidden fields: $ACTION_ID_1b65654b4e6a#submitReview, id
+POST status: 200
+after: Neuromancer (1 reviews)
