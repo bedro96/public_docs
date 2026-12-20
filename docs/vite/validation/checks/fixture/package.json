@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Project root served by the check scripts: it owns its own node_modules so Vite URLs look like a normal app (/node_modules/.vite/deps/...)",
   "dependencies": {
-    "lodash-es": "4.17.21",
+    "lodash-es": "4.18.1",
     "react": "19.2.9"
   }
 }
