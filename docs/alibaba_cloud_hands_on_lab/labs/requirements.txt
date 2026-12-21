@@ -13,7 +13,7 @@ langchain-qwq==0.4.0                # ChatQwen / ChatQwQ (reasoning_content, ena
 langchain-openai==1.8.11            # OpenAIEmbeddings(text-embedding-v4), ChatOpenAI(대체 경로)
 openai==3.74.1                      # DashScope OpenAI 호환 모드 클라이언트
 httpx==0.29.0                       # 리랭크 직접 HTTP 호출, MockTransport 테스트
-json_repair==0.53.1                 # langchain-qwq 가 도구 인자 JSON 복구에 사용
+json_repair==0.60.1                 # langchain-qwq 가 도구 인자 JSON 복구에 사용
 
 # --- LangGraph 1.x ------------------------------------------------------------
 langgraph==1.3.5
