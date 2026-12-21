@@ -27,7 +27,7 @@ def main() -> None:
     try:
         import langmem  # noqa: F401
     except ImportError:
-        print("langmem 이 설치돼 있지 않습니다. 선택 사항입니다: pip install langmem (langmem is not installed; it is optional).")
+        print("langmem 이 설치돼 있지 않습니다. 선택 사항입니다: uv pip install langmem (langmem is not installed; it is optional).")
         return
     try:
         agent = build_agent(get_chat_model("chat"), langmem_store(get_embeddings(), load_settings().embed_dimensions))

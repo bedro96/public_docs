@@ -1,6 +1,6 @@
 """Chapter 06, step 2b (signature - not run here): the same thread memory on Postgres.
 
-Needs a Postgres server and `pip install langgraph-checkpoint-postgres "psycopg[binary]"`. Nothing in the tests connects
+Needs a Postgres server and `uv pip install langgraph-checkpoint-postgres "psycopg[binary]"`. Nothing in the tests connects
 to a database; the call names were checked against langgraph-checkpoint-postgres 3.3.0 only.
 """
 from __future__ import annotations

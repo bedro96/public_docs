@@ -1,7 +1,7 @@
 # Alibaba Cloud x Qwen x LangChain x LangGraph 핸즈온 랩 - 고정(pin) 의존성
 # 기준일: 2026-12-19, Python 3.12.3, 가상환경 ~/.venvs/qwen-lab 의 `pip freeze` 결과에서 랩에 필요한 패키지만 추림.
-# 설치: python3.12 -m venv ~/.venvs/qwen-lab && ~/.venvs/qwen-lab/bin/pip install -r labs/requirements.txt
-# 여기에 없는 전이(transitive) 의존성(httpx2, meteorjson, sqlite-vec, ormsgpack, xxhash ...)은 pip 가 알아서 해결한다.
+# 설치: uv venv --python 3.12 ~/.venvs/qwen-lab && uv pip install --python ~/.venvs/qwen-lab -r labs/requirements.txt -e labs
+# 여기에 없는 전이(transitive) 의존성(httpx2, meteorjson, sqlite-vec, ormsgpack, xxhash ...)은 uv 가 알아서 해결한다.
 
 # --- LangChain 1.x 코어 -------------------------------------------------------
 langchain==1.7.0                    # langchain.agents.create_agent + middleware

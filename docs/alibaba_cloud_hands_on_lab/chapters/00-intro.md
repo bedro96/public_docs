@@ -50,7 +50,8 @@ digraph G {
 
 ## 준비물
 
-- **Python 3.12** 와 가상환경 (이 실습서의 모든 버전은 3.12 에서 확인했습니다).
+- **Python 3.12** (이 실습서의 모든 버전은 3.12 에서 확인했습니다).
+- **[uv](https://docs.astral.sh/uv/)**: 이 실습서의 파이썬 패키지와 가상환경은 모두 uv 로 관리합니다. 가상환경 생성과 패키지 설치가 `pip` 보다 빠르고, 시스템에 3.12 가 없으면 uv 가 내려받아 줍니다. 아직 없다면 한 번만 설치합니다 (`curl -LsSf https://astral.sh/uv/install.sh | sh`, 설치 후 새 터미널을 엽니다. 다른 방법은 uv 문서의 Installation 절을 보십시오).
 - 터미널 (Linux, macOS, Windows 의 WSL).
 - **Alibaba Cloud API 키는 선택입니다.** 키가 없어도 모든 테스트와 스크립트(키 없음 안내 출력)가 돌아갑니다. 실제 Qwen 에 연결해 보려면 챕터 02 에서 키를 만드십시오. 무료 한도, 결제, 개인정보 국외 이전 같은 한국 사용자 고려 사항이 거기에 있습니다.
 
@@ -59,10 +60,11 @@ digraph G {
 ```bash
 git clone https://github.com/bedro96/public_docs.git
 cd public_docs/docs/alibaba_cloud_hands_on_lab     # 이 실습서의 모든 명령은 이 폴더(랩 루트)에서 실행합니다
-python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r labs/requirements.txt
-pip install -e labs         # 공용 모듈 qwenlab 을 import 할 수 있게 합니다
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r labs/requirements.txt -e labs    # 고정 버전 설치 + 공용 모듈 qwenlab 을 import 할 수 있게 합니다
 ```
+
+`uv pip` 은 `pip` 와 같은 인자를 받는 uv 의 명령입니다. 이 책의 `requirements.txt` 는 검증한 버전을 모두 고정해 두었으므로 그대로 설치합니다. 이후 챕터에서 "패키지를 설치합니다" 라고 하면 이 가상환경을 켠 채로 `uv pip install ...` 을 쓰면 됩니다. `pip install` 이 아닙니다.
 
 {{run: python -m pytest -q labs}}
 

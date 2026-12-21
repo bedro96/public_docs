@@ -5,7 +5,11 @@
 ## 빌드
 
 ```bash
-# 어디서 실행해도 됩니다. pip 가 막힌 시스템 파이썬 대신 이 가상환경을 씁니다.
+# 가상환경은 uv 로 한 번만 만듭니다 (verify_doc.py 를 쓰려면 playwright 도 설치합니다).
+uv venv ~/.venvs/hanja-app
+uv pip install --python ~/.venvs/hanja-app markdown-it-py mdit-py-plugins pygments PyYAML fonttools brotli playwright
+
+# 어디서 실행해도 됩니다. 시스템 파이썬 대신 이 가상환경을 씁니다.
 ~/.venvs/hanja-app/bin/python build/build.py            # → ../alibaba-qwen-langchain-lab.html
 ~/.venvs/hanja-app/bin/python build/build.py --check    # 파일을 쓰지 않고 검사만
 ~/.venvs/hanja-app/bin/python build/verify_doc.py       # 브라우저(Playwright)로 결과 검증 → "N/N checks passed"

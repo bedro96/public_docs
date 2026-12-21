@@ -1,9 +1,9 @@
 ## 준비물
 
-이 실습서의 코드는 파이썬 3.12 와 가상환경 하나로 돌아갑니다. 아래 네 단계만 하면 오프라인 테스트까지 확인할 수 있습니다.
+이 실습서의 코드는 파이썬 3.12 와 가상환경 하나로 돌아갑니다. 파이썬 패키지는 [uv](https://docs.astral.sh/uv/) 로 관리합니다. 아래 네 단계만 하면 오프라인 테스트까지 확인할 수 있습니다.
 
-1. 가상환경을 만들고 켭니다: `python3.12 -m venv ~/.venvs/qwen-lab` 다음 `source ~/.venvs/qwen-lab/bin/activate`
-2. 라이브러리를 설치합니다: `pip install -r labs/requirements.txt`
+1. 가상환경을 만들고 켭니다: `uv venv --python 3.12 ~/.venvs/qwen-lab` 다음 `source ~/.venvs/qwen-lab/bin/activate`
+2. 라이브러리를 설치합니다: `uv pip install -r labs/requirements.txt -e labs`
 3. 오프라인 테스트를 돌립니다 (API 키 없이 통과해야 합니다): `cd labs && pytest -q`
 4. 실제 Qwen 을 호출해 보려면 API 키를 환경 변수로 넣습니다: `export DASHSCOPE_API_KEY="sk-..."` (키 발급은 2장)
 

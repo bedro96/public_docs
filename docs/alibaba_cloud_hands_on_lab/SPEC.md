@@ -38,7 +38,7 @@ alibaba_cloud_hands_on_lab/
 
 ## 3. 실습 코드 규칙
 
-- Python 3.12, 가상환경 `~/.venvs/qwen-lab` (설치 목록: `labs/requirements.txt`). 라이브러리는 **설치된 실제 버전**의 시그니처를 확인하고 쓴다.
+- Python 3.12, 가상환경 `~/.venvs/qwen-lab` (패키지·가상환경 관리는 모두 `uv`, 설치 목록: `labs/requirements.txt`). 라이브러리는 **설치된 실제 버전**의 시그니처를 확인하고 쓴다.
 - 스크립트 파일명: `NN_name.py` (예: `ch03_models/01_hello_openai_sdk.py`). 실행: `python labs/ch03_models/01_hello_openai_sdk.py`.
 - **모든 스크립트는 같은 모양**: 위쪽에 import, 가운데에 순수 함수/그래프 빌더 (`build_graph(llm)`, `make_chain(llm)` — LLM을 인자로 받는다), 아래에 `def main(): ...` (실제 Qwen 호출) 과 `if __name__ == "__main__": main()`. 테스트가 같은 빌더에 가짜 모델을 꽂을 수 있어야 한다.
 - API 키는 코드에 쓰지 않는다. `DASHSCOPE_API_KEY` 환경변수 (`qwenlab.config` 가 읽는다). 키가 없으면 한국어/영어로 안내하고 종료한다 (예외 스택 금지).

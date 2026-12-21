@@ -38,12 +38,11 @@
 
 ## 빠른 시작
 
-이 폴더(랩 루트)에서 실행합니다. Python 3.12 가 필요합니다.
+이 폴더(랩 루트)에서 실행합니다. Python 3.12 와 [uv](https://docs.astral.sh/uv/) 가 필요합니다. 이 랩의 파이썬 패키지는 모두 uv 로 관리합니다 (uv 가 없다면 `curl -LsSf https://astral.sh/uv/install.sh | sh`).
 
 ```bash
-python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r labs/requirements.txt
-pip install -e labs                 # 공용 모듈 qwenlab
+uv venv --python 3.12 && source .venv/bin/activate
+uv pip install -r labs/requirements.txt -e labs    # 고정 버전 + 공용 모듈 qwenlab
 python -m pytest -q labs            # API 키 없이 전부 돕니다
 ```
 

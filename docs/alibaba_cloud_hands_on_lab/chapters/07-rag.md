@@ -46,7 +46,7 @@ RAG 가 필요한 경우와 긴 컨텍스트로 충분한 경우를 가르는 �
 
 ```bash
 cd docs/alibaba_cloud_hands_on_lab        # 이 실습서의 모든 명령은 이 폴더(랩 루트)에서 실행합니다
-pip install -r labs/requirements.txt && pip install -e labs
+uv pip install -r labs/requirements.txt -e labs
 export DASHSCOPE_API_KEY=sk-...      # 라이브로 돌릴 때만 (챕터 02 참고)
 python labs/ch07_rag/04_embeddings.py --mock
 ```

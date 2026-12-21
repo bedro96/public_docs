@@ -28,7 +28,7 @@ level: 중급
 export DASHSCOPE_API_KEY="sk-..."        # 키는 환경변수로만 — 코드·git 에 넣지 않습니다
 export QWEN_REGION=singapore              # 기본값. 키와 같은 리전이어야 합니다
 cd docs/alibaba_cloud_hands_on_lab        # 이 실습서의 모든 명령은 이 폴더(랩 루트)에서 실행합니다
-pip install -r labs/requirements.txt && pip install -e labs
+uv pip install -r labs/requirements.txt -e labs
 ```
 
 > [!WARNING] 키와 리전은 한 쌍입니다

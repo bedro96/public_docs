@@ -28,7 +28,7 @@ level: 고급
 
 ```bash
 cd docs/alibaba_cloud_hands_on_lab        # 이 실습서의 모든 명령은 이 폴더(랩 루트)에서 실행합니다
-pip install -r labs/requirements.txt && pip install -e labs
+uv pip install -r labs/requirements.txt -e labs
 export DASHSCOPE_API_KEY="sk-..."        # 선택: 없어도 테스트는 모두 돕니다
 python -m pytest -q labs/tests/test_ch08_graphs.py labs/tests/test_ch08_flow.py labs/tests/test_ch08_runtime.py labs/tests/test_ch08_wire.py
 ```

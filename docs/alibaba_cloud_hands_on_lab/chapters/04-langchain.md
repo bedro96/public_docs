@@ -25,7 +25,7 @@ level: 중급
 ```bash
 export DASHSCOPE_API_KEY="sk-..."        # 환경변수로만 주입합니다
 cd docs/alibaba_cloud_hands_on_lab        # 이 실습서의 모든 명령은 이 폴더(랩 루트)에서 실행합니다
-pip install -r labs/requirements.txt && pip install -e labs
+uv pip install -r labs/requirements.txt -e labs
 python -m pytest -q labs/tests/test_ch04_chains.py labs/tests/test_ch04_agents.py   # 키 없이 돕니다
 ```
 

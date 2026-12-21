@@ -1,6 +1,6 @@
 """Builds data/ch07/08_복리후생_안내.pdf (a 2-page Korean text PDF) with fpdf2. Run once; the PDF is committed.
 
-    pip install fpdf2
+    uv pip install fpdf2
     python labs/data/ch07/make_welfare_pdf.py [--font /path/to/NanumGothic.ttf]
 """
 import argparse

@@ -343,7 +343,7 @@ DASHSCOPE_API_KEY 가 없습니다. Model Studio 에서 API 키를 만든 뒤 `e
 
 `langmem` 은 LangChain 팀이 만든 기억 도우미 패키지입니다. 이 책이 확인한 범위는 다음과 같습니다.
 
-- **설치**: 공용 가상환경에는 넣지 않았습니다. `pip install langmem` 은 `anthropic`·`langchain-anthropic` 계열을 함께 끌어오기 때문에, 이 책은 `langmem==0.0.30` 과 `trustcall`, `dydantic`, `docstring_parser` 를 **별도 폴더에 `--no-deps` 로 설치**해 이 책의 `langchain 1.7.0` / `langgraph 1.3.5` 와 함께 불러 보았습니다. 그래서 `requirements.txt` 에 필수로 넣지 말고 선택 사항으로 다루기를 권합니다. (출처: PyPI `langmem 0.0.30` · 확인일 2026-12-19)
+- **설치**: 공용 가상환경에는 넣지 않았습니다. `uv pip install langmem` 은 `anthropic`·`langchain-anthropic` 계열을 함께 끌어오기 때문에, 이 책은 `langmem==0.0.30` 과 `trustcall`, `dydantic`, `docstring_parser` 를 **별도 폴더에 `--no-deps` 로 설치**해 이 책의 `langchain 1.7.0` / `langgraph 1.3.5` 와 함께 불러 보았습니다. 그래서 `requirements.txt` 에 필수로 넣지 말고 선택 사항으로 다루기를 권합니다. (출처: PyPI `langmem 0.0.30` · 확인일 2026-12-19)
 - **동작을 확인한 것**: 기억 도구 두 개, `create_manage_memory_tool`(도구 이름 `manage_memory`: 생성·수정·삭제)과 `create_search_memory_tool`(도구 이름 `search_memory`)을 위의 Store 에 연결해 `create_agent` 와 함께 쓰는 경우입니다. 네임스페이스 템플릿 `("memories", "{user_id}")` 의 `{user_id}` 가 **`config["configurable"]["user_id"]`** 에서 채워지고(`context=` 가 아닙니다), 같은 사용자의 다른 스레드에서 검색되며, 다른 사용자의 네임스페이스는 비어 있었습니다(`test_langmem_tools_fill_the_user_namespace_from_config`, 가짜 모델로 `mock`).
 - **확인하지 못한 것**: LLM 이 기억을 추출·병합하는 `create_memory_store_manager`·`create_memory_manager` 는 가짜 모델로 **실행하지 않았습니다.** 이 부분은 이 책이 동작을 보증하지 못합니다.
 - **스키마 차이**: langmem 은 문서를 `{"content": ...}` 로 저장하므로, 인덱스 `fields` 를 `["content"]` 로 해야 의미 검색이 됩니다. 이 장의 `{"text": ...}` 와 호환되지 않습니다.
@@ -353,7 +353,7 @@ DASHSCOPE_API_KEY 가 없습니다. Model Studio 에서 API 키를 만든 뒤 `e
 {{run: python labs/ch06_memory/08_langmem.py}}
 
 {{output: langmem 이 설치돼 있지 않을 때의 출력
-langmem 이 설치돼 있지 않습니다. 선택 사항입니다: pip install langmem (langmem is not installed; it is optional).
+langmem 이 설치돼 있지 않습니다. 선택 사항입니다: uv pip install langmem (langmem is not installed; it is optional).
 }}
 
 공용 가상환경에서는 langmem 이 없으므로 이 파일의 langmem 테스트(`test_langmem_tools_fill_the_user_namespace_from_config`)는 **건너뛰어지고**(`skip`), langmem 이 없는 상황을 오류 없이 알리는 테스트(`test_langmem_missing_is_reported_not_crashed`)만 돕니다. langmem 이 보이는 경로를 `PYTHONPATH` 로 주면 두 테스트가 모두 통과합니다. 이 책의 권장은 이렇습니다. **필수가 아니라면** 이 장의 도구 두 개(`save_memory`, `search_memory`)처럼 직접 만든 코드로 시작하고, 기억 병합 같은 기능이 꼭 필요할 때 langmem 을 평가하십시오. 의존성이 늘고 `anthropic` 계열 패키지가 딸려 오기 때문입니다.
