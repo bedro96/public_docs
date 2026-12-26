@@ -1,0 +1,598 @@
+[
+  {
+    "word": "d10-half",
+    "text": "Mina cut an apple into two equal pieces. She gave one piece to her brother and kept the other piece for herself. So each of them ate exactly ____ of the apple.",
+    "ko": "미나는 사과를 똑같은 두 조각으로 잘랐다. 미나는 한 조각은 동생에게 주고 나머지 한 조각은 자기가 가졌다. 그래서 둘은 각자 사과의 딱 절반씩을 먹었다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-concern",
+    "text": "Grandpa had a bad cough for many days. His family felt great ____ about his health. So they asked him to see a doctor soon.",
+    "ko": "할아버지는 며칠 동안 심한 기침을 하셨다. 가족들은 할아버지의 건강이 몹시 걱정되었다. 그래서 가족들은 할아버지께 곧 병원에 가 보시라고 부탁드렸다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-rescue",
+    "text": "A kitten was stuck high in a tree and cried because it could not get down. A boy named Tom brought a ladder to ____ it from the tree. Soon the kitten was safe in his arms.",
+    "ko": "새끼 고양이가 높은 나무 위에 갇혀 내려오지 못해 울고 있었다. 톰이라는 소년이 사다리를 가져와 나무에서 고양이를 구했다. 곧 고양이는 톰의 품에서 안전해졌다.",
+    "exclude": [
+      "d10-assist",
+      "d10-capture",
+      "d9-adopt"
+    ]
+  },
+  {
+    "word": "d10-critic",
+    "text": "Mr. Kim watches new movies and writes about them in the newspaper. Every week he tells readers which films are good and which are bad. Many people read what the ____ says before they buy tickets.",
+    "ko": "김 선생님은 새 영화를 보고 신문에 글을 쓴다. 매주 그는 어떤 영화가 좋고 어떤 영화가 나쁜지 독자들에게 알려 준다. 많은 사람들이 표를 사기 전에 그 평론가가 하는 말을 읽는다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-charity",
+    "text": "Jisu's class sold cookies at the school fair. They gave all the money to Hope House, a ____ where kind people give free meals and warm clothes to poor families. The children were happy to help.",
+    "ko": "지수네 반은 학교 축제에서 쿠키를 팔았다. 아이들은 번 돈을 전부 '희망의 집'에 주었는데, 그곳은 친절한 사람들이 가난한 가족에게 무료 식사와 따뜻한 옷을 나눠 주는 자선 단체였다. 아이들은 도울 수 있어서 기뻤다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-rage",
+    "text": "Ben's little brother broke his favorite toy robot on purpose. Ben's face turned red, and he shouted at his brother in ____. A few minutes later, he calmed down and said sorry for yelling.",
+    "ko": "벤의 어린 동생이 벤이 가장 좋아하는 장난감 로봇을 일부러 망가뜨렸다. 벤은 얼굴이 빨개져서 분노에 차 동생에게 소리를 질렀다. 몇 분 뒤 벤은 진정이 되어 소리를 지른 것을 사과했다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-afford",
+    "text": "Hana saw a beautiful red dress in the shop window. But the price was very high, and she had only a little money in her wallet. She could not ____ to buy it.",
+    "ko": "하나는 가게 진열장에서 예쁜 빨간 원피스를 보았다. 하지만 가격이 아주 비쌌고 지갑에는 돈이 조금밖에 없었다. 하나는 그 원피스를 살 여유가 없었다.",
+    "exclude": [
+      "d10-bear",
+      "d10-resolve"
+    ]
+  },
+  {
+    "word": "d10-unite",
+    "text": "The red team and the blue team at Sera's school were always arguing. One day a strong wind broke the school fence, and fixing it was too big a job for only one team. So the two teams decided to ____ into one big team.",
+    "ko": "세라의 학교에서는 빨간 팀과 파란 팀이 늘 다투었다. 어느 날 강한 바람에 학교 울타리가 부서졌는데, 한 팀만으로는 고치기에 너무 큰 일이었다. 그래서 두 팀은 하나의 큰 팀으로 단결하기로 했다.",
+    "exclude": [
+      "d10-compromise"
+    ]
+  },
+  {
+    "word": "d10-orphan",
+    "text": "Tony lost his mom and dad when he was a baby. Now he lives in a big house with kind teachers and other children. Tony is not the only ____ there, because all of the children in the house have no parents.",
+    "ko": "토니는 아기였을 때 엄마와 아빠를 잃었다. 지금 토니는 친절한 선생님들과 다른 아이들이 있는 큰 집에서 산다. 그 집의 아이들은 모두 부모님이 안 계시기 때문에, 고아는 토니만이 아니다.",
+    "exclude": [
+      "d10-victim"
+    ]
+  },
+  {
+    "word": "d10-bear",
+    "text": "On a hot summer day, Dad rode a crowded bus with no air conditioner. The heat inside was more than he could ____, so he got off at the next stop. He walked home slowly in the cool shade.",
+    "ko": "더운 여름날, 아빠는 에어컨이 없는 붐비는 버스를 탔다. 버스 안의 더위는 아빠가 견딜 수 있는 정도를 넘어서서, 아빠는 다음 정류장에서 내렸다. 아빠는 시원한 그늘 아래로 천천히 걸어서 집에 갔다.",
+    "exclude": [
+      "d10-ignore",
+      "d10-afford"
+    ]
+  },
+  {
+    "word": "d10-abandon",
+    "text": "A little white rabbit sat alone in the park in the rain. Its owner had left it there for good and never came back. No one should ____ a pet in this way.",
+    "ko": "작은 흰 토끼 한 마리가 비 오는 공원에 혼자 앉아 있었다. 주인은 토끼를 그곳에 영영 두고 가서 다시는 돌아오지 않았다. 누구도 반려동물을 이렇게 버려서는 안 된다.",
+    "exclude": [
+      "d9-neglect",
+      "d10-ignore",
+      "d9-modify"
+    ]
+  },
+  {
+    "word": "d10-crash",
+    "text": "Yuri was riding her bike down a small hill. A big tree stood right in front of her, so she pulled the brakes hard. She did not want to ____ into it.",
+    "ko": "유리는 작은 언덕을 자전거로 내려가고 있었다. 바로 앞에 큰 나무가 서 있어서 유리는 브레이크를 꽉 잡았다. 유리는 그 나무와 충돌하고 싶지 않았다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-promote",
+    "text": "Ms. Han opened a new bakery on our street, but only a few people knew about it. So she put up colorful posters and gave out free bread samples to ____ her shop. Soon the shop was full of customers.",
+    "ko": "한 선생님은 우리 동네 거리에 새 빵집을 열었지만, 아는 사람은 몇 명뿐이었다. 그래서 선생님은 알록달록한 포스터를 붙이고 무료 빵 시식품을 나눠 주며 가게를 홍보했다. 곧 가게는 손님으로 가득 찼다.",
+    "exclude": [
+      "d10-establish"
+    ]
+  },
+  {
+    "word": "d10-decade",
+    "text": "Min's grandfather has driven the same old car for ten years. In other words, he has had it for a ____. He says it still runs well, so he will keep it.",
+    "ko": "민이의 할아버지는 같은 낡은 차를 십 년 동안 타 오셨다. 다시 말해, 할아버지는 그 차를 10년 동안 가지고 계신 것이다. 할아버지는 그 차가 아직 잘 달려서 계속 타실 거라고 말씀하신다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-establish",
+    "text": "Long ago, a few farmers came to an empty valley. They wanted to ____ a new village there, so they built houses, a school, and a small market. Today many families still live in that village.",
+    "ko": "아주 오래전에 몇몇 농부들이 텅 빈 골짜기에 왔다. 그들은 그곳에 새 마을을 세우고 싶어서 집과 학교와 작은 시장을 지었다. 오늘날에도 많은 가족이 그 마을에 살고 있다.",
+    "exclude": [
+      "d10-promote"
+    ]
+  },
+  {
+    "word": "d10-burden",
+    "text": "Four heavy bags of rice sat on the donkey's back. The poor donkey could hardly walk with so much weight. The bags were a heavy ____ for such a small animal.",
+    "ko": "당나귀 등에는 무거운 쌀 가방 네 개가 실려 있었다. 불쌍한 당나귀는 그렇게 많은 무게 때문에 거의 걷지 못했다. 그 가방들은 그렇게 작은 동물에게는 무거운 짐이었다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-assist",
+    "text": "Ella was baking a big cake for her mother's birthday, but the recipe had too many steps. Her older sister came into the kitchen and offered to ____ her. Together they finished the cake before dinner.",
+    "ko": "엘라는 어머니의 생신을 위해 큰 케이크를 굽고 있었지만 요리법에 단계가 너무 많았다. 언니가 부엌에 들어와 엘라를 돕겠다고 했다. 둘은 함께 저녁 식사 전에 케이크를 완성했다.",
+    "exclude": [
+      "d10-rescue"
+    ]
+  },
+  {
+    "word": "d10-resolve",
+    "text": "Jin and Sam both wanted the same soccer ball at lunch time, and they argued about it. Their teacher told them to take turns, and the trouble was gone. That was a simple way to ____ the problem.",
+    "ko": "진과 샘은 점심시간에 같은 축구공을 갖고 싶어 했고, 그 일로 말다툼을 했다. 선생님이 번갈아 가며 쓰라고 하자 문제가 사라졌다. 그것은 문제를 해결하는 간단한 방법이었다.",
+    "exclude": [
+      "d10-defeat",
+      "d10-afford"
+    ]
+  },
+  {
+    "word": "d10-detect",
+    "text": "A smoke alarm hangs on the ceiling of Dami's kitchen. Even when only a tiny bit of smoke rises from the toaster, the alarm can ____ it. Then it beeps loudly so that everyone knows.",
+    "ko": "다미네 부엌 천장에는 화재 경보기가 달려 있다. 토스터에서 연기가 아주 조금만 올라와도 경보기는 그것을 감지할 수 있다. 그러면 경보기가 크게 울려서 모두가 알게 된다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-defeat",
+    "text": "The Tigers and the Lions played a big basketball game on Saturday. The Tigers scored fifty points, but the Lions scored only thirty. So the Tigers were able to ____ the Lions and win the trophy.",
+    "ko": "타이거스 팀과 라이언스 팀은 토요일에 큰 농구 경기를 했다. 타이거스 팀은 쉰 점을 넣었지만 라이언스 팀은 서른 점밖에 넣지 못했다. 그래서 타이거스 팀은 라이언스 팀을 물리치고 우승컵을 차지했다.",
+    "exclude": [
+      "d10-resolve"
+    ]
+  },
+  {
+    "word": "d10-capture",
+    "text": "A monkey ran away from its cage at the small zoo. The zoo keeper ran after it for an hour. At last, he threw a soft net over the monkey and was able to ____ it.",
+    "ko": "작은 동물원에서 원숭이 한 마리가 우리에서 도망쳤다. 사육사는 한 시간 동안 원숭이를 뒤쫓았다. 마침내 그는 원숭이에게 부드러운 그물을 던져 붙잡을 수 있었다.",
+    "exclude": [
+      "d10-rescue"
+    ]
+  },
+  {
+    "word": "d10-perspective",
+    "text": "Jina and Eric looked at the same painting. Jina thought it was sad, but Eric thought it was funny. They did not agree because each of them looks at things from a different ____.",
+    "ko": "지나와 에릭은 같은 그림을 보았다. 지나는 그 그림이 슬프다고 생각했지만 에릭은 재미있다고 생각했다. 두 사람은 각자 다른 관점에서 사물을 보기 때문에 의견이 같지 않았다.",
+    "exclude": [
+      "d9-prejudice"
+    ]
+  },
+  {
+    "word": "d10-desperate",
+    "text": "The last bus to Mia's school was about to leave, and she was still far from the bus stop. There was no other bus, and an important test would start in thirty minutes. Mia was so ____ that she ran as fast as she could and shouted, \"Please wait for me!\"",
+    "ko": "미아네 학교로 가는 마지막 버스가 막 출발하려 했는데, 미아는 아직 정류장에서 멀리 떨어져 있었다. 다른 버스는 없었고 중요한 시험이 삼십 분 뒤에 시작될 예정이었다. 미아는 너무나 절박해서 있는 힘껏 달리며 \"저 좀 기다려 주세요!\"라고 외쳤다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-apparent",
+    "text": "Ken said he was not sad about losing the game. However, it was ____ to everyone that he was upset. His red eyes and quiet face showed it.",
+    "ko": "켄은 경기에 져서 슬프지 않다고 말했다. 하지만 켄이 속상하다는 것은 모두에게 명백했다. 빨간 눈과 말 없는 얼굴이 그것을 보여 주었다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-contradict",
+    "text": "Yuna told her friends that she had never been to Jeju Island. Later, they found a photo of her on a Jeju beach. The photo seemed to ____ what she had said.",
+    "ko": "유나는 친구들에게 제주도에 가 본 적이 한 번도 없다고 말했다. 나중에 친구들은 제주도 해변에 서 있는 유나의 사진을 발견했다. 그 사진은 유나가 한 말과 모순되는 것 같았다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-aggressive",
+    "text": "Our puppy is usually calm and friendly with the family. But when a stranger comes to the door, it barks loudly and growls. We are teaching it not to be so ____ toward guests.",
+    "ko": "우리 강아지는 평소에 가족에게 차분하고 다정하다. 하지만 낯선 사람이 문 앞에 오면 크게 짖고 으르렁거린다. 우리는 강아지가 손님에게 그렇게 공격적이지 않도록 가르치고 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-companion",
+    "text": "Grandpa Park lives alone in a small house. Every evening, a gray cat sits beside him while he reads the newspaper. The cat is not only a pet but also his best ____.",
+    "ko": "박 할아버지는 작은 집에서 혼자 사신다. 매일 저녁 할아버지가 신문을 읽는 동안 회색 고양이가 곁에 앉아 있다. 그 고양이는 반려동물일 뿐만 아니라 할아버지의 가장 좋은 친구이자 동반자이다.",
+    "exclude": [
+      "d9-spouse",
+      "d9-peer"
+    ]
+  },
+  {
+    "word": "d10-compromise",
+    "text": "Joon wanted to play soccer, but his sister Sue wanted to read at home, and they argued for ten minutes. Their mom said that when two people want different things, they should ____ and each give up a little. So Joon played soccer for half an hour, and then Sue read her book for half an hour.",
+    "ko": "준은 축구를 하고 싶었지만 여동생 수는 집에서 책을 읽고 싶어 해서, 둘은 십 분 동안 다투었다. 엄마는 두 사람이 서로 다른 것을 원할 때는 타협해서 각자 조금씩 양보해야 한다고 말씀하셨다. 그래서 준은 삼십 분 동안 축구를 했고, 그다음에 수는 삼십 분 동안 책을 읽었다.",
+    "exclude": [
+      "d9-sacrifice",
+      "d9-adapt",
+      "d10-unite"
+    ]
+  },
+  {
+    "word": "d10-commitment",
+    "text": "Dan told his grandma that he would visit her every Sunday. He kept that ____ for five years, even on rainy days. His grandma was very proud of him.",
+    "ko": "댄은 할머니께 매주 일요일마다 찾아뵙겠다고 말씀드렸다. 그는 비 오는 날에도 그 약속을 오 년 동안 지켰다. 할머니는 그가 무척 자랑스러웠다.",
+    "exclude": [
+      "d9-sacrifice"
+    ]
+  },
+  {
+    "word": "d10-stock",
+    "text": "Jack's uncle has a small toy shop. Before the holiday, many children came, and the shop sold almost every robot. Now the shop's ____ of robots is almost empty, so Jack's uncle called the factory to send more.",
+    "ko": "잭의 삼촌은 작은 장난감 가게를 하고 있다. 명절 전에 많은 아이들이 와서 가게는 로봇을 거의 다 팔았다. 이제 가게의 로봇 재고가 거의 바닥나서, 삼촌은 공장에 전화해 더 보내 달라고 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-welfare",
+    "text": "Grandma Kim lives in a small town by the sea. The town office cares about the health and ____ of its older people, so it gives them free check-ups and a warm room to meet friends. Every winter, they drink hot tea there together.",
+    "ko": "김 할머니는 바닷가의 작은 마을에 산다. 마을 사무소는 어르신들의 건강과 복지를 살피기 때문에 무료 건강 검진과 친구들을 만날 수 있는 따뜻한 방을 마련해 준다. 겨울마다 어르신들은 그곳에서 함께 따뜻한 차를 마신다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-victim",
+    "text": "A big storm hit Dana's town last week, and many families lost their homes. The town leaders said, \"Anyone who lost a home is a ____ of the storm, and we must help each one.\" Hundreds of people brought food and blankets to the school gym.",
+    "ko": "지난주에 큰 폭풍이 다나의 마을을 덮쳐서 많은 가족이 집을 잃었다. 마을 지도자들은 \"집을 잃은 사람은 누구나 폭풍의 피해자이니, 우리가 한 사람 한 사람을 도와야 합니다.\"라고 말했다. 수백 명의 사람들이 학교 체육관으로 음식과 담요를 가져왔다.",
+    "exclude": [
+      "d10-orphan"
+    ]
+  },
+  {
+    "word": "d10-population",
+    "text": "Pine Village used to be very small. Ten years ago, only 300 people lived there, but many families have moved in since then. Now its ____ is 1,200, and a new school is being built.",
+    "ko": "소나무 마을은 예전에 아주 작았다. 십 년 전에는 삼백 명만 그곳에 살았지만, 그 뒤로 많은 가족이 이사를 왔다. 이제 그 마을의 인구는 천이백 명이고, 새 학교가 지어지고 있다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-neighbor",
+    "text": "Mina's family moved into a new apartment last week. Her mom took a basket of fruit to the woman in the next apartment and said hello. \"Anyone who lives on our floor is our ____,\" Mom said, \"so we should be kind to them.\"",
+    "ko": "미나네 가족은 지난주에 새 아파트로 이사했다. 엄마는 옆집 아주머니께 과일 바구니를 가져다 드리며 인사를 했다. 엄마는 \"우리 층에 사는 사람은 누구나 우리의 이웃이니까, 그분들께 친절하게 대해야 해.\"라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-ignore",
+    "text": "Ben saw his classmate Sam in the hallway and said hello three times. Sam kept looking at his shoes and did not answer even once. Sam seemed to ____ Ben, as if he could not hear a single word.",
+    "ko": "벤은 복도에서 같은 반 샘을 보고 세 번이나 인사했다. 샘은 계속 자기 신발만 쳐다보며 한 번도 대답하지 않았다. 샘은 벤의 말이 한마디도 들리지 않는 것처럼 벤을 무시하는 것 같았다.",
+    "exclude": [
+      "d9-neglect",
+      "d10-bear",
+      "d10-abandon"
+    ]
+  },
+  {
+    "word": "d10-donate",
+    "text": "Yuri's winter coat was too small for her this year. It was still clean and warm, and she did not need it anymore. She decided to ____ it to a children's center so that another girl could wear it.",
+    "ko": "유리의 겨울 코트는 올해 유리에게 너무 작아졌다. 코트는 아직 깨끗하고 따뜻했고, 유리는 더 이상 그것이 필요 없었다. 유리는 다른 여자아이가 입을 수 있도록 그 코트를 어린이 센터에 기부하기로 했다.",
+    "exclude": [
+      "d9-devote"
+    ]
+  },
+  {
+    "word": "d10-serious",
+    "text": "Our teacher usually tells funny jokes in class. Today, however, his voice was calm and low, and he did not smile once. We could tell that he was ____ and not joking at all.",
+    "ko": "우리 선생님은 수업 시간에 보통 재미있는 농담을 하신다. 그러나 오늘은 목소리가 차분하고 낮았고 한 번도 웃지 않으셨다. 우리는 선생님이 진지하며 전혀 농담을 하는 것이 아니라는 것을 알 수 있었다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-fund",
+    "text": "Class 5-2 wanted to buy new books for the school library. The students held a bake sale and put every coin into a special box. That money is called the book ____, and it is saved only for buying new books.",
+    "ko": "5학년 2반 학생들은 학교 도서관에 둘 새 책을 사고 싶었다. 학생들은 빵 바자회를 열고 동전을 모두 특별한 상자에 넣었다. 그 돈은 도서 기금이라고 불리며, 새 책을 사는 데에만 쓰려고 모아 둔다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-personal",
+    "text": "Jina has a small diary with a lock on it. She writes her own secrets and feelings in it every night. It is very ____, so she does not want anyone else to read it.",
+    "ko": "지나에게는 자물쇠가 달린 작은 일기장이 있다. 지나는 매일 밤 그 안에 자기만의 비밀과 감정을 적는다. 그것은 아주 개인적인 것이라서 지나는 다른 누구도 읽지 않기를 바란다.",
+    "exclude": []
+  },
+  {
+    "word": "d10-personnel",
+    "text": "Sara wants to work at a big food company someday. Her uncle explained that a company has an office that hires new workers and helps them with their jobs. That office is called the ____ department.",
+    "ko": "사라는 언젠가 큰 식품 회사에서 일하고 싶다. 삼촌은 회사에는 새 직원을 뽑고 일에 관해 도와주는 부서가 있다고 설명해 주었다. 그 부서는 인사과라고 불린다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-fundamental",
+    "text": "Yuna is learning to read English this year. Her teacher says the ABCs are the most ____ part of reading, like the bottom floor of a tall house. Every word is built from them, so Yuna practices them first.",
+    "ko": "유나는 올해 영어 읽기를 배우고 있다. 선생님은 알파벳이 높은 집의 맨 아래층처럼 읽기에서 가장 근본적인 부분이라고 말씀하신다. 모든 단어는 알파벳으로 이루어져 있어서, 유나는 알파벳부터 연습한다.",
+    "exclude": [
+      "d9-necessary"
+    ]
+  },
+  {
+    "word": "d9-modify",
+    "text": "Kevin finished his poster, but he was not happy with the title. He did not want to start over. So he decided to ____ only the title and keep everything else the same.",
+    "ko": "케빈은 포스터를 다 만들었지만 제목이 마음에 들지 않았다. 그는 처음부터 다시 하고 싶지는 않았다. 그래서 제목만 수정하고 나머지는 모두 그대로 두기로 했다.",
+    "exclude": [
+      "d9-adapt",
+      "d10-abandon"
+    ]
+  },
+  {
+    "word": "d9-instinct",
+    "text": "A baby sea turtle comes out of its egg on a beach at night. Nobody has told it where the sea is, but it walks straight toward the water. Animals know this kind of thing by ____, not by learning.",
+    "ko": "아기 바다거북이 밤에 해변에서 알을 깨고 나온다. 아무도 바다가 어디인지 알려 주지 않았지만, 거북이는 곧장 물을 향해 걸어간다. 동물은 이런 것을 배워서가 아니라 본능으로 안다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-volunteer",
+    "text": "Tom's town park was full of trash after the holiday. Nobody asked him to clean it, but he went there by himself and picked up trash for free all morning. A person who helps for free by his own choice is called a ____.",
+    "ko": "명절이 지난 뒤 톰의 동네 공원은 쓰레기로 가득했다. 아무도 톰에게 치우라고 하지 않았지만, 그는 스스로 그곳에 가서 아침 내내 무료로 쓰레기를 주웠다. 스스로 선택해서 대가 없이 돕는 사람을 자원봉사자라고 부른다.",
+    "exclude": [
+      "d9-devote"
+    ]
+  },
+  {
+    "word": "d9-conscious",
+    "text": "Leo was building a big castle with blocks in his room. He was so busy that he was not ____ of how late it had become. When his mom turned on the light, he finally saw that it was already dark outside.",
+    "ko": "레오는 자기 방에서 블록으로 커다란 성을 만들고 있었다. 레오는 너무 바빠서 시간이 얼마나 늦었는지 의식하지 못했다. 엄마가 불을 켜 주었을 때에야 그는 밖이 이미 어두워졌다는 것을 알았다.",
+    "exclude": [
+      "d9-ashamed"
+    ]
+  },
+  {
+    "word": "d9-tempt",
+    "text": "Sora is trying not to eat sweets before dinner. But the sweet smell of warm chocolate cookies from the kitchen can ____ her to take just one. She wants to say no, but it is very hard.",
+    "ko": "소라는 저녁 식사 전에는 단것을 먹지 않으려고 노력하고 있다. 하지만 부엌에서 풍겨 오는 따뜻한 초콜릿 쿠키의 달콤한 냄새는 소라가 딱 하나만 집어 들도록 유혹할 수 있다. 소라는 거절하고 싶지만 그것이 아주 어렵다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-humble",
+    "text": "Min won first prize in the school drawing contest. Some winners brag and say they are the best, but Min is different. He smiles quietly, says many friends helped him, and stays very ____.",
+    "ko": "민은 학교 그림 대회에서 1등상을 받았다. 어떤 우승자들은 자랑하며 자기가 최고라고 말하지만, 민은 달랐다. 민은 조용히 웃으며 많은 친구가 도와주었다고 말하고, 아주 겸손한 모습을 잃지 않는다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-ashamed",
+    "text": "Luke broke his friend Ted's toy robot by accident, but he did not tell anyone. That night, he felt so ____ of what he had done that his cheeks turned red. The next morning, he told Ted the truth and said sorry.",
+    "ko": "루크는 실수로 친구 테드의 장난감 로봇을 망가뜨렸지만 아무에게도 말하지 않았다. 그날 밤 루크는 자신이 한 일이 너무 부끄러워서 뺨이 빨개졌다. 다음 날 아침, 루크는 테드에게 사실대로 말하고 사과했다.",
+    "exclude": [
+      "d9-conscious"
+    ]
+  },
+  {
+    "word": "d9-prejudice",
+    "text": "Noah believed that kids who wear glasses could not play sports, even though he had never met one. Then he watched Tim, who wears glasses, score three goals in one game. Noah felt sorry for his unfair ____ and said hello to Tim.",
+    "ko": "노아는 안경을 쓴 아이들은 운동을 못한다고 믿었지만, 그런 아이를 만나 본 적은 한 번도 없었다. 그러던 어느 날 노아는 안경을 쓴 팀이 한 경기에서 세 골을 넣는 것을 보았다. 노아는 자신의 불공평한 편견이 미안해서 팀에게 인사를 건넸다.",
+    "exclude": [
+      "d10-perspective"
+    ]
+  },
+  {
+    "word": "d9-order",
+    "text": "Hana and her mom went to a small café on Saturday. They looked at the menu and picked two strawberry cakes. Mom told the waiter, \"We would like to ____ these two cakes, please.\"",
+    "ko": "하나와 엄마는 토요일에 작은 카페에 갔다. 두 사람은 메뉴를 보고 딸기 케이크 두 개를 골랐다. 엄마는 종업원에게 \"이 케이크 두 개를 주문하고 싶어요.\"라고 말했다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-devote",
+    "text": "Miss Oh loves music more than anything else. After work every day, she teaches piano to children for three hours. She wants to ____ all of her free time and effort to one goal: helping kids enjoy music.",
+    "ko": "오 선생님은 무엇보다 음악을 사랑한다. 매일 퇴근 후에 세 시간 동안 아이들에게 피아노를 가르친다. 선생님은 자신의 여가 시간과 노력을 모두 한 가지 목표, 즉 아이들이 음악을 즐기도록 돕는 일에 바치고 싶어 한다.",
+    "exclude": [
+      "d10-donate",
+      "d9-sacrifice",
+      "d9-volunteer"
+    ]
+  },
+  {
+    "word": "d9-admit",
+    "text": "Sally was playing ball in the living room when Mom's flower pot fell and broke. When Mom came in, Sally said, \"It was not me!\" But Mom saw the ball under the table, so Sally had to ____ that she did it.",
+    "ko": "샐리가 거실에서 공놀이를 하다가 엄마가 아끼는 화분이 떨어져 깨졌다. 엄마가 들어오자 샐리는 \"제가 안 그랬어요!\"라고 말했다. 하지만 엄마가 탁자 밑에 있는 공을 보았기 때문에, 샐리는 자기가 그랬다고 인정해야 했다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-gender",
+    "text": "Sumi joined a new swimming class this summer. The paper she filled out asked for her name, her age, and her ____. In the last box, she wrote \"girl.\"",
+    "ko": "수미는 이번 여름에 새 수영 교실에 등록했다. 수미가 작성한 서류에는 이름, 나이, 그리고 성별을 적으라고 되어 있었다. 마지막 칸에 수미는 \"여자\"라고 썼다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-permit",
+    "text": "Dami's mom has one rule: Dami can go out only when Mom says yes. On Saturday, Dami asked, \"Mom, will you ____ me to go to Jisu's birthday party?\" Mom smiled and said, \"Yes, you may go, but be home by six.\"",
+    "ko": "다미의 엄마에게는 한 가지 규칙이 있다. 엄마가 좋다고 할 때만 다미가 밖에 나갈 수 있다는 것이다. 토요일에 다미가 물었다. \"엄마, 제가 지수의 생일 파티에 가는 것을 허락해 주실래요?\" 엄마는 웃으며 말했다. \"그래, 가도 돼. 하지만 여섯 시까지는 집에 오렴.\"",
+    "exclude": []
+  },
+  {
+    "word": "d9-spouse",
+    "text": "On Sunday, Yuri visited her grandparents, who have been married for fifty years. Grandpa is Grandma's husband, and Grandma is Grandpa's wife. A husband or a wife is called a ____.",
+    "ko": "일요일에 유리는 결혼한 지 오십 년이 된 조부모님을 찾아뵈었다. 할아버지는 할머니의 남편이고, 할머니는 할아버지의 아내이다. 남편이나 아내를 배우자라고 부른다.",
+    "exclude": [
+      "d10-companion"
+    ]
+  },
+  {
+    "word": "d9-ultimate",
+    "text": "Jin plays soccer after school every day. His first goal is to make the school team, and his next goal is to join the city team. His ____ goal, the one at the very end of the road, is to play for the national team.",
+    "ko": "진은 매일 방과 후에 축구를 한다. 그의 첫 번째 목표는 학교 팀에 들어가는 것이고, 그다음 목표는 시 대표팀에 들어가는 것이다. 길의 맨 끝에 있는 그의 궁극적인 목표는 국가 대표팀에서 뛰는 것이다.",
+    "exclude": [
+      "d9-extraordinary"
+    ]
+  },
+  {
+    "word": "d9-cheat",
+    "text": "Our teacher gave the class a spelling test on Friday. One boy looked at his classmate's paper to copy the answers. The teacher said, \"Please do not ____ on a test; do your own work.\"",
+    "ko": "우리 선생님은 금요일에 반 아이들에게 철자 시험을 보게 하셨다. 한 남자아이가 답을 베끼려고 같은 반 친구의 시험지를 쳐다보았다. 선생님은 \"시험에서 부정행위를 하지 마세요. 스스로 푸세요.\"라고 말씀하셨다.",
+    "exclude": [
+      "d9-lie"
+    ]
+  },
+  {
+    "word": "d9-extraordinary",
+    "text": "Grandma Oh bakes apple pies for the whole town. Most pies taste about the same, but hers are so delicious that people travel far to eat them. Her pies are truly ____, because nothing else tastes like them.",
+    "ko": "오 할머니는 온 동네를 위해 사과 파이를 구우신다. 대부분의 파이는 맛이 비슷하지만, 할머니의 파이는 너무 맛있어서 사람들이 멀리서도 먹으러 온다. 할머니의 파이는 정말 특별하다. 그런 맛이 나는 것은 달리 없기 때문이다.",
+    "exclude": [
+      "d9-ultimate",
+      "d9-generous"
+    ]
+  },
+  {
+    "word": "d9-ethnic",
+    "text": "Our school held a culture day on Friday. Students from Korea, Vietnam, and Mexico came in their traditional clothes. Each ____ group shared its own songs, food, and dances with the class.",
+    "ko": "우리 학교는 금요일에 문화의 날 행사를 열었다. 한국, 베트남, 멕시코에서 온 학생들이 전통 의상을 입고 왔다. 각 민족 집단은 자신들의 노래와 음식, 춤을 반 친구들과 나누었다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-ethical",
+    "text": "Sora's aunt runs a small clothing shop. She only buys from factories that pay their workers fairly and keep the river clean. That is why people call her business ____, since it always follows good rules about right and wrong.",
+    "ko": "소라의 이모는 작은 옷 가게를 운영한다. 이모는 노동자에게 임금을 공정하게 주고 강을 깨끗하게 지키는 공장에서만 옷을 사 온다. 그래서 사람들은 이모의 가게를 윤리적이라고 부른다. 옳고 그름에 관한 좋은 규칙을 언제나 지키기 때문이다.",
+    "exclude": [
+      "d9-moral",
+      "d9-just",
+      "d9-generous"
+    ]
+  },
+  {
+    "word": "d9-pause",
+    "text": "Sam was riding his bike to school on a sunny morning. When he came to the corner, the light was red, so he had to ____ for a short moment. Soon the light turned green, and he started riding again.",
+    "ko": "샘은 화창한 아침에 자전거를 타고 학교에 가고 있었다. 모퉁이에 이르렀을 때 신호등이 빨간색이어서 그는 잠시 멈춰 서야 했다. 곧 신호등이 초록색으로 바뀌었고, 그는 다시 자전거를 타기 시작했다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-incentive",
+    "text": "Min's room was always messy. His mother said that he could play games for one extra hour if he cleaned it every day. That extra hour was a strong ____, and soon his room was always clean.",
+    "ko": "민의 방은 늘 어지러웠다. 엄마는 매일 방을 치우면 한 시간 더 게임을 해도 된다고 말씀하셨다. 그 추가된 한 시간은 강한 동기가 되었고, 곧 민의 방은 늘 깨끗해졌다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-sacrifice",
+    "text": "Hye-won's family did not have enough money for her school trip. Her father sold his favorite guitar to pay for it. He gave up something he loved so that she could go, and that was a great ____.",
+    "ko": "혜원이네 가족은 혜원이의 수학여행 경비를 낼 돈이 부족했다. 아버지는 경비를 마련하려고 가장 아끼던 기타를 팔았다. 아버지는 혜원이가 갈 수 있도록 자신이 사랑하던 것을 포기하셨고, 그것은 커다란 희생이었다.",
+    "exclude": [
+      "d10-commitment",
+      "d10-compromise",
+      "d9-devote"
+    ]
+  },
+  {
+    "word": "d9-generous",
+    "text": "Uncle Yoon has a small fruit shop near our school. He often gives free apples to hungry children, even though he does not have much money himself. Everyone says he is the most ____ man in town because he gives away so much.",
+    "ko": "윤 아저씨는 우리 학교 근처에서 작은 과일 가게를 하신다. 아저씨는 돈이 많지 않으면서도 배고픈 아이들에게 사과를 공짜로 자주 주신다. 모두가 아저씨를 마을에서 가장 후한 분이라고 말한다. 아낌없이 나누어 주시기 때문이다.",
+    "exclude": [
+      "d9-extraordinary",
+      "d9-moral",
+      "d9-ethical"
+    ]
+  },
+  {
+    "word": "d9-appropriate",
+    "text": "Dana went to her school concert on Friday night. She wore her pajamas, but all her friends came in nice shirts and dresses. Pajamas are not ____ clothes for a concert, so she felt out of place.",
+    "ko": "다나는 금요일 밤에 학교 음악회에 갔다. 다나는 잠옷을 입고 갔지만, 친구들은 모두 멋진 셔츠와 원피스를 입고 왔다. 잠옷은 음악회에 어울리는 옷이 아니어서 다나는 어색했다.",
+    "exclude": [
+      "d9-necessary"
+    ]
+  },
+  {
+    "word": "d9-chase",
+    "text": "Our puppy Coco loves playing in the yard. Whenever a squirrel shows up, she loves to ____ it around the trees. She runs and runs, but the squirrel always climbs up before she can catch it.",
+    "ko": "우리 강아지 코코는 마당에서 노는 것을 아주 좋아한다. 다람쥐가 나타날 때마다 코코는 나무 주위로 다람쥐를 쫓아다니는 것을 좋아한다. 코코는 달리고 또 달리지만, 다람쥐는 코코가 잡기 전에 늘 위로 올라가 버린다.",
+    "exclude": [
+      "d9-achieve"
+    ]
+  },
+  {
+    "word": "d9-deserve",
+    "text": "Hana practiced the piano every day for a whole year. When she won first prize at the contest, a boy asked, \"Does she really ____ it?\" Her teacher answered, \"Yes, she worked harder than anyone else.\"",
+    "ko": "하나는 일 년 내내 매일 피아노를 연습했다. 하나가 대회에서 일등상을 받자, 한 남자아이가 \"쟤가 정말 그럴 자격이 있어?\"라고 물었다. 선생님은 \"그럼, 하나는 누구보다 열심히 했단다.\"라고 대답하셨다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-pretend",
+    "text": "Jun did not feel sick at all, but he did not want to go to school. He held his stomach and groaned loudly. He wanted to ____ to be sick so that he could stay home.",
+    "ko": "준은 전혀 아프지 않았지만 학교에 가기 싫었다. 그는 배를 움켜쥐고 큰 소리로 끙끙거렸다. 준은 집에 있으려고 아픈 척하고 싶었다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-neglect",
+    "text": "Eun-ji's dentist is a kind woman who loves teaching children. She told Eun-ji, \"If you ____ your teeth and forget to brush them, they will hurt a lot.\" Eun-ji promised to brush every morning and night.",
+    "ko": "은지의 치과 의사 선생님은 아이들을 가르치기를 좋아하는 친절한 분이다. 선생님은 은지에게 \"이를 소홀히 하고 닦는 것을 잊으면 이가 많이 아플 거야.\"라고 말씀하셨다. 은지는 아침저녁으로 이를 닦겠다고 약속했다.",
+    "exclude": [
+      "d10-ignore",
+      "d10-abandon"
+    ]
+  },
+  {
+    "word": "d9-lie",
+    "text": "Ben broke his mother's flower vase while he was playing ball. He was afraid, but he told her the truth. His mother smiled and said, \"Thank you for being honest, and please never ____ to me.\"",
+    "ko": "벤은 공놀이를 하다가 엄마의 꽃병을 깼다. 벤은 겁이 났지만 사실대로 말했다. 엄마는 미소 지으며 \"솔직하게 말해 줘서 고맙구나. 그리고 엄마에게 절대 거짓말하지 마렴.\"이라고 말씀하셨다.",
+    "exclude": [
+      "d9-cheat"
+    ]
+  },
+  {
+    "word": "d9-just",
+    "text": "In a school play, Jisu acted as a village judge. She listened to both sides and treated rich people and poor people in exactly the same way. The villagers in the play called her a ____ judge.",
+    "ko": "학교 연극에서 지수는 마을 재판관 역을 맡았다. 지수는 양쪽의 말을 모두 듣고 부자와 가난한 사람을 똑같이 대했다. 연극 속 마을 사람들은 지수를 공정한 재판관이라고 불렀다.",
+    "exclude": [
+      "d9-moral",
+      "d9-ethical"
+    ]
+  },
+  {
+    "word": "d9-moral",
+    "text": "Our teacher read us the story of the tortoise and the hare. The slow tortoise won the race because he never gave up. The lesson of a story, such as \"Never give up,\" is called its ____.",
+    "ko": "선생님은 우리에게 거북이와 토끼 이야기를 읽어 주셨다. 느린 거북이는 포기하지 않았기 때문에 경주에서 이겼다. \"절대 포기하지 마라\" 같은 이야기의 가르침을 그 이야기의 교훈이라고 한다.",
+    "exclude": [
+      "d9-ethical",
+      "d9-generous",
+      "d9-just"
+    ]
+  },
+  {
+    "word": "d9-peer",
+    "text": "Leo is twelve years old and loves to read. Today he is reading with Mia, who is also twelve. In English, a person of your own age, like Mia, is called your ____.",
+    "ko": "리오는 열두 살이고 책 읽기를 좋아한다. 오늘 리오는 역시 열두 살인 미아와 함께 책을 읽고 있다. 영어에서는 미아처럼 자신과 같은 나이의 사람을 또래라고 부른다.",
+    "exclude": [
+      "d10-companion"
+    ]
+  },
+  {
+    "word": "d9-achieve",
+    "text": "Sora could not swim at all last summer. She practiced in the pool three times a week and never gave up. This summer she was finally able to ____ her dream of swimming across the whole pool.",
+    "ko": "소라는 지난여름에 수영을 전혀 못했다. 소라는 일주일에 세 번 수영장에서 연습했고 포기하지 않았다. 이번 여름에 소라는 마침내 수영장 전체를 가로질러 헤엄치겠다는 꿈을 이룰 수 있었다.",
+    "exclude": [
+      "d9-chase"
+    ]
+  },
+  {
+    "word": "d9-path",
+    "text": "Nari and her dad went hiking in the forest to see the colorful leaves. They followed a narrow ____ between the tall trees, where many hikers had walked before. At the end of it, they found a small, quiet lake.",
+    "ko": "나리와 아빠는 단풍을 보러 숲으로 하이킹을 갔다. 두 사람은 많은 등산객이 이미 걸어 다닌, 키 큰 나무 사이의 좁은 길을 따라갔다. 그 길 끝에서 작고 조용한 호수를 발견했다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-necessary",
+    "text": "Jiho is packing his bag for a camping trip. His mother says that a flashlight is ____, so he must bring one. The camp is very dark at night, so Jiho puts it in his bag first.",
+    "ko": "지호는 캠핑 여행을 위해 가방을 싸고 있다. 엄마는 손전등이 꼭 필요하니 반드시 가져가야 한다고 말씀하셨다. 캠프는 밤에 아주 어두워서 지호는 손전등을 가방에 제일 먼저 넣었다.",
+    "exclude": [
+      "d9-fundamental",
+      "d9-appropriate"
+    ]
+  },
+  {
+    "word": "d9-selfish",
+    "text": "Dan has a big bag of candy at the park. His friends ask for a piece, but he eats it all alone and never shares. They think he is ____, because he only cares about his own wishes.",
+    "ko": "댄은 공원에서 커다란 사탕 한 봉지를 가지고 있다. 친구들이 사탕을 하나 달라고 하지만, 댄은 혼자 다 먹고 절대 나누어 주지 않는다. 친구들은 댄이 자기 마음만 생각하기 때문에 이기적이라고 생각한다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-penalty",
+    "text": "Our class has a rule that says no phones during lessons. Anyone who breaks it gets a ____, such as cleaning the classroom after school. Last Friday, Minsu forgot the rule, so he stayed and swept the floor.",
+    "ko": "우리 반에는 수업 시간에 휴대전화를 쓰지 않는다는 규칙이 있다. 규칙을 어기면 방과 후에 교실을 청소하는 것 같은 벌칙을 받는다. 지난 금요일에 민수는 규칙을 잊어버려서 남아서 바닥을 쓸었다.",
+    "exclude": []
+  },
+  {
+    "word": "d9-adopt",
+    "text": "Seoyun's family wanted to have a pet. At the animal shelter, they met a small gray kitten that had no home. They signed some papers to ____ the kitten, so that it could officially become part of their family.",
+    "ko": "서윤이네 가족은 반려동물을 키우고 싶었다. 동물 보호소에서 집이 없는 작은 회색 새끼 고양이를 만났다. 가족은 새끼 고양이를 입양하려고 서류에 서명했고, 그래서 고양이는 정식으로 가족의 일원이 될 수 있었다.",
+    "exclude": [
+      "d10-rescue"
+    ]
+  },
+  {
+    "word": "d9-adapt",
+    "text": "Yuna moved from a small town to a big city this spring. At first, everything felt strange, and she missed her old friends. After a few months, she learned to ____ to her new school, new friends, and new home.",
+    "ko": "유나는 올봄에 작은 마을에서 큰 도시로 이사했다. 처음에는 모든 것이 낯설었고 옛 친구들이 그리웠다. 몇 달이 지나자 유나는 새 학교와 새 친구들, 새 집에 적응하는 법을 배웠다.",
+    "exclude": [
+      "d10-compromise",
+      "d9-modify"
+    ]
+  }
+]

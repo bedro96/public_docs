@@ -1,0 +1,174 @@
+[
+  {
+    "no": 1,
+    "day": 10,
+    "en": "abandon",
+    "ipa": "[əbǽndən]",
+    "pos": "동",
+    "meanings": ["버리다", "유기하다"],
+    "example_en": "There are so many dogs abandoned by their owners.",
+    "example_ko": "그들의 주인에 의해 버려진 매우 많은 개들이 있다.",
+    "related": [
+      {"en": "abandonment", "ko": "유기"},
+      {"en": "desert", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.88, DAY 10 섹션 ③ 표시. abandonment 명 유기. desert는 유의어(⊖) 표시."
+  },
+  {
+    "no": 2,
+    "day": 10,
+    "en": "crash",
+    "ipa": "[kræʃ]",
+    "pos": "명/동",
+    "meanings": ["(충돌) 사고", "추락", "충돌하다", "추락하다"],
+    "example_en": "The firefighter was busy rescuing people at the crash scene.",
+    "example_ko": "그 소방관은 사고 현장에서 사람들을 구조하느라 바빴다.",
+    "related": [
+      {"en": "collision", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.88. 명 (충돌) 사고, 추락 / 동 충돌하다, 추락하다. collision은 유의어(⊖) 표시."
+  },
+  {
+    "no": 3,
+    "day": 10,
+    "en": "promote",
+    "ipa": "[prəmóut]",
+    "pos": "동",
+    "meanings": ["홍보하다", "증진시키다"],
+    "example_en": "They made a simple website to promote their bakery.",
+    "example_ko": "그들은 그들의 빵집을 홍보하기 위해 간단한 웹사이트를 만들었다.",
+    "related": [
+      {"en": "promotion", "ko": "홍보, 승진"},
+      {"en": "promotional", "ko": "홍보의"},
+      {"en": "advertise", "ko": ""},
+      {"en": "encourage", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.88. promotion 명 홍보, 승진, promotional 형 홍보의. 유의어(⊖) 'advertise, encourage'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 4,
+    "day": 10,
+    "en": "decade",
+    "ipa": "[dékeid]",
+    "pos": "명",
+    "meanings": ["10년", "10년간"],
+    "example_en": "In the last five decades, an average of one piece of space junk has fallen to the Earth each day.",
+    "example_ko": "지난 50년 동안, 매일 평균 한 조각의 우주 쓰레기가 지구로 떨어졌다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.88. 혼동어 표시(오른쪽 쪽 detect와 괄호로 묶인 'VS'). TIPS decade와 관련된 표현들: for decades 수십 년간 / in the next decade 향후 십 년간."
+  },
+  {
+    "no": 5,
+    "day": 10,
+    "en": "establish",
+    "ipa": "[istǽbliʃ]",
+    "pos": "동",
+    "meanings": ["설립하다", "수립하다", "제정하다"],
+    "example_en": "A scholarship fund was established to support young athletes.",
+    "example_ko": "장학 기금은 어린 운동선수들을 지원하기 위해 설립되었다.",
+    "related": [
+      {"en": "establishment", "ko": "설립, 기관"},
+      {"en": "found", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.88. establishment 명 설립, 기관. found는 유의어(⊖) 표시."
+  },
+  {
+    "no": 6,
+    "day": 10,
+    "en": "burden",
+    "ipa": "[bə́:rdn]",
+    "pos": "명/동",
+    "meanings": ["부담", "짐", "부담을 지우다"],
+    "example_en": "I'd love to support a child, but the cost is a bit of a burden to me.",
+    "example_ko": "나는 한 아이를 후원하고 싶지만, 그 비용은 나에게 약간의 부담이다.",
+    "related": [
+      {"en": "burdensome", "ko": "부담스러운"},
+      {"en": "load", "ko": ""},
+      {"en": "trouble", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "medium",
+    "note": "p.89 오른쪽 쪽 첫 표제어. 이 쪽은 초점이 약간 흐림. 발음기호의 모음(ə́)이 흐려 [concern]의 같은 기호와 비교해 읽음. 뜻·예문·철자는 선명. 명 부담, 짐 / 동 부담을 지우다. burdensome 형 부담스러운. 유의어(⊖) 'load, trouble'은 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 7,
+    "day": 10,
+    "en": "assist",
+    "ipa": "[əsíst]",
+    "pos": "동",
+    "meanings": ["돕다", "거들다", "원조하다"],
+    "example_en": "Pets & People is an organization that assists pets in danger.",
+    "example_ko": "Pets & People은 위험에 처한 반려동물을 돕는 단체이다.",
+    "related": [
+      {"en": "assistant", "ko": "조수"},
+      {"en": "assistance", "ko": "원조"},
+      {"en": "help", "ko": ""},
+      {"en": "aid", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.89. assistant 명 조수, assistance 명 원조. 유의어(⊖) 'help, aid'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 8,
+    "day": 10,
+    "en": "resolve",
+    "ipa": "[rizá:lv]",
+    "pos": "동",
+    "meanings": ["해결하다", "결심하다", "분해하다"],
+    "example_en": "I would be grateful if you could resolve the matter quickly.",
+    "example_ko": "나는 당신이 그 문제를 빨리 해결해 주면 고마울 거예요.",
+    "related": [
+      {"en": "resolution", "ko": "결의안"},
+      {"en": "solve", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.89. resolution 명 결의안. solve는 유의어(⊖) 표시. TIPS resolve와 관련된 표현들: resolve conflict 갈등을 해결하다 / resolve doubts 의문을 해소하다. 쪽 오른쪽에 'PROBLEM' 바위를 미는 캐릭터 그림."
+  },
+  {
+    "no": 9,
+    "day": 10,
+    "en": "detect",
+    "ipa": "[ditékt]",
+    "pos": "동",
+    "meanings": ["탐지하다", "발견하다"],
+    "example_en": "Many dogs are trained to sniff and detect explosive materials in passengers' luggage.",
+    "example_ko": "많은 개들이 냄새를 맡아 승객들의 짐에서 폭발물을 탐지하도록 훈련된다.",
+    "related": [
+      {"en": "detection", "ko": "발견, 탐지"},
+      {"en": "detective", "ko": "형사"},
+      {"en": "discover", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.89. 혼동어 표시(왼쪽 쪽 decade와 괄호로 묶인 'VS'). detection 명 발견, 탐지, detective 명 형사. discover는 유의어(⊖) 표시."
+  },
+  {
+    "no": 10,
+    "day": 10,
+    "en": "defeat",
+    "ipa": "[difí:t]",
+    "pos": "동/명",
+    "meanings": ["패배시키다", "물리치다", "패배"],
+    "example_en": "Using advanced weapons, the army defeated the enemy.",
+    "example_ko": "강화된 무기를 사용하여, 군대는 적군을 패배시켰다.",
+    "related": [
+      {"en": "defeated", "ko": "패배한"},
+      {"en": "beat", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 002.jpeg",
+    "confidence": "high",
+    "note": "p.89. 동 패배시키다, 물리치다 / 명 패배. defeated 형 패배한. beat는 유의어(⊖) 표시. 쪽 아래 'REVIEW TEST p. 281', 'DAY 10 89'."
+  }
+]

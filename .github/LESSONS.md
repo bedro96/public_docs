@@ -777,3 +777,8 @@ Full story: databricks-vs-fabric/STATUS.md.
 ## 2026-12-20 — [SUCCESS PATTERN] Switching the Alibaba Qwen lab docs from pip/venv to uv (`docs/alibaba_cloud_hands_on_lab/`)
 - **Pattern:** keep the pinned `labs/requirements.txt` and use the drop-in `uv venv --python 3.12 && source .venv/bin/activate && uv pip install -r labs/requirements.txt -e labs`; checked in a fresh copy (1287 passed, 1 skipped, ~5 min). Chapter text is the source: edit `chapters/*.md`, then `build/build.py` and `build/verify_doc.py` (53/53) regenerate and check the HTML.
 - **Gotcha:** command output shown in a chapter can come from a code file (`08_langmem.py` prints "pip install langmem"), so change the print and the `{{output}}` block together. The Docker image still uses pip inside the container on purpose (tested pinned artifact); `related/langchain_langgraph/` was left as is.
+
+## 2026-12-26 — [SUCCESS PATTERN + LIMIT] Fourth quiz set (`day9_10`) via the skill, fleet mode
+- **Result:** photos were upright (no `--rotate`), 4 OCR + 3 cloze + 2 strict reviewer agents ran in parallel; ~35 min to a built page. Reviewers flagged 8/40 and 16/40 (all `exclude` additions); symmetrizing `exclude` pairs added 30 more entries. Unit tests 50/50, `verify_quiz.py --quick` 342/342.
+- **Technique:** `verify_quiz.py --quick` takes ~15 min and buffers stdout; run it async with output to a log file in the session `files/` folder and poll for the `N/N checks passed` line instead of piping to `tail` in a timed command.
+- **Limit:** built page is now 636 KB (budget was 0.6 MB); a 5th set needs a size review (index card now says "약 0.6 MB"). Words flagged medium: d10-burden, d10-aggressive, d10-commitment (book prints "Adopting at child", kept as printed), d9-lie.

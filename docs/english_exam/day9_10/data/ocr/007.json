@@ -1,0 +1,161 @@
+[
+  {
+    "no": 1,
+    "day": 9,
+    "en": "pause",
+    "ipa": "[pɔ:z]",
+    "pos": "명/동",
+    "meanings": ["멈추어 서다", "잠시 멈추다", "잠깐 멈춤", "중지"],
+    "example_en": "Most people pause to reflect on their moral principles.",
+    "example_ko": "대부분의 사람들은 자신의 도덕적 원칙을 성찰하기 위해 멈추어 선다.",
+    "related": [
+      {"en": "stop", "ko": ""},
+      {"en": "break", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.78, DAY 09 (왼쪽 쪽 첫 표제어, 책에는 01). 동 멈추어 서다, 잠시 멈추다 / 명 잠깐 멈춤, 중지. 유의어(⊖) 'stop, break'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 2,
+    "day": 9,
+    "en": "incentive",
+    "ipa": "[inséntiv]",
+    "pos": "명",
+    "meanings": ["장려책", "장려금", "동기"],
+    "example_en": "Good behavior must be reinforced with incentives.",
+    "example_ko": "좋은 행동은 장려책으로 강화되어야 한다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.78, DAY 09. TIPS 돈과 관련된 단어들: budget 예산 / earnings 수입, 소득 / wage 임금."
+  },
+  {
+    "no": 3,
+    "day": 9,
+    "en": "sacrifice",
+    "ipa": "[sǽkrəfàis]",
+    "pos": "명/동",
+    "meanings": ["희생하다", "단념하다", "희생", "희생물"],
+    "example_en": "We often sacrifice happiness for money.",
+    "example_ko": "우리는 종종 돈을 위해 행복을 희생한다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.78, DAY 09. 동 희생하다, 단념하다 / 명 희생, 희생물."
+  },
+  {
+    "no": 4,
+    "day": 9,
+    "en": "generous",
+    "ipa": "[dʒénərəs]",
+    "pos": "형",
+    "meanings": ["후한", "넉넉한", "관대한"],
+    "example_en": "Please show your support by sending a generous contribution to the Flood Relief Fund.",
+    "example_ko": "홍수 구호 기금에 후한 기부금을 보냄으로써 여러분의 지지를 보여 주세요.",
+    "related": [
+      {"en": "generously", "ko": "아낌없이, 관대하게"},
+      {"en": "generosity", "ko": "너그러움"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.78, DAY 09. generously: 부 아낌없이, 관대하게 / generosity: 명 너그러움. 쪽 오른쪽 아래에 캐릭터 그림(기부 상자, '봉사자 모임')."
+  },
+  {
+    "no": 5,
+    "day": 9,
+    "en": "appropriate",
+    "ipa": "[əpróupriət]",
+    "pos": "형",
+    "meanings": ["적절한", "알맞은", "어울리는"],
+    "example_en": "Many people believe jeans are not appropriate attire for weddings.",
+    "example_ko": "많은 사람들은 청바지가 결혼식에 적절한 복장은 아니라고 생각한다.",
+    "related": [
+      {"en": "appropriately", "ko": "적절하게, 알맞게"},
+      {"en": "proper", "ko": ""},
+      {"en": "suitable", "ko": ""},
+      {"en": "inappropriate", "ko": "부적절한"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.78, DAY 09. appropriately: 부 적절하게, 알맞게 / 유의어(⊖) 'proper, suitable'는 한 줄에 쉼표로 인쇄됨 / inappropriate: 반의어(↔) 형 부적절한. 예문이 두 줄로 인쇄됨(wedding에서 줄바꿈)."
+  },
+  {
+    "no": 6,
+    "day": 9,
+    "en": "chase",
+    "ipa": "[tʃeis]",
+    "pos": "명/동",
+    "meanings": ["추격하다", "뒤쫓다", "추격", "추적"],
+    "example_en": "Police officers chased the two bank robbers for an hour.",
+    "example_ko": "경찰관들은 두 명의 은행 강도를 한 시간 동안 추격했다.",
+    "related": [
+      {"en": "pursue", "ko": ""},
+      {"en": "track", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.79, DAY 09 (오른쪽 쪽 첫 표제어, 책에는 06). 동 추격하다, 뒤쫓다 / 명 추격, 추적. 유의어(⊖) 'pursue, track'은 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 7,
+    "day": 9,
+    "en": "deserve",
+    "ipa": "[dizə́:rv]",
+    "pos": "동",
+    "meanings": ["누릴 자격이 있다", "~할 만하다"],
+    "example_en": "All life is precious and deserves a chance to live.",
+    "example_ko": "모든 생명은 소중하며 살 기회를 누릴 자격이 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.79, DAY 09."
+  },
+  {
+    "no": 8,
+    "day": 9,
+    "en": "pretend",
+    "ipa": "[priténd]",
+    "pos": "동",
+    "meanings": ["하는 척하다", "가장하다"],
+    "example_en": "She pretended to talk on the phone out of fear.",
+    "example_ko": "그녀는 무서워서 전화로 이야기하는 척했다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.79, DAY 09."
+  },
+  {
+    "no": 9,
+    "day": 9,
+    "en": "neglect",
+    "ipa": "[niglékt]",
+    "pos": "동",
+    "meanings": ["무시하다", "등한시하다", "방치하다"],
+    "example_en": "Good citizens do not neglect but help their neighbors in need.",
+    "example_ko": "선량한 시민들은 어려움에 처한 그들의 이웃을 무시하지 않고 돕는다.",
+    "related": [
+      {"en": "negligence", "ko": "부주의, 과실"},
+      {"en": "neglected", "ko": "방치된"},
+      {"en": "ignore", "ko": ""},
+      {"en": "disregard", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "high",
+    "note": "p.79, DAY 09. negligence: 명 부주의, 과실 / neglected: 형 방치된 / 유의어(⊖) 'ignore, disregard'는 한 줄에 쉼표로 인쇄됨. 예문이 두 줄로 인쇄됨(in / need). TIPS neglect와 관련된 표현들: neglect one's duties 직무를 소홀히 하다 / by neglect 되는 대로, 아무렇게나."
+  },
+  {
+    "no": 10,
+    "day": 9,
+    "en": "lie",
+    "ipa": "[lai]",
+    "pos": "명/동",
+    "meanings": ["눕다", "~에 있다", "존재하다", "거짓말하다", "거짓말"],
+    "example_en": "I lie in bed for hours without sleeping. / The secret lies in hanji's amazing physical properties. / Follow this simple policy in life — never lie.",
+    "example_ko": "나는 잠을 자지 않고 몇 시간 동안 침대에 누워 있다. / 그 비밀은 한지의 놀라운 물리적 특성에 있다. / 인생에서 이 간단한 방침을 따르라 — 절대 거짓말을 하지 마라.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 007.jpeg",
+    "confidence": "medium",
+    "note": "p.79, DAY 09, 다의어 표지. 뜻이 도표(상자)로 인쇄됨: 동 눕다 — 작은 글씨 '~에 누워있다' 아래 동 '~에 있다, 존재하다' (오른쪽 상자, 눕다 상자와 선으로 연결) / 아래 상자 동 거짓말하다, 명 거짓말. 상자 도표라 뜻 나눔은 읽은 대로 적음. 예문 3개와 각 번역은 ' / '로 이음."
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "no": 1,
+    "day": 10,
+    "en": "capture",
+    "ipa": "[kǽptʃər]",
+    "pos": "동/명",
+    "meanings": ["붙잡다", "포획하다", "생포", "구금"],
+    "example_en": "African people were captured in local wars and sold into slavery.",
+    "example_ko": "아프리카 사람들은 국지전에서 붙잡혀 노예로 팔렸다.",
+    "related": [
+      {"en": "captive", "ko": "감금된"},
+      {"en": "captivity", "ko": "포로, 속박"},
+      {"en": "catch", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.90, DAY 10 section ④. Two POS boxes: 동 붙잡다, 포획하다 / 명 생포, 구금. captive 형, captivity 명 are derivatives (⊕); catch is a synonym (⊖)."
+  },
+  {
+    "no": 2,
+    "day": 10,
+    "en": "perspective",
+    "ipa": "[pərspéktiv]",
+    "pos": "명",
+    "meanings": ["관점", "시각", "원근법"],
+    "example_en": "Look at an old problem from a new perspective.",
+    "example_ko": "새로운 관점에서 오래된 문제를 바라보아라.",
+    "related": [
+      {"en": "outlook", "ko": ""},
+      {"en": "view", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.90, DAY 10 section ④. outlook, view are synonyms (⊖). TIPS perspective와 관련된 표현들: global perspective 세계적인 관점 / from a historical perspective 역사적인 관점에서"
+  },
+  {
+    "no": 3,
+    "day": 10,
+    "en": "desperate",
+    "ipa": "[déspərət]",
+    "pos": "형",
+    "meanings": ["필사적인", "절망적인"],
+    "example_en": "Refugees from the war zone were desperate to find safe refuge.",
+    "example_ko": "전쟁 지역에서 온 난민들은 안전한 피난처를 찾기 위해 필사적이었다.",
+    "related": [
+      {"en": "desperately", "ko": "절망적으로, 몹시"},
+      {"en": "despair", "ko": "절망, 절망하다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.90, DAY 10 section ④. desperately 부 절망적으로, 몹시. despair has two POS boxes: 명 절망 / 동 절망하다."
+  },
+  {
+    "no": 4,
+    "day": 10,
+    "en": "apparent",
+    "ipa": "[əpǽrənt]",
+    "pos": "형",
+    "meanings": ["겉으로 보이는", "명백한"],
+    "example_en": "An individual's apparent calm may be a mask for anxiety.",
+    "example_ko": "개인의 겉으로 보이는 침착함은 불안감에 대한 가면일 수 있다.",
+    "related": [
+      {"en": "apparently", "ko": "명백히"},
+      {"en": "outward", "ko": ""},
+      {"en": "obvious", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.90, DAY 10 section ④. apparently 부 명백히 (derivative ⊕); outward, obvious are synonyms (⊖)."
+  },
+  {
+    "no": 5,
+    "day": 10,
+    "en": "contradict",
+    "ipa": "[kɑ̀:ntrədíkt]",
+    "pos": "동",
+    "meanings": ["모순되다", "반박하다"],
+    "example_en": "The evidence contradicted the witness's story.",
+    "example_ko": "그 증거는 증인의 이야기와 모순되었다.",
+    "related": [
+      {"en": "contradiction", "ko": "모순"},
+      {"en": "contradictory", "ko": "모순된"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.90, DAY 10 section ④. contradiction 명, contradictory 형 are derivatives (⊕)."
+  },
+  {
+    "no": 6,
+    "day": 10,
+    "en": "aggressive",
+    "ipa": "[əgrésiv]",
+    "pos": "형",
+    "meanings": ["공격적인", "적극적인"],
+    "example_en": "Violent games cause aggressive behavior in children.",
+    "example_ko": "폭력적인 게임은 아이들에게 공격적인 행동을 유발한다.",
+    "related": [
+      {"en": "aggressively", "ko": "공격적으로"},
+      {"en": "aggression", "ko": "공격, 침략"},
+      {"en": "defensive", "ko": "방어적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "medium",
+    "note": "p.91, DAY 10 section ④ (right page, slightly out of focus). The 2nd meaning's first syllable is blurred (적/척); read as 적극적인 from context. aggression's 침략 is also slightly blurred. aggressively 부, aggression 명 are derivatives (⊕); defensive 형 is an antonym (반의어 icon)."
+  },
+  {
+    "no": 7,
+    "day": 10,
+    "en": "companion",
+    "ipa": "[kəmpǽnjən]",
+    "pos": "명",
+    "meanings": ["친구", "동반자", "동행"],
+    "example_en": "Having a close companion can prevent loneliness and depression.",
+    "example_ko": "친한 친구를 갖는 것은 외로움과 우울증을 예방해 줄 수 있다.",
+    "related": [
+      {"en": "companionship", "ko": "동료애, 우정"},
+      {"en": "friend", "ko": ""},
+      {"en": "partner", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.91, DAY 10 section ④. companionship 명 is a derivative (⊕); friend, partner are synonyms (⊖)."
+  },
+  {
+    "no": 8,
+    "day": 10,
+    "en": "compromise",
+    "ipa": "[kɑ́:mprəmàiz]",
+    "pos": "동/명",
+    "meanings": ["타협하다", "화해시키다", "타협", "양보"],
+    "example_en": "The agent agreed to compromise on the group tour fee.",
+    "example_ko": "대행사는 단체 관광 요금에 타협하기로 동의했다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.91, DAY 10 section ④. Two POS boxes: 동 타협하다, 화해시키다 / 명 타협, 양보. No side-column words."
+  },
+  {
+    "no": 9,
+    "day": 10,
+    "en": "commitment",
+    "ipa": "[kəmítmənt]",
+    "pos": "명",
+    "meanings": ["약속", "헌신", "전념"],
+    "example_en": "Adopting at child is a serious commitment that must be considered carefully.",
+    "example_ko": "아이를 입양하는 것은 신중하게 고려되어야 하는 진지한 약속이다.",
+    "related": [
+      {"en": "commit", "ko": "약속하다, 떠맡다"},
+      {"en": "dedication", "ko": ""},
+      {"en": "devotion", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "medium",
+    "note": "p.91, DAY 10 section ④. The example is printed 'Adopting at child' (sic, as in the book). commit 동 약속하다, 떠맡다 is a derivative (⊕) (last syllable of 떠맡다 is tiny/blurred, read as 맡 from context); dedication, devotion are synonyms (⊖)."
+  },
+  {
+    "no": 10,
+    "day": 10,
+    "en": "stock",
+    "ipa": "[stɑk]",
+    "pos": "명",
+    "meanings": ["재고(품)", "주식", "증권"],
+    "example_en": "The electronics store has a large stock of laptop computers. / Investing in the stock market can be a risk.",
+    "example_ko": "그 전자제품 매장은 노트북의 많은 재고를 가지고 있다. / 주식 시장에 투자하는 것은 위험일 수 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 003.jpeg",
+    "confidence": "high",
+    "note": "p.91, DAY 10 section ④. 다의어 (polysemous): 명 재고(품) / 명 주식, 증권; the two example sentences belong to the two senses in that order. TIPS stock과 관련된 표현들: out of stock 재고가 없는, 품절되어 / stock price 주가. No side-column words."
+  }
+]

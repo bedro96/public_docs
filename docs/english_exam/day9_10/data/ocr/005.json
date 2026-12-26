@@ -1,0 +1,169 @@
+[
+  {
+    "no": 1,
+    "day": 9,
+    "en": "fundamental",
+    "ipa": "[fʌ̀ndəméntl]",
+    "pos": "형",
+    "meanings": ["필수적인", "근본적인"],
+    "example_en": "Honesty is fundamental for every strong relationship.",
+    "example_ko": "정직은 모든 강력한 관계에 필수적이다.",
+    "related": [
+      {"en": "fundamentally", "ko": "근본적으로"},
+      {"en": "essential", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.82, DAY 09 section ④ (circled 4), left page. fundamentally는 파생어(⊕) 부사, essential은 유의어(⊖) 표시. TIPS: fund(a) 기반 + ment 명·접 + al 형·접 → 기반을 이루는, 즉 근본적인"
+  },
+  {
+    "no": 2,
+    "day": 9,
+    "en": "modify",
+    "ipa": "[mɑ́:dəfài]",
+    "pos": "동",
+    "meanings": ["바꾸다", "수정하다", "변경하다"],
+    "example_en": "The way to modify people's behavior depends on their perception.",
+    "example_ko": "사람들의 행동을 바꾸는 방법은 그들의 인식에 달려 있다.",
+    "related": [
+      {"en": "modification", "ko": "수정"},
+      {"en": "change", "ko": ""},
+      {"en": "alter", "ko": ""},
+      {"en": "adjust", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.82, DAY 09 section ④. modification은 파생어(⊕) 명사. 유의어(⊖) 'change, alter, adjust'는 한 줄에 쉼표로 인쇄됨. 예문은 두 줄로 줄바꿈되어 인쇄됨."
+  },
+  {
+    "no": 3,
+    "day": 9,
+    "en": "instinct",
+    "ipa": "[ínstiŋkt]",
+    "pos": "명",
+    "meanings": ["본능", "직감", "직관"],
+    "example_en": "Overcoming your instinct to avoid uncomfortable things at first is essential.",
+    "example_ko": "처음에 불편한 것을 피하려는 본능을 극복하는 것이 필수적이다.",
+    "related": [
+      {"en": "instinctive", "ko": "본능적인, 직감적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.82, DAY 09 section ④. instinctive는 파생어(⊕) 형용사. 예문은 두 줄로 줄바꿈되어 인쇄됨."
+  },
+  {
+    "no": 4,
+    "day": 9,
+    "en": "volunteer",
+    "ipa": "[vɑ̀:ləntíər]",
+    "pos": "명/형/동",
+    "meanings": ["자원봉사자", "자발적인", "자원의", "자원하다"],
+    "example_en": "In 2011, Topher White visited Indonesia as a volunteer.",
+    "example_ko": "2011년에, Topher White는 자원봉사자로서 인도네시아를 방문했다.",
+    "related": [
+      {"en": "voluntary", "ko": "자발적인"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.82, DAY 09 section ④. 품사별 뜻: 명 자원봉사자 / 형 자발적인, 자원의 / 동 자원하다. voluntary는 파생어(⊕) 형용사. 이 쪽은 휘어져 글줄이 기울어 있음."
+  },
+  {
+    "no": 5,
+    "day": 9,
+    "en": "conscious",
+    "ipa": "[kɑ́:nʃəs]",
+    "pos": "형",
+    "meanings": ["의식하는", "깨닫고 있는", "지각이 있는"],
+    "example_en": "People taking medication need to be conscious of the risks.",
+    "example_ko": "약을 복용하는 사람들은 그 위험성에 대해 의식할 필요가 있다.",
+    "related": [
+      {"en": "consciousness", "ko": "의식, 자각"},
+      {"en": "aware", "ko": ""},
+      {"en": "unconscious", "ko": "무의식적인, 의식을 잃은"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.82, DAY 09 section ④. consciousness는 파생어(⊕) 명사, aware는 유의어(⊖), unconscious는 반의어 표시(⊟) 형용사. 쪽 오른쪽 아래에 캐릭터 그림. 손가락이 쪽 아래를 가렸으나 글자는 가리지 않음."
+  },
+  {
+    "no": 6,
+    "day": 9,
+    "en": "tempt",
+    "ipa": "[tempt]",
+    "pos": "동",
+    "meanings": ["유혹하다", "부추기다"],
+    "example_en": "People can be tempted by the visual appearance of food.",
+    "example_ko": "사람들은 음식의 시각적인 모습에 유혹될 수 있다.",
+    "related": [
+      {"en": "temptation", "ko": "유혹"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.83, DAY 09 section ④, right page. temptation은 파생어(⊕) 명사."
+  },
+  {
+    "no": 7,
+    "day": 9,
+    "en": "humble",
+    "ipa": "[hʌ́mbl]",
+    "pos": "형",
+    "meanings": ["겸손한", "소박한"],
+    "example_en": "Remain humble and open-minded.",
+    "example_ko": "겸손하고 열린 마음을 유지해라.",
+    "related": [
+      {"en": "modest", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.83, DAY 09 section ④. modest는 유의어(⊖) 표시. TIPS humble과 관련된 표현들: in a humble way 겸허하게 / humble request 겸손한 요구"
+  },
+  {
+    "no": 8,
+    "day": 9,
+    "en": "ashamed",
+    "ipa": "[əʃéimd]",
+    "pos": "형",
+    "meanings": ["부끄러운", "창피한"],
+    "example_en": "The politician was deeply ashamed of his past actions.",
+    "example_ko": "그 정치인은 그의 과거 행동이 매우 부끄러웠다.",
+    "related": [
+      {"en": "shame", "ko": "수치심, 창피하게 하다"},
+      {"en": "shameful", "ko": "수치스러운, 창피한"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.83, DAY 09 section ④. shame: 명 수치심 / 동 창피하게 하다 (파생어 ⊕). shameful: 형 수치스러운, 창피한 (굵은 글씨, 같은 줄)."
+  },
+  {
+    "no": 9,
+    "day": 9,
+    "en": "prejudice",
+    "ipa": "[prédʒudis]",
+    "pos": "명",
+    "meanings": ["편견", "선입관"],
+    "example_en": "I try very hard to overcome my prejudice.",
+    "example_ko": "나는 나의 편견을 극복하기 위해 매우 열심히 노력한다.",
+    "related": [
+      {"en": "bias", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.83, DAY 09 section ④. bias는 유의어(⊖) 표시."
+  },
+  {
+    "no": 10,
+    "day": 9,
+    "en": "order",
+    "ipa": "[ɔ́:rdər]",
+    "pos": "동/명",
+    "meanings": ["주문하다", "명령하다", "순서", "질서"],
+    "example_en": "I'd like to order some T-shirts for my club. / He ordered his bodyguards to stay behind. / Put the words in the correct order. / Responsible citizens keep order.",
+    "example_ko": "저는 저희 동아리를 위해 몇몇 티셔츠를 주문하고 싶습니다. / 그는 그의 경호원들에게 뒤에 남아 있으라고 명령했다. / 단어를 올바른 순서로 놓으세요. / 책임감 있는 시민들은 질서를 지킨다.",
+    "related": [
+      {"en": "orderly", "ko": "정돈된, 질서 있는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 005.jpeg",
+    "confidence": "high",
+    "note": "p.83, DAY 09 section ④. 다의어 표지. 뜻 계통도: 동 주문하다 → (어떻게 하라고 주문하다) 동 명령하다 / 명 순서 → (사물의 순서나 차례) 명 질서. 예문 4개(주문하다, 명령하다, 순서, 질서 순). orderly는 파생어(⊕) 형용사."
+  }
+]

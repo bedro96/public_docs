@@ -1,0 +1,163 @@
+[
+  {
+    "no": 1,
+    "day": 10,
+    "en": "half",
+    "ipa": "[hæf]",
+    "pos": "명",
+    "meanings": ["절반", "반"],
+    "example_en": "More than half of Americans are overweight.",
+    "example_ko": "미국인의 절반 이상은 과체중이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "DAY 10 시작 쪽(왼쪽 쪽, 문제와 해결책, 섹션 ② 표시). 쪽 번호는 사진에서 잘려 보이지 않음. 왼쪽 가장자리에 손가락이 있으나 단어는 가려지지 않음."
+  },
+  {
+    "no": 2,
+    "day": 10,
+    "en": "concern",
+    "ipa": "[kənsə́:rn]",
+    "pos": "명/동",
+    "meanings": ["걱정", "관심", "중요성", "관계가 있다", "걱정시키다"],
+    "example_en": "Some residents express concern that tourists may cause traffic congestion.",
+    "example_ko": "일부 주민들은 관광객들이 교통 혼잡을 일으킬 수 있다고 걱정을 표현한다.",
+    "related": [
+      {"en": "concerned", "ko": "우려하는"},
+      {"en": "concerning", "ko": "~에 관하여"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "명 걱정, 관심, 중요성 / 동 관계가 있다, 걱정시키다. concerned 형 우려하는, concerning 전 ~에 관하여. TIPS concern과 관련된 표현들: be concerned with ~에 관심이 있다 / be concerned about ~에 대해 걱정하다. 쪽 오른쪽 아래에 교통 체증 그림."
+  },
+  {
+    "no": 3,
+    "day": 10,
+    "en": "rescue",
+    "ipa": "[réskju:]",
+    "pos": "명/동",
+    "meanings": ["구조", "구출", "구하다", "구조하다"],
+    "example_en": "The first rescue worker was sent down to the miners.",
+    "example_ko": "첫 번째 구조 대원이 광부들에게 내려보내졌다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "명 구조, 구출 / 동 구하다, 구조하다."
+  },
+  {
+    "no": 4,
+    "day": 10,
+    "en": "critic",
+    "ipa": "[krítik]",
+    "pos": "명",
+    "meanings": ["비평가", "평론가"],
+    "example_en": "The critics are unaware of the real nature of social science.",
+    "example_ko": "그 비평가들은 사회과학의 본질을 알지 못한다.",
+    "related": [
+      {"en": "critical", "ko": "비판적인"},
+      {"en": "criticize", "ko": "비판하다, 비난하다"},
+      {"en": "reviewer", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "critical 형 비판적인, criticize 동 비판하다, 비난하다. reviewer는 유의어(⊖) 표시."
+  },
+  {
+    "no": 5,
+    "day": 10,
+    "en": "charity",
+    "ipa": "[tʃǽrəti]",
+    "pos": "명",
+    "meanings": ["자선", "자선 단체"],
+    "example_en": "Many students participated in the event for charity.",
+    "example_ko": "많은 학생들이 자선 행사에 참여했다.",
+    "related": [
+      {"en": "charitable", "ko": "자선을 베푸는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "charitable 형 자선을 베푸는. 왼쪽 아래에 손가락이 있으나 단어는 가려지지 않음."
+  },
+  {
+    "no": 6,
+    "day": 10,
+    "en": "rage",
+    "ipa": "[reidʒ]",
+    "pos": "명/동",
+    "meanings": ["분노", "격노", "맹렬", "분노하다", "격노하다"],
+    "example_en": "The rage of the protestors made the city officials nervous.",
+    "example_ko": "시위자들의 분노는 시 공무원을 불안하게 만들었다.",
+    "related": [
+      {"en": "fury", "ko": ""},
+      {"en": "anger", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "오른쪽 쪽 첫 표제어. 명 분노, 격노, 맹렬 / 동 분노하다, 격노하다. 유의어(⊖) 'fury, anger'는 한 줄에 쉼표로 인쇄됨."
+  },
+  {
+    "no": 7,
+    "day": 10,
+    "en": "afford",
+    "ipa": "[əfɔ́:rd]",
+    "pos": "동",
+    "meanings": ["여유가 있다", "할 수 있다"],
+    "example_en": "She could not afford to pay the hospital expenses.",
+    "example_ko": "그녀는 병원 비용을 지불할 여유가 없었다.",
+    "related": [
+      {"en": "affordable", "ko": "감당할 수 있는"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "affordable 형 감당할 수 있는."
+  },
+  {
+    "no": 8,
+    "day": 10,
+    "en": "unite",
+    "ipa": "[ju:náit]",
+    "pos": "동",
+    "meanings": ["단결하다", "연합하다"],
+    "example_en": "Students across the country united to demand lower tuition fees.",
+    "example_ko": "전국의 학생들은 더 낮은 등록금을 요구하기 위해 단결했다.",
+    "related": [
+      {"en": "united", "ko": "연합된"},
+      {"en": "unity", "ko": "통합, 통일"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "united 형 연합된, unity 명 통합, 통일."
+  },
+  {
+    "no": 9,
+    "day": 10,
+    "en": "orphan",
+    "ipa": "[ɔ́:rfən]",
+    "pos": "명/동",
+    "meanings": ["고아", "고아로 만들다"],
+    "example_en": "He was an orphan, and not knowing where to turn for money, he came up with a bright idea.",
+    "example_ko": "그는 고아였고, 돈을 어디서 구해야 할지 몰랐는데, 그는 좋은 생각을 떠올렸다.",
+    "related": [
+      {"en": "orphanage", "ko": "고아원"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "명 고아 / 동 고아로 만들다. orphanage 명 고아원."
+  },
+  {
+    "no": 10,
+    "day": 10,
+    "en": "bear",
+    "ipa": "[bɛər]",
+    "pos": "동",
+    "meanings": ["견디다", "참다", "낳다", "출산하다", "지탱하다"],
+    "example_en": "The strain is hard to bear. / Charlie was born at an animal shelter. / The shelf bears the weight of many large books.",
+    "example_ko": "그 긴장감은 견디기 힘들다. / Charlie는 동물 보호소에서 태어났다. / 그 선반은 많은 큰 책들의 무게를 지탱한다.",
+    "related": [
+      {"en": "bearable", "ko": "견딜만한"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-11 001.jpeg",
+    "confidence": "high",
+    "note": "다의어 표시. 동 견디다, 참다 / (산고를 견디다) 동 낳다, 출산하다 / 동 지탱하다. 세 예문은 순서대로 견디다 / 낳다(born) / 지탱하다에 해당. bearable 형 견딜만한. 쪽 아래 오른쪽에 'REVIEW TEST p. 280'."
+  }
+]

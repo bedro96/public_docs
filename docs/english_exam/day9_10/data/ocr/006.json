@@ -1,0 +1,168 @@
+[
+  {
+    "no": 1,
+    "day": 9,
+    "en": "devote",
+    "ipa": "[divóut]",
+    "pos": "동",
+    "meanings": ["(시간, 노력 등을) 바치다", "헌신하다"],
+    "example_en": "She devoted much of her time to assisting orphans from France and Belgium.",
+    "example_ko": "그녀는 프랑스와 벨기에 출신의 고아들을 돕는 데 그녀의 많은 시간을 바쳤다.",
+    "related": [
+      {"en": "devotion", "ko": "헌신, 몰두"},
+      {"en": "commit", "ko": ""},
+      {"en": "dedicate", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.80, DAY 09 section ③ (circled 3), left page. devotion은 파생어(⊕) 명사. 유의어(⊖) 'commit, dedicate'는 한 줄에 쉼표로 인쇄됨. TIPS: 'be devoted to'의 형태로 쓰일 경우 '~에 전념(헌신)하다'라는 의미를 나타내요. 첫 뜻의 쉼표는 괄호 안 '(시간, 노력 등을)'의 일부."
+  },
+  {
+    "no": 2,
+    "day": 9,
+    "en": "admit",
+    "ipa": "[ædmít]",
+    "pos": "동",
+    "meanings": ["인정하다", "(입학을) 허락하다"],
+    "example_en": "Brian admits that he was too sensitive.",
+    "example_ko": "Brian은 그가 너무 예민했다고 인정한다.",
+    "related": [
+      {"en": "admission", "ko": "인정, 입장, 입학"},
+      {"en": "accept", "ko": ""},
+      {"en": "deny", "ko": "부인하다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.80, DAY 09 section ③. admission은 파생어(⊕) 명사, accept는 유의어(⊖), deny는 반의어 표시(⊟) 동사."
+  },
+  {
+    "no": 3,
+    "day": 9,
+    "en": "gender",
+    "ipa": "[dʒéndər]",
+    "pos": "명",
+    "meanings": ["성별", "성"],
+    "example_en": "Culture and gender may affect the way people perceive, interpret, and respond to conflict.",
+    "example_ko": "문화와 성별은 사람들이 갈등을 인식하고, 해석하고, 대응하는 방식에 영향을 미칠 수 있다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.80, DAY 09 section ③. 파생어·유의어 줄 없음. 예문과 번역은 두 줄로 줄바꿈되어 인쇄됨(번역 끝 '있다.'가 다음 줄)."
+  },
+  {
+    "no": 4,
+    "day": 9,
+    "en": "permit",
+    "ipa": "[pərmít] / [pɑ́:rmit]",
+    "pos": "동/명",
+    "meanings": ["허용하다", "허락하다", "허가증"],
+    "example_en": "Sitting on lawns is not permitted.",
+    "example_ko": "잔디밭에 앉는 것은 허용되지 않는다.",
+    "related": [
+      {"en": "permission", "ko": "허락, 승인"},
+      {"en": "allow", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.80, DAY 09 section ③. 발음은 품사별: 동 [pərmít] / 명 [pɑ́:rmit]. 품사별 뜻: 동 허용하다, 허락하다 / 명 허가증. permission은 파생어(⊕) 명사, allow는 유의어(⊖). 오른쪽에 잔디밭 금지 그림."
+  },
+  {
+    "no": 5,
+    "day": 9,
+    "en": "spouse",
+    "ipa": "[spaus]",
+    "pos": "명",
+    "meanings": ["배우자", "남편", "아내"],
+    "example_en": "For a happy marriage, spouses must treat each other with respect.",
+    "example_ko": "행복한 결혼 생활을 위해서, 배우자는 서로를 존중하며 대해야 한다.",
+    "related": [
+      {"en": "partner", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.80, DAY 09 section ③. partner는 유의어(⊖) 표시. 예문 글줄이 휘어져 기울어 있음(spouses는 예문에서 복수형)."
+  },
+  {
+    "no": 6,
+    "day": 9,
+    "en": "ultimate",
+    "ipa": "[ʌ́ltəmət]",
+    "pos": "형",
+    "meanings": ["궁극적인", "최후의", "최고의"],
+    "example_en": "Set your ultimate life goal as soon as possible.",
+    "example_ko": "가능한 한 빨리 당신의 궁극적인 인생 목표를 세우세요.",
+    "related": [
+      {"en": "ultimately", "ko": "궁극적으로"},
+      {"en": "final", "ko": ""},
+      {"en": "last", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.81, DAY 09 section ③, right page. ultimately는 파생어(⊕) 부사, 유의어(⊖) 'final, last'는 한 줄에 쉼표로 인쇄됨. 이 칸은 뒷장 비침이 약간 있으나 글자는 선명."
+  },
+  {
+    "no": 7,
+    "day": 9,
+    "en": "cheat",
+    "ipa": "[tʃi:t]",
+    "pos": "동/명",
+    "meanings": ["부정행위를 하다", "속이다", "속임수"],
+    "example_en": "Emma cheated on her final exams.",
+    "example_ko": "Emma는 기말고사에서 부정행위를 했다.",
+    "related": [
+      {"en": "deceive", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.81, DAY 09 section ③. 품사별 뜻: 동 부정행위를 하다, 속이다 / 명 속임수. deceive는 유의어(⊖) 표시."
+  },
+  {
+    "no": 8,
+    "day": 9,
+    "en": "extraordinary",
+    "ipa": "[ikstrɔ́:rdənèri]",
+    "pos": "형",
+    "meanings": ["특별한", "비범한"],
+    "example_en": "Heroes are selfless people who perform extraordinary acts.",
+    "example_ko": "영웅들은 특별한 행동을 하는 이타적인 사람들이다.",
+    "related": [
+      {"en": "remarkable", "ko": ""},
+      {"en": "outstanding", "ko": ""},
+      {"en": "ordinary", "ko": "평범한, 보통의"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.81, DAY 09 section ③. 유의어(⊖) 'remarkable, outstanding'은 한 줄에 쉼표로 인쇄됨. ordinary는 반의어 표시(⊟) 형용사."
+  },
+  {
+    "no": 9,
+    "day": 9,
+    "en": "ethnic",
+    "ipa": "[éθnik]",
+    "pos": "형",
+    "meanings": ["민족의", "종족의"],
+    "example_en": "The most widespread ethnic cuisines are Chinese, Italian, and Mexican.",
+    "example_ko": "가장 널리 보급된 민족 요리는 중국, 이탈리아, 멕시코식이다.",
+    "related": [],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.81, DAY 09 section ③. 혼동어 표지: ethnic VS ethical 묶음의 첫째 단어. TIPS ethnic과 관련된 표현들: ethnic group 민족 집단, 인종 집단 / multi-ethnic society 다민족 사회"
+  },
+  {
+    "no": 10,
+    "day": 9,
+    "en": "ethical",
+    "ipa": "[éθikəl]",
+    "pos": "형",
+    "meanings": ["윤리적인", "도덕적인"],
+    "example_en": "Ethical and moral systems are different for every culture.",
+    "example_ko": "윤리적, 도덕적 체계는 모든 문화마다 다르다.",
+    "related": [
+      {"en": "ethic", "ko": "윤리, 도덕"},
+      {"en": "moral", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-13 006.jpeg",
+    "confidence": "high",
+    "note": "p.81, DAY 09 section ③. 혼동어 표지: ethnic VS ethical 묶음의 둘째 단어. ethic은 파생어(⊕) 명사, moral은 유의어(⊖) 표시. 예문 첫 단어 Ethical은 대문자로 시작(문장 첫 단어)."
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "no": 1,
+    "day": 10,
+    "en": "welfare",
+    "ipa": "[wélfɛər]",
+    "pos": "명",
+    "meanings": ["복지", "안녕"],
+    "example_en": "We need to keep a balance between human pleasure and animal welfare.",
+    "example_ko": "우리는 인간의 즐거움과 동물 복지의 균형을 유지할 필요가 있다.",
+    "related": [
+      {"en": "well-being", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.84, DAY 10 section ①. well-being is a synonym (⊖). TIPS welfare와 관련된 표현들: social welfare 사회 복지 / welfare state 복지 국가"
+  },
+  {
+    "no": 2,
+    "day": 10,
+    "en": "victim",
+    "ipa": "[víktim]",
+    "pos": "명",
+    "meanings": ["피해자", "희생자"],
+    "example_en": "Your donation will help the victims of the tornado.",
+    "example_ko": "당신의 기부는 토네이도의 피해자들을 도와줄 것이다.",
+    "related": [
+      {"en": "victimize", "ko": "부당하게 괴롭히다"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.84, DAY 10 section ①. victimize 동 is a derivative (⊕)."
+  },
+  {
+    "no": 3,
+    "day": 10,
+    "en": "population",
+    "ipa": "[pà:pjuléiʃən]",
+    "pos": "명",
+    "meanings": ["인구", "주민"],
+    "example_en": "In late 18th-century England, population growth and technological advances happened together.",
+    "example_ko": "18세기 후반의 영국에서는, 인구 증가와 기술적 발전이 함께 일어났다.",
+    "related": [
+      {"en": "populate", "ko": "살다, 거주하다"},
+      {"en": "populous", "ko": "인구가 많은"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.84, DAY 10 section ①. populate 동, populous 형 are derivatives (⊕)."
+  },
+  {
+    "no": 4,
+    "day": 10,
+    "en": "neighbor",
+    "ipa": "[néibər]",
+    "pos": "명",
+    "meanings": ["이웃", "이웃 사람"],
+    "example_en": "Observing simple regulations and helping neighbors in need can prevent a lot of tragic accidents.",
+    "example_ko": "간단한 규정을 준수하고 어려움에 처한 이웃을 돕는 것은 많은 비극적인 사고를 예방할 수 있다.",
+    "related": [
+      {"en": "neighborhood", "ko": "근처, 인근"}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.84, DAY 10 section ①. neighborhood 명 is a derivative (⊕). The example sentence is printed on slanted lines (curved page) but fully readable."
+  },
+  {
+    "no": 5,
+    "day": 10,
+    "en": "ignore",
+    "ipa": "[ignɔ́:r]",
+    "pos": "동",
+    "meanings": ["무시하다", "묵살하다"],
+    "example_en": "We may do harm to others and ignore their pain.",
+    "example_ko": "우리는 다른 사람들에게 해를 끼치고 그들의 고통을 무시하는지도 모른다.",
+    "related": [
+      {"en": "ignorance", "ko": "무지, 무식"},
+      {"en": "neglect", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.84, DAY 10 section ①. ignorance 명 is a derivative (⊕); neglect is a synonym (⊖)."
+  },
+  {
+    "no": 6,
+    "day": 10,
+    "en": "donate",
+    "ipa": "[dóuneit]",
+    "pos": "동",
+    "meanings": ["기부하다", "기증하다"],
+    "example_en": "We can donate our time or talents by volunteering.",
+    "example_ko": "우리는 자원봉사를 함으로써 우리의 시간이나 재능을 기부할 수 있다.",
+    "related": [
+      {"en": "donation", "ko": "기부"},
+      {"en": "donator", "ko": "기부자"},
+      {"en": "contribute", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.85, DAY 10 section ①. donation, donator 명 are derivatives (⊕); contribute is a synonym (⊖)."
+  },
+  {
+    "no": 7,
+    "day": 10,
+    "en": "serious",
+    "ipa": "[síəriəs]",
+    "pos": "형",
+    "meanings": ["심각한", "중대한", "진지한"],
+    "example_en": "Workers in manufacturing jobs are likely to suffer serious health problems.",
+    "example_ko": "제조업 종사자들은 심각한 건강 문제를 겪을 가능성이 있다.",
+    "related": [
+      {"en": "seriously", "ko": "심각하게"},
+      {"en": "severe", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.85, DAY 10 section ①. seriously 부 is a derivative (⊕); severe is a synonym (⊖)."
+  },
+  {
+    "no": 8,
+    "day": 10,
+    "en": "fund",
+    "ipa": "[fʌnd]",
+    "pos": "명/동",
+    "meanings": ["기금", "자금", "자금을 대다"],
+    "example_en": "I'd like to ask for your donation to our disaster relief fund.",
+    "example_ko": "저는 저희 재난 구호 기금에 여러분의 기부를 요청하고 싶어요.",
+    "related": [
+      {"en": "finance", "ko": ""},
+      {"en": "capital", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.85, DAY 10 section ①. Two POS boxes: 명 기금, 자금 / 동 자금을 대다. finance, capital are synonyms (⊖). TIPS fund와 관련된 표현들: raise funds 자금을 모으다 / charity funds 자선 기금 / political fund 정치 자금"
+  },
+  {
+    "no": 9,
+    "day": 10,
+    "en": "personal",
+    "ipa": "[pə́:rsənəl]",
+    "pos": "형",
+    "meanings": ["개인의", "개인적인"],
+    "example_en": "We need specially trained senior care providers to provide personal care for the elderly.",
+    "example_ko": "우리는 노인들을 위한 개인 돌봄을 제공하기 위해 특별히 훈련된 노인 요양 서비스 제공자가 필요하다.",
+    "related": [
+      {"en": "person", "ko": "개인, 사람"},
+      {"en": "personality", "ko": "성격, 개성"},
+      {"en": "private", "ko": ""},
+      {"en": "individual", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.85, DAY 10 section ①. 혼동어 (confusable pair, 'VS' with no.10 personnel). person, personality 명 are derivatives (⊕); private, individual are synonyms (⊖)."
+  },
+  {
+    "no": 10,
+    "day": 10,
+    "en": "personnel",
+    "ipa": "[pə̀:rsənél]",
+    "pos": "명",
+    "meanings": ["인사과", "직원"],
+    "example_en": "Send your résumé and salary requirements to director of personnel.",
+    "example_ko": "이력서와 급여 요건을 인사과 관리자에게 보내세요.",
+    "related": [
+      {"en": "human resources", "ko": ""}
+    ],
+    "image": "KakaoTalk_Photo_2026-12-26-16-56-12 004.jpeg",
+    "confidence": "high",
+    "note": "p.85, DAY 10 section ①. 혼동어 (confusable pair, 'VS' with no.9 personal). human resources is a synonym (⊖). Example printed 'director of personnel' without 'the'."
+  }
+]
