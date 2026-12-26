@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14110d">
+<link rel="icon" href="data:,">
+<title>%%TITLE%%</title>
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<a class="skip-link" href="#stage">강의 화면으로 건너뛰기</a>
+<noscript><p class="noscript">이 음성 강의는 JavaScript가 켜져 있어야 재생됩니다. 브라우저 설정에서 JavaScript를 허용해 주세요.</p></noscript>
+<p id="fatal" class="fatal" role="alert" hidden>강의 데이터를 불러오지 못했습니다. 파일이 손상되었거나 빌드가 끝나지 않았습니다.</p>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 4.8v14.4a.6.6 0 0 0 .9.5l11.6-7.2a.6.6 0 0 0 0-1L8.4 4.3a.6.6 0 0 0-.9.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 5.8v12.4a.5.5 0 0 1-.8.4L9.9 12.4a.5.5 0 0 1 0-.8l8.3-6.2a.5.5 0 0 1 .8.4z" fill="currentColor" stroke="none"/><path d="M5.5 5v14"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 5.8v12.4a.5.5 0 0 0 .8.4l8.3-6.2a.5.5 0 0 0 0-.8L5.8 5.4a.5.5 0 0 0-.8.4z" fill="currentColor" stroke="none"/><path d="M18.5 5v14"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.4"/><path d="M3.5 3.5v5h5"/></symbol>
+    <symbol id="i-captions" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 11h3M13 11h4M7 15h5M15 15h2"/></symbol>
+    <symbol id="i-auto" viewBox="0 0 24 24"><path d="m6 6 6 6-6 6M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5l4.5 3.5V6L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18.2 6.3a8 8 0 0 1 0 11.4"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5l4.5 3.5V6L7.5 9.5z" fill="currentColor"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M8.5 3.5h-3a2 2 0 0 0-2 2v3M20.5 8.5v-3a2 2 0 0 0-2-2h-3M3.5 15.5v3a2 2 0 0 0 2 2h3M15.5 20.5h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-unfull" viewBox="0 0 24 24"><path d="M8.5 3.5v3a2 2 0 0 1-2 2h-3M20.5 8.5h-3a2 2 0 0 1-2-2v-3M3.5 15.5h3a2 2 0 0 1 2 2v3M15.5 20.5v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M14.5 4v16M17 9h.01M17 12h.01M17 15h.01"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.4a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.2-2.5 3.7M12 17h.01"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 19.5h15"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2h.01"/></symbol>
+  </defs>
+</svg>
+
+<div class="room" id="room" data-dock="drawer">
+  <header class="top">
+    <div class="brand">
+      <h1 class="brand-title" id="lecture-title">Vite 완전 가이드</h1>
+      <p class="brand-sub" id="lecture-sub"></p>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="chip" id="btn-materials" aria-label="강의 자료 받기">
+        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>자료 받기</span>
+      </button>
+      <button type="button" class="chip chip-icon" id="btn-help" aria-label="도움말과 단축키 (?)" title="도움말과 단축키 (?)">
+        <svg class="ico" aria-hidden="true"><use href="#i-help"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage" class="stage" tabindex="-1">
+    <section class="board-frame" aria-labelledby="slide-title">
+      <div class="board">
+        <div class="board-head">
+          <h2 class="board-title" id="slide-title"></h2>
+          <p class="board-meta"><span id="slide-chapter" class="board-chapter"></span><span id="slide-count" class="board-count"></span></p>
+        </div>
+
+        <div class="slide-wrap" id="slide-wrap">
+          <figure class="slide-card" id="slide-card">
+            <span class="magnet magnet-a" aria-hidden="true"></span>
+            <span class="magnet magnet-b" aria-hidden="true"></span>
+            <img id="slide-thumb" class="slide-img slide-thumb" alt="" decoding="async" draggable="false">
+            <img id="slide-img" class="slide-img slide-full" alt="" decoding="async" draggable="false">
+            <div id="slide-missing" class="slide-missing" hidden>
+              <p class="slide-missing-title" id="slide-missing-title"></p>
+              <p class="slide-missing-text">슬라이드 이미지를 불러오지 못했습니다. 음성과 자막은 그대로 진행됩니다.</p>
+            </div>
+          </figure>
+        </div>
+
+        <p id="notice" class="notice" role="status" hidden>
+          <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg><span id="notice-text"></span>
+        </p>
+
+        <div class="captions" id="captions">
+          <div class="cap-dots" id="cap-dots" aria-hidden="true"></div>
+          <p class="cap-text" id="cap-text" lang="ko"></p>
+        </div>
+
+        <div class="veil" id="veil" role="group" aria-labelledby="veil-title">
+          <div class="veil-inner">
+            <h3 id="veil-title" class="veil-title"></h3>
+            <p id="veil-sub" class="veil-sub"></p>
+            <div class="veil-actions">
+              <button type="button" id="veil-start" class="btn-big">
+                <svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span id="veil-start-label">강의 시작</span>
+              </button>
+              <button type="button" id="veil-restart" class="btn-ghost" hidden>처음부터 보기</button>
+            </div>
+            <div class="veil-links" id="veil-links" hidden></div>
+            <p class="veil-note">AI가 합성한 음성(MAI-Voice-2)으로 진행합니다. 소리가 나오니 음량을 확인해 주세요.</p>
+            <p class="veil-credit" id="veil-credit"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel" id="panel" aria-label="대본, 목차, 설정">
+      <div class="panel-head">
+        <div class="tabs" role="tablist" aria-label="패널 종류">
+          <button type="button" role="tab" id="tab-script" class="tab" aria-selected="true" aria-controls="pane-script" data-tab="script">대본</button>
+          <button type="button" role="tab" id="tab-chapters" class="tab" aria-selected="false" aria-controls="pane-chapters" data-tab="chapters" tabindex="-1">목차</button>
+          <button type="button" role="tab" id="tab-settings" class="tab" aria-selected="false" aria-controls="pane-settings" data-tab="settings" tabindex="-1">설정·자료</button>
+        </div>
+        <button type="button" class="chip chip-icon" id="panel-close" aria-label="패널 닫기" title="패널 닫기">
+          <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="pane" id="pane-script" role="tabpanel" aria-labelledby="tab-script" tabindex="-1">
+        <h3 class="pane-title">이 슬라이드 대본</h3>
+        <p class="pane-hint">문장을 누르면 그 문장부터 다시 들려 드립니다.</p>
+        <ol class="script" id="script-list"></ol>
+      </div>
+
+      <div class="pane" id="pane-chapters" role="tabpanel" aria-labelledby="tab-chapters" tabindex="-1" hidden>
+        <h3 class="pane-title">목차</h3>
+        <p class="pane-hint" id="chapters-hint">장을 누르면 그 장의 첫 슬라이드부터 재생합니다.</p>
+        <ol class="chapters" id="chapter-list"></ol>
+      </div>
+
+      <div class="pane" id="pane-settings" role="tabpanel" aria-labelledby="tab-settings" tabindex="-1" hidden>
+        <h3 class="pane-title">재생 설정</h3>
+        <div class="set-group" role="group" aria-labelledby="set-speed-label">
+          <p class="set-label" id="set-speed-label">재생 속도</p>
+          <div class="seg" id="speed-seg"></div>
+        </div>
+        <div class="set-group">
+          <label class="set-label" for="set-volume">음량 <output id="set-volume-out" for="set-volume">90%</output></label>
+          <input type="range" id="set-volume" class="range" min="0" max="100" step="5" value="90">
+        </div>
+        <div class="set-group switches">
+          <button type="button" class="switch" id="set-captions" role="switch" aria-checked="true"><span>자막 표시</span><i class="knob" aria-hidden="true"></i></button>
+          <button type="button" class="switch" id="set-auto" role="switch" aria-checked="true"><span>자동 넘김</span><i class="knob" aria-hidden="true"></i></button>
+          <button type="button" class="switch" id="set-mute" role="switch" aria-checked="false"><span>음소거</span><i class="knob" aria-hidden="true"></i></button>
+        </div>
+
+        <h3 class="pane-title">자료 받기</h3>
+        <ul class="downloads" id="download-list"></ul>
+
+        <h3 class="pane-title">안내</h3>
+        <ul class="about">
+          <li>음성은 사람이 아니라 AI(MAI-Voice-2, 한국어 Haena)가 합성했습니다.</li>
+          <li>화면의 슬라이드는 PPTX 강의 자료(v2)를 이미지로 옮긴 것입니다.</li>
+          <li>이 페이지는 외부 서버에 연결하지 않고 같은 폴더의 슬라이드와 음성 파일만 불러옵니다.</li>
+          <li id="about-estimate" hidden>일부 시간은 읽는 속도(초당 6.8자)로 추정한 값입니다.</li>
+          <li>제목 글꼴은 나눔손글씨 펜(NHN, SIL OFL 1.1)에서 필요한 글자만 덜어 낸 것입니다.</li>
+          <li class="about-credit" id="about-credit"></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="tray" id="tray">
+    <div class="tray-progress">
+      <span class="clock" id="t-elapsed" aria-hidden="true">0:00</span>
+      <div class="seek" id="seek" role="slider" tabindex="0" aria-label="강의 진행 위치 (슬라이드 단위)" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1">
+        <div class="seek-rail"><div class="seek-fill" id="seek-fill"></div></div>
+        <div class="seek-marks" id="seek-marks" aria-hidden="true"></div>
+        <div class="seek-knob" id="seek-knob" aria-hidden="true"></div>
+        <div class="seek-tip" id="seek-tip" hidden aria-hidden="true">
+          <img id="seek-tip-img" alt="" width="160" height="90" decoding="async">
+          <p id="seek-tip-text"></p>
+        </div>
+      </div>
+      <span class="clock" id="t-total" aria-hidden="true">0:00</span>
+    </div>
+
+    <div class="tray-row">
+      <div class="grp grp-transport" role="group" aria-label="재생 제어">
+        <button type="button" class="key" id="btn-prev" aria-label="이전 슬라이드 (←)" title="이전 슬라이드 (←)">
+          <svg class="ico" aria-hidden="true"><use href="#i-prev"/></svg><span class="lbl">이전</span>
+        </button>
+        <button type="button" class="key key-play" id="btn-play" aria-label="재생 (Space)" title="재생 / 일시정지 (Space)">
+          <svg class="ico" aria-hidden="true"><use id="play-use" href="#i-play"/></svg><span class="lbl" id="play-label">재생</span>
+        </button>
+        <button type="button" class="key" id="btn-next" aria-label="다음 슬라이드 (→)" title="다음 슬라이드 (→)">
+          <span class="lbl">다음</span><svg class="ico" aria-hidden="true"><use href="#i-next"/></svg>
+        </button>
+        <button type="button" class="key key-quiet" id="btn-replay" aria-label="이 슬라이드 처음부터 다시 듣기" title="이 슬라이드 처음부터 다시 듣기">
+          <svg class="ico" aria-hidden="true"><use href="#i-replay"/></svg><span class="lbl">다시</span>
+        </button>
+      </div>
+
+      <p class="now" id="status" role="status" aria-live="polite"></p>
+
+      <div class="grp grp-options" role="group" aria-label="보기와 소리 설정">
+        <button type="button" class="key key-toggle" id="btn-captions" aria-pressed="true" aria-label="자막 (C)" title="자막 켜기/끄기 (C)">
+          <svg class="ico" aria-hidden="true"><use href="#i-captions"/></svg><span class="lbl">자막</span><i class="dot" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="key key-toggle" id="btn-auto" aria-pressed="true" aria-label="자동 넘김 (A)" title="자동 넘김 켜기/끄기 (A)">
+          <svg class="ico" aria-hidden="true"><use href="#i-auto"/></svg><span class="lbl">자동 넘김</span><i class="dot" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="key key-speed" id="btn-speed" aria-label="재생 속도 1배" title="재생 속도 바꾸기 ( [ 느리게, ] 빠르게 )">
+          <span id="speed-label">1×</span>
+        </button>
+        <div class="vol">
+          <button type="button" class="key key-icon" id="btn-mute" aria-label="음소거 (M)" title="음소거 (M)">
+            <svg class="ico" aria-hidden="true"><use id="mute-use" href="#i-volume"/></svg>
+          </button>
+          <input type="range" id="vol" class="range range-tray" min="0" max="100" step="5" value="90" aria-label="음량">
+        </div>
+        <button type="button" class="key key-icon" id="btn-grid" aria-label="슬라이드 목록 (G)" title="슬라이드 목록 (G)" aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>
+        </button>
+        <button type="button" class="key key-icon" id="btn-full" aria-label="전체 화면 (F)" title="전체 화면 (F)" aria-pressed="false">
+          <svg class="ico" aria-hidden="true"><use id="full-use" href="#i-full"/></svg>
+        </button>
+        <button type="button" class="key key-icon" id="btn-panel" aria-label="대본·목차 패널 열기" title="대본·목차 패널 (P)" aria-controls="panel" aria-expanded="false">
+          <svg class="ico" aria-hidden="true"><use href="#i-panel"/></svg>
+        </button>
+      </div>
+    </div>
+    <span class="tray-chalk" aria-hidden="true"></span>
+  </footer>
+</div>
+
+<div class="panel-scrim" id="panel-scrim" hidden></div>
+<audio id="voice" preload="auto"></audio>
+
+<dialog id="grid-dialog" class="dlg dlg-grid" aria-labelledby="grid-title">
+  <div class="dlg-head">
+    <h2 class="dlg-title" id="grid-title">슬라이드 목록</h2>
+    <button type="button" class="chip chip-icon" id="grid-close" aria-label="목록 닫기" title="닫기 (Esc)"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="dlg-body" id="grid-body"></div>
+</dialog>
+
+<dialog id="help-dialog" class="dlg dlg-help" aria-labelledby="help-title">
+  <div class="dlg-head">
+    <h2 class="dlg-title" id="help-title">도움말과 단축키</h2>
+    <button type="button" class="chip chip-icon" id="help-close" aria-label="도움말 닫기" title="닫기 (Esc)"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="dlg-body">
+    <p class="help-lead">슬라이드가 한 장씩 자동으로 넘어가며 AI 음성이 설명합니다. 소리는 <b>강의 시작</b>을 누른 뒤부터 나옵니다.</p>
+    <dl class="keys">
+      <div><dt><kbd>Space</kbd> <kbd>K</kbd></dt><dd>재생 / 일시정지</dd></div>
+      <div><dt><kbd>←</kbd> <kbd>J</kbd></dt><dd>이전 슬라이드</dd></div>
+      <div><dt><kbd>→</kbd> <kbd>L</kbd></dt><dd>다음 슬라이드</dd></div>
+      <div><dt><kbd>Home</kbd> <kbd>End</kbd></dt><dd>처음 / 마지막 슬라이드</dd></div>
+      <div><dt><kbd>[</kbd> <kbd>]</kbd></dt><dd>재생 속도 느리게 / 빠르게 (0.75–2배)</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>음소거</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>자막 켜기 / 끄기</dd></div>
+      <div><dt><kbd>A</kbd></dt><dd>자동 넘김 켜기 / 끄기</dd></div>
+      <div><dt><kbd>G</kbd></dt><dd>슬라이드 목록 열기</dd></div>
+      <div><dt><kbd>P</kbd></dt><dd>대본·목차 패널 열기 / 닫기</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>전체 화면</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>이 도움말</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>열린 창·패널 닫기</dd></div>
+    </dl>
+    <p class="help-note">주소 끝에 <code>#s=23</code> 을 붙이면 23번 슬라이드에서 시작합니다. 설정과 마지막 위치는 이 브라우저에 저장됩니다.</p>
+  </div>
+</dialog>
+
+<script>/*__CORE__*/</script>
+<script>/*__DATA__*/</script>
+<script>/*__PLAYER__*/</script>
+</body>
+</html>

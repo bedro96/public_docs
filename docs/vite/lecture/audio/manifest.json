@@ -1,0 +1,4764 @@
+{
+  "version": 1,
+  "voice": "ko-KR-Haena:MAI-Voice-2",
+  "format": "mp3 24kHz 48kbps mono",
+  "total": 4698.312,
+  "assembly": {
+    "gap_ms": 280,
+    "head_ms": 150,
+    "tail_ms": 350,
+    "sample_rate": 24000,
+    "bitrate": "48k",
+    "trim": {
+      "thresh_db": -48,
+      "lead_ms": 30,
+      "trail_ms": 120
+    }
+  },
+  "slides": {
+    "1": {
+      "file": "01.mp3",
+      "duration": 42.12,
+      "hash": "2daadd904e2de3f2a10d9b4a0a9c24919ad5576a",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.544,
+          "text": "안녕하세요, Microsoft Korea STU가 준비한 Vite 완전 가이드 강의를 시작합니다.",
+          "hash": "dea2bc79bd7cd0bedb3b9592ebb5600437545326"
+        },
+        {
+          "i": 1,
+          "start": 6.824,
+          "end": 13.094,
+          "text": "Next.js를 이미 쓰고 있거나 Vite로 옮기는 일을 고민하는 개발자를 위한 강의입니다.",
+          "hash": "5e1a3a107532e23a7f4bbcee0fca07f2e0ba7fe5"
+        },
+        {
+          "i": 2,
+          "start": 13.374,
+          "end": 15.762,
+          "text": "모두 여덟 개의 장으로 진행합니다.",
+          "hash": "6f5e49bba72e368ff2b6fea450d5d9d5587382bd"
+        },
+        {
+          "i": 3,
+          "start": 16.042,
+          "end": 36.192,
+          "text": "개요와 멘탈 모델, Vite 아키텍처, Next.js 16 아키텍처, 코드 비교 첫째 편과 둘째 편, Vite 위의 프레임워크, 마이그레이션과 선택, 그리고 치트시트와 부록입니다.",
+          "hash": "fa60e29ca7df9b00eaf40df5e92fa1e1f90214d1"
+        },
+        {
+          "i": 4,
+          "start": 36.472,
+          "end": 41.71,
+          "text": "모든 주장에는 근거 라벨을 붙였으니, 차근차근 함께 살펴보겠습니다.",
+          "hash": "8e528c0eb7f49d787bbabec0e513b247ef7f5629"
+        }
+      ],
+      "sha256": "21868fa49f6c4b98631e2ff829b30a3eb0fadcfbfb79f5f92e294831617caf2f"
+    },
+    "2": {
+      "file": "02.mp3",
+      "duration": 50.904,
+      "hash": "a04d7b9be53ff99120f69a52e58f2851c7d8b32e",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.096,
+          "text": "먼저 이 강의 전체의 출발점이 되는 한 줄입니다.",
+          "hash": "d5262afaa86b5c141e67b2f2d8a283fbf67c9fd7"
+        },
+        {
+          "i": 1,
+          "start": 4.376,
+          "end": 17.356,
+          "text": "Vite는 개발 서버와 번들러, plugin 시스템을 묶은 도구이고, Next.js 16은 번들러에 라우터와 렌더러, 캐시, 서버 런타임까지 묶은 프레임워크입니다.",
+          "hash": "2e49da92d69747219a30fe1b16c1696ddf0a05ca"
+        },
+        {
+          "i": 2,
+          "start": 17.636,
+          "end": 22.054,
+          "text": "비유하자면 Vite는 주방 설비, Next.js는 레스토랑입니다.",
+          "hash": "d8a5300d7b91e4405c6e28bc6f8438a30d797221"
+        },
+        {
+          "i": 3,
+          "start": 22.334,
+          "end": 31.02,
+          "text": "다만 우열이 아니라 층위의 차이를 보여 줄 뿐이고, 같은 주방 위에서 여러 레스토랑이 문을 열 수도 있습니다.",
+          "hash": "f0519348d85b7da716d85b0752e270bcad7fffb0"
+        },
+        {
+          "i": 4,
+          "start": 31.3,
+          "end": 39.764,
+          "text": "그래서 Vite는 SPA 전용이라는 오해도, Next.js와 같은 층위의 대안이라는 오해도 바로잡아야 합니다.",
+          "hash": "566d9a42d99734bd8acc32bf4a0d1c40815c14e5"
+        },
+        {
+          "i": 5,
+          "start": 40.044,
+          "end": 50.49,
+          "text": "Next.js에는 번들러인 Turbopack까지 들어 있으니, 공정한 비교 대상은 Vite에 프레임워크를 얹은 조합이라는 것이 작성자의 제안입니다.",
+          "hash": "c21266eaa8a84c8797c0100c2839e796197a1d68"
+        }
+      ],
+      "sha256": "50d21147d4385839b02c7f04732b023504121717ca32333b4ddd25ac58fadabe"
+    },
+    "3": {
+      "file": "03.mp3",
+      "duration": 48.048,
+      "hash": "91a8304e61e260a5afc1a738953f4738b2cc6da5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.114,
+          "text": "Vite는 왜 만들어졌을까요?",
+          "hash": "6964435f22f6ba6d3245bcdb64869b078c4146fa"
+        },
+        {
+          "i": 1,
+          "start": 2.394,
+          "end": 11.932,
+          "text": "번들러 기반 개발 서버는 서버를 띄우기 전에 앱 전체를 먼저 묶어야 해서, 앱이 커질수록 시작도 HMR도 느려졌습니다.",
+          "hash": "437b8e146d5fda1cc6364a04d0fb29aa971222a7"
+        },
+        {
+          "i": 2,
+          "start": 12.212,
+          "end": 21.38,
+          "text": "Vite는 의존성만 미리 한 번 묶어 두고, 내 소스 module은 브라우저가 요청할 때 변환해서 native ESM으로 넘깁니다.",
+          "hash": "bbaf0845b391a3e2684bfa167ac2085090c37c57"
+        },
+        {
+          "i": 3,
+          "start": 21.66,
+          "end": 24.538,
+          "text": "운영에서는 여전히 번들합니다.",
+          "hash": "3ea520148a9a364177242471f9190d196345a793"
+        },
+        {
+          "i": 4,
+          "start": 24.818,
+          "end": 30.876,
+          "text": "묶지 않은 ESM은 중첩된 import마다 왕복이 생겨 비효율적이기 때문입니다.",
+          "hash": "8e55948002762845974746391c58823f4ea2ad2c"
+        },
+        {
+          "i": 5,
+          "start": 31.156,
+          "end": 40.682,
+          "text": "표의 발행일은 npm에서 직접 조회한 실측값이고, Vite 8.0은 2026년 3월 12일에 나왔습니다.",
+          "hash": "75f9faeaa2573c86ca201dae96786e8d2a994442"
+        },
+        {
+          "i": 6,
+          "start": 40.962,
+          "end": 47.648,
+          "text": "이때 개발의 esbuild와 빌드의 Rollup이라는 이중 구조가 하나로 합쳐졌습니다.",
+          "hash": "82abb13e77ccdc199f9406afde3e2f3523c8e154"
+        }
+      ],
+      "sha256": "ee0179ba0bd2937f403de4f392086d96ad390aac989568fcee61a3625e6cc312"
+    },
+    "4": {
+      "file": "04.mp3",
+      "duration": 53.712,
+      "hash": "f0edf64c1c0bf087ffa0d77a9ca24af704e3bc32",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.816,
+          "text": "Vite 8의 핵심 변화는 번들러가 하나로 합쳐졌다는 점입니다.",
+          "hash": "8d26ae1f5f22c371d996c9697e424de1019b7975"
+        },
+        {
+          "i": 1,
+          "start": 5.096,
+          "end": 14.506,
+          "text": "Vite 7까지는 개발에 esbuild, 운영 빌드에 Rollup을 썼는데, 이제는 Rust로 만든 Rolldown이 둘 다 맡습니다.",
+          "hash": "3f86140b4ee7774efe7cf6679f749688bb6e765b"
+        },
+        {
+          "i": 2,
+          "start": 14.786,
+          "end": 32.058,
+          "text": "TypeScript와 JSX 변환, 코드 압축은 Oxc가 담당하고, 설정 이름도 바뀌어 옛 이름은 사용 중단 예정 별칭으로 남았고, 청크를 나누는 옛 객체 방식은 에러가 됩니다.",
+          "hash": "4a40f7efdee81287708c187485cf8c4524414fd2"
+        },
+        {
+          "i": 3,
+          "start": 32.338,
+          "end": 42.986,
+          "text": "그런데 Rolldown이 Rollup보다 열 배에서 서른 배 빠르다는 수치와 빌드 시간 단축 사례는 벤더 쪽 주장이고, 이 저장소에서 재현한 값이 아닙니다.",
+          "hash": "4c483250eafa30e25cb4cb1c8c1c0a0af137f0c7"
+        },
+        {
+          "i": 4,
+          "start": 43.266,
+          "end": 53.306,
+          "text": "여기서 직접 확인한 것은 의존 관계와 기본 압축기 같은 동작이며, 속도는 환경을 밝혀 뒤에서 따로 다룹니다.",
+          "hash": "eb7436b26dcdcddab2c89e94b5bbe4907e71e0e9"
+        }
+      ],
+      "sha256": "cb0a69274acaec4859376152b5a8fc7e97b27da5d84d309cf6239823b2a7a0c7"
+    },
+    "5": {
+      "file": "05.mp3",
+      "duration": 51.288,
+      "hash": "2da04a6a5f0229b9464fff17531206f03253663d",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.864,
+          "text": "이번에는 VoidZero의 도구가 어떻게 쌓이는지 봅니다.",
+          "hash": "a91f0a016fec2c765556e30d6b58f904cf0a28fd"
+        },
+        {
+          "i": 1,
+          "start": 5.144,
+          "end": 16.176,
+          "text": "가장 아래의 Oxc가 파서와 변환기, 압축기를 제공하고, 그 위에 Rust 번들러인 Rolldown, 다시 그 위에 Vite가 놓입니다.",
+          "hash": "e0c4cc7acd6316f61139d15b6515f670531dd21c"
+        },
+        {
+          "i": 2,
+          "start": 16.456,
+          "end": 27.016,
+          "text": "Vitest는 Vite를 바탕으로 도는 테스트 러너이고, 맨 위의 Vite+는 이 도구들을 하나의 CLI와 설정 파일로 묶습니다.",
+          "hash": "a892b7bdfef9b88f93050b5a6febd6f45b5de097"
+        },
+        {
+          "i": 3,
+          "start": 27.296,
+          "end": 33.576,
+          "text": "Vite+는 프레임워크도 패키지 매니저도 아니고, Vite의 대체도 아닙니다.",
+          "hash": "6c7bbce4a6b8a2216115a00e8f8eb3e8484459f6"
+        },
+        {
+          "i": 4,
+          "start": 33.856,
+          "end": 41.384,
+          "text": "버전은 2026년 12월 20일에 npm에서 조회한 값으로 Vite는 8.4.4입니다.",
+          "hash": "1f97321e5a434a9517c7acf935c93b801af150f5"
+        },
+        {
+          "i": 5,
+          "start": 41.664,
+          "end": 50.876,
+          "text": "VoidZero는 Cloudflare에 합류했지만 이 도구들은 계속 오픈소스라고 밝혔고, 이렇게 쌓은 그림은 작성자의 해석입니다.",
+          "hash": "1043d38f0833346f8afd99f2e0ab02d12bcfb58a"
+        }
+      ],
+      "sha256": "548ab0745e6e797750964929e938e29a0d916ec2ae9a71cef5676c71fb81398d"
+    },
+    "6": {
+      "file": "06.mp3",
+      "duration": 56.52,
+      "hash": "57fea9547fc135aa76fac4cf129153e24e7b04f0",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.034,
+          "text": "숫자부터 보겠습니다.",
+          "hash": "75e9c65b7f4f19953f69e1795d54594c3186a420"
+        },
+        {
+          "i": 1,
+          "start": 2.314,
+          "end": 9.134,
+          "text": "최신 Vite는 8.4.4이고, 날짜는 npm 기록을 직접 조회한 실측값입니다.",
+          "hash": "da7255310d5fc7e84951a6764c696835bf6b1429"
+        },
+        {
+          "i": 2,
+          "start": 9.414,
+          "end": 12.082,
+          "text": "다운로드 수치는 겉보기에 충돌합니다.",
+          "hash": "ec2c9cc4f564d895d94ba4c265c552133281f582"
+        },
+        {
+          "i": 3,
+          "start": 12.362,
+          "end": 25.198,
+          "text": "Vite 8 블로그에는 주간 65M이라고 적혀 있는데, 이 저장소에서 12월 12일부터 18일까지 조회한 값은 322.8M입니다.",
+          "hash": "8bb7ca2b25288d2948da472dbde284413a25828e"
+        },
+        {
+          "i": 4,
+          "start": 25.478,
+          "end": 34.258,
+          "text": "같은 지표를 날짜별로 보면 삼월 75.3M, 유월 141.1M으로 계속 늘었습니다.",
+          "hash": "9ce80f8c97022611b7610ba96e775396269a0393"
+        },
+        {
+          "i": 5,
+          "start": 34.538,
+          "end": 42.844,
+          "text": "블로그의 65M이 어떤 지표인지는 적혀 있지 않고, 증가 원인은 추정이며, 이 수치는 사용자 수도 아닙니다.",
+          "hash": "1383d1d96b3c064341ab82bec56841e385cdb713"
+        },
+        {
+          "i": 6,
+          "start": 43.124,
+          "end": 56.106,
+          "text": "보안 권고 중 최고 등급 하나는 --host 옵션으로 노출한 개발 서버에만 해당했고, Next.js도 같은 달 보안 릴리스가 있었으니 어느 쪽도 무위험은 아닙니다.",
+          "hash": "f04304fbed4ddce69c3acbddb74a0c9d0a4e5678"
+        }
+      ],
+      "sha256": "ad19658486bec0637214e76e6b68b9a6beb825462a2c968cd083ea49145dd016"
+    },
+    "7": {
+      "file": "07.mp3",
+      "duration": 49.176,
+      "hash": "fcd5bdcda2f9f567d908fc1dfaeb991901f6d907",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.036,
+          "text": "이제 Next.js 16이 기본으로 묶어 주는 것을 살펴봅니다.",
+          "hash": "4ad346f0512f6ee8c00de542f5adef64cb1767bf"
+        },
+        {
+          "i": 1,
+          "start": 5.316,
+          "end": 6.968,
+          "text": "모두 여섯 가지입니다.",
+          "hash": "5d24e1e5b7b6b571af2b71fd5f840df4852c790a"
+        },
+        {
+          "i": 2,
+          "start": 7.248,
+          "end": 16.358,
+          "text": "번들러인 Turbopack, 서버 컴포넌트를 포함한 App Router, 캐시를 명시적으로 켜는 Cache Components가 있습니다.",
+          "hash": "8332e26a1a54f0f0fbcf8b04f2c8d396d5c8ca68"
+        },
+        {
+          "i": 3,
+          "start": 16.638,
+          "end": 26.248,
+          "text": "여기에 middleware를 대체한 proxy 파일, 서버 런타임과 배포 연동, 이미지와 폰트와 메타데이터가 더해집니다.",
+          "hash": "4a2e612e9d027c39719b3a48e7cc95909cc06831"
+        },
+        {
+          "i": 4,
+          "start": 26.528,
+          "end": 28.696,
+          "text": "주의할 점은 버전입니다.",
+          "hash": "6a1a7da9fdd17ef64e665f6c20d8099b13598053"
+        },
+        {
+          "i": 5,
+          "start": 28.976,
+          "end": 40.304,
+          "text": "이 저장소의 검증은 16.4.6에 고정했고 npm의 최신은 16.5.3이어서, 십육 점 사로 뭉뚱그려 적지 않았습니다.",
+          "hash": "f02ecfec9ea766da0b0bd6f92417ac207baa88e3"
+        },
+        {
+          "i": 6,
+          "start": 40.584,
+          "end": 48.756,
+          "text": "또 App Router는 내장된 React 19.3 카나리 빌드를 써서, 설치된 19.2.9와 다릅니다.",
+          "hash": "650dd698268c1bce184c3bb2ebe7556005aee360"
+        }
+      ],
+      "sha256": "6511c9ad8a84a6ad60c9a90601b74cd4c4b912d96110c2c78ad54623d7017208"
+    },
+    "8": {
+      "file": "08.mp3",
+      "duration": 54.048,
+      "hash": "bd8928f38da6976c1ae5efbdfe7e7b180e877e60",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.818,
+          "text": "이 표가 개요 장의 중심입니다.",
+          "hash": "9bf586e13ef7e6f033ecd96c0774bd5d6e68da8b"
+        },
+        {
+          "i": 1,
+          "start": 3.098,
+          "end": 12.352,
+          "text": "세로로는 번들러, 라우팅, 렌더링, 데이터, 캐시, 서버 런타임 같은 층위가 아홉 줄로 놓입니다.",
+          "hash": "08107ee176809e314f1bdfb8abe9c7271689f7d5"
+        },
+        {
+          "i": 2,
+          "start": 12.632,
+          "end": 24.124,
+          "text": "가로로는 Vite 단독, React Router v8을 얹은 조합, TanStack Start를 얹은 조합, 그리고 Next.js 16이 있습니다.",
+          "hash": "51d391af7c7a72e64af2bf0ddff18af35fdc5ef0"
+        },
+        {
+          "i": 3,
+          "start": 24.404,
+          "end": 35.692,
+          "text": "Vite 단독 열에 ‘없음’이 많은 것은 단점이 아니라 직접 고르는 층이라는 뜻이고, 이는 작성자의 평가입니다.",
+          "hash": "d7ab4ef9a6ce24e4d941016f47a9b06b39c590f4"
+        },
+        {
+          "i": 4,
+          "start": 35.972,
+          "end": 42.814,
+          "text": "두 프레임워크가 그 빈칸을 채우고, Next.js는 거의 전부를 한 묶음으로 줍니다.",
+          "hash": "cb408827cb74cd450f568f398f353898b578d2f3"
+        },
+        {
+          "i": 5,
+          "start": 43.094,
+          "end": 53.636,
+          "text": "이 저장소에서 실제로 돌려 본 칸은 loader와 action, middleware, 리소스 라우트이고, 캐시 행의 두 프레임워크 칸은 추정입니다.",
+          "hash": "209f4d8e582e0c171d9bdf4ae4c0d30d08c46ea6"
+        }
+      ],
+      "sha256": "c7a0dc616a9060cb8a575586b0cb96464210ef0681d93669d989700e49cf1e76"
+    },
+    "9": {
+      "file": "09.mp3",
+      "duration": 52.416,
+      "hash": "bd82930c29ecd4c8db8f64b26e92e093d0d16852",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.884,
+          "text": "Next.js에서 쓰던 개념이 Vite 세계에서는 무엇이 되는지 정리한 대응표입니다.",
+          "hash": "517c0058b1959707e1106a87c2eed6d9924f3cde"
+        },
+        {
+          "i": 1,
+          "start": 7.164,
+          "end": 11.454,
+          "text": "열여섯 행이지만 다 읽을 필요 없이 사전처럼 찾아보시면 됩니다.",
+          "hash": "1bb70caffd60f0b482a5273a53fd8f2562542d73"
+        },
+        {
+          "i": 2,
+          "start": 11.734,
+          "end": 21.786,
+          "text": "예를 들어 파일 기반 라우팅은 라우트 설정 파일이나 파일 라우트로, Server Actions은 라우트 action이나 서버 함수로 옮겨 갑니다.",
+          "hash": "55cb06a450df23a196b840741c9f41093c468120"
+        },
+        {
+          "i": 3,
+          "start": 22.066,
+          "end": 30.84,
+          "text": "일대일이 아닌 곳도 많아서, ISR에 일대일로 맞는 내장 기능은 Vite 쪽에 없다고 표는 추정합니다.",
+          "hash": "976f1cb0fb92fe7a49b18188321fc01af437757f"
+        },
+        {
+          "i": 4,
+          "start": 31.12,
+          "end": 35.572,
+          "text": "vite preview는 로컬 확인용이라 next start의 대응이 아닙니다.",
+          "hash": "82823cb3802343bfcc79903e2b7cb5c3208ea3c7"
+        },
+        {
+          "i": 5,
+          "start": 35.852,
+          "end": 45.194,
+          "text": "tsconfig 경로 별칭은 Vite 8.4.4 기본값에서 빌드는 되지만 개발 서버는 실패하므로 옵션을 켜야 합니다.",
+          "hash": "8a01116d810fcd0b11de7d03ff3285d74f9f5614"
+        },
+        {
+          "i": 6,
+          "start": 45.474,
+          "end": 52.018,
+          "text": "맨 오른쪽 열의 근거 태그가 실측인지 문서인지 추정인지 꼭 확인하십시오.",
+          "hash": "0d57f1dc632fde368929b7d94aca19d46264059e"
+        }
+      ],
+      "sha256": "9359bfb6fcad6ed4630fa1298008e2ee774f6bdb82336f070b478e339bfe808f"
+    },
+    "10": {
+      "file": "10.mp3",
+      "duration": 51.0,
+      "hash": "73d6813629e15fbf594bc6dba5eccd8810e7377f",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.078,
+          "text": "개요 장의 마지막입니다.",
+          "hash": "122fc476d4a798e86620748bc389a314101c9daf"
+        },
+        {
+          "i": 1,
+          "start": 2.358,
+          "end": 10.104,
+          "text": "선택 기준을 한눈에 정리하고, 읽는 법과 검증을 다시 돌리는 방법을 안내합니다.",
+          "hash": "6ed84fdf63fefb853b5eb8f03cfee007f070e635"
+        },
+        {
+          "i": 2,
+          "start": 10.384,
+          "end": 17.854,
+          "text": "왼쪽 두 카드는 결론이 아니라, 무엇을 얻고 무엇을 책임지는지를 나란히 놓은 작성자의 평가입니다.",
+          "hash": "0bb0f9c2ffbe3bc5bbef16f06e69d32341136d59"
+        },
+        {
+          "i": 3,
+          "start": 18.134,
+          "end": 30.5,
+          "text": "Vite 계열은 백엔드가 따로 있는 SPA나 대시보드처럼 번들과 서버 구성을 직접 통제하고 싶을 때 맞고, 대신 라우팅과 캐시와 배포를 직접 고르고 책임집니다.",
+          "hash": "ba0cef0b8062a3ec3eec559d049a290eaf8cbdd8"
+        },
+        {
+          "i": 4,
+          "start": 30.78,
+          "end": 41.054,
+          "text": "Next.js 16은 렌더링과 캐시와 이미지를 한 규약으로 쓰고 싶을 때 맞고, 대신 Cache Components와 proxy의 규칙을 따라야 합니다.",
+          "hash": "0b9c0ea6ee1b9042575967931795a47a10f963db"
+        },
+        {
+          "i": 5,
+          "start": 41.334,
+          "end": 50.602,
+          "text": "모든 주장에는 문서, 실측, 추정, 미검증 태그가 붙어 있고, 실측은 npm run verify로 다시 돌려 볼 수 있습니다.",
+          "hash": "502f6ff0e9f792efb4354d0f825e423b658733fc"
+        }
+      ],
+      "sha256": "36e319180ddf6a46a41dc75be5890b00b09dc78fac4e3ac637fd8733718c0e2e"
+    },
+    "11": {
+      "file": "11.mp3",
+      "duration": 55.248,
+      "hash": "ad707e6f2c9da4e2fb5b2a3f48ab4604fbafa599",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.416,
+          "text": "여기서부터 Vite 아키텍처 장입니다.",
+          "hash": "83d1e774c256a92f7e6ad3dc88bbaf04f1c88760"
+        },
+        {
+          "i": 1,
+          "start": 4.696,
+          "end": 10.63,
+          "text": "열여섯 개 슬라이드에 걸쳐 Vite가 내부에서 무엇을 하는지 살펴봅니다.",
+          "hash": "5385433673ce41f4faca717d435f8267b348b885"
+        },
+        {
+          "i": 2,
+          "start": 10.91,
+          "end": 17.684,
+          "text": "한 줄로 줄이면, 개발 서버는 요청된 소스 module만 변환해서 ESM으로 응답합니다.",
+          "hash": "7906647f4e58cc6b2ce136777943e81e65ca4988"
+        },
+        {
+          "i": 3,
+          "start": 17.964,
+          "end": 28.388,
+          "text": "주문이 들어올 때 그 요리 하나만 조리하는 주방과 같고, 빌드는 코스 전체를 미리 만들어 포장하는 케이터링과 같습니다.",
+          "hash": "be14bc9233b41c144e04419d683a3cf3ceb1f567"
+        },
+        {
+          "i": 4,
+          "start": 28.668,
+          "end": 34.66,
+          "text": "반면 Turbopack은 라우트 단위로 서버와 클라이언트 그래프를 함께 컴파일합니다.",
+          "hash": "d109839ba72b39edbea2a21babdaadffe5a8a3a7"
+        },
+        {
+          "i": 5,
+          "start": 34.94,
+          "end": 37.424,
+          "text": "흔한 오해가 두 가지 있습니다.",
+          "hash": "a75177b38d3f64250ee03ace40aa52a38046b04e"
+        },
+        {
+          "i": 6,
+          "start": 37.704,
+          "end": 46.556,
+          "text": "개발에서 번들하지 않는다고 빌드도 번들하지 않는 것은 아니며, 의존성 pre-bundle은 빌드와 전혀 다른 별개의 단계입니다.",
+          "hash": "44e6ad659a3b7094e4fadfdc3eceada69bb5d76b"
+        },
+        {
+          "i": 7,
+          "start": 46.836,
+          "end": 54.85,
+          "text": "이 장의 출력은 모두 Vite 8.4.4로 직접 실행한 실측입니다.",
+          "hash": "649184917ac0f67b8ce6880cdbcaf1b8863c5afc"
+        }
+      ],
+      "sha256": "6ca9e70887c65f6d6a9358e69cf2683df2875ce66355a291140d4eda10103ed4"
+    },
+    "12": {
+      "file": "12.mp3",
+      "duration": 50.568,
+      "hash": "729009ffc9a8044d6d0de551b8d91d5576c7976f",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.854,
+          "text": "개발 서버가 요청 하나를 어떻게 처리하는지 따라가 보겠습니다.",
+          "hash": "0d8d51a01c87eaaf29e3a09bf55c33afe6e9b0ea"
+        },
+        {
+          "i": 1,
+          "start": 5.134,
+          "end": 12.288,
+          "text": "브라우저가 문서를 받으면 Vite는 먼저 HMR 클라이언트 스크립트를 문서 머리에 끼워 넣습니다.",
+          "hash": "11dc3051c3a6d935fbe49fc064694c242880e3c2"
+        },
+        {
+          "i": 2,
+          "start": 12.568,
+          "end": 21.564,
+          "text": "이후 브라우저가 module을 하나씩 요청하면, transformMiddleware가 그 주소 하나만 plugin container에 통과시켜 변환합니다.",
+          "hash": "2a6160a116af5e02443335e7d7f390a97d4018cd"
+        },
+        {
+          "i": 3,
+          "start": 21.844,
+          "end": 28.88,
+          "text": "응답을 열어 보면 bare import는 사전 번들 경로로, JSX는 개발용 호출로 바뀌어 있습니다.",
+          "hash": "3fcb87e7600404e1f95cbea4796b6a6ce3b8c455"
+        },
+        {
+          "i": 4,
+          "start": 29.16,
+          "end": 37.852,
+          "text": "소스 모듈 응답에는 ETag가 붙어 있고, 바뀌지 않은 파일을 조건부로 다시 요청하면 304가 돌아옵니다.",
+          "hash": "ecd2ff178085a4f59c38e8b2d2a610e3db691e0c"
+        },
+        {
+          "i": 5,
+          "start": 38.132,
+          "end": 44.614,
+          "text": "표에는 가상 모듈이나 절대 경로처럼 주소 모양이 다른 요청도 정리되어 있습니다.",
+          "hash": "a02f22f7be2aaa22b196c7be849adfd1702b7b19"
+        },
+        {
+          "i": 6,
+          "start": 44.894,
+          "end": 50.158,
+          "text": "반면 Turbopack은 라우트 단위로 함께 컴파일해 캐시에 남깁니다.",
+          "hash": "a402db3842e66fb2dd0f69cdce9df9dd636c7ea7"
+        }
+      ],
+      "sha256": "dede28cc14ae018f0f16641d1d6afc89641b467e7ada60ec39d0610f2721232a"
+    },
+    "13": {
+      "file": "13.mp3",
+      "duration": 44.256,
+      "hash": "d62fa3465e95f584f9c85d7d2ba5b100c4b6a9f5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.356,
+          "text": "module graph는 서버가 가진 지도입니다.",
+          "hash": "c010b224c7bea5ec5511bbdab839dadd9ac313de"
+        },
+        {
+          "i": 1,
+          "start": 3.636,
+          "end": 13.434,
+          "text": "브라우저가 요청한 module마다 노드가 하나씩 생기고, 변환하며 import를 분석하다 보면 아직 요청되지 않은 모듈의 노드도 만들어집니다.",
+          "hash": "75e93ca28620476fbfba10c235f93ab9c9c92135"
+        },
+        {
+          "i": 2,
+          "start": 13.714,
+          "end": 21.606,
+          "text": "각 노드는 자기를 가져오는 쪽과 자기가 가져오는 쪽을 기억하고, 이것이 간선이 됩니다.",
+          "hash": "54b1789ce1c3dc50ef87173894ff1bead026ee6c"
+        },
+        {
+          "i": 3,
+          "start": 21.886,
+          "end": 28.58,
+          "text": "실측에서는 요청 전에 노드가 영 개였다가 브라우저처럼 따라가 보니 열일곱 개가 되었습니다.",
+          "hash": "d532f632553139f44d37f0d6eab35c24b8ce5c96"
+        },
+        {
+          "i": 4,
+          "start": 28.86,
+          "end": 37.128,
+          "text": "지연 로딩하는 컴포넌트는 노드만 있고 아직 변환되지 않았으며, 변환 결과는 요청된 모듈에만 캐시됩니다.",
+          "hash": "300c0104353de50e847a2d7982c385ed83ef93c8"
+        },
+        {
+          "i": 5,
+          "start": 37.408,
+          "end": 43.84,
+          "text": "반면 Turbopack은 서버와 클라이언트 모듈을 함수 단위의 증분 계산 그래프에 함께 둡니다.",
+          "hash": "3982408f0421e23059dc85437296c9f563461f67"
+        }
+      ],
+      "sha256": "9ddc77d4369ae3157fb9fe5ad58152f0ed601d5e922bf5e1b2490685b232536c"
+    },
+    "14": {
+      "file": "14.mp3",
+      "duration": 51.216,
+      "hash": "ba3a7227245fe706eb73d4d77b10545a17df657d",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 8.134,
+          "text": "Vite의 개발 서버는 TypeScript와 JSX를 Oxc로 변환할 뿐, 타입은 검사하지 않습니다.",
+          "hash": "7b63f2ea0faa76636e9e955bf0fc192e46c6d6d6"
+        },
+        {
+          "i": 1,
+          "start": 8.414,
+          "end": 21.16,
+          "text": "일부러 타입 오류가 있는 파일을 요청해 봤더니 서버는 200 응답으로 그대로 내려 주었고, 타입 표기와 인터페이스가 지워진 순수 JavaScript가 돌아왔습니다.",
+          "hash": "ccaba16971edfb5ed3c14a07fc653e29969a3949"
+        },
+        {
+          "i": 2,
+          "start": 21.44,
+          "end": 28.506,
+          "text": "그래서 타입 검사는 tsc를 별도로 돌려야 하고, 이는 개발과 빌드 모두 마찬가지입니다.",
+          "hash": "58b0982eac6762b750225cd397b8edde0c49a47c"
+        },
+        {
+          "i": 3,
+          "start": 28.786,
+          "end": 32.23,
+          "text": "변환에 관여하는 것도 Oxc 하나만이 아닙니다.",
+          "hash": "e4b4b3a5175779a3e80488ba780fe26c1b90a5a4"
+        },
+        {
+          "i": 4,
+          "start": 32.51,
+          "end": 44.504,
+          "text": "이 캡처 설정에서 클라이언트 환경의 plugin 서른세 개 중 열두 개가 타입스크립트와 JSX, CSS 처리에 순서대로 관여했습니다.",
+          "hash": "784ab2a036c3bbec0ac2ce7a78b833d9d2f06982"
+        },
+        {
+          "i": 5,
+          "start": 44.784,
+          "end": 50.808,
+          "text": "Next.js는 빌드 중에 타입 검사를 내장해서, 실패하면 빌드를 멈춥니다.",
+          "hash": "0449496fb850c611e7bbf906d371b74b8b98c3c8"
+        }
+      ],
+      "sha256": "4992c7685138e6bbfe49d7ea28657f6360fb8b19bbff78450c619bf0c9f8d2ce"
+    },
+    "15": {
+      "file": "15.mp3",
+      "duration": 51.528,
+      "hash": "2f8836e360a142d5ce250556d961ee5ba32b0301",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.978,
+          "text": "다음은 의존성 사전 번들링입니다.",
+          "hash": "1317ca3d0f9ea39062d3ea89a13588981a193c65"
+        },
+        {
+          "i": 1,
+          "start": 4.258,
+          "end": 14.624,
+          "text": "react처럼 이름만으로 가져오는 bare import는 브라우저가 그대로 읽을 수 없고, lodash-es처럼 모듈이 수백 개인 패키지는 요청이 폭증합니다.",
+          "hash": "8f4dc5647bb96862b9f809a2223e2e9beaf1416a"
+        },
+        {
+          "i": 2,
+          "start": 14.904,
+          "end": 21.632,
+          "text": "그래서 Vite는 서드파티 의존성만 미리 ESM으로 묶어 캐시 폴더에 저장합니다.",
+          "hash": "31eb931c6e3c68987bbd1f24ecc235458196822b"
+        },
+        {
+          "i": 3,
+          "start": 21.912,
+          "end": 30.382,
+          "text": "콜드 캐시 실측에서 lodash-es의 모듈 644개가 502,932바이트짜리 파일 하나가 되었습니다.",
+          "hash": "463b440ffc9eb02530b6ba69eea068760393e9df"
+        },
+        {
+          "i": 4,
+          "start": 30.662,
+          "end": 36.97,
+          "text": "이 결과에는 일 년짜리 강한 캐시가 붙고, 소스 모듈은 매번 확인합니다.",
+          "hash": "69e41cea6fd699648c035ea8cede354fef05d8e3"
+        },
+        {
+          "i": 5,
+          "start": 37.25,
+          "end": 45.468,
+          "text": "뒤늦게 추가한 의존성이 전체 새로고침을 부르지 않은 사례도 있었지만, 한 번의 관찰이라 일반화는 못 합니다.",
+          "hash": "46a9eb7ea3d57c8491c66ee6278f22119e9ead35"
+        },
+        {
+          "i": 6,
+          "start": 45.748,
+          "end": 51.112,
+          "text": "Turbopack은 이런 단계 없이 증분 그래프와 디스크 캐시로 처리합니다.",
+          "hash": "c1b5e20fbf068d2495835ebd90cf7144745e2bfa"
+        }
+      ],
+      "sha256": "633999688362e9ffa0b2c67fa093d4d6221a30b840dac70b51d028c1d68a789c"
+    },
+    "16": {
+      "file": "16.mp3",
+      "duration": 48.024,
+      "hash": "2ebfbf8690707942b520f89a74ae4bd9f5fd6306",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.74,
+          "text": "HMR은 WebSocket으로 움직입니다.",
+          "hash": "a685360fa218a8fa2120f6e9bbaa4dcaaa9abb8b"
+        },
+        {
+          "i": 1,
+          "start": 4.02,
+          "end": 9.17,
+          "text": "클라이언트가 연결하면 첫 프레임으로 connected 메시지를 받습니다.",
+          "hash": "e80294be9bfefcd3b3c1cca227a3f97d393297f0"
+        },
+        {
+          "i": 2,
+          "start": 9.45,
+          "end": 18.054,
+          "text": "측정에서는 이미 불러온 파일을 고치면 서버가 모듈 그래프를 갱신한 뒤 바뀐 종류에 맞는 JSON 프레임 하나를 보냈습니다.",
+          "hash": "c09ae2a33bff60888c929725c969bb08693b1fe1"
+        },
+        {
+          "i": 3,
+          "start": 18.334,
+          "end": 23.256,
+          "text": "표에서 눈여겨볼 것은 파일 종류에 따라 프레임이 다르다는 점입니다.",
+          "hash": "e24803ceabc4c234c99bbb4138dc6f3fa5aaccb9"
+        },
+        {
+          "i": 4,
+          "start": 23.536,
+          "end": 33.108,
+          "text": "컴포넌트를 고치면 js-update가 그 파일 경로로 가고, 데이터 파일을 고치면 경로가 위쪽 컴포넌트로 바뀌어 전파됩니다.",
+          "hash": "15fde22f84fc26fcc1750a0a9e81b5519a487733"
+        },
+        {
+          "i": 5,
+          "start": 33.388,
+          "end": 42.854,
+          "text": "링크로 건 스타일시트는 css-update, 엔트리 파일은 full-reload였고, 한 번도 요청되지 않은 컴포넌트는 프레임이 아예 없었습니다.",
+          "hash": "815fbbf2f63c9f2e1f9a1319d2910b2be5823005"
+        },
+        {
+          "i": 6,
+          "start": 43.134,
+          "end": 47.62,
+          "text": "Next.js는 React Fast Refresh를 씁니다.",
+          "hash": "34e0d4bf74b3d3906bc0b0f5556a8307bc6d56c7"
+        }
+      ],
+      "sha256": "db575436a45092beb70237697eb87e160775c8c6447e91809dc7f87b39cfd351"
+    },
+    "17": {
+      "file": "17.mp3",
+      "duration": 53.664,
+      "hash": "5a331500e779456236c372cfd4c60eba175f9539",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 8.782,
+          "text": "수정된 module이 스스로 변경을 받아들이면 거기서 멈추고, 아니면 자기를 가져온 쪽을 따라 위로 올라갑니다.",
+          "hash": "48e1ccbd5c77ed7bd301f85a1738be99a2819a65"
+        },
+        {
+          "i": 1,
+          "start": 9.062,
+          "end": 14.004,
+          "text": "이 멈추는 지점이 HMR boundary입니다.",
+          "hash": "b95666c1f138327581d5277c3f0f0a132d2bc938"
+        },
+        {
+          "i": 2,
+          "start": 14.284,
+          "end": 19.152,
+          "text": "소스 코드의 propagateUpdate 함수가 정확히 이 일을 합니다.",
+          "hash": "8bb2d4fa8713be06298acded3bc64ba5dba2fe5c"
+        },
+        {
+          "i": 3,
+          "start": 19.432,
+          "end": 28.112,
+          "text": "스스로 받아들이는 노드를 만나면 boundary로 기록하고 멈추며, 올라갈 곳이 하나도 없으면 전체 새로고침으로 이어집니다.",
+          "hash": "d29beecbf247ca4dd380c292d1756ad4e1f74b37"
+        },
+        {
+          "i": 4,
+          "start": 28.392,
+          "end": 36.88,
+          "text": "앞 슬라이드의 실측과 그대로 맞아서, 데이터 파일은 위쪽 컴포넌트에서 멈췄고 엔트리 파일은 full reload였습니다.",
+          "hash": "3fdc22995992701d9aebbf63db8d0329b0512f73"
+        },
+        {
+          "i": 5,
+          "start": 37.16,
+          "end": 44.242,
+          "text": "boundary는 import.meta.hot.accept로 선언하고, 컴포넌트 파일에는 plugin-react가 넣어 줍니다.",
+          "hash": "7bf18a0f262137d68033af9acc975bae57fc90c4"
+        },
+        {
+          "i": 6,
+          "start": 44.522,
+          "end": 53.256,
+          "text": "Next.js는 고친 파일을 리액트 트리 밖 모듈도 가져오면 전체 새로고침으로 돌아갑니다.",
+          "hash": "07b594bec12f0a32036cb3f5828e8db3d9bbef73"
+        }
+      ],
+      "sha256": "0a76600725adb74b1c01abea63eef7695042bb82231db3b3253c9c9f352cccd4"
+    },
+    "18": {
+      "file": "18.mp3",
+      "duration": 49.824,
+      "hash": "519eea408e00f098a049bd67744efc7d33faa20d",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.188,
+          "text": "Vite의 plugin은 Rollup plugin의 hook을 그대로 쓰고, 거기에 Vite 전용 hook을 더한 구조입니다.",
+          "hash": "438726452a838725d95d8e00549a642934df9f6e"
+        },
+        {
+          "i": 1,
+          "start": 7.468,
+          "end": 13.118,
+          "text": "그래서 plugin 하나가 개발과 빌드 양쪽에서 같은 hook으로 동작합니다.",
+          "hash": "db276607650f737fb79e05e226aedfee9ecca9d4"
+        },
+        {
+          "i": 2,
+          "start": 13.398,
+          "end": 16.192,
+          "text": "표에서 볼 것은 언제 불리느냐입니다.",
+          "hash": "07fe1c830a683418b15b8ec383a9d80706788da2"
+        },
+        {
+          "i": 3,
+          "start": 16.472,
+          "end": 30.214,
+          "text": "주소 해석과 소스 읽기, 변환을 맡는 세 개는 양쪽에서 불리지만, 서버 설정용과 HMR 가로채기용은 개발에서만, 청크 후처리용은 빌드에서만 불립니다.",
+          "hash": "513c8aba4c065b95bd08e1d9f60f5109a7fc11ea"
+        },
+        {
+          "i": 4,
+          "start": 30.494,
+          "end": 36.37,
+          "text": "이 호출 여부는 문서가 아니라 hook마다 로그를 남겨 실제로 확인한 결과입니다.",
+          "hash": "2c8ef2babfb891bef9fc4035ab75c7f20657ff37"
+        },
+        {
+          "i": 5,
+          "start": 36.65,
+          "end": 42.746,
+          "text": "실행 순서는 enforce 값으로 정해져서 pre는 코어 앞에, post는 코어 뒤에 놓입니다.",
+          "hash": "18248bb10d46d74b81010f856c999f026f24fea4"
+        },
+        {
+          "i": 6,
+          "start": 43.026,
+          "end": 49.41,
+          "text": "Next.js에는 이런 plugin container가 없고 Turbopack 규칙과 별칭으로 확장합니다.",
+          "hash": "c33b378098eb2e9a72688332182988b59e8561c3"
+        }
+      ],
+      "sha256": "1b56bd09a8549e22293a46170610623f74b7b6a74fb1f93722ba1b360a29ce27"
+    },
+    "19": {
+      "file": "19.mp3",
+      "duration": 48.312,
+      "hash": "9ad6ab1867a2d93e587b7a8d30bc1021177728a0",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.856,
+          "text": "예제 하나로 hook의 호출 순서를 직접 확인해 봅니다.",
+          "hash": "17eb2564c448ba4461276c7ebd225c39743dbf64"
+        },
+        {
+          "i": 1,
+          "start": 5.136,
+          "end": 10.766,
+          "text": "서른네 줄짜리 plugin이 virtual:build-info라는 가상 module을 만듭니다.",
+          "hash": "9d14d2cb79cb299893f5da08fa3437f605f9ce3c"
+        },
+        {
+          "i": 2,
+          "start": 11.046,
+          "end": 18.198,
+          "text": "resolveId가 널 문자를 붙인 이름을 돌려주면, load가 그 이름의 소스를 만들어 줍니다.",
+          "hash": "c720aabfee46db6c51c9508a9dbf645117fef7ae"
+        },
+        {
+          "i": 3,
+          "start": 18.478,
+          "end": 26.572,
+          "text": "load 안에서 환경 이름을 읽기 때문에 클라이언트 환경에서는 client가, 서버 환경에서는 ssr이 들어갑니다.",
+          "hash": "94fe165f2f225770aa81f528951f78d4d46fbf87"
+        },
+        {
+          "i": 4,
+          "start": 26.852,
+          "end": 34.386,
+          "text": "표에서 눈여겨볼 곳은 module 단계로, dev는 요청이 올 때마다 돌고 build는 한꺼번에 돕니다.",
+          "hash": "d4297cd3600ef8be6edc7aa281602ca3f36f7862"
+        },
+        {
+          "i": 5,
+          "start": 34.666,
+          "end": 39.918,
+          "text": "이 순서는 문서가 아니라 hook마다 로그를 남겨 얻은 실측 기록입니다.",
+          "hash": "76cb1b6fcfeaa6767e9c3cda09b6f2189efb1207"
+        },
+        {
+          "i": 6,
+          "start": 40.198,
+          "end": 47.898,
+          "text": "참고로 hotUpdate는 handleHotUpdate의 환경별 후속이고, 후자는 문서상 아직 사용 중단이 아닙니다.",
+          "hash": "6f2cecfa201197c454732c72a27300c5868f6b59"
+        }
+      ],
+      "sha256": "00f0d21bebc8c1104fb2841ff6d725c4bf400de55e4aef83c5bca4cbfabadb9a"
+    },
+    "20": {
+      "file": "20.mp3",
+      "duration": 52.44,
+      "hash": "7ce94a2c3fd6916d837261c8099a515de4f306b6",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.428,
+          "text": "dev와 달리 build는 전체를 한 번에 묶습니다.",
+          "hash": "fa5a97d4f94cd1f51cd1788cb01f1ba4c772ab14"
+        },
+        {
+          "i": 1,
+          "start": 4.708,
+          "end": 12.798,
+          "text": "설정을 해석하고, Rolldown이 모든 module을 번들한 뒤, chunk를 최적화해 정적 파일로 내보내는 흐름입니다.",
+          "hash": "0948ccf01a453f05da52617b8f430589a4cb591c"
+        },
+        {
+          "i": 2,
+          "start": 13.078,
+          "end": 23.022,
+          "text": "아래 출력은 이 저장소의 샘플 앱에서 Vite 8.4.4와 Rolldown 1.5.1로 직접 돌려 본 실측입니다.",
+          "hash": "f805151cb76744ab9ea3adf8b6348ef06e68fee5"
+        },
+        {
+          "i": 3,
+          "start": 23.302,
+          "end": 36.544,
+          "text": "module 665개가 변환되었고 걸린 시간은 5.31초였지만, 작은 앱 하나를 공유 가상 머신에서 잰 값이라 일반화하시면 안 됩니다.",
+          "hash": "68cf4575ee7b579af5faeb916a76e36abb9d38c9"
+        },
+        {
+          "i": 4,
+          "start": 36.824,
+          "end": 44.344,
+          "text": "표의 기본값은 공식 문서 기준이고, 객체 형태의 manualChunks가 오류로 거부되는 것은 직접 확인했습니다.",
+          "hash": "57c3c75a3fa1b4c21767aecaa0e9fab9d0df7e5b"
+        },
+        {
+          "i": 5,
+          "start": 44.624,
+          "end": 52.036,
+          "text": "Next.js는 dev와 build가 모두 Turbopack이라 차이가 작다고 보는데, 작성자의 추정입니다.",
+          "hash": "e31e7b2e01bcdc5d4a1c95fd58cafd70dbf0c6cf"
+        }
+      ],
+      "sha256": "a4ed26fe61ef4cfd436ec39f2b4402fde09b4d85b4f97c48a7f82438caa4eea0"
+    },
+    "21": {
+      "file": "21.mp3",
+      "duration": 57.072,
+      "hash": "ab31b965b5ea5e005f853164bde6c706664db8bf",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.186,
+          "text": "결과물이 어떤 chunk로 나뉘는지 실제 출력으로 확인합니다.",
+          "hash": "4ef7a51cb7d6d86cdd3cbdb7e640034f9ffbbcc8"
+        },
+        {
+          "i": 1,
+          "start": 5.466,
+          "end": 16.334,
+          "text": "기본 빌드에서는 지연 로딩한 컴포넌트가 별도 dynamic chunk가 되고, 문서 파일 두 개도 각각 별도 chunk가 되며, 나머지는 entry chunk 하나에 들어갑니다.",
+          "hash": "59de06c08d5caa41156178cb6985768e8233ff7e"
+        },
+        {
+          "i": 2,
+          "start": 16.614,
+          "end": 23.504,
+          "text": "manifest가 이 파일들의 관계를 적어 두기 때문에 백엔드 템플릿과 연결할 수 있습니다.",
+          "hash": "cb6ff6fd4b81f4282f2b93120ac28e991d5783d7"
+        },
+        {
+          "i": 3,
+          "start": 23.784,
+          "end": 27.096,
+          "text": "표에서 눈여겨볼 열은 vendor 분리입니다.",
+          "hash": "fe0da068817da3e4ff429dc6304317748b625e1a"
+        },
+        {
+          "i": 4,
+          "start": 27.376,
+          "end": 41.622,
+          "text": "설정으로 외부 패키지를 따로 묶으면 entry는 192킬로바이트에서 3.89킬로바이트로 줄고 vendor가 205킬로바이트가 되지만 총량은 비슷합니다.",
+          "hash": "80e7ea9b01c3d656b7846a6d2171598f1b83b3fa"
+        },
+        {
+          "i": 5,
+          "start": 41.902,
+          "end": 47.322,
+          "text": "용량을 줄이려는 것이 아니라 캐시를 나누기 위한 선택입니다.",
+          "hash": "08bbb265bee18d89fe02e6cc90e7de2726398d97"
+        },
+        {
+          "i": 6,
+          "start": 47.602,
+          "end": 56.67,
+          "text": "작은 앱 하나의 실측이라 일반화할 수 없고, Next.js가 라우트 단위로 자동 분리한다는 설명은 작성자의 추정입니다.",
+          "hash": "cdf4e292bd01277623f9d3c392dd4af56b51c4d8"
+        }
+      ],
+      "sha256": "c447fd7a820d8d469f39d670d79b85f8d8eb30c8cc2645c18a81befd43ae0f55"
+    },
+    "22": {
+      "file": "22.mp3",
+      "duration": 54.864,
+      "hash": "7717a607eef4ea71a23b16d8e5c03b7336a8f3a3",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.734,
+          "text": "환경 변수는 두 도구가 비슷해 보이지만 우선순위와 노출 규칙이 다릅니다.",
+          "hash": "031d81475e08249356eb9096f8e88421c28a46ea"
+        },
+        {
+          "i": 1,
+          "start": 7.014,
+          "end": 12.988,
+          "text": "Vite는 loadEnv를 모드별로 호출해 어느 파일 값이 이기는지 확인했습니다.",
+          "hash": "960d2086e978a6a13b83f832bb6f2248e25d0205"
+        },
+        {
+          "i": 2,
+          "start": 13.268,
+          "end": 24.84,
+          "text": "운영 모드에서는 모드별 로컬 파일이 가장 높고, 모드 파일, 로컬 파일, 기본 파일 순으로 내려가며, 셸에서 직접 지정한 값은 모든 파일을 이겼습니다.",
+          "hash": "10da8a3edf56ff4a321527595e4d531e27d0525e"
+        },
+        {
+          "i": 3,
+          "start": 25.12,
+          "end": 42.254,
+          "text": "기본 설정에서 브라우저로 노출되는 사용자 변수는 VITE_ 접두사가 붙은 것이고, 이 실험에서 접두사 없는 비밀 값은 dev 응답에도 빌드 결과에도 없었지만 일반적인 보장은 아닙니다.",
+          "hash": "ee4097a3c9dda921982b0c3a0e73f2e27c34d048"
+        },
+        {
+          "i": 4,
+          "start": 42.534,
+          "end": 54.444,
+          "text": "Next.js는 공식 문서 기준으로 로컬 파일이 모드 파일보다 높아서 순서가 다르고, next.config의 env 값은 접두사 없이도 번들에 들어갑니다.",
+          "hash": "02ccb71f436a76db1ee2501f65dbd56ffc800000"
+        }
+      ],
+      "sha256": "9059588f316bcbb50730cbc1b8500e2017ab5433160b7bcce23fb316df632e24"
+    },
+    "23": {
+      "file": "23.mp3",
+      "duration": 50.568,
+      "hash": "d9a8dbc24bb45f6fb4bbdc7d21a29e85cf20b33d",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.474,
+          "text": "같은 파일도 import 뒤에 쿼리를 붙이면 전혀 다른 module이 됩니다.",
+          "hash": "6885924ead7b54f3c2e99137df8215d8e445af75"
+        },
+        {
+          "i": 1,
+          "start": 5.754,
+          "end": 11.124,
+          "text": "표는 dev 서버에 쿼리를 붙여 요청한 응답을 실측한 것입니다.",
+          "hash": "58ee0d053f03ca4c208e915b7395a2eae7b2f7e9"
+        },
+        {
+          "i": 2,
+          "start": 11.404,
+          "end": 21.866,
+          "text": "raw 쿼리는 파일 본문을 문자열로, inline 쿼리는 CSS를 문자열로 돌려주고, worker 쿼리는 워커를 만드는 코드로 바뀝니다.",
+          "hash": "4a0a4eb5ea287256c5bca888a0a4d94d2a4bba8a"
+        },
+        {
+          "i": 3,
+          "start": 22.146,
+          "end": 27.452,
+          "text": "4kB 미만의 작은 SVG 파일은 데이터 URL 문자열이 되었습니다.",
+          "hash": "f12b89de97fa6880a9ee50d0b42afadf654a097d"
+        },
+        {
+          "i": 4,
+          "start": 27.732,
+          "end": 41.866,
+          "text": "CSS 모듈은 해시가 붙은 클래스 이름 객체가 되고, 이 예제에서 import.meta.glob은 dev에서는 동적 import 객체로 펼쳐지고 build에서는 파일별 chunk로 나뉩니다.",
+          "hash": "847017abaabd85413c7d4a55e6ac766f667b4637"
+        },
+        {
+          "i": 5,
+          "start": 42.146,
+          "end": 50.152,
+          "text": "Next.js도 16.3 이상의 Turbopack에서 glob을 지원하지만, 쿼리 대신 규칙 설정으로 처리합니다.",
+          "hash": "93c90c42960c198b9ad6356e8e8b078769c679a5"
+        }
+      ],
+      "sha256": "5527e58930912f7f9fedb07a02e13d96be0e226d31ff03605bfdc8c0403dea96"
+    },
+    "24": {
+      "file": "24.mp3",
+      "duration": 55.56,
+      "hash": "b13ec9fa991bcb6b763da822c58298c0dd062ba1",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 9.038,
+          "text": "Environment API는 클라이언트와 서버 같은 실행 환경을 한 설정 안에서 따로 정의하는 기능입니다.",
+          "hash": "b55714611cb4df3b206895cdee4572e30f5540eb"
+        },
+        {
+          "i": 1,
+          "start": 9.318,
+          "end": 15.79,
+          "text": "dev 서버 하나가 여러 환경을 들고 있고, plugin은 환경 이름으로 둘을 구분합니다.",
+          "hash": "ef594e3ea3839697883f454398e0e27d709131fa"
+        },
+        {
+          "i": 2,
+          "start": 16.07,
+          "end": 26.596,
+          "text": "표는 두 환경을 실제로 출력해 비교한 실측인데, 클라이언트는 일반 환경이고 서버는 코드를 직접 실행할 수 있는 환경이었습니다.",
+          "hash": "c5f5a562e3b226105a89d6e3a2229ffa053a7994"
+        },
+        {
+          "i": 3,
+          "start": 26.876,
+          "end": 34.716,
+          "text": "조건 설정도 브라우저용과 노드용으로 다르고, 서버 환경은 의존성 자동 탐색을 끄고 있었습니다.",
+          "hash": "53223b45142577cda86ba2b7ec9ceefed5bf060a"
+        },
+        {
+          "i": 4,
+          "start": 34.996,
+          "end": 45.558,
+          "text": "다만 이 API는 아직 릴리스 후보 단계이고, ssrLoadModule은 8.4.4에서도 동작하지만 제거가 예고되어 있습니다.",
+          "hash": "824415722cb200ec3a9d33890b0d9ab660bb6050"
+        },
+        {
+          "i": 5,
+          "start": 45.838,
+          "end": 55.144,
+          "text": "Next.js는 공식 문서 기준으로 환경을 직접 정의하지 않고 'use client' 경계로 두 그래프를 함께 컴파일합니다.",
+          "hash": "60406b7f70b65697cc5b6cbaf7bf52715a7565a7"
+        }
+      ],
+      "sha256": "e895ddd4228e071bd7da06895bcaab0c5d86e925c0c660d7f97eab41f6a7c89d"
+    },
+    "25": {
+      "file": "25.mp3",
+      "duration": 53.904,
+      "hash": "f4d0daf6aa4a34cfd361a1e9c446ae5814caca47",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.3,
+          "text": "SSR은 dev와 build가 서로 다른 길을 갑니다.",
+          "hash": "149f191b18104e0a455a42d42dcff97756b1d4ea"
+        },
+        {
+          "i": 1,
+          "start": 4.58,
+          "end": 14.228,
+          "text": "dev에서는 Vite를 미들웨어 모드로 서버에 끼우고, 서버 환경의 runner로 서버 진입 파일을 import해서 렌더 함수를 부릅니다.",
+          "hash": "6ba0bdd11826a5789a618f8c8b2f784e711ebaf5"
+        },
+        {
+          "i": 2,
+          "start": 14.508,
+          "end": 19.996,
+          "text": "실측으로 받은 HTML에는 앱 이름과 버전 문자열이 들어 있었습니다.",
+          "hash": "a08c399e26807a45a125832837bff20fe93f2161"
+        },
+        {
+          "i": 3,
+          "start": 20.276,
+          "end": 30.588,
+          "text": "build는 클라이언트 번들과 서버 번들 두 개를 만들고, 서버 번들은 React 같은 의존성을 바깥에 남겨 둔 채 11개 module만 변환했습니다.",
+          "hash": "baf53053b18fd488bf06229341200ccfeb99d683"
+        },
+        {
+          "i": 4,
+          "start": 30.868,
+          "end": 32.5,
+          "text": "함정도 하나 있습니다.",
+          "hash": "a127b7e43b1fad05772982bd3c59d65701121af2"
+        },
+        {
+          "i": 5,
+          "start": 32.78,
+          "end": 47.526,
+          "text": "서버를 만드는 호출이 같은 프로세스의 NODE_ENV를 개발 값으로 바꿔서 이어서 돌린 빌드가 개발 모드로 묶였으니, 빌드는 별도 프로세스에서 운영 값으로 실행하는 편이 안전합니다.",
+          "hash": "ab367cc3547b21439a8ff5b67a8bf90ffe0aca6f"
+        },
+        {
+          "i": 6,
+          "start": 47.806,
+          "end": 53.502,
+          "text": "Next.js는 문서 기준으로 App Router가 이 일을 한 파이프라인으로 처리합니다.",
+          "hash": "d06b12ce097cb90a7b3f2eb5b2a8a5939fe8820e"
+        }
+      ],
+      "sha256": "41a6d07c640f8412877dfb83e8a0e48093f7ec518352bac571c4be70cb51d3f9"
+    },
+    "26": {
+      "file": "26.mp3",
+      "duration": 55.656,
+      "hash": "a4a7faee2113296f50d4d93618a3892b0f37f0e1",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.914,
+          "text": "dev 서버는 내 컴퓨터에서만 돌아도 파일을 주소로 내어 주기 때문에 검사가 필요합니다.",
+          "hash": "1f7218016e0d136d0e4e5e4c2d0282bdb7845911"
+        },
+        {
+          "i": 1,
+          "start": 7.194,
+          "end": 15.184,
+          "text": "표는 직접 보낸 요청의 실측으로, 기본값에서는 프로젝트 밖 파일과 환경 변수 파일 요청이 막힙니다.",
+          "hash": "1009ac8fb345f14a0abb6f1d2c49ddbe6f0516aa"
+        },
+        {
+          "i": 2,
+          "start": 15.464,
+          "end": 23.64,
+          "text": "핵심은 server.fs.strict를 끄면 차단 목록까지 함께 꺼져서 환경 변수 파일까지 열린다는 점입니다.",
+          "hash": "f5a5082f832bae973a87dc724a2297c2dc48b75a"
+        },
+        {
+          "i": 3,
+          "start": 23.92,
+          "end": 36.15,
+          "text": "공식 문서 기준으로 CVE-2026-140097은 네트워크에 노출한 dev 서버의 원격 코드 실행 취약점이고 치명적 등급입니다.",
+          "hash": "954387ef4fa7b316398437dbbb3f243a93c89637"
+        },
+        {
+          "i": 4,
+          "start": 36.43,
+          "end": 43.776,
+          "text": "설치본 8.4.4는 영향 범위 밖이지만 공격 코드는 실행하지 않았으니 확인하지 못한 부분입니다.",
+          "hash": "6af29d41a41b0632959030d33ce2f3675a4a6c13"
+        },
+        {
+          "i": 5,
+          "start": 44.056,
+          "end": 47.63,
+          "text": "번들 방식 dev 모드는 아직 실험 기능입니다.",
+          "hash": "c72f8c2d921ce42e3766489c8c9837c2a9e36a07"
+        },
+        {
+          "i": 6,
+          "start": 47.91,
+          "end": 55.246,
+          "text": "Next.js도 같은 시기에 보안 릴리스가 있었으니 어느 쪽도 위험이 없다고 할 수는 없습니다.",
+          "hash": "326b5f3e6f526e9265561826b310b386d7d03cfb"
+        }
+      ],
+      "sha256": "909df2aaa53bc423a947b86dea6dc411b206e1bd6c76ceda9ef5d68bcebca7ae"
+    },
+    "27": {
+      "file": "27.mp3",
+      "duration": 52.56,
+      "hash": "88943d4fbc832c656d83b1debe20d6b13ec92ca8",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.876,
+          "text": "여기서부터는 Next.js 16 쪽 구조를 봅니다.",
+          "hash": "a5d526887207078dcf2fdb240b3a0bf9821003d5"
+        },
+        {
+          "i": 1,
+          "start": 4.156,
+          "end": 17.648,
+          "text": "Next.js는 컴파일러, 라우터, 렌더러, 캐시, 요청 경계, 서버 런타임을 한 번들로 주는 프레임워크이고, Vite는 그중 컴파일러와 dev 서버 층에 해당합니다.",
+          "hash": "7ae43c66bf39155c61489f5d75c47e22a109fd6a"
+        },
+        {
+          "i": 2,
+          "start": 17.928,
+          "end": 25.226,
+          "text": "13에서 15까지 써 보신 분이 대상이므로 App Router 기초는 건너뛰고 달라진 점만 짚겠습니다.",
+          "hash": "04f140d0c3461bb5fc3b952db075074ff527933c"
+        },
+        {
+          "i": 3,
+          "start": 25.506,
+          "end": 35.712,
+          "text": "실측 기준은 16.4.6이고 최신은 16.5.3이지만, 같은 앱을 두 버전으로 빌드한 라우트 표는 같았습니다.",
+          "hash": "17ae7c9bb22a2fee244e498cc3ba56b70e9d1039"
+        },
+        {
+          "i": 4,
+          "start": 35.992,
+          "end": 38.304,
+          "text": "흔한 오해 두 가지도 바로잡습니다.",
+          "hash": "bab20d7c2a0cf895bb548b3a03f898d4b6fdc235"
+        },
+        {
+          "i": 5,
+          "start": 38.584,
+          "end": 52.14,
+          "text": "설치된 React는 19.2.9여도 App Router는 안에 번들된 19.3.0-canary를 쓰고, --turbopack 플래그는 제거되지 않았으며 끄는 옵션이 --webpack입니다.",
+          "hash": "1fd245d326feed02b206ca922be0c4bedbac76d8"
+        }
+      ],
+      "sha256": "4a26f30be0680fdcb98857112e88d78ccbbd091beb1537fa025879e47fd1ad50"
+    },
+    "28": {
+      "file": "28.mp3",
+      "duration": 59.352,
+      "hash": "f01022d8db560aefc7ae5f5f9f418d42f62951d9",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.516,
+          "text": "Next.js 16부터는 Turbopack이 dev와 build 양쪽의 기본 번들러입니다.",
+          "hash": "55febab278df4b3aa6c6c4d6d8cda06f533000d9"
+        },
+        {
+          "i": 1,
+          "start": 6.796,
+          "end": 12.69,
+          "text": "실측한 빌드 로그 첫 줄에 Turbopack이 찍혔고, webpack으로 빌드하면 표기가 바뀝니다.",
+          "hash": "1c172a17dee5334edcaa66f77d169c587c40990b"
+        },
+        {
+          "i": 2,
+          "start": 12.97,
+          "end": 18.678,
+          "text": "표에서 가장 눈여겨볼 차이는 dev와 운영이 같은 엔진이라는 점입니다.",
+          "hash": "d799e1330ef39ed3bc0e68118414f6678de057e0"
+        },
+        {
+          "i": 3,
+          "start": 18.958,
+          "end": 29.848,
+          "text": "Vite 8은 dev에서 소스를 요청 시 변환하고 의존성을 Rolldown으로 사전 번들하며, 운영 build도 Rolldown이 번들합니다.",
+          "hash": "8d8e3c1e43d2958d1a3e556ad9630011691e6498"
+        },
+        {
+          "i": 4,
+          "start": 30.128,
+          "end": 42.312,
+          "text": "Turbopack은 증분 계산 결과를 디스크 캐시에 남기는데, 이 앱의 컴파일 시간은 캐시가 비어 있을 때 44초, 남아 있을 때 2.9초였습니다.",
+          "hash": "5955dd87b92dd7334d23484b7881736cf507af0d"
+        },
+        {
+          "i": 5,
+          "start": 42.592,
+          "end": 50.648,
+          "text": "빌드 전체 시간이 아니며, 부하가 큰 머신에서는 87초가 나왔으니 캐시의 효과로만 보셔야 합니다.",
+          "hash": "621d2007de1ca3a0a99024860999dd0988d8bb53"
+        },
+        {
+          "i": 6,
+          "start": 50.928,
+          "end": 58.936,
+          "text": "16.5가 말하는 4.2배 빠른 컴파일은 벤더 주장이라 확인하지 못했습니다.",
+          "hash": "0d27ed6ce0e27db599fe6281559f71c16858cdc0"
+        }
+      ],
+      "sha256": "941125566411a7e3d3ad8c952a2c3c674c709f92a256d25b3ecbfac27051991f"
+    },
+    "29": {
+      "file": "29.mp3",
+      "duration": 52.848,
+      "hash": "3b80b80e534fbdae14283370f45625f6d557bd4c",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.378,
+          "text": "렌더 흐름 자체는 13부터 같고, 여기서는 그것을 실제 요청으로 확인합니다.",
+          "hash": "b7c779b74e24eab532259b633016951adc2d1aed"
+        },
+        {
+          "i": 1,
+          "start": 6.658,
+          "end": 20.436,
+          "text": "서버에서 Server Component가 실행되고, 결과가 Flight라는 형식으로 직렬화되며, 같은 내용으로 HTML이 스트리밍된 뒤 'use client' 경계만 hydration됩니다.",
+          "hash": "68bde17cd4c73316097683a85ced3bd3e9ab8399"
+        },
+        {
+          "i": 2,
+          "start": 20.716,
+          "end": 35.818,
+          "text": "요청에 전용 헤더를 붙이면 응답이 컴포넌트 전용 형식으로 바뀌고 크기는 6105 바이트였으며, 클라이언트 컴포넌트는 코드가 아니라 모듈 참조로만 전달됩니다.",
+          "hash": "915997a87fbd6a4143c19882147b813266d1e5e0"
+        },
+        {
+          "i": 3,
+          "start": 36.098,
+          "end": 38.954,
+          "text": "16에서 달라진 것은 프리페치입니다.",
+          "hash": "e5dd8061e50152adf08980149546f9e7cdf39293"
+        },
+        {
+          "i": 4,
+          "start": 39.234,
+          "end": 46.782,
+          "text": "레이아웃을 한 번만 받고 세그먼트 단위로 가져오며, 빌드 산출물에 세그먼트 파일이 실제로 생겼습니다.",
+          "hash": "bd082fb66876446a7e703384bdc47022e1ccab47"
+        },
+        {
+          "i": 5,
+          "start": 47.062,
+          "end": 52.432,
+          "text": "Vite는 RSC를 모르기 때문에 이 형식과 스트리밍은 프레임워크의 몫입니다.",
+          "hash": "45ba3d444de072de5421eacfb161040bbbc1e232"
+        }
+      ],
+      "sha256": "b17e80013f489ae045189fffc0d660a93607e2ce124e95dc78f8b07086b5d275"
+    },
+    "30": {
+      "file": "30.mp3",
+      "duration": 61.176,
+      "hash": "96016830b83dff65810f0a54959e1c4617e35c94",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.268,
+          "text": "Cache Components를 켜면 라우트가 정적 셸과 동적 구멍으로 나뉩니다.",
+          "hash": "beb3fa94865b4819cf70abfd1abcdebecbe820f8"
+        },
+        {
+          "i": 1,
+          "start": 7.548,
+          "end": 14.068,
+          "text": "요청 시점 데이터가 필요한 부분은 나중에 채워지고, 나머지는 미리 렌더됩니다.",
+          "hash": "27c7b124ff3189f9f365d8fe2540fce5b01aeaa6"
+        },
+        {
+          "i": 2,
+          "start": 14.348,
+          "end": 21.724,
+          "text": "15 시절의 동그라미, 검은 점, 람다 세 분류 설명은 이 설정에서 그대로 맞지 않습니다.",
+          "hash": "d1a4b67749a013c8777a195c3dd71b0ec41658e6"
+        },
+        {
+          "i": 3,
+          "start": 22.004,
+          "end": 34.142,
+          "text": "실제 빌드 표에는 정적을 뜻하는 동그라미와 구멍이 있는 반쪽 동그라미만 나왔고, 검은 점은 없었으며 람다 기호는 프록시 줄에만 붙었습니다.",
+          "hash": "3f7fe26996b411212d1e86bf5abc5aed2d08cefd"
+        },
+        {
+          "i": 4,
+          "start": 34.422,
+          "end": 42.492,
+          "text": "정적 셸을 유지한 채 요청 시점 데이터를 읽으려면 그 부분을 Suspense로 감싸는 것이 한 가지 방법입니다.",
+          "hash": "8009d62b405292e259cbf29ded47290412fd5f5b"
+        },
+        {
+          "i": 5,
+          "start": 42.772,
+          "end": 50.72,
+          "text": "이 앱도 경로 매개변수를 밖에서 기다렸다가 dev에서 에러가 났지만 빌드는 통과했습니다.",
+          "hash": "54a277af7ddc50a33ea5ca2a34ee0bde97175e57"
+        },
+        {
+          "i": 6,
+          "start": 51.0,
+          "end": 60.77,
+          "text": "문서는 다음 메이저 릴리스에서 이 옵션이 항상 켜진다고 밝히므로, 지금 켜 두는 편이 이후 이행에 유리합니다.",
+          "hash": "8e08a8aac286bd17e74523bd63d1052892daedeb"
+        }
+      ],
+      "sha256": "8619ad98dc42dd4255fafaccf1f2b78a9a98cadb750c5a7956b675b7ba9e8eb4"
+    },
+    "31": {
+      "file": "31.mp3",
+      "duration": 51.96,
+      "hash": "db0e222d63821cc35e28af02c30169b28eb69fda",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.588,
+          "text": "캐시 지시어와 무효화 API가 16에서 이렇게 정리되었습니다.",
+          "hash": "51a3c3c584beec7486746ef0cefb77112b940d37"
+        },
+        {
+          "i": 1,
+          "start": 5.868,
+          "end": 16.862,
+          "text": "'use cache'를 붙인 컴포넌트는 정적 셸에 포함되고, cacheLife가 수명을, cacheTag가 무효화에 쓸 이름표를 정합니다.",
+          "hash": "f9737c6187cabca2fcce36d5090161100c64c87e"
+        },
+        {
+          "i": 2,
+          "start": 17.142,
+          "end": 19.034,
+          "text": "무효화는 두 갈래입니다.",
+          "hash": "a7a09d4781ee35cfd61d431e1e42c471f8705800"
+        },
+        {
+          "i": 3,
+          "start": 19.314,
+          "end": 34.502,
+          "text": "updateTag는 서버 액션 안에서만 쓰며 방금 쓴 내용을 바로 읽게 해 주고, revalidateTag는 두 번째 인자가 필수이며 최대 프로필을 주면 오래된 값을 먼저 보여 주고 뒤에서 갱신합니다.",
+          "hash": "289673eee31110b523177c1bab16346eeba7e35e"
+        },
+        {
+          "i": 4,
+          "start": 34.782,
+          "end": 44.604,
+          "text": "실측에서는 응답 헤더가 60초의 캐시 수명과 3540초의 오래된 값 허용 구간을 보였고, 캐시 적중도 확인했습니다.",
+          "hash": "343a76488e10e79c5f2a3cc377688613fd1c1e13"
+        },
+        {
+          "i": 5,
+          "start": 44.884,
+          "end": 51.544,
+          "text": "표의 Vite 쪽 열은 같은 기능이 아니라 작성자 평가에 따른 가장 가까운 비교입니다.",
+          "hash": "db05c4f269787c33fecd8c57c0fd8465b1a51793"
+        }
+      ],
+      "sha256": "ecdcaab47345c171d42496390b80ae2c8027718a645d00d94a7a0c865b85fddf"
+    },
+    "32": {
+      "file": "32.mp3",
+      "duration": 55.824,
+      "hash": "41f25eeaa14adab4f6f01f09ab84c054a3a58cbb",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.586,
+          "text": "16에서는 middleware 파일이 사용 중단되고 proxy 파일이 그 자리를 이어받았습니다.",
+          "hash": "87cf88ab9da5111430151b5973d94917dc43a895"
+        },
+        {
+          "i": 1,
+          "start": 6.866,
+          "end": 17.208,
+          "text": "공식 문서 기준으로 기본 런타임이 Node.js로 고정되어서, proxy에 런타임 옵션을 지정하면 에러가 납니다.",
+          "hash": "0fb311adde23516b7a27968ec0e0b927e4b0c083"
+        },
+        {
+          "i": 2,
+          "start": 17.488,
+          "end": 22.47,
+          "text": "엣지가 꼭 필요하면 사용 중단 상태의 middleware를 유지해야 합니다.",
+          "hash": "396fb120c50b9ad890022dc121a54e64436a9682"
+        },
+        {
+          "i": 3,
+          "start": 22.75,
+          "end": 32.538,
+          "text": "실측에서는 쿠키 없이 관리자 경로를 요청하면 307 응답으로 로그인에 가고, 쿠키가 있으면 200이 돌아왔습니다.",
+          "hash": "9eccfd9898158f135a32919fe2a5ef7ec22c392b"
+        },
+        {
+          "i": 4,
+          "start": 32.818,
+          "end": 41.602,
+          "text": "주의할 점은 서버 함수가 현재 경로로 보내는 POST 요청이라서, 매처가 제외한 경로에서는 proxy를 건너뛴다는 것입니다.",
+          "hash": "8a00afd3ff7d751314f63721557d407f02a16a91"
+        },
+        {
+          "i": 5,
+          "start": 41.882,
+          "end": 47.452,
+          "text": "공식 문서도 인증은 각 서버 함수 안에서 다시 확인하라고 안내합니다.",
+          "hash": "c6b3b40a10aff4af9c9c4902522e740d99ca45ff"
+        },
+        {
+          "i": 6,
+          "start": 47.732,
+          "end": 55.414,
+          "text": "Vite 자체에는 운영용 서버 미들웨어 층이 없어서 가드를 서버에 직접 두어야 합니다.",
+          "hash": "ed40298f1fe035b0537866fcb4375650c118df2e"
+        }
+      ],
+      "sha256": "915f897cb3fe449f1bcdc685ddbd3f39fd30272b8adf9ca05f228f210878124b"
+    },
+    "33": {
+      "file": "33.mp3",
+      "duration": 50.016,
+      "hash": "b2092d2a1ca5bb89f63ff56442c024856d5c9eab",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.874,
+          "text": "서버로 가는 길은 두 가지입니다.",
+          "hash": "989c39640c68ff4049667465ce83a641068e823d"
+        },
+        {
+          "i": 1,
+          "start": 3.154,
+          "end": 13.56,
+          "text": "서버 액션은 현재 경로로 POST 요청을 보내고 헤더에 함수 식별자를 담는 방식이며, 자바스크립트 없이도 form이 동작하는 것을 실측했습니다.",
+          "hash": "d8654cd9a7ec9a3dcbd3da921c4ad075e30bea0d"
+        },
+        {
+          "i": 2,
+          "start": 13.84,
+          "end": 16.478,
+          "text": "보안 모델도 눈여겨볼 만합니다.",
+          "hash": "3c834ef63a6a51466f2f46ab72bbbb7ffa10d6e2"
+        },
+        {
+          "i": 3,
+          "start": 16.758,
+          "end": 25.334,
+          "text": "클로저가 붙잡은 변수는 AES-GCM으로 암호화되어 나가고, 서버가 여러 대이면 암호화 키를 맞춰 줘야 합니다.",
+          "hash": "0f71528e8632df7010a1fc1f9a908cd9ce7607f9"
+        },
+        {
+          "i": 4,
+          "start": 25.614,
+          "end": 34.482,
+          "text": "Origin과 Host를 비교하는 검사와 본문 1MB 제한은 설치된 소스에서 확인했고 이 버전에 한정됩니다.",
+          "hash": "fc8b0c4118c50c12d9a4ae7be765b95080be44fd"
+        },
+        {
+          "i": 5,
+          "start": 34.762,
+          "end": 43.566,
+          "text": "라우트 핸들러는 메서드별로 함수를 내보내며, 이 앱의 GET은 빌드 때 미리 렌더되었고 POST는 405였습니다.",
+          "hash": "88c9bcf01af45ba29419c550e0ab3ec45d0a8690"
+        },
+        {
+          "i": 6,
+          "start": 43.846,
+          "end": 49.598,
+          "text": "Vite에는 서버 액션에 해당하는 기능이 없어서 fetch와 별도 API로 구성합니다.",
+          "hash": "8d122617e2dc5d8352bb89e08e3d021d3a2201d9"
+        }
+      ],
+      "sha256": "bf3dbebaac7961242fb1afbe62c669383d5decdc61353585bbcce609a735b83a"
+    },
+    "34": {
+      "file": "34.mp3",
+      "duration": 54.768,
+      "hash": "f45385aae858d087a49f42b9c2f1049e9bd31919",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.436,
+          "text": "빌드 뒤에 실행하는 형태는 네 가지입니다.",
+          "hash": "3cf20c83b81d5f9b6dddc1572d08aae26e01fb4d"
+        },
+        {
+          "i": 1,
+          "start": 4.716,
+          "end": 15.436,
+          "text": "일반적인 next start, 서버 파일로 묶는 standalone, 정적 파일로 내보내는 export, 그리고 플랫폼별 adapter입니다.",
+          "hash": "e94edb15b77aff7f367b2aa3c44735ad229ea4ae"
+        },
+        {
+          "i": 2,
+          "start": 15.716,
+          "end": 25.928,
+          "text": "이 앱에서는 브라우저로 나가는 정적 파일이 606 KiB였고 빌드 캐시는 33메가바이트쯤으로 훨씬 컸습니다.",
+          "hash": "e463227aead804429ca260360d50b5098687ce8c"
+        },
+        {
+          "i": 3,
+          "start": 26.208,
+          "end": 30.686,
+          "text": "함정은 복사본 앱에서 직접 재현했습니다.",
+          "hash": "ead673e78e2ce4d38d7459ade88c8a8a137041ef"
+        },
+        {
+          "i": 4,
+          "start": 30.966,
+          "end": 38.58,
+          "text": "standalone은 정적 폴더가 빠져 청크 요청이 404가 되고, 복사 후 재시작해야 200이 됩니다.",
+          "hash": "7665f54bdbce8c1dc9281e78df6eb376ca31959f"
+        },
+        {
+          "i": 5,
+          "start": 38.86,
+          "end": 48.906,
+          "text": "export에서 캐시 컴포넌트를 켜면 빌드가 실패하는데, 문서는 끄라고 안내하고 다른 설정으로 통과하는지는 확인하지 못했습니다.",
+          "hash": "99bc63dbb9cc0e1023f1e7363b218c304490f6ee"
+        },
+        {
+          "i": 6,
+          "start": 49.186,
+          "end": 54.362,
+          "text": "Vite는 dist 폴더의 정적 파일이 전부이고 서버 런타임이 없습니다.",
+          "hash": "8c55772bf44874348502f26ade2c2dc2b7d592dc"
+        }
+      ],
+      "sha256": "0f8ceada06a7f74bff12e4a118cb87f62878e815be954cc7d8c42aefc41c5f8a"
+    },
+    "35": {
+      "file": "35.mp3",
+      "duration": 52.104,
+      "hash": "344cd499188e87c55c6a93af6c5c4a5fc976e1dc",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.978,
+          "text": "15에서 올라올 때 실제로 걸리는 곳만 모았습니다.",
+          "hash": "c6939d2f26af5a1e12a9b1460c2dc97714c6f4d8"
+        },
+        {
+          "i": 1,
+          "start": 4.258,
+          "end": 8.218,
+          "text": "가장 먼저 부딪히는 것은 비동기 요청 API입니다.",
+          "hash": "3fd3873bc5a367fcd179316ec58126a9e969533b"
+        },
+        {
+          "i": 2,
+          "start": 8.498,
+          "end": 16.68,
+          "text": "15의 임시 동기 호환이 16에서 완전히 제거되어서, 경로 매개변수와 쿠키는 반드시 await해야 합니다.",
+          "hash": "10fe11eda4fb356c61714b1174337f09c8ad8519"
+        },
+        {
+          "i": 3,
+          "start": 16.96,
+          "end": 27.802,
+          "text": "설정에서는 experimental.ppr이 최상위 cacheComponents로 합쳐졌고, 16.4에서는 partialPrefetching을 함께 켜지 않으면 경고가 납니다.",
+          "hash": "26712b1f7f3de6af4a1be10c6ca5b12f3abec746"
+        },
+        {
+          "i": 4,
+          "start": 28.082,
+          "end": 36.774,
+          "text": "제거되거나 옮겨진 것으로는 next lint와 serverRuntimeConfig가 있고, 최소 Node.js 버전은 20.9입니다.",
+          "hash": "96471915f0a13c6197db73e3c450169df62ff523"
+        },
+        {
+          "i": 5,
+          "start": 37.054,
+          "end": 43.304,
+          "text": "React Compiler는 문서로만 읽었기 때문에 확인하지 못한 부분으로 남겼습니다.",
+          "hash": "b7f487cd268e8290364f80bf57c28161bf580e86"
+        },
+        {
+          "i": 6,
+          "start": 43.584,
+          "end": 51.702,
+          "text": "Vite에는 비동기 요청 API라는 개념이 없고, 설정은 한 파일이 중심입니다.",
+          "hash": "c70331722b99c557afb34a3173944f94e2b3fdb1"
+        }
+      ],
+      "sha256": "a2193bb6a5655cdd8d89fef2a018f9355e0de8e2b12270b2b5edad4551e58a18"
+    },
+    "36": {
+      "file": "36.mp3",
+      "duration": 54.24,
+      "hash": "22454e9a48ec8b606fd30bc33b5ca55815d61f72",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 1.97,
+          "text": "이제 코드를 볼 차례입니다.",
+          "hash": "ab683c078dc526170b9863601746bdf3a5dad0d6"
+        },
+        {
+          "i": 1,
+          "start": 2.25,
+          "end": 11.1,
+          "text": "같은 Bookshelf 앱을 두 스택으로 각각 만든 검증 프로젝트에서 실제 코드를 발췌해 나란히 비교합니다.",
+          "hash": "bc5cad8ff58c510391bdc93f000ff2b4036ed699"
+        },
+        {
+          "i": 2,
+          "start": 11.38,
+          "end": 20.844,
+          "text": "비유하자면 Next.js는 재료와 레시피가 들어 있는 밀키트이고, Vite는 좋은 프라이팬이라 재료는 직접 고르는 방식입니다.",
+          "hash": "06485cf5d0325bc91728c2c8d403a6895d379136"
+        },
+        {
+          "i": 3,
+          "start": 21.124,
+          "end": 32.366,
+          "text": "가장 흔한 오해는 Vite가 라우터나 서버를 포함한다고 생각하는 것인데, Vite 자체에는 라우터도 데이터 계층도 서버 렌더링 규칙도 없습니다.",
+          "hash": "ce1c34e651c067923eedb6c92435bb2aa73f771e"
+        },
+        {
+          "i": 4,
+          "start": 32.646,
+          "end": 37.796,
+          "text": "그래서 비교 슬라이드마다 코드가 어느 스택인지 이름으로 밝힙니다.",
+          "hash": "a9195d9c4353b72cbfa53defe8be1d9fa28301e4"
+        },
+        {
+          "i": 5,
+          "start": 38.076,
+          "end": 49.576,
+          "text": "하나는 React Router v8과 TanStack Query와 Hono API를 조합한 브라우저 렌더링 앱이고, 다른 하나는 React Router v8의 프레임워크 모드를 쓰는 앱입니다.",
+          "hash": "0e0e884b293115b7c01969b2156b8cc5cef8a48b"
+        },
+        {
+          "i": 6,
+          "start": 49.856,
+          "end": 53.834,
+          "text": "아래의 공정 비교 문장은 작성자의 평가입니다.",
+          "hash": "94beb0109c23c9b270c4c63520d4c2291503fee7"
+        }
+      ],
+      "sha256": "0da5b848ab5f7c66b9e2e0fe2d8ca0a3b52bbea758d2abcbe3762e736b6876db"
+    },
+    "37": {
+      "file": "37.mp3",
+      "duration": 51.432,
+      "hash": "292f1d914a6e9a914e834311cc03e1c0e9779c2b",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.532,
+          "text": "첫 번째 비교 대상은 프로젝트의 폴더 구조입니다.",
+          "hash": "c2af245d0a634bf171255e841312834547d6bdd8"
+        },
+        {
+          "i": 1,
+          "start": 3.812,
+          "end": 9.708,
+          "text": "이 저장소의 검증 앱에서 실제 파일 목록을 직접 확인한 실측 값입니다.",
+          "hash": "490715b2c9b74081b9585a7b9624068895738c12"
+        },
+        {
+          "i": 2,
+          "start": 9.988,
+          "end": 16.086,
+          "text": "왼쪽 Next.js로 만든 앱은 app 폴더 안의 파일 이름이 곧 규칙입니다.",
+          "hash": "9180e7d284906a89c19a60482222d530939ce817"
+        },
+        {
+          "i": 3,
+          "start": 16.366,
+          "end": 24.964,
+          "text": "레이아웃 파일과 페이지 파일과 라우트 파일은 이름만으로 역할이 정해지고, 루트의 proxy 파일도 자동으로 인식됩니다.",
+          "hash": "5891de668c962e1a0d7abb004a5774583ddf7696"
+        },
+        {
+          "i": 4,
+          "start": 25.244,
+          "end": 34.108,
+          "text": "오른쪽 vite-spa 예제는 index.html을 진입점으로 쓰고, 라우트 표와 서버 코드를 어디에 둘지는 팀이 정합니다.",
+          "hash": "0f19709b6d31fe8c3ef46e7ea190bbe4da275826"
+        },
+        {
+          "i": 5,
+          "start": 34.388,
+          "end": 44.908,
+          "text": "Next.js는 폴더 규약으로 구조가 통일되지만 Vite 쪽은 팀이 규약을 세워야 한다는 것이 작성자의 평가입니다.",
+          "hash": "4a2669da8c2d5cd5975f19bd2eada31c15720fb8"
+        },
+        {
+          "i": 6,
+          "start": 45.188,
+          "end": 51.03,
+          "text": "그 구조의 출발점, 진입 HTML은 누가 만드는지 이어서 보겠습니다.",
+          "hash": "dc7e7216e66f680abe9a6523da560b6d39a83fe4"
+        }
+      ],
+      "sha256": "2ccbe57d7166fe6f4347516c6f46aaa8900b3a8bb1fe84356b47957976ed8c9b"
+    },
+    "38": {
+      "file": "38.mp3",
+      "duration": 48.48,
+      "hash": "765f65d1c883ee041dc92e396dd3269115559a79",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.192,
+          "text": "브라우저가 맨 처음 받는 문서는 누가 만들까요?",
+          "hash": "834c00c7874c78f5a6a4f8d9dfcf4c44cd32bd09"
+        },
+        {
+          "i": 1,
+          "start": 4.472,
+          "end": 14.426,
+          "text": "Next.js에서는 루트 레이아웃 파일이 문서의 뼈대를 직접 소유하고, 서버가 완성된 HTML을 만들어 보냅니다.",
+          "hash": "923499a42fd8923d77c116494d47ea7abdc830d7"
+        },
+        {
+          "i": 2,
+          "start": 14.706,
+          "end": 23.976,
+          "text": "반대로 vite-spa의 index.html에는 빈 div 하나와 스크립트 태그뿐이고, 브라우저에서 createRoot가 화면을 채웁니다.",
+          "hash": "e0244cc78f9175d39d8384643350ef0a391c8dd5"
+        },
+        {
+          "i": 3,
+          "start": 24.256,
+          "end": 33.742,
+          "text": "그런데 같은 Vite라도 React Router v8 프레임워크 모드는 루트 파일의 Layout이 문서를 그리고 서버가 그것을 만들어 줍니다.",
+          "hash": "4c70f072d0796c792e4cdcab5a493f876b3e2610"
+        },
+        {
+          "i": 4,
+          "start": 34.022,
+          "end": 39.706,
+          "text": "즉 Vite라서 빈 문서가 되는 것이 아니라 어떤 스택을 고르느냐가 결정합니다.",
+          "hash": "a99cec14f3213eb30cb26d7d603a09418b239989"
+        },
+        {
+          "i": 5,
+          "start": 39.986,
+          "end": 48.08,
+          "text": "빈 문서는 정적 호스팅이 쉽지만 첫 화면이 JavaScript 실행에 달려 있다는 점은 작성자의 평가입니다.",
+          "hash": "a5447cab609710c57610b71aa0d5a1a465941627"
+        }
+      ],
+      "sha256": "c4f2d379e85221ed6d2daaf3646f71764adf0e99f78698d5eee54ab186d16530"
+    },
+    "39": {
+      "file": "39.mp3",
+      "duration": 47.976,
+      "hash": "08a13925db464091d1895b9b2f932ca5533b0324",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.84,
+          "text": "주소와 화면을 잇는 라우팅에서 두 세계의 철학이 가장 선명하게 갈립니다.",
+          "hash": "a954fbdc398a34734f9b583957aa92c21b9cc4cd"
+        },
+        {
+          "i": 1,
+          "start": 6.12,
+          "end": 14.292,
+          "text": "Next.js는 app 폴더를 훑어서 페이지 파일과 라우트 파일이 있는 위치를 그대로 주소로 만듭니다.",
+          "hash": "06ff04ffdd6dbd6213be00d401bc8b2c734b028b"
+        },
+        {
+          "i": 2,
+          "start": 14.572,
+          "end": 20.752,
+          "text": "왼쪽 목록은 검증 앱의 실제 파일을 읽어 만든 것이고 주소가 여섯 개 나옵니다.",
+          "hash": "f5423e01b69a5c38ddb02c6f667d474b428b24a5"
+        },
+        {
+          "i": 3,
+          "start": 21.032,
+          "end": 24.074,
+          "text": "Vite 쪽은 라우트 표를 직접 씁니다.",
+          "hash": "f7e445becb9a5f1a8007df9a869c4081017bc7d9"
+        },
+        {
+          "i": 4,
+          "start": 24.354,
+          "end": 36.428,
+          "text": "vite-spa는 라우트 객체를 코드로 적고, React Router v8 프레임워크 모드는 라우트 설정 파일에 레이아웃과 인덱스와 라우트 함수로 표를 적습니다.",
+          "hash": "e38a60749dfe157a3f9de58a4d00d03a60c9c704"
+        },
+        {
+          "i": 5,
+          "start": 36.708,
+          "end": 41.23,
+          "text": "파일 규약이 그립다면 fs-routes 패키지를 쓰는 길도 있습니다.",
+          "hash": "d668b5e93a41ac128c8d589f714460953b84fbf9"
+        },
+        {
+          "i": 6,
+          "start": 41.51,
+          "end": 47.558,
+          "text": "옮길 때 꼭 챙길 것은 동적 구간 표기가 대괄호와 콜론으로 다르다는 점입니다.",
+          "hash": "e6d73c4892faa78d921b12e981b36883b602b43f"
+        }
+      ],
+      "sha256": "ae9513b8ba0c924405df0c2037d8bf2efc0facb061374f31709cba5ee6362f3d"
+    },
+    "40": {
+      "file": "40.mp3",
+      "duration": 50.232,
+      "hash": "be748cc8100ef01776ac3b1014b7d8558a4438cb",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.46,
+          "text": "레이아웃에 페이지를 끼워 넣는 방식은 개념이 같고 모양만 다릅니다.",
+          "hash": "a8d2b8cef67ca24dbe75456ffd47af36eb0b5d2f"
+        },
+        {
+          "i": 1,
+          "start": 5.74,
+          "end": 17.906,
+          "text": "Next.js에서는 레이아웃이 children을 받아 아래 페이지를 끼우고, React Router에서는 레이아웃 라우트가 Outlet 자리에 자식 라우트를 그립니다.",
+          "hash": "96fcad6ed5206dee28be837a65b8c5d091416f76"
+        },
+        {
+          "i": 2,
+          "start": 18.186,
+          "end": 25.162,
+          "text": "중첩을 폴더로 표현하느냐 라우트 표의 자식으로 표현하느냐가 다를 뿐입니다.",
+          "hash": "7a6f63695d0261710a854ea55c5503d625137899"
+        },
+        {
+          "i": 3,
+          "start": 25.442,
+          "end": 28.096,
+          "text": "진짜 조심할 곳은 params입니다.",
+          "hash": "574a2eefcbb49269425565fbccb4d36747270dc2"
+        },
+        {
+          "i": 4,
+          "start": 28.376,
+          "end": 38.886,
+          "text": "Next.js의 16 버전에서는 params가 Promise라서 await로 풀어야 하고, 예전 습관대로 동기 객체처럼 접근하면 오류가 납니다.",
+          "hash": "99579460c01cebafb86a306d8997edd4bc333607"
+        },
+        {
+          "i": 5,
+          "start": 39.166,
+          "end": 44.804,
+          "text": "반대로 React Router의 값은 동기여서 await를 붙일 필요가 없습니다.",
+          "hash": "fcb5accc60329aaf8975081beeec27e5233fe1e1"
+        },
+        {
+          "i": 6,
+          "start": 45.084,
+          "end": 49.812,
+          "text": "어느 방향으로 옮기든 이 차이를 체크리스트에 꼭 넣어 두세요.",
+          "hash": "2a176b278009b1de6213572500d3e448fce95acf"
+        }
+      ],
+      "sha256": "a2db6fc3c557b88a69941d1eced080c280e9b127dd13956714c9661a8f89c4d6"
+    },
+    "41": {
+      "file": "41.mp3",
+      "duration": 49.92,
+      "hash": "fa9e27b809e6bb774c6c1ed4b5c40614802ae9d7",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.188,
+          "text": "데이터를 읽는 코드가 어디에서 실행되는가, 이것이 이 장면의 핵심입니다.",
+          "hash": "bb36fb9473d13dc903839f05208043b3a1cc1269"
+        },
+        {
+          "i": 1,
+          "start": 6.468,
+          "end": 15.002,
+          "text": "Next.js에서는 서버 컴포넌트가 async 함수라서 컴포넌트 안에서 바로 await로 책 목록을 읽습니다.",
+          "hash": "e1ae195628a40e038de0caa927bea70a59c11a45"
+        },
+        {
+          "i": 2,
+          "start": 15.282,
+          "end": 22.088,
+          "text": "이 코드는 서버에서만 실행되므로 데이터베이스를 직접 불러도 브라우저로 나가지 않습니다.",
+          "hash": "04732cef8ea92798b7a70cba764f0d7bdbe9ece7"
+        },
+        {
+          "i": 3,
+          "start": 22.368,
+          "end": 34.044,
+          "text": "반면 vite-spa에서는 브라우저의 useQuery가 fetch로 별도의 Hono API를 호출하고, 로딩과 오류 상태도 컴포넌트가 직접 처리합니다.",
+          "hash": "c53b120c61814709556df8f5200136c959d796e0"
+        },
+        {
+          "i": 4,
+          "start": 34.324,
+          "end": 43.3,
+          "text": "React Router v8 프레임워크 모드는 서버에서 도는 loader가 데이터를 돌려주니 Next.js와 흐름이 가깝습니다.",
+          "hash": "76068e2c2b1350f99b0501c4daf9944c2852c7dd"
+        },
+        {
+          "i": 5,
+          "start": 43.58,
+          "end": 49.514,
+          "text": "같은 Vite라도 스택에 따라 데이터가 사는 위치가 다르다는 점을 기억해 두세요.",
+          "hash": "0638cb2904c91e0c48f0e9506b9d14d6eeecdc7c"
+        }
+      ],
+      "sha256": "e63ce83395b5468d16e50942d07b8faed7418c3db108150365d173673208fcb4"
+    },
+    "42": {
+      "file": "42.mp3",
+      "duration": 50.016,
+      "hash": "88da02b51d224af7eca1ca70bd56154218c241a7",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.864,
+          "text": "이번에는 읽기의 반대, 데이터를 바꾸는 쪽입니다.",
+          "hash": "6fef36c3f417c360c768614af699de42f3244950"
+        },
+        {
+          "i": 1,
+          "start": 4.144,
+          "end": 16.46,
+          "text": "Next.js에서는 Server Action이 폼에 연결되고, 액션 안에서 데이터베이스에 쓴 뒤 updateTag로 해당 캐시를 무효화하면 같은 응답에서 새 리뷰가 보입니다.",
+          "hash": "9cf5a9405c0502c3dd941a133830288aba67cd65"
+        },
+        {
+          "i": 2,
+          "start": 16.74,
+          "end": 27.278,
+          "text": "React Router v8 프레임워크 모드에서는 라우트의 action이 같은 일을 하고, 끝나면 활성 loader가 자동으로 다시 실행됩니다.",
+          "hash": "1c8c99a0b41e7d99bae219af6de4742b99947c64"
+        },
+        {
+          "i": 3,
+          "start": 27.558,
+          "end": 36.514,
+          "text": "vite-spa는 useMutation으로 POST API를 부르고, 성공 콜백에서 invalidateQueries로 목록을 다시 가져옵니다.",
+          "hash": "c05a2cd08d12764abc808d531b62f59cfd3aeadd"
+        },
+        {
+          "i": 4,
+          "start": 36.794,
+          "end": 44.762,
+          "text": "한 가지 주의할 점은, Server Action도 결국 POST로 직접 호출될 수 있는 공개 엔드포인트라는 것입니다.",
+          "hash": "754a37617dedbf0e38c277b84ef0faa252221b74"
+        },
+        {
+          "i": 5,
+          "start": 45.042,
+          "end": 49.604,
+          "text": "그래서 액션마다 인증과 입력 검증을 다시 확인해야 합니다.",
+          "hash": "db54e2aa52f183f5073b5fb0c778dda7662752ec"
+        }
+      ],
+      "sha256": "a6a76d095dae2f025ed0b45eeac4067795a6c42e8a990038707942dfecce5c92"
+    },
+    "43": {
+      "file": "43.mp3",
+      "duration": 51.36,
+      "hash": "3a962309e54b9238fea80e1aadb6f3bdfecd77cd",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.304,
+          "text": "API 엔드포인트는 스택마다 놓이는 자리가 다릅니다.",
+          "hash": "39d6a5221aff4b3ac32389830f6a734035ff77c9"
+        },
+        {
+          "i": 1,
+          "start": 4.584,
+          "end": 13.846,
+          "text": "Next.js의 라우트 파일은 GET 같은 메서드 이름의 함수를 내보내면 바로 API가 되고, 앱과 함께 빌드되어 배포됩니다.",
+          "hash": "0619b51511f17be117665f6548b34db6661deb63"
+        },
+        {
+          "i": 2,
+          "start": 14.126,
+          "end": 27.392,
+          "text": "실측해 보니 GET 핸들러는 빌드 때 정적으로 처리되어 공유 캐시에서 일 년 수명을 주는 s-maxage 헤더가 붙었고, 내보내지 않은 POST는 사백오 응답으로 거절되었습니다.",
+          "hash": "2eae4c81f38123da92bb1f7a808844fc070f8e4e"
+        },
+        {
+          "i": 3,
+          "start": 27.672,
+          "end": 37.072,
+          "text": "vite-spa의 API는 Vite가 아니라 Hono 라이브러리이고, 설정 파일의 플러그인이 개발 서버와 프리뷰 서버에서만 띄워 줍니다.",
+          "hash": "fcda2519c3aa5f50de6bd93ff9dc9b13078722c7"
+        },
+        {
+          "i": 4,
+          "start": 37.352,
+          "end": 46.358,
+          "text": "vite build는 그 훅을 부르지 않아 산출물에 서버 코드가 한 줄도 없으니, 운영에서는 API를 따로 배포해야 합니다.",
+          "hash": "b3d390b46635bbaab30e4eb7a35dcc0e482fc5f0"
+        },
+        {
+          "i": 5,
+          "start": 46.638,
+          "end": 50.948,
+          "text": "프레임워크 모드의 리소스 라우트는 앱 빌드에 포함됩니다.",
+          "hash": "62ff680f3aa7930c463e85ff069ae136a3ce1ea3"
+        }
+      ],
+      "sha256": "97901abd35c0b737c573ab051321346f2771636404aafdb4cf4cd809959ad49e"
+    },
+    "44": {
+      "file": "44.mp3",
+      "duration": 55.824,
+      "hash": "04409143ef4b07f1e97211d0822ebabc906970e5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.742,
+          "text": "접근 제어는 서버에서 막느냐, 화면에서만 막느냐로 갈립니다.",
+          "hash": "9b2effe22827f7f1422de73674521469ef92896d"
+        },
+        {
+          "i": 1,
+          "start": 5.022,
+          "end": 18.12,
+          "text": "쿠키 없이 관리자 경로를 요청한 실측 결과를 보면, Next.js의 proxy는 307로, React Router v8의 라우트 middleware는 302로 로그인 화면에 보냅니다.",
+          "hash": "2f6473b0e3456e08a69945546f200e4f9404724e"
+        },
+        {
+          "i": 2,
+          "start": 18.4,
+          "end": 27.45,
+          "text": "반면 vite-spa는 200과 함께 index.html을 그대로 돌려주니 서버 차원의 차단이 없는 셈입니다.",
+          "hash": "0ad127aabe5ebb96e4f23451250605c4e11de0fa"
+        },
+        {
+          "i": 3,
+          "start": 27.73,
+          "end": 38.55,
+          "text": "이 셋은 차례로 거치는 단계가 아니라 대안이고, 307과 302의 차이는 테스트 기대값이나 SEO 설정을 옮길 때 점검해야 합니다.",
+          "hash": "7f49569773948e367145bd6627f20119b78d5bb2"
+        },
+        {
+          "i": 4,
+          "start": 38.83,
+          "end": 50.86,
+          "text": "또 이 예제는 쿠키 존재나 고정 값만 보는 낙관적 시연이라서, 실제 인가는 데이터와 액션 안에서 다시 확인하는 것이 작성자의 제안입니다.",
+          "hash": "1935a53a0235d326d821798c44dce86311dc6677"
+        },
+        {
+          "i": 5,
+          "start": 51.14,
+          "end": 55.426,
+          "text": "TanStack Start는 이번 검증으로 확정하지 못해 미검증입니다.",
+          "hash": "70aad6312bdc09dae9bf048865a232679435a95e"
+        }
+      ],
+      "sha256": "43a24d61a7928cc80a84159e3923a865b0048cfda38e198ab108f52560e0fa76"
+    },
+    "45": {
+      "file": "45.mp3",
+      "duration": 53.424,
+      "hash": "931814da75d5be8464b6a8318c3d8fb3c8b650ad",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.626,
+          "text": "캐시는 어디에 저장되느냐로 나눠 보면 쉽습니다.",
+          "hash": "eaf57fdd562f7e1327b556dbb916999fb6202c2d"
+        },
+        {
+          "i": 1,
+          "start": 3.906,
+          "end": 16.534,
+          "text": "Next.js의 use cache는 cacheComponents를 켠 앱에서 결과를 서버에 저장해 요청 사이에 공유하고, 수명은 cacheLife로, 무효화 대상은 cacheTag로 정합니다.",
+          "hash": "7d5e4eea2b976778124ff38a3e66e73720b5402c"
+        },
+        {
+          "i": 2,
+          "start": 16.814,
+          "end": 27.092,
+          "text": "반면 TanStack Query의 캐시는 브라우저 탭마다 따로 있고 기본 staleTime이 영이라서, 검증 앱은 삼십 초로 직접 지정했습니다.",
+          "hash": "1ddb282090f367a347ee24b13f7a21b5d90c170a"
+        },
+        {
+          "i": 3,
+          "start": 27.372,
+          "end": 29.39,
+          "text": "응답 헤더도 실측했습니다.",
+          "hash": "8feb2e9e2565ff6aac3e7bd4d12b02ded2cbf33d"
+        },
+        {
+          "i": 4,
+          "start": 29.67,
+          "end": 41.492,
+          "text": "Next.js는 책 상세 페이지와 목록 API 모두에 캐시 헤더가 붙었고, 프레임워크 모드는 해시가 붙은 자산에만 장기 캐시가 붙었습니다.",
+          "hash": "e6e42fbe9587902b94c540fd1e2c005503354c99"
+        },
+        {
+          "i": 5,
+          "start": 41.772,
+          "end": 53.004,
+          "text": "서버 공유 캐시가 필요하면 Vite 쪽은 CDN이나 Redis를 직접 구성해야 하며, Next.js의 정적 청크 헤더는 측정하지 못해 미검증입니다.",
+          "hash": "60c4d69bfddc13de00bcfb4c662d5ad13aa7893b"
+        }
+      ],
+      "sha256": "b9991701cbf9b3f39b6982782396c9757446be83779fac153948e62b91664518"
+    },
+    "46": {
+      "file": "46.mp3",
+      "duration": 56.784,
+      "hash": "ab18dcc9573c410b9ce59eade2cfada1600ad40a",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.028,
+          "text": "환경 변수와 비밀 값은 접두사 규칙이 핵심입니다.",
+          "hash": "eb1da219ccd32dd0d6c6339ef932a1da92028701"
+        },
+        {
+          "i": 1,
+          "start": 5.308,
+          "end": 15.038,
+          "text": "기본적으로 공개 변수는 Next.js에서 NEXT_PUBLIC_, Vite에서 VITE_ 접두사로 구분합니다.",
+          "hash": "1ed6932d7450f378be6afc67bcfaaf5906335304"
+        },
+        {
+          "i": 2,
+          "start": 15.318,
+          "end": 20.944,
+          "text": "하지만 next.config의 env에 넣은 값은 접두사 없이도 번들에 들어갑니다.",
+          "hash": "ac2960c063973742f9f1de5d8ec3c27b3a9a63af"
+        },
+        {
+          "i": 3,
+          "start": 21.224,
+          "end": 29.994,
+          "text": "서버 비밀 값을 .env에 두고 네 가지 빌드 결과물을 검색했더니 비밀 값은 없고 공개 이름만 번들에 있었습니다.",
+          "hash": "ea087a28f0fa6d7bfe7ab7179dd1d37f2ebe318e"
+        },
+        {
+          "i": 4,
+          "start": 30.274,
+          "end": 41.912,
+          "text": "접두사는 번들에 넣을지만 정하므로, 접두사가 없어도 서버 렌더링되는 클라이언트 컴포넌트가 읽으면 HTML에 값이 나올 수 있습니다.",
+          "hash": "8e4b87e2c46e34cebc84e54eea88499fbc6c754f"
+        },
+        {
+          "i": 5,
+          "start": 42.192,
+          "end": 44.998,
+          "text": "비밀은 서버 전용 모듈에만 두세요.",
+          "hash": "ff69fdd3f3d732bd79102787cf19de6af56855ac"
+        },
+        {
+          "i": 6,
+          "start": 45.278,
+          "end": 56.366,
+          "text": "프레임워크 모드 앱을 운영 서버 명령으로 그냥 실행하면 .env가 올라오지 않았으니, 옮길 때는 운영 환경 변수 주입 절차를 확인하세요.",
+          "hash": "34705c345858320ab4aea7876bf1d441fbb81111"
+        }
+      ],
+      "sha256": "2997eda0f078467cfec3011d0172a20d84f68d351f69f0f6fd05f1739446d63c"
+    },
+    "47": {
+      "file": "47.mp3",
+      "duration": 53.52,
+      "hash": "1ce8c7730cc57788f65142dba52379d50254b826",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.504,
+          "text": "여기서부터는 코드 비교 두 번째 묶음입니다.",
+          "hash": "1dc4b3d0e0fb2c595a18cdd8450fe834b6ca5dda"
+        },
+        {
+          "i": 1,
+          "start": 3.784,
+          "end": 6.01,
+          "text": "먼저 설정 파일을 봅니다.",
+          "hash": "cff3e98730417ab413336d2cbbfb83e59f5cff2d"
+        },
+        {
+          "i": 2,
+          "start": 6.29,
+          "end": 9.996,
+          "text": "이름은 달라도 서로 대응하는 자리가 있습니다.",
+          "hash": "2ca29269eb99035637d45130edf22e735ebcc34a"
+        },
+        {
+          "i": 3,
+          "start": 10.276,
+          "end": 24.024,
+          "text": "이 저장소의 Next.js로 만든 앱은 next.config에서 cacheComponents와 partialPrefetching 두 줄만 설정하고, Vite 앱은 vite.config에서 플러그인과 프록시와 매니페스트만 설정합니다.",
+          "hash": "0ae39843420100afb59514debefa1763c0c6b9c1"
+        },
+        {
+          "i": 4,
+          "start": 24.304,
+          "end": 36.118,
+          "text": "대응 관계를 짚어 보면, rewrites와 redirects는 server.proxy가 일부 맡지만 개발과 프리뷰 서버에서만이고, 운영의 리다이렉트는 호스트나 서버의 몫입니다.",
+          "hash": "e58b04a1b39479a65cdffc0db9b2288d4665c4a6"
+        },
+        {
+          "i": 5,
+          "start": 36.398,
+          "end": 40.442,
+          "text": "정적 내보내기는 공식 문서상 캐시 컴포넌트를 꺼야 합니다.",
+          "hash": "68bca27740a1df0535b802913d4b9f39482433c9"
+        },
+        {
+          "i": 6,
+          "start": 40.722,
+          "end": 48.884,
+          "text": "이 비교에서는 따로 실행하지 않았지만, 그 설정의 빌드 실패는 앞서 복사본 앱에서 재현했습니다.",
+          "hash": "e239dc9c022e8b02a4c2aebd7e5997e669dcc129"
+        },
+        {
+          "i": 7,
+          "start": 49.164,
+          "end": 53.118,
+          "text": "표의 대응은 개념적일 뿐 일대일 치환이 아닙니다.",
+          "hash": "a9f054bd5abfed0ff386c3c001773e77d5e78174"
+        }
+      ],
+      "sha256": "c531782e93838ccf60bbdeb9c819c629d5d41187d6cec09cd1843368cbfc23a6"
+    },
+    "48": {
+      "file": "48.mp3",
+      "duration": 55.824,
+      "hash": "93ce56c6d0ebaaa1fd5bdc21bd0b0bf4e6e55951",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.296,
+          "text": "TypeScript 경로 별칭은 두 가지를 구분해야 합니다.",
+          "hash": "08af7edfd1f744312da6e266d045ad7234bb2232"
+        },
+        {
+          "i": 1,
+          "start": 4.576,
+          "end": 11.51,
+          "text": "설정 파일의 paths는 타입 검사용이고, 번들러가 실제로 파일을 찾는 규칙은 별개입니다.",
+          "hash": "0e7a91cf75218832dddb380b48ef904ce963a2c7"
+        },
+        {
+          "i": 2,
+          "start": 11.79,
+          "end": 18.146,
+          "text": "Next.js는 paths를 읽어 가져오기 경로를 해석하니 설정이 한 곳입니다.",
+          "hash": "c04cbf0f2c30c906d745868cb68b2b65b97943ad"
+        },
+        {
+          "i": 3,
+          "start": 18.426,
+          "end": 32.526,
+          "text": "Vite 8.4.4에서 직접 확인했더니 resolve.tsconfigPaths의 기본값은 꺼짐이었고, 설정 없이도 빌드는 성공했지만 개발 서버에서는 가져오기 해석이 실패했습니다.",
+          "hash": "302d5985ae1bb80080675d758942ecf5c78313e1"
+        },
+        {
+          "i": 4,
+          "start": 32.806,
+          "end": 42.208,
+          "text": "빌드는 되는데 개발이 깨지는 함정이므로, 그 옵션을 켜거나 alias를 직접 적는 편이 안전합니다.",
+          "hash": "7c4d445a77cb0edf0ec3eb25b097e169309a0b44"
+        },
+        {
+          "i": 5,
+          "start": 42.488,
+          "end": 55.42,
+          "text": "또 next build는 타입 검사 단계를 포함하지만 vite build는 타입을 검사하지 않아서, 이 저장소의 vite-spa는 빌드 스크립트 앞에 tsc를 붙였습니다.",
+          "hash": "05591c80a4e31f05765638f86269c253002e78f1"
+        }
+      ],
+      "sha256": "0ad01782e5f5bcb1e09e9fc145a82038b2426ea86bff9c9bd3d46bb0fbfa85d5"
+    },
+    "49": {
+      "file": "49.mp3",
+      "duration": 53.208,
+      "hash": "13d08d7d5beff32a7624264bb2c200bf6db9664e",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.238,
+          "text": "스타일 쪽은 의외로 차이가 작습니다.",
+          "hash": "38edebe7f8ccd91657139e5ad837b4d54d5acfc4"
+        },
+        {
+          "i": 1,
+          "start": 3.518,
+          "end": 12.646,
+          "text": "CSS Modules과 전역 CSS는 두 쪽 모두 문법이 같고, 해시가 붙은 클래스 이름의 형식만 다릅니다.",
+          "hash": "177811b7413164434900260aae3047cebfa20218"
+        },
+        {
+          "i": 2,
+          "start": 12.926,
+          "end": 18.96,
+          "text": "그래서 클래스 이름을 스냅샷으로 검사하는 테스트가 있다면 옮길 때 고려해야 합니다.",
+          "hash": "b9a8a1c9e5a8f116c3c3fe39f4283f21e597a018"
+        },
+        {
+          "i": 3,
+          "start": 19.24,
+          "end": 22.372,
+          "text": "Tailwind v4는 설정 위치가 갈립니다.",
+          "hash": "a812bae881430f327a1cae2ed62074debf696420"
+        },
+        {
+          "i": 4,
+          "start": 22.652,
+          "end": 28.674,
+          "text": "Next.js는 PostCSS 플러그인을, Vite는 전용 플러그인을 씁니다.",
+          "hash": "4af76e499aa1118bbcf6bc8479c3a03be03940b9"
+        },
+        {
+          "i": 5,
+          "start": 28.954,
+          "end": 41.196,
+          "text": "다만 두 앱 모두 Tailwind를 쓰지 않아서 Next.js의 설정은 공식 문서 기준이고, Vite 쪽만 별도 프로브를 직접 빌드해 확인했습니다.",
+          "hash": "a974bfd566dcdcf5ca7ea0dcab6d62cb3354c5d9"
+        },
+        {
+          "i": 6,
+          "start": 41.476,
+          "end": 47.404,
+          "text": "그 결과 설정 파일 없이도 실제로 쓴 유틸리티 네 개만 CSS에 생성되었습니다.",
+          "hash": "b39876c65d7c88d3934af7c6342e76a5fdeb81c2"
+        },
+        {
+          "i": 7,
+          "start": 47.684,
+          "end": 52.794,
+          "text": "lightningcss로 바꾸는 시도는 실행하지 않아 미검증입니다.",
+          "hash": "98552b5cea3449cb00a2e94678c51ec945ef2912"
+        }
+      ],
+      "sha256": "2606ecf968e3ff352ed070846e2b9888baa0c8ace589a2317a123db9942c7b21"
+    },
+    "50": {
+      "file": "50.mp3",
+      "duration": 53.424,
+      "hash": "37312cfd4d176b2606d62622317fd5d175b8d93b",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.112,
+          "text": "이미지 최적화는 두 스택의 구조 차이가 가장 잘 드러나는 곳입니다.",
+          "hash": "e7879a512f09b3d2dd2aab8112e7a0b9864f49b0"
+        },
+        {
+          "i": 1,
+          "start": 5.392,
+          "end": 13.256,
+          "text": "next/image는 서버가 요청 시점에 크기를 줄이고 webp로 바꾼 뒤 장기 캐시 헤더를 붙입니다.",
+          "hash": "8969c39ef9ef72910cfaa064e9373da2e3bc6e94"
+        },
+        {
+          "i": 2,
+          "start": 13.536,
+          "end": 22.86,
+          "text": "반면 Vite는 가져온 이미지에 해시 이름만 붙여 내보내고, 4 KiB 미만의 작은 파일은 코드에 인라인합니다.",
+          "hash": "82c8421c0ce7083b57b97f5aaefa46156ed4e343"
+        },
+        {
+          "i": 3,
+          "start": 23.14,
+          "end": 28.466,
+          "text": "크기 조정과 변환이 필요하면 imagetools 같은 빌드 플러그인을 더해야 합니다.",
+          "hash": "e14f9d9db5f87aebc1d8c8dcfb9d2305b0fb9f00"
+        },
+        {
+          "i": 4,
+          "start": 28.746,
+          "end": 42.118,
+          "text": "별도 프로브에서는 814 KB짜리 PNG가 폭 300의 webp로 12 KB가 되었는데, 리사이즈 효과가 함께 들어 있어서 단순한 포맷 비교로 읽으면 안 됩니다.",
+          "hash": "231b3f04217fe38a9fac03c9dbcaa1c3ba509094"
+        },
+        {
+          "i": 5,
+          "start": 42.398,
+          "end": 53.022,
+          "text": "폰트는 공식 문서 기준으로 next/font가 빌드 때 자체 호스팅을 해 주고, Vite 쪽은 폰트 패키지를 가져오면 해시 이름의 파일로 나옵니다.",
+          "hash": "2e39669f3fd8ea53b033999cef8c4cb7bfc89ebc"
+        }
+      ],
+      "sha256": "7651e8054e133563ce29aad1c5775f6c113bdd1edc0a0bb526b7290eceebae54"
+    },
+    "51": {
+      "file": "51.mp3",
+      "duration": 54.936,
+      "hash": "87a452d64ace8b417b8c36dc3c9f664f102612b5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.886,
+          "text": "검색 크롤러와 공유 미리보기는 문서의 head 부분을 읽기 때문에, 메타데이터를 어떻게 만드느냐가 중요합니다.",
+          "hash": "1149530149603552baf4569cfa5ad7d8c7fa0d81"
+        },
+        {
+          "i": 1,
+          "start": 8.166,
+          "end": 15.16,
+          "text": "Next.js는 메타데이터 객체와 generateMetadata 함수를 서버에서 평가해 head를 만들어 줍니다.",
+          "hash": "c4e23564014c7190c782e4a804e8baa906d29b07"
+        },
+        {
+          "i": 2,
+          "start": 15.44,
+          "end": 20.972,
+          "text": "이 저장소의 앱도 제목 템플릿과 책마다 다른 제목을 실제로 씁니다.",
+          "hash": "25b0993d201ad6b567cebb00880f96e29e29e366"
+        },
+        {
+          "i": 3,
+          "start": 21.252,
+          "end": 37.548,
+          "text": "Vite 단일 페이지 앱은 index.html의 정적 제목이 전부이고, React 19는 어느 컴포넌트에서 그린 제목이든 head로 올려 주지만 크롤러가 JavaScript를 실행해야 합니다.",
+          "hash": "079a12f44f6dd71ea221a92b3fa6a27077a2c6a2"
+        },
+        {
+          "i": 4,
+          "start": 37.828,
+          "end": 47.496,
+          "text": "React Router는 라우트별 meta 함수를 지원하지만 이 저장소 앱은 루트 제목만 써서, 라우트별 동작은 문서 기준이고 미검증입니다.",
+          "hash": "6e51fce41eaa5a9cb31e3462a281c092c8253b6a"
+        },
+        {
+          "i": 5,
+          "start": 47.776,
+          "end": 54.518,
+          "text": "정리하면 head 관리는 Vite 자체가 아니라 그 위에 올리는 프레임워크의 기능입니다.",
+          "hash": "0f84874765bbc6ff2151d978c28c8583974e77d9"
+        }
+      ],
+      "sha256": "9ad17fefb170237c3e0f738c74301247fe9a5fb5be0cab0e079b76f1cce3e2d9"
+    },
+    "52": {
+      "file": "52.mp3",
+      "duration": 50.64,
+      "hash": "c1ae7ec1dc86063f920e957477640add4b77e6f5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.398,
+          "text": "에러 처리와 로딩 상태에는 두 스택이 거의 같은 React 기능을 씁니다.",
+          "hash": "535669479c61d871dbcc287e96b345d2bcbf5781"
+        },
+        {
+          "i": 1,
+          "start": 6.678,
+          "end": 20.096,
+          "text": "Next.js에서는 파일 이름 규약으로 에러 파일과 로딩 파일을 두면 경계가 자동으로 생기고, 공식 문서 기준으로 16.3부터는 에러 컴포넌트가 retry 속성을 받습니다.",
+          "hash": "627bbb6f10cf87621a3737eb70b0b19a2758d810"
+        },
+        {
+          "i": 2,
+          "start": 20.376,
+          "end": 27.202,
+          "text": "Vite 쪽은 React Router의 ErrorBoundary를 내보내고, Suspense 안에서 Await를 직접 씁니다.",
+          "hash": "744c3023172f2aebd1edba66bbd736501107ff1b"
+        },
+        {
+          "i": 3,
+          "start": 27.482,
+          "end": 30.75,
+          "text": "이 저장소에서 확인한 함정이 하나 있습니다.",
+          "hash": "4962709329dd83f40fa70f35b11ae62f9a42690d"
+        },
+        {
+          "i": 4,
+          "start": 31.03,
+          "end": 41.512,
+          "text": "Cache Components를 켠 Next.js에서 런타임 데이터를 Suspense 밖에서 읽으면, 정적 페이지를 만드는 단계에서 빌드가 실패했습니다.",
+          "hash": "70833801961556325934d74eb9b006999d731ec3"
+        },
+        {
+          "i": 5,
+          "start": 41.792,
+          "end": 50.224,
+          "text": "스트리밍 시간은 두 Vite 앱에서만 쟀고 시험용 지연도 앱마다 달라서, 스택끼리 비교해서는 안 됩니다.",
+          "hash": "b86c5df989931c40259a1bde697e4c8fe437afd6"
+        }
+      ],
+      "sha256": "eca185d302f50c95181fcd5224eca289ee8d91252a54dbbfbc1888463e20ef50"
+    },
+    "53": {
+      "file": "53.mp3",
+      "duration": 54.816,
+      "hash": "47fcfa9c021491d1d1c3bf982bd2fd58d7a9c0ab",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.304,
+          "text": "인증은 어디서 막느냐가 핵심입니다.",
+          "hash": "ce8c7ff1818d3b666891dbe9c290491fa7a9ce3c"
+        },
+        {
+          "i": 1,
+          "start": 3.584,
+          "end": 14.862,
+          "text": "Next.js의 16 버전은 middleware를 대체한 proxy에서 쿠키 유무만 보고 리다이렉트하는데, 공식 가이드도 이를 낙관적 체크로 설명합니다.",
+          "hash": "bd68697f26201b1d4fcb2b6c370f6777b9ad88b0"
+        },
+        {
+          "i": 2,
+          "start": 15.142,
+          "end": 20.952,
+          "text": "그래서 실제 권한 검증은 데이터 접근이나 Server Action 쪽에서 해야 합니다.",
+          "hash": "3d47ccb0321dfc04139d6bca51e0c271e4c26c58"
+        },
+        {
+          "i": 3,
+          "start": 21.232,
+          "end": 30.93,
+          "text": "Vite 단일 페이지 앱의 라우터 가드는 브라우저에서 도는 코드라 화면만 보호하고, 경계는 API 서버여야 합니다.",
+          "hash": "26c945dff5bc2f8016c2d65c12473b56b5193901"
+        },
+        {
+          "i": 4,
+          "start": 31.21,
+          "end": 41.436,
+          "text": "프레임워크 모드 앱은 서버의 라우트 middleware를 쓰고, 세 앱 모두 쿠키 없이 관리자 경로에 가면 로그인으로 가는 검사를 통과했습니다.",
+          "hash": "f8f34362edaf010b19d48c35cb268f9c3f75fecf"
+        },
+        {
+          "i": 5,
+          "start": 41.716,
+          "end": 54.406,
+          "text": "국제화 i18n은 Next.js가 로케일 협상과 언어 세그먼트를 안내하고, Vite는 i18next 같은 라이브러리를 직접 연결해야 하며 실행하지 않아 미검증입니다.",
+          "hash": "4776479c6476ade44188f8a180d9ee78000c2b53"
+        }
+      ],
+      "sha256": "e75f166c5e6928812e28bb7032750d1700976b9d744b6d9dc1f351358c2164f3"
+    },
+    "54": {
+      "file": "54.mp3",
+      "duration": 57.0,
+      "hash": "92408d7c4b62b9bda9946c41151becf019837e04",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.864,
+          "text": "매일 체감하는 개발 경험, 저장하면 화면이 바뀌는 과정입니다.",
+          "hash": "faf8319a5d8d2c66f961192053d4a707c77993e4"
+        },
+        {
+          "i": 1,
+          "start": 5.144,
+          "end": 14.638,
+          "text": "Next.js의 Fast Refresh와 Vite의 HMR은 이름은 달라도 둘 다 바뀐 모듈만 변환해 브라우저에 보냅니다.",
+          "hash": "e9cf970583c5390ddd1ff0121b60b04e96bb7a9c"
+        },
+        {
+          "i": 2,
+          "start": 14.918,
+          "end": 23.5,
+          "text": "컴포넌트만 내보내는 파일을 고치면 state가 대체로 유지되지만 수정에 따라 초기화될 수도 있다고 공식 문서가 설명합니다.",
+          "hash": "d1619d290f8c95fed3cb88b922dc8232aa462a2c"
+        },
+        {
+          "i": 3,
+          "start": 23.78,
+          "end": 32.768,
+          "text": "Vite에서는 WebSocket으로 업데이트가 오는데, 수락하는 모듈이 import 체인에 없으면 전체 새로고침이 되는 것을 직접 확인했습니다.",
+          "hash": "c25cccb1553f967737f3afaec89f598143eec573"
+        },
+        {
+          "i": 4,
+          "start": 33.048,
+          "end": 38.34,
+          "text": "시간은 작은 앱 하나를 2 vCPU에서 잰 값입니다.",
+          "hash": "f535b974057a5bd297f192373a7bd2d07924ba9d"
+        },
+        {
+          "i": 5,
+          "start": 38.62,
+          "end": 52.982,
+          "text": "컴포넌트 편집은 Next.js가 54 ms, vite-spa가 52 ms로 비슷했고, 삼백 페이지 독립 벤치에서도 오차 범위여서 일반화는 금물입니다.",
+          "hash": "29361a385303042700c5eb28a0e72c45dacdcd92"
+        },
+        {
+          "i": 6,
+          "start": 53.262,
+          "end": 56.596,
+          "text": "다음은 빌드 결과와 청크 분할입니다.",
+          "hash": "86c765dc9230191a6da9570f948a903bbae26162"
+        }
+      ],
+      "sha256": "5f7eacb321075618350e5103b9d7b2da7f0de3af50c87c5eae955a1d994f9284"
+    },
+    "55": {
+      "file": "55.mp3",
+      "duration": 54.696,
+      "hash": "400d4357131f1d61a12ffd42b5b2cab592c9fd29",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.404,
+          "text": "두 스택이 코드 분할에서 같은 출발점을 쓴다는 점부터 확인해 봅니다.",
+          "hash": "8174818511109703301d3516ab9ca1074a03b239"
+        },
+        {
+          "i": 1,
+          "start": 5.684,
+          "end": 7.784,
+          "text": "바로 dynamic import입니다.",
+          "hash": "d469ece9b3d20dc6a5cab1c0de36462aebe40768"
+        },
+        {
+          "i": 2,
+          "start": 8.064,
+          "end": 18.972,
+          "text": "Next.js로 만든 앱은 버튼을 눌렀을 때 히스토그램 모듈을 불러오고, Vite 앱은 관리자 페이지를 라우트의 지연 로딩으로 나눕니다.",
+          "hash": "5e206d7d364cec9314ad7674de0e4c3508a3aef7"
+        },
+        {
+          "i": 3,
+          "start": 19.252,
+          "end": 28.124,
+          "text": "Vite 8에서 vendor 청크를 만들려면 Rolldown 쪽 옵션을 써야 하고, 예전 객체 형태의 설정은 에러가 됩니다.",
+          "hash": "b7cf9a2ae1337c21c324bbaed2a3820243919632"
+        },
+        {
+          "i": 4,
+          "start": 28.404,
+          "end": 43.21,
+          "text": "표는 진입 HTML이 참조하는 JavaScript 용량으로, gzip 기준 Next.js는 약 178.4 kB, Vite 앱 세 개는 90.8에서 106.7 kB입니다.",
+          "hash": "ca8a2dbcb608590abe77912eeb551dd6c77a0051"
+        },
+        {
+          "i": 5,
+          "start": 43.49,
+          "end": 54.298,
+          "text": "앱마다 기능 범위가 다르고 첫 로드에 프레임워크 런타임도 들어 있으니, 우열이 아니라 읽는 방법을 보여 주는 표입니다.",
+          "hash": "956d8371b983c81c5711fa85f7a3112da72d76d2"
+        }
+      ],
+      "sha256": "23e02b73c70c098397cdcb304a275fcfcae491e2e9fdc31a15cad335e70af133"
+    },
+    "56": {
+      "file": "56.mp3",
+      "duration": 55.248,
+      "hash": "1634eeeae6ab04bee75d8f29b4a9883f2789d201",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 9.016,
+          "text": "배포 형태는 정적 호스팅, Node.js로 돌리는 서버, 서버리스와 엣지의 세 갈래로 나누면 비교가 쉽습니다.",
+          "hash": "9c8f3d96406670e37a957351ea43f2298931c47d"
+        },
+        {
+          "i": 1,
+          "start": 9.296,
+          "end": 18.962,
+          "text": "서버 기능을 쓰지 않는다면 Next.js는 정적 내보내기를, Vite는 기본 빌드 결과인 정적 폴더를 쓰면 됩니다.",
+          "hash": "26ba7c4c0e708e3136ae9614f9bb3e312c073773"
+        },
+        {
+          "i": 2,
+          "start": 19.242,
+          "end": 28.244,
+          "text": "다만 Next.js의 정적 내보내기는 공식 문서상 Cache Components와 리라이트, proxy, Server Actions을 지원하지 않습니다.",
+          "hash": "a166a4e1e31bdd90f7cc7b57613e3b2702fa8275"
+        },
+        {
+          "i": 3,
+          "start": 28.524,
+          "end": 37.188,
+          "text": "서버가 필요하면 Next.js는 내장 서버를 주고, Vite 쪽은 직접 만든 서버나 프레임워크가 제공하는 서버를 씁니다.",
+          "hash": "6b4562d9059a25546c8a0d2238d35b2103061152"
+        },
+        {
+          "i": 4,
+          "start": 37.468,
+          "end": 54.844,
+          "text": "이 저장소에서 직접 실행해 본 것은 next start와 Vite 쪽 서버 두 개, 정적 빌드이고, 정적 내보내기와 최소 서버 출력은 문서 기준이며 서버리스와 엣지는 실행으로 확인하지 못했습니다.",
+          "hash": "5aad2e5c8c5d721c374b2894d71ec3f14101aff8"
+        }
+      ],
+      "sha256": "75345a91af40e2397ccca1026d59326f6d06a9413b21eebc462e1dda0a0e5957"
+    },
+    "57": {
+      "file": "57.mp3",
+      "duration": 57.72,
+      "hash": "f5f3a783a3cf714a01fe999672bcbb7bb165d7ab",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.742,
+          "text": "실측 숫자가 나오는 표라서 읽는 법부터 말씀드립니다.",
+          "hash": "1a287754b89d8b05c9e153a164a2ad9918502189"
+        },
+        {
+          "i": 1,
+          "start": 5.022,
+          "end": 14.348,
+          "text": "이 저장소의 작은 앱 한 개를 같은 머신에서 직접 잰 값이고, 중앙값과 최솟값, 최댓값 범위로 적었습니다.",
+          "hash": "161bd57dc8951458c35db97dfe003783afe9a6e7"
+        },
+        {
+          "i": 2,
+          "start": 14.628,
+          "end": 23.6,
+          "text": "부하 기준은 벽시계 시간에만 적용했고 기준을 넘은 반복은 육십 번 중 없었으며, 빌드 CPU 시간에는 기준이 없습니다.",
+          "hash": "e522cb65fc2098da9d2fc4f9502c1b757cba2e37"
+        },
+        {
+          "i": 3,
+          "start": 23.88,
+          "end": 39.924,
+          "text": "예를 들어 개발 서버 첫 응답까지 Next.js는 약 12초, Vite SPA는 약 1.6초였지만, 컴포넌트를 고친 HMR은 둘 다 50밀리초 안팎이었습니다.",
+          "hash": "4176c01b6cf9360f4792a3d78def64310c70bef5"
+        },
+        {
+          "i": 4,
+          "start": 40.204,
+          "end": 50.382,
+          "text": "벤더가 내세우는 배율은 기준이 달라 따로 분리했고 재현하지 않았으며, 독립 벤치마크에서도 HMR 차이는 오차 범위였습니다.",
+          "hash": "5fc02441b47cd5ff97bbb60a0e3d531509aa42f5"
+        },
+        {
+          "i": 5,
+          "start": 50.662,
+          "end": 57.306,
+          "text": "어느 쪽이 빠르다고 결론 내리지 마시고, 여러분의 코드와 하드웨어로 다시 재어 보십시오.",
+          "hash": "fae07567d12d558d9ea34bc782ffbe369c940349"
+        }
+      ],
+      "sha256": "2e34c705bd845c767d0cbc4516d0257f414e34a45031e83b420685228ae17222"
+    },
+    "58": {
+      "file": "58.mp3",
+      "duration": 53.016,
+      "hash": "3def705ae2f6db2ae47936e1a3c7988d8394b2b0",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.144,
+          "text": "앞선 열한 장의 내용을 열세 개 항목으로 압축한 요약표입니다.",
+          "hash": "342e5cf17b9b8427e9572bbcb745c88fb6a4ddfc"
+        },
+        {
+          "i": 1,
+          "start": 5.424,
+          "end": 13.692,
+          "text": "먼저 보셔야 할 곳은 맨 오른쪽 열인데, 근거가 아니라 작성자 평가와 제안이므로 의견으로 구분해 읽어 주십시오.",
+          "hash": "9f9d752fa653e0964afb84b4a8a72c9cb861fcc2"
+        },
+        {
+          "i": 2,
+          "start": 13.972,
+          "end": 28.226,
+          "text": "예를 들어 TypeScript 경로 별칭, 이미지와 폰트, 메타데이터는 Next.js가 간편하다고 적었고, 인증과 국제화의 선택 폭은 Vite 쪽이 넓다고 적었습니다.",
+          "hash": "fd5107ab498b87a1eedda67d51792ff549595661"
+        },
+        {
+          "i": 3,
+          "start": 28.506,
+          "end": 35.942,
+          "text": "개발 경험 줄에는 순위를 적지 않았고, 시간 값은 앞의 실측 표에서 환경과 함께 보셔야 합니다.",
+          "hash": "7de50cf347066de074bdf2688cbbcba153984e7c"
+        },
+        {
+          "i": 4,
+          "start": 36.222,
+          "end": 45.79,
+          "text": "서버 기능과 캐시는 Next.js가 내장하지만 Vite 쪽은 프레임워크 선택에 달려 있고, 이 부분은 직접 실행해 보지 못했습니다.",
+          "hash": "8f9947c4e34fbebdc3db6213fa4967e1064fd484"
+        },
+        {
+          "i": 5,
+          "start": 46.07,
+          "end": 52.618,
+          "text": "결론은 우열이 아니라 어떤 항목을 직접 구성할 준비가 되었는가로 정하시기 바랍니다.",
+          "hash": "452237d914c8f42ebb45b8d5e06c88a84104ca73"
+        }
+      ],
+      "sha256": "90214fa7e0a0d82a3cab1602d770441fc51c389016638950fb58fc8d608510e2"
+    },
+    "59": {
+      "file": "59.mp3",
+      "duration": 53.184,
+      "hash": "fed34517aef954d21a9cbcb3952068e0c6e23d4f",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.004,
+          "text": "여기서부터는 Vite 위에 올라가는 프레임워크를 다룹니다.",
+          "hash": "9d79688591b8fcbf08df2bba08dcd4a925006362"
+        },
+        {
+          "i": 1,
+          "start": 4.284,
+          "end": 23.74,
+          "text": "그림처럼 가장 아래에 Vite가 있어 개발 서버와 번들러를 맡고, 그 위에 React Router v8이나 TanStack Start 같은 프레임워크, 다시 그 위에 Nitro 같은 서버 런타임과 배포 대상이 놓입니다.",
+          "hash": "be24d1cdf697abe5805d19e8cd1d3bec74f5ff44"
+        },
+        {
+          "i": 2,
+          "start": 24.02,
+          "end": 33.758,
+          "text": "아래 코드는 실제 검증 프로젝트 네 개의 플러그인 줄인데, 줄은 짧아도 그 한 줄이 위 층 전체를 끌어옵니다.",
+          "hash": "de11428885a6d4781c6884da53a53eb641794de4"
+        },
+        {
+          "i": 3,
+          "start": 34.038,
+          "end": 39.224,
+          "text": "그래서 Vite를 SSR 프레임워크로 이해하는 것은 오해입니다.",
+          "hash": "6faf699120f52599fe0932e622ec6e14d525ce97"
+        },
+        {
+          "i": 4,
+          "start": 39.504,
+          "end": 52.784,
+          "text": "Vite로 간다는 말은 제품 하나를 고른다는 뜻이 아니라 층마다 선택지를 고른다는 뜻이고, 통합 검증을 직접 맡는 대가로 갈아 끼울 자유를 얻는다는 것이 작성자의 해석입니다.",
+          "hash": "bf9299c57300af707a65cc5a11149bd3efa3f2b2"
+        }
+      ],
+      "sha256": "e9e323630117f88609b6f051001e25d64b4b093b9ddca674ec0726749d54d7fe"
+    },
+    "60": {
+      "file": "60.mp3",
+      "duration": 54.096,
+      "hash": "0c509e428a61b199536cf81a9cf849175cdbe7fd",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.78,
+          "text": "Vite 위에 올라가는 프레임워크는 철학이 서로 다릅니다.",
+          "hash": "191aee31c79e39eeca832d31719014903f54d246"
+        },
+        {
+          "i": 1,
+          "start": 6.06,
+          "end": 24.09,
+          "text": "React Router v8은 로더와 액션을 중심에 둔 SSR 프레임워크이고, TanStack Start는 타입 안전한 파일 라우팅과 서버 함수를 내세워 2026년 10월에 1.0 안정판이 되었습니다.",
+          "hash": "e428a40ac54ab6d5a90031ac573f3262d3127c8e"
+        },
+        {
+          "i": 2,
+          "start": 24.37,
+          "end": 34.548,
+          "text": "Vike는 코어만 안정적으로 두고 나머지를 직접 조립하는 방식이며, Astro는 정적 HTML과 아일랜드가 기본입니다.",
+          "hash": "b3a0af3bc051c50bdedb4b4bed5b2de3a23953e4"
+        },
+        {
+          "i": 3,
+          "start": 34.828,
+          "end": 38.18,
+          "text": "표에서 조심할 칸은 주간 다운로드입니다.",
+          "hash": "837978a245cc6780558e441dc0e2d4c1cc886a2e"
+        },
+        {
+          "i": 4,
+          "start": 38.46,
+          "end": 48.658,
+          "text": "설치 횟수일 뿐 실제 운영 사용자 수가 아니고, React Router의 수치에는 프레임워크 모드를 쓰지 않는 사용까지 들어 있습니다.",
+          "hash": "c7bad9adde69ca6c26c7d9fb945540e63901236e"
+        },
+        {
+          "i": 5,
+          "start": 48.938,
+          "end": 53.68,
+          "text": "마지막 줄의 Next.js와의 거리는 작성자 평가입니다.",
+          "hash": "5178de5924817289637e2b50e8ef0bc8d0a1c42a"
+        }
+      ],
+      "sha256": "ab529f1b1e51e1fa0c7de5b84216262342747cc556139c22675da99d0b028c80"
+    },
+    "61": {
+      "file": "61.mp3",
+      "duration": 50.88,
+      "hash": "408fd80c6afbf69836564e25fbbcd6159ddd7fd8",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.704,
+          "text": "지형도의 나머지 절반은 성격이 서로 다른 네 열입니다.",
+          "hash": "48a58a9b19246924342666956235666e864a9d0f"
+        },
+        {
+          "i": 1,
+          "start": 4.984,
+          "end": 18.914,
+          "text": "Waku는 RSC를 기본으로 하는 최소 프레임워크인데 아직 릴리스 후보 단계이고, plugin-rsc는 프레임워크가 아니라 Vite 공식 RSC 빌드 기반이며 아직 영 점 대 버전입니다.",
+          "hash": "e92b26fea2fdcbe848fd03bda56a9c5a60c14ba1"
+        },
+        {
+          "i": 2,
+          "start": 19.194,
+          "end": 28.502,
+          "text": "Nitro는 서버와 배포를 맡는 엔진으로, 이번 검증에서 같은 소스를 설정만 바꿔 여러 출력으로 빌드해 봤습니다.",
+          "hash": "3bc7ce62a0b2521f0798ef2b6133cf24c262ffcb"
+        },
+        {
+          "i": 3,
+          "start": 28.782,
+          "end": 33.848,
+          "text": "Nitro 3은 릴리스 후보이고 이전 버전이 안정입니다.",
+          "hash": "56b1c65e1cfd21696e1c4cd64d64dbb12fb56e6c"
+        },
+        {
+          "i": 4,
+          "start": 34.128,
+          "end": 39.512,
+          "text": "Next.js는 같은 일을 하나의 안정 프레임워크로 제공하는 기준점입니다.",
+          "hash": "89ec38eac80ae91a300026a71de7b80a7af1fed6"
+        },
+        {
+          "i": 5,
+          "start": 39.792,
+          "end": 50.462,
+          "text": "위험 신호 줄은 서로 종류가 다른 사실이라 건수를 비교하면 안 되고, React2Shell 영향 목록에는 Next.js도 들어 있습니다.",
+          "hash": "ef6fc8e5736edfb35240170a14362ed7f17a6a41"
+        }
+      ],
+      "sha256": "c48df5bc0319f68376e20a342f6d009f9d9312e087a04be880b2188cd820ee38"
+    },
+    "62": {
+      "file": "62.mp3",
+      "duration": 51.696,
+      "hash": "86e62d261d8cefd9ff5e5f18db2c0d43cf450633",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.632,
+          "text": "이제 프레임워크를 하나씩 들여다봅니다.",
+          "hash": "e7a056e6558501e8c3e6054b5ba646007cf47385"
+        },
+        {
+          "i": 1,
+          "start": 2.912,
+          "end": 10.766,
+          "text": "첫 번째는 React Router v8의 프레임워크 모드이고, 설정 파일에 플러그인 하나를 넣는 것으로 시작합니다.",
+          "hash": "2f7e9522f031d4cce6d8b7dcc5cfa0d224e2b8e1"
+        },
+        {
+          "i": 2,
+          "start": 11.046,
+          "end": 20.032,
+          "text": "이 플러그인이 클라이언트와 서버 렌더링 환경을 만들고, 라우트 목록과 가상 모듈을 생성해 서버 빌드까지 연결합니다.",
+          "hash": "4d6697d23de4713c1b1de511af6ba330c2ac45a6"
+        },
+        {
+          "i": 3,
+          "start": 20.312,
+          "end": 28.054,
+          "text": "라우트는 파일 이름이 아니라 코드로 선언하며, 파일 규약을 쓰고 싶다면 별도 패키지로 고를 수 있습니다.",
+          "hash": "cd630de015298df559a130ab887aee9b14ac9821"
+        },
+        {
+          "i": 4,
+          "start": 28.334,
+          "end": 37.51,
+          "text": "loader는 서버에서만 실행되고, 검증에서 클라이언트 라우트 청크에 loader 코드가 없다는 것도 확인했습니다.",
+          "hash": "49c14e833c86b20170c3eaec185f3d968a4c9644"
+        },
+        {
+          "i": 5,
+          "start": 37.79,
+          "end": 45.716,
+          "text": "Next.js의 페이지 파일과 가장 다른 점은 데이터 로딩이 컴포넌트 밖의 명시적인 함수라는 것입니다.",
+          "hash": "8b0ef748690546903cc21f54325c8f704c999e7a"
+        },
+        {
+          "i": 6,
+          "start": 45.996,
+          "end": 51.276,
+          "text": "이 프로젝트의 점검 53개는 모두 통과했습니다.",
+          "hash": "3b1b9d39dc5117e8daac1134421245222ee83def"
+        }
+      ],
+      "sha256": "5386c3afe371977fae34a2d24d5a41864159bd500d0ab7599ee3bc9715ce9061"
+    },
+    "63": {
+      "file": "63.mp3",
+      "duration": 47.592,
+      "hash": "3e9fe46860dce284eae93b81db5d5fd42eb4b4ca",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.234,
+          "text": "이어서 action과 미들웨어, 그리고 빌드까지의 흐름입니다.",
+          "hash": "7116dfb883e387ed835c745711356c3fe5ec3ddc"
+        },
+        {
+          "i": 1,
+          "start": 4.514,
+          "end": 14.252,
+          "text": "액션은 폼 제출을 처리하는 서버 함수이고, 실행이 끝나면 화면에 활성화된 로더가 자동으로 다시 검증되어 최신 데이터가 반영됩니다.",
+          "hash": "3f45400c5896eecb664d047cd32da567bb596203"
+        },
+        {
+          "i": 2,
+          "start": 14.532,
+          "end": 23.72,
+          "text": "미들웨어는 v8에서 안정화되었고, 관리자 라우트처럼 로더보다 먼저 실행되어 로그인 화면으로 리다이렉트할 수 있습니다.",
+          "hash": "a4c13f99b4e7ab8f941cd3d2f03f86a13d0ab17e"
+        },
+        {
+          "i": 3,
+          "start": 24.0,
+          "end": 30.148,
+          "text": "검증에서는 같은 미들웨어가 문서 요청과 클라이언트 내비게이션을 모두 막았습니다.",
+          "hash": "ab51c42b28b3c7a44f8e8b5727f5f691b284d3ef"
+        },
+        {
+          "i": 4,
+          "start": 30.428,
+          "end": 38.204,
+          "text": "빌드 명령 한 번으로 클라이언트 정적 자산과 서버 번들이 따로 만들어지고, 서빙 명령이 서버 번들을 띄웁니다.",
+          "hash": "b249a0325a76fd5194bc15a9e9c8833dd304fb3f"
+        },
+        {
+          "i": 5,
+          "start": 38.484,
+          "end": 47.174,
+          "text": "점검 53개가 모두 통과했지만 빌드 시간은 공유 가상 머신의 단일 실행이라 성능 수치로는 쓰지 않습니다.",
+          "hash": "dac66ef39e7ddcdcc054157a3d22b717463ec094"
+        }
+      ],
+      "sha256": "366d68b445eca44f4f0cbb461031cba273a7a8aa15a00ef305f75930182b906e"
+    },
+    "64": {
+      "file": "64.mp3",
+      "duration": 55.2,
+      "hash": "0c3941cbbf423c86c20c98fbc889d29609d1368e",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 12.17,
+          "text": "TanStack Start는 2026년 10월 13일에 1.0 안정판이 나왔고, 공식 블로그가 공개 API를 지키겠다고 약속했습니다.",
+          "hash": "162e456fdb7f98257a383f75280443ccb7face9f"
+        },
+        {
+          "i": 1,
+          "start": 12.45,
+          "end": 23.19,
+          "text": "구조는 파일 라우트가 로더와 사전 로딩 훅을 갖고, 서버에서만 돌아야 하는 코드는 서버 함수로 감싸는 방식입니다.",
+          "hash": "4c1e3598c00556310fd0254adb062562a8650654"
+        },
+        {
+          "i": 2,
+          "start": 23.47,
+          "end": 33.894,
+          "text": "이 프로젝트는 연구용 실습을 줄여 직접 만들어 돌려 본 것이고, 빌드는 클라이언트, 서버 렌더링, Nitro의 세 단계로 이어졌습니다.",
+          "hash": "5e8cb3ffc00950d41888caa3a16a278b4966fb7e"
+        },
+        {
+          "i": 3,
+          "start": 34.174,
+          "end": 36.0,
+          "text": "경계도 확인했습니다.",
+          "hash": "7e2366f4c45e6e0fa3d0c25898211cd650255efc"
+        },
+        {
+          "i": 4,
+          "start": 36.28,
+          "end": 48.194,
+          "text": "서버 비밀값과 책 데이터는 클라이언트 번들 파일에 한 개도 없었고, 이 샘플의 서버 함수에 Origin 헤더 없이 보낸 POST 요청은 403으로 막혔습니다.",
+          "hash": "a260cc71e2d85a8ce742ce6ab5a59e95064167b5"
+        },
+        {
+          "i": 5,
+          "start": 48.474,
+          "end": 54.782,
+          "text": "다만 빌드 시간은 바쁜 공유 가상 머신의 단일 실행이라 성능 수치로 쓰지 않습니다.",
+          "hash": "59060254090030369cc3cf534d5122c0167a15d0"
+        }
+      ],
+      "sha256": "23a7df951e564e7865f581d72bf1ba0ad4be78019e679fec1acaca5a8ef3ad14"
+    },
+    "65": {
+      "file": "65.mp3",
+      "duration": 45.912,
+      "hash": "a7d59645f313b598a615b464feaad5bd56e78aa5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.218,
+          "text": "프레임워크 없이 서버 렌더링을 직접 만들어 보면 Vite가 정확히 무엇을 해 주는지 보입니다.",
+          "hash": "c921b19d0e2dff2037a4df93e61efba555de3c5a"
+        },
+        {
+          "i": 1,
+          "start": 7.498,
+          "end": 15.55,
+          "text": "서버 파일은 Express 서버이고, 개발 모드에서만 Vite를 middlewareMode로 만들어 미들웨어처럼 끼워 넣습니다.",
+          "hash": "3a2794a0bdfd90d518226802bd2e2adb8aefbf5e"
+        },
+        {
+          "i": 2,
+          "start": 15.83,
+          "end": 23.434,
+          "text": "이때 Vite는 모듈 변환과 HMR만 맡고, HTML 응답과 라우팅은 우리 코드의 몫입니다.",
+          "hash": "381cc40fe38b54551a8739ce2f19ace79217a079"
+        },
+        {
+          "i": 3,
+          "start": 23.714,
+          "end": 29.9,
+          "text": "진입 HTML의 자리 표시 주석을 기준으로 템플릿을 앞부분과 뒷부분으로 나눕니다.",
+          "hash": "f1be510307a6edb53b373ec40dfbc29b87b1c495"
+        },
+        {
+          "i": 4,
+          "start": 30.18,
+          "end": 36.6,
+          "text": "앞부분을 먼저 보내고 렌더링 스트림의 출력을 이어 붙인 다음 뒷부분으로 닫는 순서입니다.",
+          "hash": "dd6a7f58927c50e4b89a0e421409db39e0d252fd"
+        },
+        {
+          "i": 5,
+          "start": 36.88,
+          "end": 45.506,
+          "text": "이 구조는 Vite 공식 SSR 가이드와 같고, 검증 프로젝트의 45개 점검이 모두 통과했습니다.",
+          "hash": "5f17526f8ddab2a7f08117e8b09ca1a52b2e02a5"
+        }
+      ],
+      "sha256": "e308026f79a6aa7ebfb7be94174e3375eca315a0f49b04b927f7f26483a91b6c"
+    },
+    "66": {
+      "file": "66.mp3",
+      "duration": 56.76,
+      "hash": "a3b845bd848e45bc5d9a8e88cbb9c1b3973db21f",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.216,
+          "text": "이번에는 개발 모드와 프로덕션이 어떻게 갈리는지 봅니다.",
+          "hash": "426038f259b6bd1a9df5f54c36a5e7cf51d09625"
+        },
+        {
+          "i": 1,
+          "start": 4.496,
+          "end": 7.726,
+          "text": "개발 모드의 핵심은 Environment API입니다.",
+          "hash": "b194437392c26bcdd1f5971771deec805f30f142"
+        },
+        {
+          "i": 2,
+          "start": 8.006,
+          "end": 22.244,
+          "text": "Vite 8의 개발 서버에는 클라이언트와 서버 렌더링, 두 환경이 있고, 서버 렌더링 환경이 실행 가능한 환경일 때만 runner.import로 서버 진입점을 돌릴 수 있어 먼저 확인합니다.",
+          "hash": "5cb30ab019607f1b1ee00189d2e4b482974299d7"
+        },
+        {
+          "i": 3,
+          "start": 22.524,
+          "end": 31.218,
+          "text": "이 방식은 예전의 ssrLoadModule을 대체하고, 관련 플래그를 경고로 두면 옛 호출이 드러납니다.",
+          "hash": "952f0afdb738a40006ce9feb2da160ecb83cd297"
+        },
+        {
+          "i": 4,
+          "start": 31.498,
+          "end": 42.27,
+          "text": "솔직히 이 프로젝트의 서버에도 오류 경로에 ssrFixStacktrace 호출이 두 곳 남아 있어서, 그 줄이 경고 대상입니다.",
+          "hash": "64520c55f9610b0304c3e2e1ed3596592dfb4042"
+        },
+        {
+          "i": 5,
+          "start": 42.55,
+          "end": 49.52,
+          "text": "프로덕션은 빌드를 클라이언트용과 서버용으로 두 번 돌리고 서버가 그 결과를 씁니다.",
+          "hash": "a5f26526358dc8d554c583a0d1d21c8deb88d407"
+        },
+        {
+          "i": 6,
+          "start": 49.8,
+          "end": 56.342,
+          "text": "다만 Environment API 자체가 Vite 문서상 아직 릴리스 후보 단계입니다.",
+          "hash": "024a9f9344240f51797fe40c1aa3c6ca2da324b6"
+        }
+      ],
+      "sha256": "8bd7f769b6902ed30e37b29424bb5b5fef579b9be845587bc81baf2e0b03b82e"
+    },
+    "67": {
+      "file": "67.mp3",
+      "duration": 55.464,
+      "hash": "ce37249cb7576a6cc8390df701415e1f350c5296",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.384,
+          "text": "RSC를 Vite에서 쓰려면 plugin-rsc를 씁니다.",
+          "hash": "2e6a217ccc56d389ae01be12d9be12a539827d2e"
+        },
+        {
+          "i": 1,
+          "start": 5.664,
+          "end": 14.688,
+          "text": "이 플러그인은 프레임워크가 아니라 서버 컴포넌트, 서버 렌더링, 클라이언트의 세 환경을 만들어 주는 기반입니다.",
+          "hash": "6a3cf56ba4ef4803c0efc328adddc773a0d8417d"
+        },
+        {
+          "i": 2,
+          "start": 14.968,
+          "end": 32.218,
+          "text": "실측에서는 빌드가 다섯 단계로 돌아 결과물에 세 환경 폴더가 생겼고, 비동기 서버 컴포넌트와 폼 액션이 자바스크립트 없이도 동작했으며, 책 데이터는 클라이언트 쪽 결과물에 한 파일도 없었습니다.",
+          "hash": "bc8dd1eff1fc313a21acf40a8b87b3fa22803339"
+        },
+        {
+          "i": 3,
+          "start": 32.498,
+          "end": 35.932,
+          "text": "하지만 성숙도는 솔직히 안정 이전입니다.",
+          "hash": "a1759ee81599fb0bbe18985283f838ae3807efc6"
+        },
+        {
+          "i": 4,
+          "start": 36.212,
+          "end": 50.162,
+          "text": "플러그인은 아직 영 점 대 버전이고, Vite 문서상 Environment API는 릴리스 후보이며, React Router와 TanStack Start의 RSC는 각 문서가 실험적이라고 적습니다.",
+          "hash": "8159d02f51d4eef83991b34f06fb46e733d36606"
+        },
+        {
+          "i": 5,
+          "start": 50.442,
+          "end": 55.052,
+          "text": "표에서 안정으로 표시된 것은 Next.js뿐입니다.",
+          "hash": "f6c20db35d0234443e4e8898b7613d192b022cdf"
+        }
+      ],
+      "sha256": "e4179dece2cb93d681117e7beae94c63ab90e85172250c9b78f6abca3130ee66"
+    },
+    "68": {
+      "file": "68.mp3",
+      "duration": 55.8,
+      "hash": "2cdc47127432913fa82e964c88cab04d16fa38ba",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 9.892,
+          "text": "스트리밍은 세 방식 모두 React의 Suspense 스트리밍이 바탕이고, 먼저 shell을 보내고 늦은 데이터를 뒤따라 보낸다는 흐름이 같습니다.",
+          "hash": "9edc2ff6c3660571488a8df4656cc5732bd7af59"
+        },
+        {
+          "i": 1,
+          "start": 10.172,
+          "end": 19.036,
+          "text": "직접 서버 렌더링에서는 셸이 준비되는 순간 앞부분을 쓰고, 늦은 조각은 숨겨진 요소로 뒤따라 옵니다.",
+          "hash": "393ce120d5c6f23925fc08685233a02433d58456"
+        },
+        {
+          "i": 2,
+          "start": 19.316,
+          "end": 25.158,
+          "text": "React Router는 로더가 기다리지 않은 프로미스를 직렬화해 같은 효과를 냅니다.",
+          "hash": "e305173618dd36f3b398c2a02226870730b1c706"
+        },
+        {
+          "i": 3,
+          "start": 25.438,
+          "end": 34.318,
+          "text": "Next.js는 정적 셸과 요청별 스트림으로 나누고, 데이터는 Flight 페이로드로 HTML에 인라인합니다.",
+          "hash": "ce16c991d472f880b0eb3721cfb5807d0f10c5a5"
+        },
+        {
+          "i": 4,
+          "start": 34.598,
+          "end": 41.954,
+          "text": "실측한 앱 두 개는 모두 세 청크로 나뉘었지만 도착 시각과 속도는 비교하지 않았습니다.",
+          "hash": "f1766292d9aa0ba9972cc4b1d4b64ff03f99797a"
+        },
+        {
+          "i": 5,
+          "start": 42.234,
+          "end": 49.82,
+          "text": "hydration은 서버가 보낸 HTML에 브라우저가 이벤트와 상태를 붙여 동작하게 만드는 단계입니다.",
+          "hash": "6871704bca30f34307e20637bbc55298cf47656a"
+        },
+        {
+          "i": 6,
+          "start": 50.1,
+          "end": 55.388,
+          "text": "직접 구현한다면 중단 타이머와 오류, 상태 코드는 내 몫입니다.",
+          "hash": "19d50e6d8f6367820fe0ab5d973b2731ef66b26b"
+        }
+      ],
+      "sha256": "2bce6083c1160ec2b28e165450d4eca637f4428eb454c27b82b0dd97d6f1e752"
+    },
+    "69": {
+      "file": "69.mp3",
+      "duration": 47.784,
+      "hash": "3d3d8f9bcc5e76daa22917ef5b47a52b9dd4f6f0",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.174,
+          "text": "배포는 프레임워크마다 길이 다릅니다.",
+          "hash": "0860c57f715b0a2ee3733b95cff57341900e1e59"
+        },
+        {
+          "i": 1,
+          "start": 3.454,
+          "end": 11.478,
+          "text": "Next.js는 Vercel에서 가장 매끈하게 배포되고, 다른 곳에서는 어댑터나 OpenNext를 씁니다.",
+          "hash": "07465b75f15a44126dc31ce8461badeeaa816304"
+        },
+        {
+          "i": 2,
+          "start": 11.758,
+          "end": 23.73,
+          "text": "이번 실측은 TanStack Start 프로젝트의 소스를 한 줄도 바꾸지 않고, 환경변수 하나만 Node.js용, Vercel용, Cloudflare용으로 바꿔 빌드한 것입니다.",
+          "hash": "3876da9943e7696308f7b6b458d4dc46df0861c0"
+        },
+        {
+          "i": 3,
+          "start": 24.01,
+          "end": 30.848,
+          "text": "그러자 출력 구조가 각 호스트의 형식으로 달라졌고, 이 일을 하는 것이 Nitro의 프리셋입니다.",
+          "hash": "15df86c0fecf61daf81abf7fc1215db149cbd79b"
+        },
+        {
+          "i": 4,
+          "start": 31.128,
+          "end": 39.386,
+          "text": "다만 실제 배포까지는 하지 않았고 빌드 출력 구조까지만 확인했으니, 그 이상은 확인하지 못한 부분입니다.",
+          "hash": "c066304bbfbf147ca13776c0d41f6326ade9f5f6"
+        },
+        {
+          "i": 5,
+          "start": 39.666,
+          "end": 47.376,
+          "text": "다른 프레임워크는 어댑터나 공식 템플릿 방식이 달라서 대상 플랫폼 문서를 먼저 확인하셔야 합니다.",
+          "hash": "2949ff35af43c604f898963e583aa26c2c002f9e"
+        }
+      ],
+      "sha256": "c11948a12b8c46877b06be6e62dc5b41da4104129df79fae8abeec9403b17bbe"
+    },
+    "70": {
+      "file": "70.mp3",
+      "duration": 51.84,
+      "hash": "d3ec27bbebe6d9847c5d904b3fd9b3f0f1dd8ecf",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.536,
+          "text": "마지막으로 선택지마다 무엇을 얻고 무엇을 직접 소유하게 되는지 정리합니다.",
+          "hash": "35b30571a02ca7cb0a1f02b77de19bd510934954"
+        },
+        {
+          "i": 1,
+          "start": 5.816,
+          "end": 20.454,
+          "text": "Next.js는 RSC, 캐시, 이미지, 폰트가 한 버전으로 맞물려 검증된다는 점이 가장 큰 이점이고, 대가는 Vercel 밖에서 배포 방식을 직접 고르는 일입니다.",
+          "hash": "5b6571af83fcaedfb42e3cdf9821bc3aa992318c"
+        },
+        {
+          "i": 2,
+          "start": 20.734,
+          "end": 32.032,
+          "text": "Vite 위의 선택지는 번들러와 배포처를 고를 자유를 얻는 대신, 서버 경계와 캐싱, 보안, 업그레이드 호환을 내가 관리합니다.",
+          "hash": "66038b39a2d71fa8d3cdfd9500d0a2e3639e2633"
+        },
+        {
+          "i": 3,
+          "start": 32.312,
+          "end": 40.486,
+          "text": "직접 서버 렌더링은 구조가 전부 보여 배우기 좋지만 서버 파일 104줄이 그대로 내 코드가 됩니다.",
+          "hash": "6aba643a439a2e371a06e3cdf83124b3f164d788"
+        },
+        {
+          "i": 4,
+          "start": 40.766,
+          "end": 46.594,
+          "text": "소유 항목의 평가는 작성자 제안이니 팀 사정에 맞춰 조정하십시오.",
+          "hash": "10d64e32c8a8b03338518ba861f2711685ae55b5"
+        },
+        {
+          "i": 5,
+          "start": 46.874,
+          "end": 51.422,
+          "text": "우열이 아니라 팀 사정의 문제라는 것이 이 장의 결론입니다.",
+          "hash": "3a3cdd4da23be0680ca7147f28938b8d96e6558a"
+        }
+      ],
+      "sha256": "ef409cf2b6438e637f52c19aa404db7252415ee338fd1fc29737e170c0dcb462"
+    },
+    "71": {
+      "file": "71.mp3",
+      "duration": 56.712,
+      "hash": "b0d0762c40119491d07c849b062abadb8c57d1d5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.244,
+          "text": "이제 마이그레이션으로 넘어갑니다.",
+          "hash": "1c279c19d1d057207d8003fdc2aa1aac1af7c4bc"
+        },
+        {
+          "i": 1,
+          "start": 2.524,
+          "end": 8.704,
+          "text": "한 줄로 요약하면 번들러를 바꾸는 일이 아니라 서버 경계를 다시 배치하는 일입니다.",
+          "hash": "4198b23e6bff83f88df85305dd55557703150cc1"
+        },
+        {
+          "i": 2,
+          "start": 8.984,
+          "end": 21.618,
+          "text": "이사에 비유하면 컴포넌트와 스타일이라는 가구는 그대로 옮기지만, 데이터와 인증, 캐시, 배포라는 수도와 전기는 새로 연결해야 합니다.",
+          "hash": "5b0cbb1b392e70be4608d60e0492828ce278eb48"
+        },
+        {
+          "i": 3,
+          "start": 21.898,
+          "end": 29.406,
+          "text": "이 판단은 Bookshelf 샘플 앱을 React Router v8로 실제 옮겨 본 실험에 근거합니다.",
+          "hash": "cbc0fcf51c0c8ccdea5d1321ec455d4dc4066983"
+        },
+        {
+          "i": 4,
+          "start": 29.686,
+          "end": 33.108,
+          "text": "첫 번째 오해는 빠르니까 옮긴다는 생각입니다.",
+          "hash": "3fd545a45861fcd097a7f02cdf2f3d6d86225c82"
+        },
+        {
+          "i": 5,
+          "start": 33.388,
+          "end": 49.826,
+          "text": "독립 벤치마크에서 작은 앱의 개발 첫 페이지는 Vite가 3.5초, Next.js가 5.8초였지만, 콘텐츠 페이지의 LCP는 Next.js가 2.3–2.4배 빨랐습니다.",
+          "hash": "90a006fc3478a095dd58aed052a33513a7e74642"
+        },
+        {
+          "i": 6,
+          "start": 50.106,
+          "end": 56.304,
+          "text": "또 Next.js를 떠나도 React 공식 문서는 프레임워크로 React Router를 함께 안내합니다.",
+          "hash": "8824ac652089dec7c10d66fc3c669d4f64ec0f32"
+        }
+      ],
+      "sha256": "f602e072430eefbc55ff3e05505ea67b9f238a25af8eaf2bc40b6d75c2b9ce01"
+    },
+    "72": {
+      "file": "72.mp3",
+      "duration": 56.112,
+      "hash": "67be5cb594d48ac5f435a40b245c00c827d7458e",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.292,
+          "text": "전환 경로는 세 가지이고, 참고로 호환 계층 하나를 더했습니다.",
+          "hash": "efed11cdbe2a97f39dc33742417832e9b8d407ea"
+        },
+        {
+          "i": 1,
+          "start": 5.572,
+          "end": 14.984,
+          "text": "서버 렌더링이 필요 없다면 Vite와 라우터를 쓰는 SPA 전환이 가장 단순하고, 서버 코드는 별도 API로 분리합니다.",
+          "hash": "99b692d0acde1b51914f620bb796b0c707de6a15"
+        },
+        {
+          "i": 2,
+          "start": 15.264,
+          "end": 25.268,
+          "text": "서버 렌더링이 필요하면 React Router v8이나 TanStack Start 중에서 고르며, 앞의 것은 로더와 액션을, 뒤의 것은 서버 함수를 씁니다.",
+          "hash": "d7711f21fc3dc48109a890f635c220f969e01417"
+        },
+        {
+          "i": 3,
+          "start": 25.548,
+          "end": 32.224,
+          "text": "앱이 크다면 화면 단위로 나눠 옮기는 점진 전환이 안전합니다.",
+          "hash": "94e61ef227e692d1d319819c9d609750c10eabae"
+        },
+        {
+          "i": 4,
+          "start": 32.504,
+          "end": 43.222,
+          "text": "공식 문서 기준으로 React Router는 프레임워크 모드를 안내하고, TanStack Start는 Next.js의 라우트 규칙을 해석하지 않는다고 밝힙니다.",
+          "hash": "3e8ba66c5ddede3ade7c0186e14187f0a7067d9f"
+        },
+        {
+          "i": 5,
+          "start": 43.502,
+          "end": 50.862,
+          "text": "Cloudflare의 vinext는 벤더 주장이고 실제 앱으로 확인하지 못했으니 파일럿으로만 보십시오.",
+          "hash": "0cf07c2de243c5082dbdd28dc6e169423208c3d4"
+        },
+        {
+          "i": 6,
+          "start": 51.142,
+          "end": 55.708,
+          "text": "난이도는 샘플 앱 한 개에 근거한 작성자 평가입니다.",
+          "hash": "d5978de92fb27e084595ea11eb1bfb976157df70"
+        }
+      ],
+      "sha256": "cfa1231909a6e07d7699ad4c1e54b7f24c39f6e2af5ee0ed278bb916219d58c5"
+    },
+    "73": {
+      "file": "73.mp3",
+      "duration": 55.224,
+      "hash": "c369f028b86c9394def1547345003249348bda44",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.99,
+          "text": "샘플 앱을 실제로 옮긴 순서를 다섯 단계로 정리했습니다.",
+          "hash": "e706b9fc019f539a2a8be0748df2e0d0b770064a"
+        },
+        {
+          "i": 1,
+          "start": 6.27,
+          "end": 9.588,
+          "text": "첫째, 서버 경계를 목록으로 만듭니다.",
+          "hash": "56b09eff66c282cdd6a14fdf33638bf83e44fbc3"
+        },
+        {
+          "i": 2,
+          "start": 9.868,
+          "end": 19.362,
+          "text": "이 샘플에서는 next 패키지를 가져오는 import가 17곳, 지시어가 3종, 환경 변수가 3개였습니다.",
+          "hash": "b6789520e9778e4e64fbd96baf1b168aa41c2f54"
+        },
+        {
+          "i": 3,
+          "start": 19.642,
+          "end": 28.666,
+          "text": "둘째, Vite 8과 React Router v8로 새 프로젝트를 만들고, 셋째, codemod 스크립트로 기계적인 치환을 합니다.",
+          "hash": "257aee4d5f261140c0f396c6da61f26cb5550758"
+        },
+        {
+          "i": 4,
+          "start": 28.946,
+          "end": 35.306,
+          "text": "자동으로 바뀐 파일은 9개, 손으로 고친 파일은 12개였습니다.",
+          "hash": "38862229b1a7d2fee52f3ce6605e242c3312d9b1"
+        },
+        {
+          "i": 5,
+          "start": 35.586,
+          "end": 47.126,
+          "text": "넷째, 레이아웃과 loader, action, middleware를 다시 쓰고, 다섯째, build와 타입 검사와 브라우저 점검 37개를 통과시킵니다.",
+          "hash": "fd0748054be749f0103eb8f398cb113cc5abce11"
+        },
+        {
+          "i": 6,
+          "start": 47.406,
+          "end": 54.818,
+          "text": "이 값은 이 저장소에서 직접 실측했지만 샘플 앱 한 개의 결과이니 일반화하지 마십시오.",
+          "hash": "2d1bc0b9b02ca8f5803800a1088444bc5b56cb08"
+        }
+      ],
+      "sha256": "a871ccc25b7896397cde6e034fc15e774241378d9382cbb64ff77b5341a15c95"
+    },
+    "74": {
+      "file": "74.mp3",
+      "duration": 48.456,
+      "hash": "f6a9c2a850fdec9d31b588c9103108f49131fd70",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.836,
+          "text": "Next.js의 기능이 React Router v8과 Vite 쪽에서 무엇에 대응하는지 한눈에 보는 표입니다.",
+          "hash": "96e25bb493ba086e7c0036c604cb0662cf874739"
+        },
+        {
+          "i": 1,
+          "start": 8.116,
+          "end": 13.222,
+          "text": "모두 22개 행이고, 쓰는 법은 간단합니다.",
+          "hash": "1ab136c195c2a42b4920d3d148f5f7652848b9e0"
+        },
+        {
+          "i": 2,
+          "start": 13.502,
+          "end": 21.654,
+          "text": "Next.js 열에서 옮길 기능을 찾고, 옆 열의 대응이 일대일인지 다시 설계할 일인지부터 확인하십시오.",
+          "hash": "44fa0c567115087f7b94a37ded0f91157f5efdfc"
+        },
+        {
+          "i": 3,
+          "start": 21.934,
+          "end": 27.192,
+          "text": "표시가 없는 행은 이 저장소의 샘플에서 직접 구현해 점검한 실측입니다.",
+          "hash": "5a4e11ce7e4b30c9a46a8769ed75cdca7843224e"
+        },
+        {
+          "i": 4,
+          "start": 27.472,
+          "end": 34.556,
+          "text": "예를 들어 notFound는 data를 던지는 방식으로 바뀌고 HTTP 404를 확인했습니다.",
+          "hash": "5ec6889aca121ae862560052381ddbe797f3287c"
+        },
+        {
+          "i": 5,
+          "start": 34.836,
+          "end": 41.018,
+          "text": "반대로 revalidatePath와 revalidateTag는 일대일이 아니라 재설계 대상입니다.",
+          "hash": "199f9b65b51ce36ccf4aafa6a7eb90281718bab5"
+        },
+        {
+          "i": 6,
+          "start": 41.298,
+          "end": 48.058,
+          "text": "폰트와 정적 경로 생성은 문서 근거만 있고, ISR은 캐시 헤더까지만 확인했습니다.",
+          "hash": "01ff86add6a176f05b5dfcbd7b19900c4c653f4e"
+        }
+      ],
+      "sha256": "b1dbdeb9b7b46d04c8e79a79535691a98bd16726801dc57193690ad5510b1465"
+    },
+    "75": {
+      "file": "75.mp3",
+      "duration": 55.392,
+      "hash": "56e7293efb101229a84f8b51f18b6ea8ee269fd9",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 8.598,
+          "text": "같은 샘플의 코드를 Next.js와 React Router v8에서 나란히 놓은 여섯 쌍입니다.",
+          "hash": "22296a742acc8a93d0c350c306335b8cb0000f37"
+        },
+        {
+          "i": 1,
+          "start": 8.878,
+          "end": 18.236,
+          "text": "코드 두 열 가운데 왼쪽이 원본이고 오른쪽이 옮긴 코드이며, 모두 파일과 줄 번호를 밝힌 발췌입니다.",
+          "hash": "0841a991951d257043570f69d899122d81e58168"
+        },
+        {
+          "i": 2,
+          "start": 18.516,
+          "end": 29.036,
+          "text": "링크는 속성이 href에서 to로 바뀌고, 데이터는 비동기 Server Component가 loader가 되면서 params가 Promise가 아닌 동기 객체가 됩니다.",
+          "hash": "d270e39cea144fba62f0bfae68144333663b2e2c"
+        },
+        {
+          "i": 3,
+          "start": 29.316,
+          "end": 35.044,
+          "text": "변이는 Server Action이 action으로, 환경 변수는 읽는 방식과 접두사가 바뀝니다.",
+          "hash": "f61778dc726960d993aba750f5d0824c681db04a"
+        },
+        {
+          "i": 4,
+          "start": 35.324,
+          "end": 40.106,
+          "text": "이미지는 정적 import가 주소 문자열이라 크기 조정이 없습니다.",
+          "hash": "4a0db440d225dcdc8e291a035182a4b23cf28069"
+        },
+        {
+          "i": 5,
+          "start": 40.386,
+          "end": 42.63,
+          "text": "실측한 동작 차이도 둘 있습니다.",
+          "hash": "ba961304585286105c4ceec9f70f8de4d72652c7"
+        },
+        {
+          "i": 6,
+          "start": 42.91,
+          "end": 54.988,
+          "text": "이 샘플에서 없는 책은 스트리밍 방식의 Next.js가 200, React Router가 404였고, 보호 경로는 각각 307과 302였습니다.",
+          "hash": "35a83d790ee5e685ffed3f8de0ed602dfda4eb6d"
+        }
+      ],
+      "sha256": "7917a5cbaad27544e3d1a063455179413989fca4d7ac593be84dc7623758ab03"
+    },
+    "76": {
+      "file": "76.mp3",
+      "duration": 61.632,
+      "hash": "a7b08da08164ff1fa10099cf9632829b0d9d26ca",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.274,
+          "text": "전환하다 보면 부딪히기 쉬운 함정이 여섯 가지 있습니다.",
+          "hash": "da25afbaa046b125e894ed2c0872d7b2d0e44766"
+        },
+        {
+          "i": 1,
+          "start": 5.554,
+          "end": 12.654,
+          "text": "모두 샘플 앱 복사본에서 한 가지씩만 바꿔 빌드해 직접 재현했습니다.",
+          "hash": "b0c48e2949030710ba1b2822352d97452d7dae0b"
+        },
+        {
+          "i": 2,
+          "start": 12.934,
+          "end": 21.288,
+          "text": "첫째, 컴포넌트 최상위에서 window를 읽으면 빌드는 통과하지만 서버가 뜰 때 ReferenceError로 죽습니다.",
+          "hash": "023384997c35b0c362148f8ab842eada99fe3979"
+        },
+        {
+          "i": 3,
+          "start": 21.568,
+          "end": 30.48,
+          "text": "둘째, 기본 클라이언트 빌드는 process.env를 빈 객체로 치환해서 없는 속성은 undefined가 됩니다.",
+          "hash": "ebb8e4901f6a86fad5e644f1b5e3ccbeabbbcc78"
+        },
+        {
+          "i": 4,
+          "start": 30.76,
+          "end": 37.29,
+          "text": "셋째, 같은 선택자의 CSS는 import 순서가 승자를 정합니다.",
+          "hash": "5cfacda8964db2ae0e765c18e2e1e9ad4f642ca8"
+        },
+        {
+          "i": 5,
+          "start": 37.57,
+          "end": 46.402,
+          "text": "넷째, 이 샘플은 tsconfig 없이는 빌드가 실패했고, 개발 서버는 별칭 설정이 있어야 경로를 해석했습니다.",
+          "hash": "03cc785c689ef78efbe14ba0442e774f43a585dc"
+        },
+        {
+          "i": 6,
+          "start": 46.682,
+          "end": 57.398,
+          "text": "다섯째, 개발 서버만 .env를 서버에 올리고, 여섯째, ESM 서버에는 __dirname이 없습니다.",
+          "hash": "53b19cbedfe50fe657db4f4593189f4c51dad40b"
+        },
+        {
+          "i": 7,
+          "start": 57.678,
+          "end": 61.232,
+          "text": "대응 방법은 표 아래에 한 줄로 정리했습니다.",
+          "hash": "bd1964f2d9dda22c6be2ff29f1ccd2e6668055da"
+        }
+      ],
+      "sha256": "646ec6adfe83b4a5c8cae7a24594d4770ec52275166393fc4ee8925188b510b8"
+    },
+    "77": {
+      "file": "77.mp3",
+      "duration": 51.528,
+      "hash": "c677ab2ec4a52fb6cbcceed50fe741854df7cee7",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.416,
+          "text": "옮기면 무엇을 얻고 잃는지 공정하게 나눠 봅니다.",
+          "hash": "42e2420a66248e2698119fb7e5f70f8f2abac873"
+        },
+        {
+          "i": 1,
+          "start": 4.696,
+          "end": 14.634,
+          "text": "수치는 독립 측정인 FocusReactive의 2026년 8월 결과만 인용했고, 소형 앱 한 건에서 다섯 번 잰 중앙값입니다.",
+          "hash": "d6c0894e8a3cb3af36d623723e18a41ceca20375"
+        },
+        {
+          "i": 2,
+          "start": 14.914,
+          "end": 25.328,
+          "text": "개발 서버 첫 페이지는 Vite가 3.5초, Next.js가 5.8초였고, 콜드 빌드는 각각 3.5초와 8.3초였습니다.",
+          "hash": "94fa5924e2043642f7edce77592bb179498bed67"
+        },
+        {
+          "i": 3,
+          "start": 25.608,
+          "end": 34.688,
+          "text": "그러나 콘텐츠 페이지는 네트워크를 제한한 조건에서 LCP가 Next.js 쪽이 2.3배에서 2.4배 빨랐습니다.",
+          "hash": "cd35fda9d8808d0bf911c1dedd03bc0a6d4dfcb4"
+        },
+        {
+          "i": 4,
+          "start": 34.968,
+          "end": 44.406,
+          "text": "대안이 필요한 것은 Vite 쪽에서 아직 안정화 이전인 RSC와 내장 이미지 최적화이고, 서버와 캐시 운영은 팀의 책임이 됩니다.",
+          "hash": "c85ecf18c8b570bbb44a31b39b25a32cf6e741f6"
+        },
+        {
+          "i": 5,
+          "start": 44.686,
+          "end": 51.12,
+          "text": "보안은 어느 쪽이 우월하다고 말할 수 없고, 이 장의 결론은 작성자 평가입니다.",
+          "hash": "db735d688fb1ff094abb283a42d59ef1e375da63"
+        }
+      ],
+      "sha256": "cd0fbfd42b75493cdc6ccc040cff984479469068e39b9213419352249b680059"
+    },
+    "78": {
+      "file": "78.mp3",
+      "duration": 56.88,
+      "hash": "a65e784af41533a15de3ce01b2a030416287f99e",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.648,
+          "text": "그렇다면 우리 팀은 어떻게 해야 할까요?",
+          "hash": "3a9b275fcb00b82954af8fdf717d5b916b233e22"
+        },
+        {
+          "i": 1,
+          "start": 2.928,
+          "end": 7.992,
+          "text": "열한 가지 상황별 제안을 정리한 의사결정 매트릭스입니다.",
+          "hash": "45e51fb166c8e2179a35f0af789ea9e1075ca9d8"
+        },
+        {
+          "i": 2,
+          "start": 8.272,
+          "end": 20.05,
+          "text": "먼저, 이것은 객관적 정답이 아니라 작성자 평가이고, 핵심은 옮기는 것이 항상 이득은 아니라는 점입니다.",
+          "hash": "d93d703fec20bab929417635df63b3b000652348"
+        },
+        {
+          "i": 3,
+          "start": 20.33,
+          "end": 25.296,
+          "text": "자기 팀과 가장 가까운 행을 찾아 이유 열까지 함께 읽으십시오.",
+          "hash": "7898d98fa9ac6dfbac6fe918bb44937019e9b32e"
+        },
+        {
+          "i": 4,
+          "start": 25.576,
+          "end": 36.708,
+          "text": "열한 행 가운데 여섯이 Next.js 유지인데, 안정된 RSC나 Vercel 기능, 이미지 변환에 크게 의존하는 경우가 여기에 듭니다.",
+          "hash": "7f3c117895ec4215bf9cf732d2820729680e7d3f"
+        },
+        {
+          "i": 5,
+          "start": 36.988,
+          "end": 49.498,
+          "text": "로그인 뒤 내부 도구는 Vite SPA, 서버 선택이 자유로운 SSR 앱은 React Router v8이나 TanStack Start, 대형 앱은 단계적 이전이 어울립니다.",
+          "hash": "66297fabfcb3ff137ed62bdacc5fb52797303817"
+        },
+        {
+          "i": 6,
+          "start": 49.778,
+          "end": 56.476,
+          "text": "정적 사이트와 vinext는 검증하지 못해 추정과 미검증으로 표시했습니다.",
+          "hash": "a89c60c2f6226a0b8a0629524a1c3ddd2ca8f4f9"
+        }
+      ],
+      "sha256": "9126cb81ffb422ddbaa3b870bc06ff7b1d5a7f9d9e98026a6cb2973f06a93c65"
+    },
+    "79": {
+      "file": "79.mp3",
+      "duration": 53.256,
+      "hash": "1e1090679a71ea75c9bc694b6553b9b9e1645543",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 4.486,
+          "text": "기술 선택은 코드만의 문제가 아니라 팀의 문제이기도 합니다.",
+          "hash": "9574c500041c07ecab4d0d9a400a57ffee7b42f2"
+        },
+        {
+          "i": 1,
+          "start": 4.766,
+          "end": 16.318,
+          "text": "역량 면에서 Vite는 배우기 어렵지 않지만 서버 경계를 직접 설계하는 능력이 새로 필요하고, 운영 면에서는 서버와 캐시를 팀이 책임집니다.",
+          "hash": "f4de9cbe8ec164343976f58912a2824f111c2bf0"
+        },
+        {
+          "i": 2,
+          "start": 16.598,
+          "end": 30.126,
+          "text": "채용 풀의 대리 지표인 npm 주간 다운로드는 next가 약 96.2M, react-router가 약 85.8M, TanStack Router가 약 35.0M입니다.",
+          "hash": "693ed9762dd3e5564e9bf25aa133b69119ec7562"
+        },
+        {
+          "i": 3,
+          "start": 30.406,
+          "end": 36.36,
+          "text": "다만 Vite는 다른 도구가 함께 설치하는 경우가 많아 직접 비교하지 않았습니다.",
+          "hash": "9a93c4ab9e83a8a69ddc1c75636e785f343eddc1"
+        },
+        {
+          "i": 4,
+          "start": 36.64,
+          "end": 45.634,
+          "text": "벤더 면에서는 VoidZero가 Cloudflare에 합류했지만 MIT 라이선스는 유지한다고 발표했습니다.",
+          "hash": "2e1a62b982794864d431e1b779acc4269c2af264"
+        },
+        {
+          "i": 5,
+          "start": 45.914,
+          "end": 52.848,
+          "text": "샘플 앱은 파일 21개 중 12개를 손으로 고쳤는데, 한 앱의 경험이라 일반화하지 않습니다.",
+          "hash": "779c061f3b2ca990cc57b672e0ddc7b4228a8b45"
+        }
+      ],
+      "sha256": "81db53d1fcc4c01cc48e0741eb598de9ddf3414b04f9e3f29ecf259b52a7f853"
+    },
+    "80": {
+      "file": "80.mp3",
+      "duration": 50.4,
+      "hash": "e6bb5139a0f70a6c050e5faada7ca619acfdfb6a",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.004,
+          "text": "이제 위험을 솔직하게 짚고, 확인하지 못한 것도 구분해서 말씀드립니다.",
+          "hash": "88993fff3e29e1143a7db5182352d626ed27223b"
+        },
+        {
+          "i": 1,
+          "start": 6.284,
+          "end": 16.03,
+          "text": "Vite 쪽 RSC는 React Router v8의 불안정 기능, TanStack Start의 실험 옵션, Waku 릴리스 후보 수준이라 정식 이전 단계입니다.",
+          "hash": "83b242aa07b8bfb00e0e765377ae30de212bd39d"
+        },
+        {
+          "i": 2,
+          "start": 16.31,
+          "end": 25.286,
+          "text": "Vite의 치명적 권고 하나는 --host 옵션으로 개발 서버를 노출했을 때만 영향이 있고, 8.4.4는 범위 밖입니다.",
+          "hash": "daca00b84409f278d70352cce8f6a05b3baa881c"
+        },
+        {
+          "i": 3,
+          "start": 25.566,
+          "end": 31.728,
+          "text": "이 권고는 2026년 12월 11일에 CISA 악용 목록에 올랐습니다.",
+          "hash": "7547ab771688ab68278665769326a58f60242a41"
+        },
+        {
+          "i": 4,
+          "start": 32.008,
+          "end": 42.924,
+          "text": "Next.js도 2026년에 권고가 51건 있었고 12월에는 보안 릴리스가 나왔으니, 어느 쪽이 더 안전하다고 말하지 않습니다.",
+          "hash": "49cb29887ae3f1c76c0828dac443e0d8b958a4b8"
+        },
+        {
+          "i": 5,
+          "start": 43.204,
+          "end": 49.984,
+          "text": "대규모 앱 실측, 캐시 대응, 배포 범위, vinext의 호환성 주장은 확인하지 못했습니다.",
+          "hash": "0d0d2fa82d3c741b0d0e4647c42c3e1efa1f33bf"
+        }
+      ],
+      "sha256": "e05b5a30e156074ec0051bfc69b7b3b5da9051967b8adffe6757fc3f708bb00b"
+    },
+    "81": {
+      "file": "81.mp3",
+      "duration": 55.08,
+      "hash": "e063e22c3557bc2840aee42928bae7da37161a99",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.312,
+          "text": "마지막으로, 전환 체크리스트와 자주 묻는 질문 열 가지입니다.",
+          "hash": "34f07dd6b6a4fd63e47012968d1730d7a1d5d0c3"
+        },
+        {
+          "i": 1,
+          "start": 5.592,
+          "end": 7.832,
+          "text": "체크리스트는 네 단계입니다.",
+          "hash": "44cd9910a33906fe1503eaedd01a72bb069cfb0e"
+        },
+        {
+          "i": 2,
+          "start": 8.112,
+          "end": 15.516,
+          "text": "사전에는 서버 경계를 목록으로 만들고 기존 Next.js 앱을 병렬로 유지합니다.",
+          "hash": "fa556c0c54a43539e774f7b2f692837f03ef41a1"
+        },
+        {
+          "i": 3,
+          "start": 15.796,
+          "end": 25.446,
+          "text": "전환에서는 라우터와 데이터와 환경 변수를 바꾸되, 두 앱이 공존할 때의 인증과 쿠키 공유는 시험하지 않아 추정입니다.",
+          "hash": "d48a0366b788b6a0c64df712b8507308efb84b79"
+        },
+        {
+          "i": 4,
+          "start": 25.726,
+          "end": 35.422,
+          "text": "검증에서는 타입 검사와 빌드, 브라우저 점검, 성능 비교를 하고, 배포에서는 라우트 단위로 점진 전환하며 되돌릴 경로를 남겨 두십시오.",
+          "hash": "a42f36dc80090721136399315210e26cdb88b731"
+        },
+        {
+          "i": 5,
+          "start": 35.702,
+          "end": 50.114,
+          "text": "질문 가운데 Next.js를 꼭 떠나야 하느냐는 물음에는 필요할 때만이라고, 빌드가 얼마나 빨라지느냐는 물음에는 소형 앱의 독립 측정만 있고 대형 앱은 미검증이라고 답했습니다.",
+          "hash": "b3f4fd67b2c7a9a6f2e13760609c65d312d6c7dc"
+        },
+        {
+          "i": 6,
+          "start": 50.394,
+          "end": 54.682,
+          "text": "이제 필요한 값을 바로 찾아볼 치트시트로 넘어갑니다.",
+          "hash": "0c36f1cd1eae81107058bd00405080baaab3c974"
+        }
+      ],
+      "sha256": "0951f195387ea27e5184c5e84ed0a95883b2176d1a719afb20dd9880d909e537"
+    },
+    "82": {
+      "file": "82.mp3",
+      "duration": 53.04,
+      "hash": "06cb67f223bbcf8b0bac3ecf4fc41f71f6700260",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 3.688,
+          "text": "여기서부터는 두고두고 찾아볼 치트시트입니다.",
+          "hash": "71cde0839433a397de6152380cbd2180212a8b78"
+        },
+        {
+          "i": 1,
+          "start": 3.968,
+          "end": 16.94,
+          "text": "첫 장은 두 도구의 명령을 나란히 놓은 표이고, Next.js 16.4.6과 Vite 8.4.4의 도움말 출력과 대조해 열 개 항목을 자동으로 확인했습니다.",
+          "hash": "2322f7c3e15184f43b048bddb4c617d34e30c093"
+        },
+        {
+          "i": 2,
+          "start": 17.22,
+          "end": 21.706,
+          "text": "하려는 작업을 고른 다음 각 도구의 명령을 읽으면 됩니다.",
+          "hash": "6503de3efa51b38d14f0e09c914628d3ea0b8a2d"
+        },
+        {
+          "i": 3,
+          "start": 21.986,
+          "end": 32.956,
+          "text": "개발 서버, 빌드, 빌드 결과 실행은 next dev, next build, next start가 vite, vite build, vite preview에 대응합니다.",
+          "hash": "0a2666bcefa002dd847c58a9a0ba13c24358144b"
+        },
+        {
+          "i": 4,
+          "start": 33.236,
+          "end": 39.604,
+          "text": "vite preview는 로컬 확인용이라 공식 문서도 운영 서버로 쓰지 말라고 안내합니다.",
+          "hash": "8fa43a848f6b7e4b2ccb782277447096eb4e7c07"
+        },
+        {
+          "i": 5,
+          "start": 39.884,
+          "end": 48.418,
+          "text": "흔한 착각은 Next.js에도 --mode, --base, --force 옵션이 있다고 생각하는 것인데, 없습니다.",
+          "hash": "b3d808abc3dbf60035824a1c15ce6377714345e6"
+        },
+        {
+          "i": 6,
+          "start": 48.698,
+          "end": 52.636,
+          "text": "환경은 NODE_ENV가 정합니다.",
+          "hash": "66820f557aaa31870b5cbdf4412fb695081d3122"
+        }
+      ],
+      "sha256": "f8e2c2e8daaeb130aa5795c7a7a580ad09dba8289005ab9ffa0caf3c035d1a62"
+    },
+    "83": {
+      "file": "83.mp3",
+      "duration": 49.776,
+      "hash": "4c48cedd99c17cb8b1ff44e99a89e22c987852a6",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.16,
+          "text": "설정 파일 옵션의 기본값 서른 개 가운데 앞쪽 열다섯 개입니다.",
+          "hash": "e9c4eb79a388cba1fcef3f6d556a6cebd8a8ba07"
+        },
+        {
+          "i": 1,
+          "start": 5.44,
+          "end": 15.528,
+          "text": "값은 문서를 옮긴 것이 아니라 설치된 Vite 8.4.4에서 설정 해석 함수를 직접 호출해 읽은 이 저장소의 실측입니다.",
+          "hash": "52199a124340287758e237d20ef1ac1dc0abbcdd"
+        },
+        {
+          "i": 2,
+          "start": 15.808,
+          "end": 22.53,
+          "text": "옵션 이름으로 기본값과 의미를 바로 찾는 용도이고, 눈여겨볼 곳이 셋 있습니다.",
+          "hash": "bb4d650318b00d18bb5ef944d8f0fc6666acba9d"
+        },
+        {
+          "i": 3,
+          "start": 22.81,
+          "end": 37.12,
+          "text": "첫째, resolve.tsconfigPaths의 기본값은 false이고, 시험한 샘플에서는 별도 설정 없이 vite build는 성공했지만 개발 서버는 경로 별칭을 해석하지 못했습니다.",
+          "hash": "a69fa313194228f317ecc28d1c9ae07849c336c2"
+        },
+        {
+          "i": 4,
+          "start": 37.4,
+          "end": 42.118,
+          "text": "둘째, 코드 변환은 esbuild가 아니라 Oxc가 맡습니다.",
+          "hash": "a6073fd42d74dbc57fde68a8b6722082669602d6"
+        },
+        {
+          "i": 5,
+          "start": 42.398,
+          "end": 49.36,
+          "text": "셋째, mode는 CLI가 개발 서버에는 development를, 빌드에는 production을 넣어 줍니다.",
+          "hash": "b617e20b644999c2fbc730e13b91e0423d181401"
+        }
+      ],
+      "sha256": "522695e341c2a70db64364020e7459c149617f665e0c580787e799220f5c557a"
+    },
+    "84": {
+      "file": "84.mp3",
+      "duration": 63.024,
+      "hash": "a77b173ffa78a1ab525ad4b22d9d05e8e4255e3a",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 6.882,
+          "text": "이어서 서버, 빌드, 의존성 최적화, SSR 옵션 열다섯 개의 기본값입니다.",
+          "hash": "b50d6b67e4da17e64c394f90a32acf850617bf19"
+        },
+        {
+          "i": 1,
+          "start": 7.162,
+          "end": 12.518,
+          "text": "이것도 설치된 Vite 8.4.4에서 읽은 실측입니다.",
+          "hash": "5f2b151cdd4c9c92b86f66adfbe8f39325d0b84b"
+        },
+        {
+          "i": 2,
+          "start": 12.798,
+          "end": 28.286,
+          "text": "예를 들어 server.host를 지정하지 않으면 localhost에만 묶이고, 허용 호스트 목록이 비어 있어도 localhost 하위 도메인과 IP 주소는 허용되고 나머지는 막힙니다.",
+          "hash": "8890a33cc9baa196b7a0dcae53d02602585bc8c4"
+        },
+        {
+          "i": 3,
+          "start": 28.566,
+          "end": 35.804,
+          "text": "build.target의 기본값은 크롬 111 같은 구체적인 브라우저 버전으로 풀립니다.",
+          "hash": "06d14c9e5874f73b27e39bef4190661cde5efdad"
+        },
+        {
+          "i": 4,
+          "start": 36.084,
+          "end": 42.512,
+          "text": "build.minify는 클라이언트 빌드에서 Oxc를 쓰고 SSR 빌드에서는 끕니다.",
+          "hash": "02b53751c20b46e17e1f5726df9f79079af68970"
+        },
+        {
+          "i": 5,
+          "start": 42.792,
+          "end": 52.502,
+          "text": "또 build.rolldownOptions가 실제 옵션이고 롤업 옵션은 같은 객체를 가리키는 별칭입니다.",
+          "hash": "cf0d621ede9dc77ef147687538c6bb995f0451cd"
+        },
+        {
+          "i": 6,
+          "start": 52.782,
+          "end": 62.614,
+          "text": "일반 앱 빌드의 자산 인라인 기본 한계는 4096 바이트 미만이며, 라이브러리 모드와 명시적 옵션은 예외입니다.",
+          "hash": "792091f8b4a26c686c36533d7d5b5defac2c8057"
+        }
+      ],
+      "sha256": "d7b852200449fea4e386e220123fe56c0985999e5d583fa23fbceff8e39e4bbe"
+    },
+    "85": {
+      "file": "85.mp3",
+      "duration": 47.016,
+      "hash": "12bf83c77c664d90391405f788d85d51c9d135eb",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 5.226,
+          "text": "플러그인 훅을 언제 무엇에 쓰는지 정리한 표입니다.",
+          "hash": "032a6d2e6afb6ad27885482821e69ef489f00078"
+        },
+        {
+          "i": 1,
+          "start": 5.506,
+          "end": 15.602,
+          "text": "훅은 설정, 서버, 모듈, 핫 업데이트 네 단계로 묶이고, 마지막 열은 개발과 빌드 중 어디에 적용되는지 알려 줍니다.",
+          "hash": "056e53b3e77c2281d6171f7cc53c4954258017ed"
+        },
+        {
+          "i": 2,
+          "start": 15.882,
+          "end": 18.056,
+          "text": "눈여겨볼 점이 셋 있습니다.",
+          "hash": "430c8a0f9717013d2ce01ea7719627c00eb66580"
+        },
+        {
+          "i": 3,
+          "start": 18.336,
+          "end": 25.98,
+          "text": "먼저 configureServer와 handleHotUpdate는 개발에서만 돌고 generateBundle은 빌드에서만 불립니다.",
+          "hash": "f1e36981b89c60285b0acf16e63d2a626ae2dda8"
+        },
+        {
+          "i": 4,
+          "start": 26.26,
+          "end": 35.382,
+          "text": "다음으로 resolveId는 가져오는 경로를 해석하며 가상 모듈을 만들 때 쓰이고, 이어서 load와 transform이 호출됩니다.",
+          "hash": "23d05cebc74878b31adff65cc01c8813171a8a85"
+        },
+        {
+          "i": 5,
+          "start": 35.662,
+          "end": 42.05,
+          "text": "아래의 실행 순서는 플러그인에 로그를 심어 이 저장소에서 직접 기록한 실측입니다.",
+          "hash": "39404fd278455588ae5090795da0b6c1f17d2f2a"
+        },
+        {
+          "i": 6,
+          "start": 42.33,
+          "end": 46.598,
+          "text": "환경별 신규 훅인 hotUpdate도 기억해 두십시오.",
+          "hash": "496364f55b6a416bb8b82b9913ba429b3f54f6e6"
+        }
+      ],
+      "sha256": "f9a33261e7402e8bad9b7f587a199ce3d8e4d655a4a836ad14ace9c8df69d99f"
+    },
+    "86": {
+      "file": "86.mp3",
+      "duration": 55.824,
+      "hash": "075a0b1fdabafe97c0118b0acafe398bc21f8287",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 9.13,
+          "text": "환경 변수와 모드 규칙을 비교한 표이고, 가장 중요한 발견은 가운데 두 파일의 우선순위가 반대라는 점입니다.",
+          "hash": "8dee7b575b0cb3cd843a9543836dc5bc8bcbac36"
+        },
+        {
+          "i": 1,
+          "start": 9.41,
+          "end": 22.66,
+          "text": "Vite에서는 .env.[mode]가 .env.local보다 이기고, Next.js에서는 .env.local이 .env.[env]보다 이깁니다.",
+          "hash": "87159bca67cdb2158a052d1d98d91f05b1a2a1d6"
+        },
+        {
+          "i": 2,
+          "start": 22.94,
+          "end": 35.124,
+          "text": "그래서 같은 키를 여러 파일에 두면, 이미 설정된 환경 변수나 공통 최우선 파일에 그 키가 없을 때 두 도구가 서로 다른 값을 읽을 수 있습니다.",
+          "hash": "6fffbe4ab072ea699a234bfb937c5da396d7ca22"
+        },
+        {
+          "i": 3,
+          "start": 35.404,
+          "end": 48.438,
+          "text": "브라우저에 노출되는 접두사는 Vite가 VITE_, Next.js가 NEXT_PUBLIC_이고, Next.js는 테스트 환경에서 로컬 환경 파일을 건너뜁니다.",
+          "hash": "890d83b5b22039abf3eb9df25c58f046275c9ce1"
+        },
+        {
+          "i": 4,
+          "start": 48.718,
+          "end": 55.416,
+          "text": "이 순서는 두 도구의 로더를 직접 호출해 열세 개 항목으로 확인한 실측입니다.",
+          "hash": "cf9cacd3ef2f895c424fc411ffb0c529b9cc005b"
+        }
+      ],
+      "sha256": "1adb06747b5143ba5a5f7923009e24f7d6f03ee91548ec403f5698d9e65c4b01"
+    },
+    "87": {
+      "file": "87.mp3",
+      "duration": 47.16,
+      "hash": "968cbf22e747c1241668cef0930bd38fbf93f85c",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 1.272,
+          "text": "이제 용어집입니다.",
+          "hash": "a278f6b7840373c77d06d45c0a82f559f3bc94f7"
+        },
+        {
+          "i": 1,
+          "start": 1.552,
+          "end": 10.994,
+          "text": "먼저 Vite와 번들링 쪽 용어 열다섯 개를 영어 표기, 한 줄 설명, 자세히 다루는 곳을 가리키는 번호 순으로 정리했습니다.",
+          "hash": "16088d4ff9b7af3bc0f5947db7b7f38e1c5e9030"
+        },
+        {
+          "i": 2,
+          "start": 11.274,
+          "end": 22.91,
+          "text": "코드나 문서에서 낯선 영어를 만났을 때 찾아보는 용도이고, 마지막 열의 번호는 편집 과정에서 달라질 수 있는 참조용 표기입니다.",
+          "hash": "91cf273a2f48e7c9f4751a12f932d22c1b3cb263"
+        },
+        {
+          "i": 3,
+          "start": 23.19,
+          "end": 29.32,
+          "text": "native ESM, module graph, HMR은 개발 서버의 핵심 개념입니다.",
+          "hash": "0ce8958ae2eae6afc5912492f3df1d718ce0d174"
+        },
+        {
+          "i": 4,
+          "start": 29.6,
+          "end": 37.064,
+          "text": "Rolldown과 Oxc는 Vite 8에서 Rollup과 esbuild를 대체한 러스트 기반 도구입니다.",
+          "hash": "569ff18b36805d627df6b3f27f54cac636a20fcf"
+        },
+        {
+          "i": 5,
+          "start": 37.344,
+          "end": 46.75,
+          "text": "Environment API와 ModuleRunner는 SSR과 다중 환경의 기반이고, 공식 문서 기준으로 아직 릴리스 후보 단계입니다.",
+          "hash": "ad6ea5c0b1cb7a672d63bb89b4112d1cf6759d37"
+        }
+      ],
+      "sha256": "4bbaffe856d4901e4d5e9f75bc2ad57d23819d487cc947522b403f99cbaeda12"
+    },
+    "88": {
+      "file": "88.mp3",
+      "duration": 49.296,
+      "hash": "a2d0f6e45dbff426f18dee2f3bf8be3c71a1c996",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 7.554,
+          "text": "용어집 두 번째 장은 Next.js와 SSR 용어 열 개이고, 합치면 용어는 스물다섯 개입니다.",
+          "hash": "555202e153471d453efb161aa5f94e3b16324ecf"
+        },
+        {
+          "i": 1,
+          "start": 7.834,
+          "end": 16.288,
+          "text": "Turbopack, RSC, hydration, proxy처럼 앞에서 다룬 이름을 한 줄로 다시 확인하는 용도입니다.",
+          "hash": "7f0b0e6a2cd0c3b3d6e9917aa9e9137c21662368"
+        },
+        {
+          "i": 2,
+          "start": 16.568,
+          "end": 21.706,
+          "text": "아래 세 단계는 이 자료의 실측 항목을 직접 다시 돌려 보는 순서입니다.",
+          "hash": "79e1190b7a7581dab2b39423156e584d34137191"
+        },
+        {
+          "i": 3,
+          "start": 21.986,
+          "end": 29.65,
+          "text": "먼저 각 폴더에서 npm ci로 잠금 파일 기준 설치를 하고, 다음으로 검사 스크립트를 실행합니다.",
+          "hash": "7dc9ab45b7c5930c9957ae51e720ed931709878c"
+        },
+        {
+          "i": 4,
+          "start": 29.93,
+          "end": 35.75,
+          "text": "검사는 열한 개 묶음이고 Vite SPA 검증은 마흔세 개 항목입니다.",
+          "hash": "5eb0642137c79be4b25f8d0676ce9427ecaad161"
+        },
+        {
+          "i": 5,
+          "start": 36.03,
+          "end": 41.302,
+          "text": "마지막으로 결과 폴더에서 통과와 실패를 확인합니다.",
+          "hash": "5d5470635c8de93a8a1428bd342b044d92b9f76d"
+        },
+        {
+          "i": 6,
+          "start": 41.582,
+          "end": 48.88,
+          "text": "검증에는 브라우저 자동화 도구 Playwright와 시스템 Chrome이, 벤치마크에는 Node 22 이상이 필요합니다.",
+          "hash": "5a7148e3aedf85624e639e70ecb15f504d6f5ab4"
+        }
+      ],
+      "sha256": "42465abb9f4a9f857c97b1caa2844902a8e7ec72247ceb5e2a4096503e6cf1e8"
+    },
+    "89": {
+      "file": "89.mp3",
+      "duration": 50.016,
+      "hash": "d405e877d79f2d89c957484dfc3f02a5ba42a9d5",
+      "sentences": [
+        {
+          "i": 0,
+          "start": 0.15,
+          "end": 2.74,
+          "text": "오늘의 핵심 세 가지를 정리합니다.",
+          "hash": "f84609fff66c12cf5b387f2d4549bc3a27d7d717"
+        },
+        {
+          "i": 1,
+          "start": 3.02,
+          "end": 17.612,
+          "text": "첫째, Vite는 개발 서버와 번들러를 갖춘 빌드 도구이고 Next.js는 라우팅과 렌더링, 캐시, 서버 런타임까지 포함한 프레임워크라서 층위가 다릅니다.",
+          "hash": "b553e2f78ec7b6460ce471ca7e2e000b98f638dd"
+        },
+        {
+          "i": 2,
+          "start": 17.892,
+          "end": 28.108,
+          "text": "둘째, Vite 위에 프레임워크를 얹어야 같은 층위에서 비교할 수 있고, 선택마다 얻는 것과 직접 책임질 것이 있습니다.",
+          "hash": "0103dfbf651bafcc16b0d235f2cf2757d23b0837"
+        },
+        {
+          "i": 3,
+          "start": 28.388,
+          "end": 37.036,
+          "text": "셋째, 마이그레이션은 라우트 단위로 나누고, 기준은 팀의 서버 역량과 배포 환경과 캐시 요구입니다.",
+          "hash": "acf26f074eccc115a179694ba2c90a00d613d4c0"
+        },
+        {
+          "i": 4,
+          "start": 37.316,
+          "end": 44.002,
+          "text": "참고문헌은 별도 자료 “Vite 완전 가이드 참고문헌”에 있습니다.",
+          "hash": "bad9ded2cb41ce8e3860e3e253806ec98f8fa887"
+        },
+        {
+          "i": 5,
+          "start": 44.282,
+          "end": 45.994,
+          "text": "들어 주셔서 감사합니다.",
+          "hash": "56663981e65c2ed16894e2368abf7a2942a35f14"
+        },
+        {
+          "i": 6,
+          "start": 46.274,
+          "end": 49.598,
+          "text": "Microsoft Korea STU였습니다.",
+          "hash": "e0ef1928962f32a8a4d339c668c9ae25513d7118"
+        }
+      ],
+      "sha256": "f8a3d254d7878182f90eff86eb1dc9c271915225e0bd6c38be33265e5f7cb348"
+    }
+  }
+}

@@ -30,3 +30,6 @@ _vi*/
 *.tfplan
 terraform-provider-*
 **/.DS_Store
+
+# Office lock files
+~$*

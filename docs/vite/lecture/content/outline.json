@@ -1,0 +1,625 @@
+[
+  {
+    "n": 1,
+    "v1": 1,
+    "title": "Vite  ·  Rolldown  ·  Oxc  ·  Next.js 16",
+    "subtitle": "Vite 완전 가이드",
+    "section": ""
+  },
+  {
+    "n": 2,
+    "v1": 2,
+    "title": "한 줄 요약: 도구 vs 프레임워크",
+    "subtitle": "Vite 는 도구, Next.js 는 프레임워크 — 층위가 다릅니다",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 3,
+    "v1": 3,
+    "title": "Vite 가 만들어진 이유",
+    "subtitle": "bundle-first dev 의 한계 → native ESM + pre-bundling",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 4,
+    "v1": 4,
+    "title": "Vite 8: Rolldown + Oxc",
+    "subtitle": "번들러 두 개 → 하나: 이름·기본값이 바뀐 곳",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 5,
+    "v1": 5,
+    "title": "VoidZero 도구 체인",
+    "subtitle": "Oxc → Rolldown → Vite → Vitest → Vite+ 로 쌓입니다",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 6,
+    "v1": 6,
+    "title": "버전·릴리스 현황 (2026-12)",
+    "subtitle": "8.x 타임라인과 다운로드 65M vs 322M 해석",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 7,
+    "v1": 7,
+    "title": "Next.js 16 이 번들로 주는 것",
+    "subtitle": "16.4.6 [실측] · 최신 16.5.3 · 6가지 묶음",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 8,
+    "v1": 8,
+    "title": "층위 매트릭스: 누가 무엇을 주나",
+    "subtitle": "Vite 단독 · Vite+RR · Vite+Start · Next.js 16",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 9,
+    "v1": 9,
+    "title": "Next.js 개념 → Vite 세계 대응표",
+    "subtitle": "16행 · 상세 슬라이드 id · 근거 태그",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 10,
+    "v1": 10,
+    "title": "언제 무엇을 고르나 · 읽는 법",
+    "subtitle": "한눈에 보는 선택 + validation/ 으로 직접 재현",
+    "section": "개요·멘탈 모델"
+  },
+  {
+    "n": 11,
+    "v1": 11,
+    "title": "한 줄로 이해하기",
+    "subtitle": "요청된 소스 module을 변환해 ESM으로 응답합니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 12,
+    "v1": 12,
+    "title": "dev 서버의 요청 흐름",
+    "subtitle": "브라우저가 요청한 URL 이 plugin 파이프라인을 거쳐 응답됩니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 13,
+    "v1": 13,
+    "title": "module graph",
+    "subtitle": "요청된 module 이 노드, import 관계가 간선이 됩니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 14,
+    "v1": 14,
+    "title": "Oxc 변환과 타입 검사",
+    "subtitle": "Oxc는 타입 표기를 제거하지만 타입을 검사하지 않습니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 15,
+    "v1": 15,
+    "title": "의존성 pre-bundling",
+    "subtitle": "bare import 를 미리 ESM 으로 묶어 강한 캐시로 내보냅니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 16,
+    "v1": 16,
+    "title": "HMR 프로토콜",
+    "subtitle": "WebSocket 메시지(JSON)가 다시 받을 module 을 알려 줍니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 17,
+    "v1": 17,
+    "title": "HMR boundary 전파",
+    "subtitle": "boundary 를 찾을 때까지 importer 를 거슬러 올라갑니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 18,
+    "v1": 18,
+    "title": "plugin container",
+    "subtitle": "Rollup 호환 hook 에 Vite 전용 hook 이 더해진 한 파이프라인",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 19,
+    "v1": 19,
+    "title": "plugin 예제와 호출 순서",
+    "subtitle": "virtual module plugin 한 개의 실제 hook 호출 기록",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 20,
+    "v1": 20,
+    "title": "build 는 Rolldown 으로",
+    "subtitle": "dev 와 달리 build 는 전체를 한 번에 번들합니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 21,
+    "v1": 21,
+    "title": "chunk 분리와 출력물",
+    "subtitle": "entry·dynamic·vendor chunk 를 실제 dist 로 확인합니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 22,
+    "v1": 22,
+    "title": "설정·.env·mode",
+    "subtitle": "기본 설정에서 사용자 변수는 VITE_ 접두사로 노출합니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 23,
+    "v1": 23,
+    "title": "asset·CSS·glob",
+    "subtitle": "import 뒤의 쿼리가 module 의 모양을 바꿉니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 24,
+    "v1": 24,
+    "title": "Environment API",
+    "subtitle": "client·ssr 를 한 dev server 안의 환경으로 다룹니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 25,
+    "v1": 25,
+    "title": "SSR 동작 원리",
+    "subtitle": "dev 는 runner 로 module 을 실행하고 build 는 서버 번들을 만듭니다",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 26,
+    "v1": 26,
+    "title": "보안과 bundled dev",
+    "subtitle": "server.fs·Host·Origin 검사와 CVE-2026-140097 을 실측과 함께",
+    "section": "Vite 아키텍처"
+  },
+  {
+    "n": 27,
+    "v1": 27,
+    "title": "한 줄로 이해하기",
+    "subtitle": "컴파일러·라우터·렌더러·캐시·서버를 한 번들로",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 28,
+    "v1": 28,
+    "title": "Turbopack: dev·build 기본",
+    "subtitle": "16 에서 기본이 된 Rust 번들러, Vite 8 과의 구조 차이",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 29,
+    "v1": 29,
+    "title": "App Router 렌더 흐름",
+    "subtitle": "Server Components → Flight → HTML → hydration",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 30,
+    "v1": 30,
+    "title": "Cache Components: 셸과 구멍",
+    "subtitle": "PPR 을 흡수한 모델, route 기호 ○ ◐ ƒ",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 31,
+    "v1": 31,
+    "title": "'use cache' 와 무효화 API",
+    "subtitle": "cacheLife · cacheTag · updateTag · revalidateTag",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 32,
+    "v1": 32,
+    "title": "proxy.ts: middleware 의 후속",
+    "subtitle": "네트워크 경계 · Node runtime 고정",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 33,
+    "v1": 33,
+    "title": "Server Actions · route handlers",
+    "subtitle": "서버로 가는 두 길과 보안 모델",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 34,
+    "v1": 34,
+    "title": "build 산출물과 실행 형태",
+    "subtitle": "next start · standalone · export · adapters",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 35,
+    "v1": 35,
+    "title": "config·async API·제거된 것",
+    "subtitle": "15 에서 올라올 때 걸리는 부분",
+    "section": "Next.js 16 아키텍처"
+  },
+  {
+    "n": 36,
+    "v1": 36,
+    "title": "한 줄로 이해하기",
+    "subtitle": "같은 Bookshelf 앱을 Next.js 와 Vite 로 비교",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 37,
+    "v1": 37,
+    "title": "프로젝트 구조",
+    "subtitle": "폴더 이름이 규칙인가, 설정 파일이 규칙인가",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 38,
+    "v1": 38,
+    "title": "진입 HTML 은 누가 만드나",
+    "subtitle": "Next.js layout.tsx 와 Vite index.html·root.tsx",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 39,
+    "v1": 39,
+    "title": "라우팅: 폴더 vs 라우트 표",
+    "subtitle": "파일 기반 규약과 설정 기반 라우트 정의",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 40,
+    "v1": 40,
+    "title": "레이아웃과 params",
+    "subtitle": "{children} 와 <Outlet />, Promise 와 동기 값",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 41,
+    "v1": 41,
+    "title": "데이터 읽기: await vs loader",
+    "subtitle": "서버 컴포넌트, 서버 loader, 브라우저 fetch",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 42,
+    "v1": 42,
+    "title": "변경: Server Action vs POST",
+    "subtitle": "쓰기 뒤에 화면을 새로 고치는 방법",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 43,
+    "v1": 43,
+    "title": "API 엔드포인트",
+    "subtitle": "route.ts, Hono API, 리소스 라우트",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 44,
+    "v1": 44,
+    "title": "접근 제어: proxy vs 가드",
+    "subtitle": "서버에서 막는가, 화면에서만 막는가",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 45,
+    "v1": 45,
+    "title": "캐시: use cache 와 Query",
+    "subtitle": "서버 공유 캐시, HTTP 캐시, 브라우저 캐시",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 46,
+    "v1": 46,
+    "title": "환경 변수와 비밀 값",
+    "subtitle": "공개 접두사와 서버 전용, 빌드 결과 검사",
+    "section": "코드 비교 I"
+  },
+  {
+    "n": 47,
+    "v1": 47,
+    "title": "설정 파일: next.config ↔ vite.config",
+    "subtitle": "옵션 이름은 달라도 대응하는 자리가 있습니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 48,
+    "v1": 48,
+    "title": "TypeScript 와 경로 별칭",
+    "subtitle": "paths 는 Next 가 읽고, Vite 는 켜야 합니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 49,
+    "v1": 49,
+    "title": "CSS: Modules · Tailwind · 전역",
+    "subtitle": "문법은 같고 설정 위치만 다릅니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 50,
+    "v1": 50,
+    "title": "이미지·폰트 처리",
+    "subtitle": "next/image 는 요청 시, Vite 는 빌드 시",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 51,
+    "v1": 51,
+    "title": "메타데이터와 SEO",
+    "subtitle": "<head> 관리는 프레임워크 기능입니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 52,
+    "v1": 52,
+    "title": "에러 경계와 streaming",
+    "subtitle": "error.tsx·loading.tsx ↔ ErrorBoundary·Suspense",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 53,
+    "v1": 53,
+    "title": "인증과 i18n",
+    "subtitle": "proxy.ts·[locale] ↔ 라우터 가드·i18next",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 54,
+    "v1": 54,
+    "title": "개발 경험: Fast Refresh ↔ HMR",
+    "subtitle": "저장 → 변환 → boundary 수락 → state 유지",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 55,
+    "v1": 55,
+    "title": "빌드 결과와 청크 분할",
+    "subtitle": "dynamic import 는 같고, 크기 표는 앱마다 다릅니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 56,
+    "v1": 56,
+    "title": "배포 형태 비교",
+    "subtitle": "정적 · Node 서버 · 서버리스/Edge",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 57,
+    "v1": 57,
+    "title": "실측 결과: 작은 앱 1개",
+    "subtitle": "중앙값 [min–max] · 환경 명시 · 벤더 주장은 따로",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 58,
+    "v1": 58,
+    "title": "비교 요약표 (13개 항목)",
+    "subtitle": "작성자 평가·제안 라벨이 붙은 줄은 의견입니다",
+    "section": "코드 비교 II"
+  },
+  {
+    "n": 59,
+    "v1": 59,
+    "title": "한 줄로 이해하기",
+    "subtitle": "Vite 는 맨 아래 층, 프레임워크는 그 위",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 60,
+    "v1": 60,
+    "title": "프레임워크 지형도 (1/2)",
+    "subtitle": "SSR 풀스택 · 콘텐츠 중심, 아홉 관점",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 61,
+    "v1": 61,
+    "title": "프레임워크 지형도 (2/2)",
+    "subtitle": "RSC 계열과 서버 엔진, Next.js 기준점",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 62,
+    "v1": 62,
+    "title": "React Router v8: routes·loader",
+    "subtitle": "framework mode = Vite 플러그인 하나",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 63,
+    "v1": 63,
+    "title": "React Router v8: action·build",
+    "subtitle": "action·middleware 에서 build·serve 까지",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 64,
+    "v1": 64,
+    "title": "TanStack Start: 1.0 안정판",
+    "subtitle": "파일 라우트 + createServerFn + Nitro",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 65,
+    "v1": 65,
+    "title": "직접 SSR (1/2): middlewareMode",
+    "subtitle": "Express 안에 Vite 를 미들웨어로",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 66,
+    "v1": 66,
+    "title": "직접 SSR (2/2): runner·프로덕션",
+    "subtitle": "ssrLoadModule 대신 runner.import",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 67,
+    "v1": 67,
+    "title": "Vite 위의 RSC: 아직 pre-stable",
+    "subtitle": "plugin-rsc 로 환경 3개 직접 구성",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 68,
+    "v1": 68,
+    "title": "스트리밍과 hydration",
+    "subtitle": "shell 먼저, 늦은 데이터는 청크로",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 69,
+    "v1": 69,
+    "title": "배포: Nitro preset 과 어댑터",
+    "subtitle": "같은 소스, 환경변수 하나로 출력 전환",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 70,
+    "v1": 70,
+    "title": "무엇을 얻고, 무엇을 소유하나",
+    "subtitle": "선택지마다 다른 대가, Next.js 와 공정하게",
+    "section": "Vite 위의 프레임워크"
+  },
+  {
+    "n": 71,
+    "v1": 71,
+    "title": "옮기는 것은 서버 경계입니다",
+    "subtitle": "번들러 교체가 아니라 책임의 재배치",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 72,
+    "v1": 72,
+    "title": "마이그레이션 경로 3가지",
+    "subtitle": "SPA · 프레임워크 · 점진 (+ 호환 계층 참고)",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 73,
+    "v1": 73,
+    "title": "전환 플레이북 5단계",
+    "subtitle": "샘플 앱을 실제로 옮긴 순서",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 74,
+    "v1": 74,
+    "title": "Next.js ↔ Vite API 매핑",
+    "subtitle": "22개 대응 관계 · 검증 태그 포함",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 75,
+    "v1": 75,
+    "title": "Before / After 코드 6패턴",
+    "subtitle": "Link·데이터·변이·env·metadata·이미지",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 76,
+    "v1": 76,
+    "title": "함정 6가지 — 직접 재현",
+    "subtitle": "각 함정마다 재현 방법을 남겼습니다",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 77,
+    "v1": 77,
+    "title": "얻는 것과 잃는 것",
+    "subtitle": "독립 측정과 벤더 주장을 구분합니다",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 78,
+    "v1": 78,
+    "title": "의사결정 매트릭스",
+    "subtitle": "작성자 평가·제안: 11개 시나리오",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 79,
+    "v1": 79,
+    "title": "팀·조직 관점",
+    "subtitle": "기술 선택은 역량·채용·운영의 문제입니다",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 80,
+    "v1": 80,
+    "title": "위험과 확인하지 못한 것",
+    "subtitle": "확인한 사실과 [미검증] 항목을 나눴습니다",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 81,
+    "v1": 81,
+    "title": "체크리스트와 FAQ 10",
+    "subtitle": "전환 전·중·후에 확인할 것",
+    "section": "마이그레이션·선택"
+  },
+  {
+    "n": 82,
+    "v1": 82,
+    "title": "CLI 치트시트: Vite ↔ Next.js",
+    "subtitle": "같은 작업을 하는 명령·플래그를 나란히",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 83,
+    "v1": 83,
+    "title": "vite.config.ts 옵션 기본값 (1/2)",
+    "subtitle": "공통·resolve·css·env 15개, 설치본에서 읽은 값",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 84,
+    "v1": 84,
+    "title": "vite.config.ts 옵션 기본값 (2/2)",
+    "subtitle": "server·build·optimizeDeps·ssr 15개",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 85,
+    "v1": 85,
+    "title": "plugin hook 표: 언제 무엇을",
+    "subtitle": "hook 별 시점·용도·dev/build 적용 여부",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 86,
+    "v1": 86,
+    "title": "환경 변수·모드: Vite vs Next.js",
+    "subtitle": ".env 로딩 우선순위와 노출 규칙",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 87,
+    "v1": 87,
+    "title": "용어집 (1/2): Vite 와 번들링",
+    "subtitle": "영어 용어 ↔ 한 줄 설명, 상세 슬라이드 id",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 88,
+    "v1": 88,
+    "title": "용어집 (2/2)와 검증 재실행",
+    "subtitle": "Next.js·SSR 용어 10개, validation 실행 순서",
+    "section": "치트시트·부록"
+  },
+  {
+    "n": 89,
+    "v1": 105,
+    "title": "감사합니다",
+    "subtitle": "빠른 피드백 루프는 도구의 선택이 아니라 구조의 결과입니다.",
+    "section": ""
+  }
+]
