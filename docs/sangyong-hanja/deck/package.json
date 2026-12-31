@@ -1,0 +1,8 @@
+{
+  "name": "sangyong-hanja-deck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "상용 한자 박살내기 - portrait (9:16) phone-friendly pptx builder",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}

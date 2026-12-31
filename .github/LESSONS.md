@@ -794,3 +794,8 @@ Full story: databricks-vs-fabric/STATUS.md.
 - **Linter false positive:** "Next.js " followed by a space matched the path regex; strip product names before the path check.
 - **Final QA caught what tests did not:** strict build validated the script hash but not the mp3 bytes (a swapped clip passed), accepted sentence timings beyond clip length and only warned on subtitle mismatch. Now the manifest stores `sha256` per mp3 (`narrate.py --backfill-checksums` for old manifests) and strict build rejects all three. A modal drawer must make the rest of the page `inert` (the scrim does not stop Tab). Also remove tracked Office lock files (`~$*`, now git-ignored).
 - **Honest limit:** assets are lazy-loaded files, so a hosted page is not offline-capable beyond what was already loaded; the SPEC wording was changed instead of building a service worker.
+
+## 2026-12-31 — [SUCCESS PATTERN + FAILURE ROUTES] 상용 한자 book (`docs/sangyong-hanja/`): LLM-written hanja content
+- **Failure routes:** writer and general reviewer agents passed a validator at 0 errors but still shipped unreadable headlines, words with the wrong hanja (與論 for 輿論), invented etymologies and 지사 used as a catch-all formation label.
+- **What worked:** automated reading/두음법칙 checks, then a manual pass over headlines and labels, then fact-check agents with a narrow brief (wrong-hanja words, formation labels). Still not human-proofread.
+- **Gotcha:** an added CJK Ext-B character can be missing from the subset font and fail `app/build_app.py`; after content edits rebuild PPTX, PDF and HTML.
