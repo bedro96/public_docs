@@ -219,15 +219,15 @@ for (let part = 0; part * 2 < groups.length; part++) add((s, n) => {
 });
 
 // ---------- per-character page ----------
-const TOP = 0.55, BOTTOM = 9.57, GAP = 0.1;
+const TOP = 0.55, BOTTOM = 9.57, GAP = 0.07;
 
 function heroSection(r, color) {
   const f = facts[r.char];
-  return { h: 1.4, draw(s, y) {
-    box(s, MX, y, CW, 1.4, tint(color, 0.9), tint(color, 0.55));
-    text(s, r.char, MX + 0.05, y + 0.05, 1.5, 1.3, { fontFace: HANJA, fontSize: 72, color: C.ink, align: "center", valign: "middle", lineSpacingMultiple: 1 });
-    text(s, [{ text: r.hun + " ", options: { color } }, { text: r.eum, options: { color: C.ink } }], MX + 1.65, y + 0.14, CW - 1.75, 0.55, { fontSize: 28, bold: true, lineSpacingMultiple: 1, valign: "middle" });
-    let px = MX + 1.65, py = y + 0.76;
+  return { h: 1.3, draw(s, y) {
+    box(s, MX, y, CW, 1.3, tint(color, 0.9), tint(color, 0.55));
+    text(s, r.char, MX + 0.05, y + 0.05, 1.5, 1.2, { fontFace: HANJA, fontSize: 72, color: C.ink, align: "center", valign: "middle", lineSpacingMultiple: 1 });
+    text(s, [{ text: r.hun + " ", options: { color } }, { text: r.eum, options: { color: C.ink } }], MX + 1.65, y + 0.1, CW - 1.75, 0.55, { fontSize: 28, bold: true, lineSpacingMultiple: 1, valign: "middle" });
+    let px = MX + 1.65, py = y + 0.69;
     for (const [t, col] of [[r.formation, color], [`부수 ${f.radical}`, "5C5047"], [`${f.strokes}획`, "5C5047"], [LEVEL[f.level].label, LEVEL[f.level].color]]) {
       const w = chipW(t);
       if (px + w > MX + CW - 0.08) { px = MX + 1.65; py += 0.31; }
@@ -238,15 +238,15 @@ function heroSection(r, color) {
 
 // the diagram: part boxes, then "=" (compound) or "→" (picture characters) and the finished character
 function partsSection(r, color) {
-  const h = 1.2;
+  const h = 1.1;
   return { h, draw(s, y) {
     const n = r.parts.length, op = 0.24, rw = 0.85, bw = (CW - rw - op * n) / n;
     let x = MX;
     r.parts.forEach((p, i) => {
       box(s, x, y, bw, h, C.white, C.line);
       text(s, p.c, x, y + 0.02, bw, 0.46, { fontFace: HANJA, fontSize: 24, color: C.ink, align: "center", valign: "middle", lineSpacingMultiple: 1 });
-      text(s, p.role, x, y + 0.47, bw, 0.22, { fontSize: 12, bold: true, color, align: "center", lineSpacingMultiple: 1 });
-      text(s, p.m, x + 0.04, y + 0.71, bw - 0.08, 0.46, { fontSize: 12, align: "center", lineSpacingMultiple: 1 });
+      text(s, p.role, x, y + 0.44, bw, 0.22, { fontSize: 12, bold: true, color, align: "center", lineSpacingMultiple: 1 });
+      text(s, p.m, x + 0.04, y + 0.66, bw - 0.08, 0.44, { fontSize: 12, align: "center", lineSpacingMultiple: 1 });
       const last = i === n - 1;
       const sign = !last ? "+" : r.parts.every((q) => q.role === "모양") ? "→" : "=";
       text(s, sign, x + bw, y, op, h, { fontSize: 18, bold: true, color: C.mute, align: "center", valign: "middle" });
@@ -271,7 +271,7 @@ function strokeSection(r, color) {
   const f = strokeFile(r.char);
   if (!fs.existsSync(f)) return null;
   const [pw, ph] = pngSize(f), cols = pw / 200, rows = ph / 200;
-  const cellMax = Math.min(0.55, CW / cols), cellMin = Math.min(0.36, cellMax);
+  const cellMax = Math.min(0.55, CW / cols), cellMin = Math.min(0.3, cellMax);
   return { h: 0.34 + rows * cellMin, max: 0.34 + rows * cellMax, draw(s, y, h) {
     const cell = (h - 0.34) / rows;
     secHead(s, "필순", MX, y, color, { note: `${facts[r.char].strokes}획` });
@@ -283,9 +283,9 @@ function wordsSection(r, color) {
   const tw = CW - 0.3;
   const rows = r.words.map((w) => {
     const head = `${w.word} ${w.reading} · ${w.literal}`;
-    return { w, h: (nLines(head, 14.6, tw) + nLines(w.meaning, 14, tw)) * lineH(14) + 0.13 };
+    return { w, h: (nLines(head, 14.6, tw) + nLines(w.meaning, 14, tw)) * lineH(14) + 0.07 };
   });
-  return { h: 0.34 + rows.reduce((a, x) => a + x.h + 0.05, -0.05), draw(s, y) {
+  return { h: 0.34 + rows.reduce((a, x) => a + x.h + 0.04, -0.04), draw(s, y) {
     secHead(s, "신문에서 만나는 낱말", MX, y, color);
     let yy = y + 0.34;
     for (const { w, h } of rows) {
@@ -296,7 +296,7 @@ function wordsSection(r, color) {
         { text: ` · ${w.literal}`, options: { color: C.mute, breakLine: true } },
         { text: w.meaning, options: { color: C.ink2 } },
       ], MX + 0.15, yy, tw, h, { valign: "middle", lineSpacingMultiple: 1.1 });
-      yy += h + 0.05;
+      yy += h + 0.04;
     }
   } };
 }
