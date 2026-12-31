@@ -20,8 +20,8 @@ import Core from './core.js';
 export const ENGINE_DIR = path.dirname(fileURLToPath(import.meta.url));
 export const VOICE = 'ko-KR-Haena:MAI-Voice-2';
 export const META = {
-  title: 'Vite 완전 가이드',
-  subtitle: 'Next.js 개발자를 위한 음성 강의',
+  title: 'Vite 완전 가이드 강의',
+  subtitle: 'Next.js 개발자를 위한 기술 문서',
   credit: 'Microsoft Korea STU',
   downloads: [
     { label: '강의 슬라이드 (PPTX · 89장)', href: '../Vite_Guide_for_Nextjs_Developers_KO_v2.pptx' },
