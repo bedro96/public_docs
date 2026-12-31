@@ -1,5 +1,12 @@
 # Lessons
 
+## 2026-12-31 — SUCCESS PATTERN: large Korean reference book via spec + validator + parallel writers
+
+**Symptom:** 288 per-character entries are too many to write consistently in one pass; early renders also showed black cells and a 522-page deck.
+**Root cause:** LibreOffice/pptx image paths lose transparency (RGBA flattened to black), and layout spacing pushed most character pages onto a second page.
+**Fix / pattern to reuse:** Generate the facts (radical, strokes, readings) from open data, give writer agents one spec plus a validator, then have reviewer agents fact-check. Composite transparent PNGs onto the page colour and quantize flat art. Measure the overflow distribution before tweaking layout.
+Full story: `docs/hanja-common/README.md`.
+
 ## 2026-11-20 — SUCCESS PATTERN: poll playback in Playwright without weakening the page CSP
 
 **Symptom:** A playback check failed with `unsafe-eval` even though the same standalone HTML played in Chrome.
