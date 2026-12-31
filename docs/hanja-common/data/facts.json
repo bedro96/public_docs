@@ -1,0 +1,2335 @@
+{
+ "國": {
+  "radical": "囗",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "국"
+  ]
+ },
+ "家": {
+  "radical": "宀",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "가"
+  ]
+ },
+ "政": {
+  "radical": "攴",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "정"
+  ]
+ },
+ "府": {
+  "radical": "广",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "부"
+  ]
+ },
+ "民": {
+  "radical": "氏",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "민"
+  ]
+ },
+ "主": {
+  "radical": "丶",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "주"
+  ]
+ },
+ "法": {
+  "radical": "水",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "법"
+  ]
+ },
+ "憲": {
+  "radical": "心",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "헌"
+  ]
+ },
+ "選": {
+  "radical": "辵",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "선"
+  ]
+ },
+ "擧": {
+  "radical": "手",
+  "strokes": 18,
+  "level": "mid",
+  "readings": [
+   "거"
+  ]
+ },
+ "投": {
+  "radical": "手",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "투"
+  ]
+ },
+ "票": {
+  "radical": "示",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "표"
+  ]
+ },
+ "黨": {
+  "radical": "黑",
+  "strokes": 20,
+  "level": "high",
+  "readings": [
+   "당"
+  ]
+ },
+ "候": {
+  "radical": "人",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "후"
+  ]
+ },
+ "補": {
+  "radical": "衣",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "보"
+  ]
+ },
+ "當": {
+  "radical": "田",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "당"
+  ]
+ },
+ "議": {
+  "radical": "言",
+  "strokes": 20,
+  "level": "mid",
+  "readings": [
+   "의"
+  ]
+ },
+ "會": {
+  "radical": "曰",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "회"
+  ]
+ },
+ "院": {
+  "radical": "阜",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "원"
+  ]
+ },
+ "案": {
+  "radical": "木",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "안"
+  ]
+ },
+ "決": {
+  "radical": "水",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "결"
+  ]
+ },
+ "可": {
+  "radical": "口",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "가"
+  ]
+ },
+ "否": {
+  "radical": "口",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "부"
+  ]
+ },
+ "律": {
+  "radical": "彳",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "률",
+   "율"
+  ]
+ },
+ "行": {
+  "radical": "行",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "항",
+   "행"
+  ]
+ },
+ "官": {
+  "radical": "宀",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "관"
+  ]
+ },
+ "策": {
+  "radical": "竹",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "책"
+  ]
+ },
+ "制": {
+  "radical": "刀",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "제"
+  ]
+ },
+ "度": {
+  "radical": "广",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "도",
+   "탁"
+  ]
+ },
+ "令": {
+  "radical": "人",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "령",
+   "영"
+  ]
+ },
+ "廳": {
+  "radical": "广",
+  "strokes": 25,
+  "level": "high",
+  "readings": [
+   "청"
+  ]
+ },
+ "局": {
+  "radical": "尸",
+  "strokes": 7,
+  "level": "high",
+  "readings": [
+   "국"
+  ]
+ },
+ "權": {
+  "radical": "木",
+  "strokes": 21,
+  "level": "mid",
+  "readings": [
+   "권"
+  ]
+ },
+ "力": {
+  "radical": "力",
+  "strokes": 2,
+  "level": "mid",
+  "readings": [
+   "력",
+   "역"
+  ]
+ },
+ "統": {
+  "radical": "糸",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "통"
+  ]
+ },
+ "領": {
+  "radical": "頁",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "령",
+   "영"
+  ]
+ },
+ "任": {
+  "radical": "人",
+  "strokes": 6,
+  "level": "high",
+  "readings": [
+   "임"
+  ]
+ },
+ "職": {
+  "radical": "耳",
+  "strokes": 18,
+  "level": "high",
+  "readings": [
+   "직"
+  ]
+ },
+ "長": {
+  "radical": "長",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "장"
+  ]
+ },
+ "閣": {
+  "radical": "門",
+  "strokes": 14,
+  "level": "high",
+  "readings": [
+   "각"
+  ]
+ },
+ "與": {
+  "radical": "臼",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "여"
+  ]
+ },
+ "野": {
+  "radical": "里",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "야"
+  ]
+ },
+ "爭": {
+  "radical": "爪",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "쟁"
+  ]
+ },
+ "論": {
+  "radical": "言",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "논",
+   "론"
+  ]
+ },
+ "批": {
+  "radical": "手",
+  "strokes": 7,
+  "level": "high",
+  "readings": [
+   "비"
+  ]
+ },
+ "判": {
+  "radical": "刀",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "판"
+  ]
+ },
+ "改": {
+  "radical": "攴",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "개"
+  ]
+ },
+ "革": {
+  "radical": "革",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "혁"
+  ]
+ },
+ "經": {
+  "radical": "糸",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "경"
+  ]
+ },
+ "濟": {
+  "radical": "水",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "제"
+  ]
+ },
+ "市": {
+  "radical": "巾",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "시"
+  ]
+ },
+ "場": {
+  "radical": "土",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "장"
+  ]
+ },
+ "金": {
+  "radical": "金",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "금",
+   "김"
+  ]
+ },
+ "融": {
+  "radical": "虫",
+  "strokes": 16,
+  "level": "none",
+  "readings": [
+   "융"
+  ]
+ },
+ "財": {
+  "radical": "貝",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "재"
+  ]
+ },
+ "貨": {
+  "radical": "貝",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "物": {
+  "radical": "牛",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "물"
+  ]
+ },
+ "價": {
+  "radical": "人",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "가"
+  ]
+ },
+ "格": {
+  "radical": "木",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "격"
+  ]
+ },
+ "費": {
+  "radical": "貝",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "비"
+  ]
+ },
+ "稅": {
+  "radical": "禾",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "세"
+  ]
+ },
+ "額": {
+  "radical": "頁",
+  "strokes": 18,
+  "level": "high",
+  "readings": [
+   "액"
+  ]
+ },
+ "料": {
+  "radical": "斗",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "료",
+   "요"
+  ]
+ },
+ "賃": {
+  "radical": "貝",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "임"
+  ]
+ },
+ "貿": {
+  "radical": "貝",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "무"
+  ]
+ },
+ "易": {
+  "radical": "日",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "역",
+   "이"
+  ]
+ },
+ "輸": {
+  "radical": "車",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "수"
+  ]
+ },
+ "出": {
+  "radical": "凵",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "출"
+  ]
+ },
+ "入": {
+  "radical": "入",
+  "strokes": 2,
+  "level": "mid",
+  "readings": [
+   "입"
+  ]
+ },
+ "賣": {
+  "radical": "貝",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "매"
+  ]
+ },
+ "買": {
+  "radical": "貝",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "매"
+  ]
+ },
+ "商": {
+  "radical": "口",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "상"
+  ]
+ },
+ "資": {
+  "radical": "貝",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "자"
+  ]
+ },
+ "本": {
+  "radical": "木",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "본"
+  ]
+ },
+ "株": {
+  "radical": "木",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "주"
+  ]
+ },
+ "式": {
+  "radical": "弋",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "식"
+  ]
+ },
+ "債": {
+  "radical": "人",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "채"
+  ]
+ },
+ "券": {
+  "radical": "刀",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "권"
+  ]
+ },
+ "利": {
+  "radical": "刀",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "리",
+   "이"
+  ]
+ },
+ "益": {
+  "radical": "皿",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "익"
+  ]
+ },
+ "企": {
+  "radical": "人",
+  "strokes": 6,
+  "level": "high",
+  "readings": [
+   "기"
+  ]
+ },
+ "業": {
+  "radical": "木",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "업"
+  ]
+ },
+ "産": {
+  "radical": "生",
+  "strokes": 11,
+  "level": "none",
+  "readings": [
+   "산"
+  ]
+ },
+ "工": {
+  "radical": "工",
+  "strokes": 3,
+  "level": "mid",
+  "readings": [
+   "공"
+  ]
+ },
+ "社": {
+  "radical": "示",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "사"
+  ]
+ },
+ "營": {
+  "radical": "火",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "영"
+  ]
+ },
+ "勞": {
+  "radical": "力",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "노",
+   "로"
+  ]
+ },
+ "動": {
+  "radical": "力",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "동"
+  ]
+ },
+ "增": {
+  "radical": "土",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "증"
+  ]
+ },
+ "減": {
+  "radical": "水",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "감"
+  ]
+ },
+ "上": {
+  "radical": "一",
+  "strokes": 3,
+  "level": "mid",
+  "readings": [
+   "상"
+  ]
+ },
+ "下": {
+  "radical": "一",
+  "strokes": 3,
+  "level": "mid",
+  "readings": [
+   "하"
+  ]
+ },
+ "落": {
+  "radical": "艸",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "낙",
+   "락"
+  ]
+ },
+ "景": {
+  "radical": "日",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "경"
+  ]
+ },
+ "氣": {
+  "radical": "气",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "기"
+  ]
+ },
+ "率": {
+  "radical": "玄",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "률",
+   "솔",
+   "율"
+  ]
+ },
+ "裁": {
+  "radical": "衣",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "재"
+  ]
+ },
+ "訴": {
+  "radical": "言",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "소"
+  ]
+ },
+ "訟": {
+  "radical": "言",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "송"
+  ]
+ },
+ "罪": {
+  "radical": "网",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "죄"
+  ]
+ },
+ "刑": {
+  "radical": "刀",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "형"
+  ]
+ },
+ "罰": {
+  "radical": "网",
+  "strokes": 14,
+  "level": "high",
+  "readings": [
+   "벌"
+  ]
+ },
+ "證": {
+  "radical": "言",
+  "strokes": 19,
+  "level": "mid",
+  "readings": [
+   "증"
+  ]
+ },
+ "檢": {
+  "radical": "木",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "검"
+  ]
+ },
+ "事": {
+  "radical": "亅",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "사"
+  ]
+ },
+ "件": {
+  "radical": "人",
+  "strokes": 6,
+  "level": "high",
+  "readings": [
+   "건"
+  ]
+ },
+ "故": {
+  "radical": "攴",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "고"
+  ]
+ },
+ "査": {
+  "radical": "木",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "사"
+  ]
+ },
+ "搜": {
+  "radical": "手",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "수"
+  ]
+ },
+ "犯": {
+  "radical": "犬",
+  "strokes": 5,
+  "level": "high",
+  "readings": [
+   "범"
+  ]
+ },
+ "盜": {
+  "radical": "皿",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "도"
+  ]
+ },
+ "捕": {
+  "radical": "手",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "포"
+  ]
+ },
+ "災": {
+  "radical": "火",
+  "strokes": 7,
+  "level": "high",
+  "readings": [
+   "재"
+  ]
+ },
+ "害": {
+  "radical": "宀",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "해"
+  ]
+ },
+ "火": {
+  "radical": "火",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "水": {
+  "radical": "水",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "수"
+  ]
+ },
+ "震": {
+  "radical": "雨",
+  "strokes": 15,
+  "level": "high",
+  "readings": [
+   "진"
+  ]
+ },
+ "救": {
+  "radical": "攴",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "구"
+  ]
+ },
+ "助": {
+  "radical": "力",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "조"
+  ]
+ },
+ "安": {
+  "radical": "宀",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "안"
+  ]
+ },
+ "人": {
+  "radical": "人",
+  "strokes": 2,
+  "level": "mid",
+  "readings": [
+   "인"
+  ]
+ },
+ "口": {
+  "radical": "口",
+  "strokes": 3,
+  "level": "mid",
+  "readings": [
+   "구"
+  ]
+ },
+ "婚": {
+  "radical": "女",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "혼"
+  ]
+ },
+ "育": {
+  "radical": "肉",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "육"
+  ]
+ },
+ "兒": {
+  "radical": "儿",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "아",
+   "예"
+  ]
+ },
+ "童": {
+  "radical": "立",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "동"
+  ]
+ },
+ "老": {
+  "radical": "老",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "노",
+   "로"
+  ]
+ },
+ "齡": {
+  "radical": "齒",
+  "strokes": 20,
+  "level": "none",
+  "readings": [
+   "령"
+  ]
+ },
+ "福": {
+  "radical": "示",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "복"
+  ]
+ },
+ "祉": {
+  "radical": "示",
+  "strokes": 8,
+  "level": "none",
+  "readings": [
+   "지"
+  ]
+ },
+ "保": {
+  "radical": "人",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "보"
+  ]
+ },
+ "險": {
+  "radical": "阜",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "험"
+  ]
+ },
+ "扶": {
+  "radical": "手",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "부"
+  ]
+ },
+ "養": {
+  "radical": "食",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "양"
+  ]
+ },
+ "支": {
+  "radical": "支",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "지"
+  ]
+ },
+ "援": {
+  "radical": "手",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "원"
+  ]
+ },
+ "地": {
+  "radical": "土",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "지"
+  ]
+ },
+ "域": {
+  "radical": "土",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "역"
+  ]
+ },
+ "住": {
+  "radical": "人",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "주"
+  ]
+ },
+ "宅": {
+  "radical": "宀",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "댁",
+   "택"
+  ]
+ },
+ "房": {
+  "radical": "戶",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "방"
+  ]
+ },
+ "都": {
+  "radical": "邑",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "도"
+  ]
+ },
+ "區": {
+  "radical": "匸",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "구"
+  ]
+ },
+ "村": {
+  "radical": "木",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "촌"
+  ]
+ },
+ "世": {
+  "radical": "一",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "세"
+  ]
+ },
+ "界": {
+  "radical": "田",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "계"
+  ]
+ },
+ "外": {
+  "radical": "夕",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "외"
+  ]
+ },
+ "交": {
+  "radical": "亠",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "교"
+  ]
+ },
+ "和": {
+  "radical": "口",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "盟": {
+  "radical": "皿",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "맹"
+  ]
+ },
+ "約": {
+  "radical": "糸",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "약",
+   "요"
+  ]
+ },
+ "條": {
+  "radical": "木",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "조"
+  ]
+ },
+ "戰": {
+  "radical": "戈",
+  "strokes": 16,
+  "level": "mid",
+  "readings": [
+   "전"
+  ]
+ },
+ "軍": {
+  "radical": "車",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "군"
+  ]
+ },
+ "兵": {
+  "radical": "八",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "병"
+  ]
+ },
+ "武": {
+  "radical": "止",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "무"
+  ]
+ },
+ "器": {
+  "radical": "口",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "기"
+  ]
+ },
+ "攻": {
+  "radical": "攴",
+  "strokes": 7,
+  "level": "high",
+  "readings": [
+   "공"
+  ]
+ },
+ "防": {
+  "radical": "阜",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "방"
+  ]
+ },
+ "擊": {
+  "radical": "手",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "격"
+  ]
+ },
+ "南": {
+  "radical": "十",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "남"
+  ]
+ },
+ "北": {
+  "radical": "匕",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "배",
+   "북"
+  ]
+ },
+ "韓": {
+  "radical": "韋",
+  "strokes": 17,
+  "level": "mid",
+  "readings": [
+   "한"
+  ]
+ },
+ "半": {
+  "radical": "十",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "반"
+  ]
+ },
+ "島": {
+  "radical": "山",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "도"
+  ]
+ },
+ "核": {
+  "radical": "木",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "핵"
+  ]
+ },
+ "朝": {
+  "radical": "月",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "조"
+  ]
+ },
+ "鮮": {
+  "radical": "魚",
+  "strokes": 17,
+  "level": "mid",
+  "readings": [
+   "선"
+  ]
+ },
+ "美": {
+  "radical": "羊",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "미"
+  ]
+ },
+ "中": {
+  "radical": "丨",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "중"
+  ]
+ },
+ "日": {
+  "radical": "日",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "일"
+  ]
+ },
+ "露": {
+  "radical": "雨",
+  "strokes": 21,
+  "level": "mid",
+  "readings": [
+   "노",
+   "로"
+  ]
+ },
+ "東": {
+  "radical": "木",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "동"
+  ]
+ },
+ "西": {
+  "radical": "襾",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "서"
+  ]
+ },
+ "歐": {
+  "radical": "欠",
+  "strokes": 15,
+  "level": "none",
+  "readings": [
+   "구"
+  ]
+ },
+ "亞": {
+  "radical": "二",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "아"
+  ]
+ },
+ "協": {
+  "radical": "十",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "협"
+  ]
+ },
+ "合": {
+  "radical": "口",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "합"
+  ]
+ },
+ "關": {
+  "radical": "門",
+  "strokes": 19,
+  "level": "mid",
+  "readings": [
+   "관"
+  ]
+ },
+ "係": {
+  "radical": "人",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "계"
+  ]
+ },
+ "對": {
+  "radical": "寸",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "대"
+  ]
+ },
+ "話": {
+  "radical": "言",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "提": {
+  "radical": "手",
+  "strokes": 12,
+  "level": "high",
+  "readings": [
+   "제"
+  ]
+ },
+ "携": {
+  "radical": "手",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "휴"
+  ]
+ },
+ "危": {
+  "radical": "卩",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "위"
+  ]
+ },
+ "紛": {
+  "radical": "糸",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "분"
+  ]
+ },
+ "衝": {
+  "radical": "行",
+  "strokes": 15,
+  "level": "high",
+  "readings": [
+   "충"
+  ]
+ },
+ "突": {
+  "radical": "穴",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "돌"
+  ]
+ },
+ "葛": {
+  "radical": "艸",
+  "strokes": 13,
+  "level": "none",
+  "readings": [
+   "갈"
+  ]
+ },
+ "藤": {
+  "radical": "艸",
+  "strokes": 18,
+  "level": "none",
+  "readings": [
+   "등"
+  ]
+ },
+ "壓": {
+  "radical": "土",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "압"
+  ]
+ },
+ "迫": {
+  "radical": "辵",
+  "strokes": 8,
+  "level": "high",
+  "readings": [
+   "박"
+  ]
+ },
+ "情": {
+  "radical": "心",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "정"
+  ]
+ },
+ "報": {
+  "radical": "土",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "보"
+  ]
+ },
+ "通": {
+  "radical": "辵",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "통"
+  ]
+ },
+ "信": {
+  "radical": "人",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "신"
+  ]
+ },
+ "電": {
+  "radical": "雨",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "전"
+  ]
+ },
+ "送": {
+  "radical": "辵",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "송"
+  ]
+ },
+ "網": {
+  "radical": "糸",
+  "strokes": 14,
+  "level": "none",
+  "readings": [
+   "망"
+  ]
+ },
+ "線": {
+  "radical": "糸",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "선"
+  ]
+ },
+ "科": {
+  "radical": "禾",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "과"
+  ]
+ },
+ "學": {
+  "radical": "子",
+  "strokes": 16,
+  "level": "mid",
+  "readings": [
+   "학"
+  ]
+ },
+ "技": {
+  "radical": "手",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "기"
+  ]
+ },
+ "術": {
+  "radical": "行",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "술"
+  ]
+ },
+ "知": {
+  "radical": "矢",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "지"
+  ]
+ },
+ "能": {
+  "radical": "肉",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "능"
+  ]
+ },
+ "開": {
+  "radical": "門",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "개"
+  ]
+ },
+ "發": {
+  "radical": "癶",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "발"
+  ]
+ },
+ "製": {
+  "radical": "衣",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "제"
+  ]
+ },
+ "造": {
+  "radical": "辵",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "조"
+  ]
+ },
+ "品": {
+  "radical": "口",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "품"
+  ]
+ },
+ "導": {
+  "radical": "寸",
+  "strokes": 15,
+  "level": "high",
+  "readings": [
+   "도"
+  ]
+ },
+ "素": {
+  "radical": "糸",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "소"
+  ]
+ },
+ "材": {
+  "radical": "木",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "재"
+  ]
+ },
+ "機": {
+  "radical": "木",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "기"
+  ]
+ },
+ "械": {
+  "radical": "木",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "계"
+  ]
+ },
+ "油": {
+  "radical": "水",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "유"
+  ]
+ },
+ "石": {
+  "radical": "石",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "석"
+  ]
+ },
+ "炭": {
+  "radical": "火",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "탄"
+  ]
+ },
+ "原": {
+  "radical": "厂",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "원"
+  ]
+ },
+ "子": {
+  "radical": "子",
+  "strokes": 3,
+  "level": "mid",
+  "readings": [
+   "자"
+  ]
+ },
+ "熱": {
+  "radical": "火",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "열"
+  ]
+ },
+ "光": {
+  "radical": "儿",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "광"
+  ]
+ },
+ "源": {
+  "radical": "水",
+  "strokes": 13,
+  "level": "high",
+  "readings": [
+   "원"
+  ]
+ },
+ "環": {
+  "radical": "玉",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "환"
+  ]
+ },
+ "境": {
+  "radical": "土",
+  "strokes": 14,
+  "level": "high",
+  "readings": [
+   "경"
+  ]
+ },
+ "暖": {
+  "radical": "日",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "난"
+  ]
+ },
+ "溫": {
+  "radical": "水",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "온"
+  ]
+ },
+ "汚": {
+  "radical": "水",
+  "strokes": 6,
+  "level": "high",
+  "readings": [
+   "오"
+  ]
+ },
+ "染": {
+  "radical": "木",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "염"
+  ]
+ },
+ "排": {
+  "radical": "手",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "배"
+  ]
+ },
+ "廢": {
+  "radical": "广",
+  "strokes": 15,
+  "level": "high",
+  "readings": [
+   "폐"
+  ]
+ },
+ "車": {
+  "radical": "車",
+  "strokes": 7,
+  "level": "mid",
+  "readings": [
+   "거",
+   "차"
+  ]
+ },
+ "道": {
+  "radical": "辵",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "도"
+  ]
+ },
+ "路": {
+  "radical": "足",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "노",
+   "로"
+  ]
+ },
+ "鐵": {
+  "radical": "金",
+  "strokes": 21,
+  "level": "mid",
+  "readings": [
+   "철"
+  ]
+ },
+ "航": {
+  "radical": "舟",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "항"
+  ]
+ },
+ "空": {
+  "radical": "穴",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "공"
+  ]
+ },
+ "建": {
+  "radical": "廴",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "건"
+  ]
+ },
+ "設": {
+  "radical": "言",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "설"
+  ]
+ },
+ "敎": {
+  "radical": "攴",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "교"
+  ]
+ },
+ "校": {
+  "radical": "木",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "교"
+  ]
+ },
+ "師": {
+  "radical": "巾",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "사"
+  ]
+ },
+ "生": {
+  "radical": "生",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "생"
+  ]
+ },
+ "試": {
+  "radical": "言",
+  "strokes": 13,
+  "level": "mid",
+  "readings": [
+   "시"
+  ]
+ },
+ "驗": {
+  "radical": "馬",
+  "strokes": 23,
+  "level": "high",
+  "readings": [
+   "험"
+  ]
+ },
+ "問": {
+  "radical": "口",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "문"
+  ]
+ },
+ "題": {
+  "radical": "頁",
+  "strokes": 18,
+  "level": "mid",
+  "readings": [
+   "제"
+  ]
+ },
+ "健": {
+  "radical": "人",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "건"
+  ]
+ },
+ "康": {
+  "radical": "广",
+  "strokes": 11,
+  "level": "high",
+  "readings": [
+   "강"
+  ]
+ },
+ "醫": {
+  "radical": "酉",
+  "strokes": 18,
+  "level": "mid",
+  "readings": [
+   "의"
+  ]
+ },
+ "療": {
+  "radical": "疒",
+  "strokes": 17,
+  "level": "none",
+  "readings": [
+   "료",
+   "요"
+  ]
+ },
+ "病": {
+  "radical": "疒",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "병"
+  ]
+ },
+ "藥": {
+  "radical": "艸",
+  "strokes": 19,
+  "level": "mid",
+  "readings": [
+   "약"
+  ]
+ },
+ "患": {
+  "radical": "心",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "환"
+  ]
+ },
+ "症": {
+  "radical": "疒",
+  "strokes": 10,
+  "level": "high",
+  "readings": [
+   "증"
+  ]
+ },
+ "文": {
+  "radical": "文",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "문"
+  ]
+ },
+ "化": {
+  "radical": "匕",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "藝": {
+  "radical": "艸",
+  "strokes": 18,
+  "level": "mid",
+  "readings": [
+   "예"
+  ]
+ },
+ "映": {
+  "radical": "日",
+  "strokes": 9,
+  "level": "high",
+  "readings": [
+   "영"
+  ]
+ },
+ "畫": {
+  "radical": "田",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "화"
+  ]
+ },
+ "樂": {
+  "radical": "木",
+  "strokes": 15,
+  "level": "mid",
+  "readings": [
+   "낙",
+   "락",
+   "악",
+   "요"
+  ]
+ },
+ "歌": {
+  "radical": "欠",
+  "strokes": 14,
+  "level": "mid",
+  "readings": [
+   "가"
+  ]
+ },
+ "演": {
+  "radical": "水",
+  "strokes": 14,
+  "level": "high",
+  "readings": [
+   "연"
+  ]
+ },
+ "競": {
+  "radical": "立",
+  "strokes": 20,
+  "level": "mid",
+  "readings": [
+   "경"
+  ]
+ },
+ "體": {
+  "radical": "骨",
+  "strokes": 22,
+  "level": "mid",
+  "readings": [
+   "체"
+  ]
+ },
+ "勝": {
+  "radical": "力",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "승"
+  ]
+ },
+ "敗": {
+  "radical": "攴",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "패"
+  ]
+ },
+ "連": {
+  "radical": "辵",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "련",
+   "연"
+  ]
+ },
+ "記": {
+  "radical": "言",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "기"
+  ]
+ },
+ "錄": {
+  "radical": "金",
+  "strokes": 16,
+  "level": "high",
+  "readings": [
+   "녹",
+   "록"
+  ]
+ },
+ "優": {
+  "radical": "人",
+  "strokes": 17,
+  "level": "high",
+  "readings": [
+   "우"
+  ]
+ },
+ "春": {
+  "radical": "日",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "춘"
+  ]
+ },
+ "夏": {
+  "radical": "夊",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "하"
+  ]
+ },
+ "秋": {
+  "radical": "禾",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "추"
+  ]
+ },
+ "冬": {
+  "radical": "冫",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "동"
+  ]
+ },
+ "雨": {
+  "radical": "雨",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "우"
+  ]
+ },
+ "雪": {
+  "radical": "雨",
+  "strokes": 11,
+  "level": "mid",
+  "readings": [
+   "설"
+  ]
+ },
+ "風": {
+  "radical": "風",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "풍"
+  ]
+ },
+ "天": {
+  "radical": "大",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "천"
+  ]
+ },
+ "時": {
+  "radical": "日",
+  "strokes": 10,
+  "level": "mid",
+  "readings": [
+   "시"
+  ]
+ },
+ "間": {
+  "radical": "門",
+  "strokes": 12,
+  "level": "mid",
+  "readings": [
+   "간"
+  ]
+ },
+ "今": {
+  "radical": "人",
+  "strokes": 4,
+  "level": "mid",
+  "readings": [
+   "금"
+  ]
+ },
+ "明": {
+  "radical": "日",
+  "strokes": 8,
+  "level": "mid",
+  "readings": [
+   "명"
+  ]
+ },
+ "週": {
+  "radical": "辵",
+  "strokes": 11,
+  "level": "none",
+  "readings": [
+   "주"
+  ]
+ },
+ "末": {
+  "radical": "木",
+  "strokes": 5,
+  "level": "mid",
+  "readings": [
+   "말"
+  ]
+ },
+ "衣": {
+  "radical": "衣",
+  "strokes": 6,
+  "level": "mid",
+  "readings": [
+   "의"
+  ]
+ },
+ "食": {
+  "radical": "食",
+  "strokes": 9,
+  "level": "mid",
+  "readings": [
+   "식"
+  ]
+ }
+}

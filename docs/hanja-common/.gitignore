@@ -1,0 +1,5 @@
+# Regenerable build scratch and raw renders (rebuild with deck/build.js, tools/gen_images.py). They were
+# 577 MB of the 959 MB tracked under docs/, and GitHub Pages refuses sites over 1 GB.
+deck/out/
+images/raw/
+__pycache__/
