@@ -1,0 +1,8 @@
+# Raw open data (re-download with tools/build_base.py --help). Not committed.
+data/raw/
+# Regenerable scratch
+deck/out/
+images/raw/
+__pycache__/
+node_modules/
+*.pdf

@@ -1,0 +1,367 @@
+[
+ {
+  "id": "W01",
+  "desk": "pol",
+  "bundles": [
+   "pol-01",
+   "pol-02",
+   "pol-03",
+   "pol-04",
+   "pol-05",
+   "pol-06",
+   "pol-07",
+   "pol-08",
+   "pol-09",
+   "pol-10",
+   "pol-11",
+   "pol-12"
+  ],
+  "chars": 96
+ },
+ {
+  "id": "W02",
+  "desk": "pol",
+  "bundles": [
+   "pol-13",
+   "pol-14",
+   "pol-15",
+   "pol-16",
+   "pol-17",
+   "pol-18",
+   "pol-19",
+   "pol-20",
+   "pol-21",
+   "pol-22",
+   "pol-23",
+   "pol-24",
+   "pol-25",
+   "pol-26"
+  ],
+  "chars": 101
+ },
+ {
+  "id": "W03",
+  "desk": "eco",
+  "bundles": [
+   "eco-01",
+   "eco-02",
+   "eco-03",
+   "eco-04",
+   "eco-05",
+   "eco-06",
+   "eco-07",
+   "eco-08",
+   "eco-09",
+   "eco-10",
+   "eco-11",
+   "eco-12",
+   "eco-13",
+   "eco-14"
+  ],
+  "chars": 107
+ },
+ {
+  "id": "W04",
+  "desk": "eco",
+  "bundles": [
+   "eco-15",
+   "eco-16",
+   "eco-17",
+   "eco-18",
+   "eco-19",
+   "eco-20",
+   "eco-21",
+   "eco-22",
+   "eco-23",
+   "eco-24",
+   "eco-25",
+   "eco-26",
+   "eco-27",
+   "eco-28",
+   "eco-29"
+  ],
+  "chars": 107
+ },
+ {
+  "id": "W05",
+  "desk": "soc",
+  "bundles": [
+   "soc-01",
+   "soc-02",
+   "soc-03",
+   "soc-04",
+   "soc-05",
+   "soc-06",
+   "soc-07",
+   "soc-08",
+   "soc-09",
+   "soc-10",
+   "soc-11",
+   "soc-12",
+   "soc-13"
+  ],
+  "chars": 91
+ },
+ {
+  "id": "W06",
+  "desk": "soc",
+  "bundles": [
+   "soc-14",
+   "soc-15",
+   "soc-16",
+   "soc-17",
+   "soc-18",
+   "soc-19",
+   "soc-20",
+   "soc-21",
+   "soc-22",
+   "soc-23",
+   "soc-24",
+   "soc-25"
+  ],
+  "chars": 91
+ },
+ {
+  "id": "W07",
+  "desk": "int",
+  "bundles": [
+   "int-01",
+   "int-02",
+   "int-03",
+   "int-04",
+   "int-05",
+   "int-06",
+   "int-07",
+   "int-08",
+   "int-09",
+   "int-10",
+   "int-11"
+  ],
+  "chars": 84
+ },
+ {
+  "id": "W08",
+  "desk": "cul",
+  "bundles": [
+   "cul-01",
+   "cul-02",
+   "cul-03",
+   "cul-04",
+   "cul-05",
+   "cul-06",
+   "cul-07",
+   "cul-08",
+   "cul-09",
+   "cul-10",
+   "cul-11",
+   "cul-12",
+   "cul-13",
+   "cul-14"
+  ],
+  "chars": 106
+ },
+ {
+  "id": "W09",
+  "desk": "cul",
+  "bundles": [
+   "cul-15",
+   "cul-16",
+   "cul-17",
+   "cul-18",
+   "cul-19",
+   "cul-20",
+   "cul-21",
+   "cul-22",
+   "cul-23",
+   "cul-24",
+   "cul-25",
+   "cul-26",
+   "cul-27"
+  ],
+  "chars": 104
+ },
+ {
+  "id": "W10",
+  "desk": "sci",
+  "bundles": [
+   "sci-01",
+   "sci-02",
+   "sci-03",
+   "sci-04",
+   "sci-05",
+   "sci-06",
+   "sci-07",
+   "sci-08",
+   "sci-09",
+   "sci-10",
+   "sci-11",
+   "sci-12"
+  ],
+  "chars": 90
+ },
+ {
+  "id": "W11",
+  "desk": "sci",
+  "bundles": [
+   "sci-13",
+   "sci-14",
+   "sci-15",
+   "sci-16",
+   "sci-17",
+   "sci-18",
+   "sci-19",
+   "sci-20",
+   "sci-21",
+   "sci-22",
+   "sci-23",
+   "sci-24"
+  ],
+  "chars": 97
+ },
+ {
+  "id": "W12",
+  "desk": "med",
+  "bundles": [
+   "med-01",
+   "med-02",
+   "med-03",
+   "med-04",
+   "med-05",
+   "med-06",
+   "med-07",
+   "med-08",
+   "med-09",
+   "med-10",
+   "med-11",
+   "med-12",
+   "med-13"
+  ],
+  "chars": 90
+ },
+ {
+  "id": "W13",
+  "desk": "liv",
+  "bundles": [
+   "liv-01",
+   "liv-02",
+   "liv-03",
+   "liv-04",
+   "liv-05",
+   "liv-06",
+   "liv-07",
+   "liv-08",
+   "liv-09",
+   "liv-10",
+   "liv-11",
+   "liv-12",
+   "liv-13"
+  ],
+  "chars": 107
+ },
+ {
+  "id": "W14",
+  "desk": "num",
+  "bundles": [
+   "num-01",
+   "num-02",
+   "num-03",
+   "num-04",
+   "num-05",
+   "num-06",
+   "num-07",
+   "num-08",
+   "num-09",
+   "num-10",
+   "num-11",
+   "num-12"
+  ],
+  "chars": 92
+ },
+ {
+  "id": "W15",
+  "desk": "num",
+  "bundles": [
+   "num-13",
+   "num-14",
+   "num-15",
+   "num-16",
+   "num-17",
+   "num-18",
+   "num-19",
+   "num-20",
+   "num-21",
+   "num-22"
+  ],
+  "chars": 85
+ },
+ {
+  "id": "W16",
+  "desk": "num",
+  "bundles": [
+   "num-23",
+   "num-24",
+   "num-25",
+   "num-26",
+   "num-27",
+   "num-28",
+   "num-29",
+   "num-30",
+   "num-31",
+   "num-32"
+  ],
+  "chars": 89
+ },
+ {
+  "id": "W17",
+  "desk": "act",
+  "bundles": [
+   "act-01",
+   "act-02",
+   "act-03",
+   "act-04",
+   "act-05",
+   "act-06",
+   "act-07",
+   "act-08",
+   "act-09",
+   "act-10"
+  ],
+  "chars": 85
+ },
+ {
+  "id": "W18",
+  "desk": "act",
+  "bundles": [
+   "act-11",
+   "act-12",
+   "act-13",
+   "act-14",
+   "act-15",
+   "act-16",
+   "act-17",
+   "act-18",
+   "act-19",
+   "act-20"
+  ],
+  "chars": 89
+ },
+ {
+  "id": "W19",
+  "desk": "act",
+  "bundles": [
+   "act-21",
+   "act-22",
+   "act-23",
+   "act-24",
+   "act-25",
+   "act-26",
+   "act-27",
+   "act-28",
+   "act-29",
+   "act-30",
+   "act-31",
+   "act-32"
+  ],
+  "chars": 89
+ }
+]
