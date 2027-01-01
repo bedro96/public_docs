@@ -9,6 +9,11 @@ const IW = CW - PAD_L - PAD_R;      // inner card text width
 
 const hanjaRun = (t, fsz, o = {}) => ({ t, fsz, bold: true, font: HANJA, color: o.color || C.ink });
 
+// char -> {slide, tip} | null. build.js installs it once every page is planned (card slide numbers are known only then);
+// chars without a card in this build resolve to null, so their links degrade to plain text.
+let resolveChar = () => null;
+const setResolver = (fn) => { resolveChar = fn; };
+
 // ---------------------------------------------------------------- char card
 function cardPlan(ch, base, color) {
   const b = base || {};
@@ -28,10 +33,9 @@ function cardPlan(ch, base, color) {
 
   // 3. parts: [role pill + note] units flowed into rows
   const units = (ch.parts || []).map((p) => {
-    const pillRuns = [{ text: p.part + " ", font: HANJA, fsz: 14 }, { text: p.role, fsz: 12 }];
     const pw = runW(p.part + " ", 14, true) + runW(p.role, 12, true) + 0.24;
     const nw = runW(p.note, 12, false) + 0.06;
-    return { p, pillRuns, pw, nw, w: pw + 0.07 + nw + 0.16 };
+    return { p, pw, nw, w: pw + 0.07 + nw + 0.16 };
   });
   const rows = [[]];
   let cx = 0;
@@ -84,6 +88,9 @@ function cardPlan(ch, base, color) {
 function drawCard(s, plan, y0) {
   const { blocks, x0, color, ch, b, cardH } = plan;
   const ins = {};
+  // hanja other than the card's own char that have a card elsewhere in the deck become links (desk-coloured text)
+  const link = (c) => (c === ch.char ? null : resolveChar(c));
+  const tb = { linkOf: link, linkColor: color };
   s.addShape("rect", { x: MX, y: y0, w: CW, h: cardH, fill: { color: C.card }, line: { color: C.line, width: 0.75 } });
   s.addShape("rect", { x: MX, y: y0, w: 0.07, h: cardH, fill: { color }, line: { color, width: 0 } });
   if (plan.cont) s.addText(`${ch.char}  ${ch.hun_eum} — 이어서`, { x: x0, y: y0 + PAD_T, w: IW, h: 0.3, fontFace: FONT, fontSize: 12, bold: true, color, margin: 0, valign: "middle", wrap: false, lineSpacingMultiple: L.LS });
@@ -100,35 +107,54 @@ function drawCard(s, plan, y0) {
       const py = y + 0.55;
       const chips = [];
       if (b.level && LEVEL[b.level]) chips.push({ text: LEVEL[b.level].label, color: LEVEL[b.level].color, solid: true });
+      if (b.level === "ext" && b.grade) chips.push({ text: b.grade, color: LEVEL.ext.color, solid: false });   // 한국어문회 급수
       if (b.strokes) chips.push({ text: `${b.strokes}획`, color: C.ink2, solid: false });
       if (b.radical) chips.push({ runs: [{ text: "부수 ", font: FONT }, { text: b.radical, font: HANJA }], color: C.ink2, solid: false });
       if (ch.formation) chips.push({ text: ch.formation, color: C.ink, solid: true });
-      for (const c of chips) {
-        const txt = c.runs ? c.runs.map((r) => r.text).join("") : c.text;
-        const w = chipW(txt);
-        if (px + w > tx + tw + 0.01) break;   // header has one chip row; (never reached for real data: 4 short chips)
-        chip(s, txt, px, py, c.color, { solid: c.solid, h: 0.27, w, runs: c.runs });
-        px += w + 0.07;
-      }
+      const txts = chips.map((c) => (c.runs ? c.runs.map((r) => r.text).join("") : c.text));
+      // an ext card has one chip more than a core card: a few widest combinations only fit with tighter padding and gaps
+      const tight = txts.reduce((a, t) => a + chipW(t), 0) + 0.07 * (chips.length - 1) > tw + 0.01;
+      const pad = tight ? 0.18 : 0.26, gap = tight ? 0.05 : 0.07;
+      chips.forEach((c, i) => {
+        const w = chipW(txts[i], 12, true, pad);
+        if (px + w > tx + tw + 0.01) return;   // header has one chip row; anything that still does not fit is dropped
+        chip(s, txts[i], px, py, c.color, { solid: c.solid, h: 0.27, w, runs: c.runs });
+        px += w + gap;
+      });
     } else if (bl.kind === "struct" || bl.kind === "origin") {
-      textBox(s, bl.paras, x0, y, IW, bl.h + 0.02);
+      textBox(s, bl.paras, x0, y, IW, bl.h + 0.02, tb);
     } else if (bl.kind === "parts") {
       bl.rows.forEach((row, ri) => {
         for (const u of row) {
           const yy = y + ri * bl.rowH;
-          chip(s, "", x0 + u.x, yy + 0.02, ROLE[u.p.role] || C.mute, { solid: true, h: 0.26, w: u.pw, runs: u.pillRuns });
+          const px0 = x0 + u.x;
+          // part chars that have a card get an underline cue inside the pill plus an invisible slide link over them
+          const runs = [];
+          const hits = [...u.p.part].map((c) => ({ c, lk: link(c) }));
+          hits.forEach(({ c, lk }) => runs.push({ text: c, font: HANJA, fsz: 14, ul: !!lk }));
+          runs.push({ text: " ", font: HANJA, fsz: 14 }, { text: u.p.role, fsz: 12 });
+          chip(s, "", px0, yy + 0.02, ROLE[u.p.role] || C.mute, { solid: true, h: 0.26, w: u.pw, runs });
+          if (hits.length === 1 && hits[0].lk) L.link(s, px0, yy + 0.02, u.pw, 0.26, hits[0].lk.slide, hits[0].lk.tip);
+          else {
+            let hx = px0 + 0.12;   // pill text is centred, so it starts half the 0.24 padding in
+            for (const { c, lk } of hits) {
+              const cw = runW(c, 14, true);
+              if (lk) L.link(s, hx, yy + 0.02, cw, 0.26, lk.slide, lk.tip);
+              hx += cw;
+            }
+          }
           s.addText(u.p.note, { x: x0 + u.x + u.pw + 0.07, y: yy + 0.01, w: u.nw + 0.1, h: 0.28, fontFace: FONT, fontSize: 12, color: C.ink2, margin: 0, valign: "middle", wrap: false, lineSpacingMultiple: L.LS });
         }
       });
     } else if (bl.kind === "words") {
       s.addShape("line", { x: x0, y: y - 0.05, w: IW, h: 0, line: { color: C.line, width: 0.75 } });
-      textBox(s, bl.paras, x0, y, IW, bl.h + 0.02);
+      textBox(s, bl.paras, x0, y, IW, bl.h + 0.02, tb);
     } else if (bl.kind === "tip") {
       s.addShape("rect", { x: x0, y, w: IW, h: bl.h, fill: { color: tint(color, 0.9) }, line: { color: tint(color, 0.6), width: 0.75 } });
-      textBox(s, bl.paras, x0 + 0.1, y + 0.07, IW - 0.2, bl.h - 0.12);
+      textBox(s, bl.paras, x0 + 0.1, y + 0.07, IW - 0.2, bl.h - 0.12, tb);
     } else if (bl.kind === "conf") {
       s.addShape("rect", { x: x0, y, w: IW, h: bl.h, fill: { color: C.sealSoft }, line: { color: C.sealInk, width: 0.75 } });
-      textBox(s, bl.paras, x0 + 0.1, y + 0.07, IW - 0.2, bl.h - 0.12);
+      textBox(s, bl.paras, x0 + 0.1, y + 0.07, IW - 0.2, bl.h - 0.12, tb);
     }
   }
   return ins;   // y of each block (for the annotated sample card on the how-to page)
@@ -171,8 +197,11 @@ function headerSection(bundle, content, desk, { count, idxInDesk, deskTotal }) {
     h: total, kind: "header", stripH,
     draw(s, y) {
       s.addShape("rect", { x: 0, y: 0, w: L.W, h: stripH, fill: { color }, line: { color, width: 0 } });
-      s.addText(`${desk.name} 데스크 · ${bundle.id}`, { x: MX, y: 0.16, w: CW - 1.0, h: 0.26, fontFace: FONT, fontSize: 12, bold: true, color: "FFFFFF", margin: 0, valign: "middle", lineSpacingMultiple: L.LS });
+      const isExt = bundle.tier === "ext", room = CW - (isExt ? 1.75 : 1.0);
+      const deskLabel = runW(`${desk.name} 데스크 · ${bundle.id}`, 12, true) + 0.05 <= room ? desk.name : desk.short;   // long desk names step aside for the tag
+      s.addText(`${deskLabel} 데스크 · ${bundle.id}`, { x: MX, y: 0.16, w: room, h: 0.26, fontFace: FONT, fontSize: 12, bold: true, color: "FFFFFF", margin: 0, valign: "middle", lineSpacingMultiple: L.LS });
       s.addText(`${count}자`, { x: L.W - MX - 0.9, y: 0.16, w: 0.9, h: 0.26, fontFace: FONT, fontSize: 12, bold: true, color: "FFFFFF", margin: 0, valign: "middle", align: "right", lineSpacingMultiple: L.LS });
+      if (isExt) chip(s, LEVEL.ext.label, L.W - MX - 0.9 - 0.62 - 0.08, 0.15, LEVEL.ext.color, { solid: false, h: 0.27, w: 0.62 });
       s.addText(content.name || bundle.name, { x: MX, y: 0.44, w: CW, h: 0.5, fontFace: FONT, fontSize: 24, bold: true, color: "FFFFFF", margin: 0, valign: "middle", wrap: false, lineSpacingMultiple: L.LS });
       textBox(s, themeP, MX, 0.98, CW - 0.2, themeH + 0.02, { color: "FFFFFF" });
       const by = stripH + 0.16;
@@ -234,4 +263,4 @@ function overviewSection(content, color) {
   };
 }
 
-module.exports = { GAP, IW, cardPlan, drawCard, cardSection, cardSections, headerSection, recapSection, overviewSection, titleRow };
+module.exports = { GAP, IW, setResolver, cardPlan, drawCard, cardSection, cardSections, headerSection, recapSection, overviewSection, titleRow };

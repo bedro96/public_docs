@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit tests for tools/validate_content.py and tools/check_readings.py (stdlib unittest, no network).
+"""Unit tests for tools/validate_content.py, check_bundles.py, char_card.py and check_readings.py (stdlib unittest, no network).
 
 run:  python3 tools/test_validators.py        (or: python3 -m unittest discover -s tools -p 'test_*.py')
 """
@@ -14,6 +14,8 @@ from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
+import char_card  # noqa: E402
+import check_bundles  # noqa: E402
 import check_readings  # noqa: E402
 import validate_content as vc  # noqa: E402
 
@@ -58,14 +60,54 @@ GOOD_BUNDLE = {
 BUNDLES = {"pol-01": {"id": "pol-01", "desk": "pol", "name": "선거와 투표", "theme": "t", "chars": "選擧"},
            "pol-02": {"id": "pol-02", "desk": "pol", "name": "정치", "theme": "t", "chars": "政治"}}
 
+GOOD_EXT_BUNDLE = {
+    "id": "med-14",
+    "desk": "med",
+    "name": "암과 금융",
+    "theme": "병원과 은행 기사에 나오는 확장 글자",
+    "headline": {"text": "肝癌 金融", "gloss": "간암 치료비와 금융 지원"},
+    "story": "肝癌 치료비가 커지면 金融 지원이 뉴스에 나오니, 癌과 融을 묶어서 기억해 보자.",
+    "chars": [
+        {
+            "char": "癌",
+            "hun_eum": "암 암",
+            "formation": "형성",
+            "structure": "疒(뜻: 병)과 嵒(음: 암)이 합쳐져 몸에 생기는 병 '암'을 뜻한다.",
+            "parts": [{"part": "疒", "role": "뜻", "note": "병"}, {"part": "嵒", "role": "음", "note": "암"}],
+            "words": [
+                {"word": "肝癌", "reading": "간암", "meaning": "간에 생긴 암", "news": "간암 환자가 늘고 있다"},
+                {"word": "癌細胞", "reading": "암세포", "meaning": "암을 이루는 세포", "news": "암세포 성장을 막는 약이 나왔다"},
+            ],
+            "tip": "疒 병 중에서도 바위 같은 혹이 생기는 병.",
+        },
+        {
+            "char": "融",
+            "hun_eum": "녹을 융",
+            "formation": "형성",
+            "structure": "鬲(뜻: 솥)과 蟲(음: 충→융)이 합쳐져 솥에서 김이 올라 녹는다는 뜻이다.",
+            "parts": [{"part": "鬲", "role": "뜻", "note": "솥"}, {"part": "蟲", "role": "음", "note": "충→융"}],
+            "words": [
+                {"word": "金融", "reading": "금융", "meaning": "돈을 융통함", "news": "금융 당국이 대출 규제를 발표했다"},
+                {"word": "融資", "reading": "융자", "meaning": "자금을 빌려줌", "news": "정부가 저금리 융자를 확대한다"},
+            ],
+            "tip": "鬲 솥 위의 김처럼 돈이 녹아 흐르는 것이 金融.",
+        },
+    ],
+}
+EXT_BUNDLES = {"med-14": {"id": "med-14", "desk": "med", "name": "암과 금융", "theme": "t", "chars": "癌融", "tier": "ext"}}
+
 
 def good():
     return copy.deepcopy(GOOD_BUNDLE)
 
 
-def validate(*files, bundles=BUNDLES):
+def good_ext():
+    return copy.deepcopy(GOOD_EXT_BUNDLE)
+
+
+def validate(*files, bundles=BUNDLES, base=BASE):
     """files: (name, data) pairs -> list of Issues (finish() included)."""
-    v = vc.Validator(vc.Context(BASE, bundles))
+    v = vc.Validator(vc.Context(base, bundles))
     for name, data in files:
         v.check_file(name, data)
     v.finish()
@@ -166,6 +208,79 @@ class ValidateContent(unittest.TestCase):
                       bundles={**BUNDLES, "pol-02": {**BUNDLES["pol-02"], "chars": "選擧"}})
         self.assertTrue(any("duplicate" in e.msg for e in errs), [e.msg for e in errs])
 
+    def test_ext_level_bundle_is_accepted(self):
+        self.assertEqual(BASE["癌"]["level"], "ext")
+        self.assertEqual(errors(("med-w20.json", [good_ext()]), bundles=EXT_BUNDLES), [])
+
+    def test_ext_hun_eum_still_needs_matching_eum(self):
+        b = good_ext()
+        b["chars"][0]["hun_eum"] = "암 염"
+        self.assertFails(b, "eum", name="med-w20.json", bundles=EXT_BUNDLES)
+
+    def test_ext_hun_eum_outside_hun_ref_only_warns(self):
+        issues = validate(("med-w20.json", [good_ext()]), bundles=EXT_BUNDLES)
+        self.assertEqual([i for i in issues if i.level == "WARN"], [])
+        b = good_ext()
+        b["chars"][1]["hun_eum"] = "섞을 융"
+        issues = validate(("med-w20.json", [b]), bundles=EXT_BUNDLES)
+        self.assertEqual([i for i in issues if i.level == "ERROR"], [])
+        warns = [i for i in issues if i.level == "WARN" and i.path == "hun_eum"]
+        self.assertEqual(len(warns), 1, issues)
+        self.assertIn("녹을", warns[0].msg)
+
+    def test_ext_part_must_be_hanja(self):
+        b = good_ext()
+        b["chars"][0]["parts"][0]["part"] = "병"
+        self.assertFails(b, "part", name="med-w20.json", bundles=EXT_BUNDLES)
+
+    def test_ext_simplified_form_is_rejected(self):
+        b = good_ext()
+        b["chars"][0]["tip"] = "乔 같은 약자는 쓰지 말자."
+        self.assertFails(b, "乔", name="med-w20.json", bundles=EXT_BUNDLES)
+
+    def test_banned_forms_never_hit_the_book_itself(self):
+        self.assertEqual(vc.BANNED_FORMS & set(BASE), set())
+        base = {**BASE, "体": {**BASE["選"]}}  # a banned form is fine once it is a real book char
+        b = good()
+        b["chars"][1]["tip"] = "体 같은 글자도 책의 글자라면 쓸 수 있다."
+        self.assertEqual(errors(("pol-w01.json", [b]), base=base), [])
+
+    def write_bundles(self, bundles):
+        d = tempfile.TemporaryDirectory(dir=TOOLS)
+        self.addCleanup(d.cleanup)
+        p = Path(d.name) / "bundles.json"
+        p.write_text(json.dumps(bundles, ensure_ascii=False), encoding="utf8")
+        return p
+
+    def test_bundle_tier_must_match_char_levels(self):
+        for bundle, wrong in (({**EXT_BUNDLES["med-14"], "chars": "癌選"}, "選"),
+                              ({**BUNDLES["pol-01"], "chars": "選癌"}, "癌")):
+            issues = vc.check_bundles_file(vc.Context(BASE, {bundle["id"]: bundle}), self.write_bundles([bundle]))
+            self.assertTrue(any(i.level == "ERROR" and i.path == "tier" and i.char == wrong for i in issues), issues)
+
+    def test_complete_requires_all_3000_chars(self):
+        with tempfile.TemporaryDirectory(dir=TOOLS) as d:
+            d = Path(d)
+            (d / "bundles.json").write_text(json.dumps(list(BUNDLES.values()), ensure_ascii=False), encoding="utf8")
+            (d / "content").mkdir()
+            (d / "content" / "pol-w01.json").write_text(json.dumps([good()], ensure_ascii=False), encoding="utf8")
+            small = {c: BASE[c] for c in "選擧政治"}
+            (d / "small_base.json").write_text(json.dumps(small, ensure_ascii=False), encoding="utf8")
+            common = ["--all", "--complete", "--batches", str(d / "none.json"), "--bundles", str(d / "bundles.json"),
+                      "--content-dir", str(d / "content")]
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(vc.main(common + ["--base", str(d / "small_base.json")]), 1)
+                small_text = out.getvalue()
+                out.truncate(0)
+                out.seek(0)
+                self.assertEqual(vc.main(common), 1)
+            self.assertIn("has 4 chars; the complete book has 3,000", small_text)
+            text = out.getvalue()
+            self.assertIn("still missing (of 3,000 chars)", text)
+            self.assertIn("core chars 2/1800", text)
+            self.assertIn("ext chars 0/1200", text)
+
     def test_cli_exit_codes_and_all_coverage(self):
         with tempfile.TemporaryDirectory(dir=TOOLS) as d:
             d = Path(d)
@@ -186,6 +301,132 @@ class ValidateContent(unittest.TestCase):
             text = out.getvalue()
             self.assertIn("pol-01/選", text)  # messages are bundle/char addressable
             self.assertIn("coverage", text)
+
+
+class CheckBundlesTiers(unittest.TestCase):
+    """Two-section layout (core first, then ext) on a tiny synthetic book built from real chars_base records."""
+
+    DESKS = check_bundles.DESKS
+
+    @classmethod
+    def setUpClass(cls):
+        cls.core = [c for c, r in BASE.items() if r["level"] in ("mid", "high")][:60]
+        cls.ext = [c for c, r in BASE.items() if r["level"] == "ext"][:12]
+        cls.base = {c: BASE[c] for c in cls.core + cls.ext}
+
+    def data(self):
+        bundles, batches = [], []
+        for i, d in enumerate(self.DESKS):
+            bundles.append({"id": f"{d}-01", "desk": d, "name": "핵심 묶음", "theme": "시험용 묶음",
+                            "chars": "".join(self.core[i * 6:i * 6 + 6])})  # tier omitted = core
+            batches.append({"id": f"W{i + 1:02d}", "desk": d, "bundles": [f"{d}-01"], "chars": 6})
+        for j, d in enumerate(("pol", "eco")):
+            bundles.append({"id": f"{d}-02", "desk": d, "name": "확장 묶음", "theme": "시험용 확장 묶음",
+                            "chars": "".join(self.ext[j * 6:j * 6 + 6]), "tier": "ext"})
+            batches.append({"id": f"W{11 + j}", "desk": d, "bundles": [f"{d}-02"], "chars": 6, "tier": "ext"})
+        return bundles, batches
+
+    def run_checks(self, bundles, batches):
+        errs, _, _, _ = check_bundles.run(self.base, bundles, batches, whole_book=False)
+        return errs
+
+    def assertFails(self, bundles, batches, needle):
+        errs = self.run_checks(bundles, batches)
+        self.assertTrue(any(needle in e for e in errs), f"expected {needle!r} in {errs}")
+
+    def test_valid_core_then_ext_sections(self):
+        self.assertEqual(self.run_checks(*self.data()), [])
+
+    def test_whole_book_must_be_1800_plus_1200(self):
+        self.assertEqual(check_bundles.run(BASE, None, None)[0], [])
+        short = dict(BASE)
+        del short[next(c for c, r in BASE.items() if r["level"] == "ext")]
+        errs = check_bundles.run(short, None, None)[0]
+        self.assertTrue(any("3,000" in e for e in errs), errs)
+
+    def test_ext_char_in_core_bundle_is_rejected(self):
+        bundles, batches = self.data()
+        bundles[0]["chars"] = self.ext[0] + bundles[0]["chars"][1:]
+        bundles[10]["chars"] = self.core[0] + bundles[10]["chars"][1:]
+        self.assertFails(bundles, batches, "not allowed in a core bundle")
+        self.assertFails(bundles, batches, "not allowed in a ext bundle")
+
+    def test_core_bundle_after_ext_section_is_rejected(self):
+        bundles, batches = self.data()
+        bundles.append(bundles.pop(0))
+        self.assertFails(bundles, batches, "after the ext section")
+
+    def test_ids_continue_across_sections(self):
+        bundles, batches = self.data()
+        bundles[10]["id"] = "pol-01"
+        batches[10]["bundles"] = ["pol-01"]
+        self.assertFails(bundles, batches, "not sequential")
+
+    def test_desks_grouped_again_inside_the_ext_section(self):
+        bundles, batches = self.data()
+        bundles[10], bundles[11] = bundles[11], bundles[10]
+        self.assertFails(bundles, batches, "appears after a later desk")
+
+    def test_unknown_tier_is_rejected(self):
+        bundles, batches = self.data()
+        bundles[10]["tier"] = "extra"
+        self.assertFails(bundles, batches, "tier must be")
+
+    def test_batch_must_not_mix_tiers(self):
+        bundles, batches = self.data()
+        batches[0] = {"id": "W01", "desk": "pol", "bundles": ["pol-01", "pol-02"], "chars": 12}
+        del batches[10]
+        batches[10]["id"] = "W11"
+        self.assertFails(bundles, batches, "mixes tiers")
+
+    def test_batch_tier_must_match_its_bundles(self):
+        bundles, batches = self.data()
+        del batches[10]["tier"]
+        self.assertFails(bundles, batches, "tier 'core' but its bundles are 'ext'")
+
+    def test_batch_ids_must_be_consecutive(self):
+        bundles, batches = self.data()
+        batches[11]["id"] = "W13"
+        self.assertFails(bundles, batches, "expected id W12")
+
+    def test_ext_batches_must_follow_all_core_batches(self):
+        bundles, batches = self.data()
+        batches[9], batches[10] = batches[10], batches[9]
+        batches[9]["id"], batches[10]["id"] = "W10", "W11"
+        self.assertFails(bundles, batches, "batches are not in order")
+
+
+class CharCard(unittest.TestCase):
+    def test_ext_card_shows_grade_hun_ref_and_ext_label(self):
+        card = char_card.card("串")
+        self.assertIn("확장 2급", card)
+        self.assertIn("hun_ref", card)
+        self.assertIn("꿸 / 땅이름", card)
+
+    def test_core_card_has_no_grade_or_hun_ref(self):
+        card = char_card.card("選")
+        self.assertIn("중학", card)
+        self.assertNotIn("hun_ref", card)
+
+    def test_bundle_and_batch_options_work_for_ext(self):
+        with tempfile.TemporaryDirectory(dir=TOOLS) as d:
+            d = Path(d)
+            bundle = {"id": "med-14", "desk": "med", "name": "암과 금융", "theme": "확장 글자", "chars": "癌融", "tier": "ext"}
+            (d / "bundles.json").write_text(json.dumps([bundle], ensure_ascii=False), encoding="utf8")
+            (d / "batches.json").write_text(json.dumps(
+                [{"id": "W20", "desk": "med", "bundles": ["med-14"], "chars": 2, "tier": "ext"}]), encoding="utf8")
+            for args in (["--bundle", "med-14"], ["--batch", "W20"]):
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    self.assertEqual(char_card.main(args, data_dir=d), 0)
+                text = out.getvalue()
+                self.assertIn("=== med-14 [med/ext]", text)
+                self.assertIn("확장 2급", text)
+                self.assertIn("녹을", text)
+            err = io.StringIO()
+            with contextlib.redirect_stderr(err):
+                self.assertEqual(char_card.main(["--batch", "W99"], data_dir=d), 1)
+            self.assertIn("no such batch", err.getvalue())
 
 
 class CheckReadings(unittest.TestCase):

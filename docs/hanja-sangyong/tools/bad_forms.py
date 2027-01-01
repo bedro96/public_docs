@@ -1,9 +1,17 @@
 """Chinese-simplified / Japanese-shinjitai character forms that must not appear in the (traditional, Korean) content.
 
-Generated from Unicode Unihan (Variants, OtherMappings, IRGSources). Union of (a) kTraditionalVariant-simplified forms in
+BAD_FORMS: generated from Unicode Unihan (Variants, OtherMappings, IRGSources). Union of (a) kTraditionalVariant-simplified forms in
 GB 2312 (kGB0) and kJapaneseNewVariant forms that are not KS X 1001 hanja (kIRG_KSource K0/K1), and (b) every
-kSimplifiedVariant/kJapaneseNewVariant form of a character in the 1,800 list (e.g. 体 for 體, 党 for 黨), minus the 1,800 list
+kSimplifiedVariant/kJapaneseNewVariant form of a character in the original 1,800 list (e.g. 体 for 體, 党 for 黨), minus the 1,800 list
 itself and a few valid Korean hanja that double as simplified forms (欠 后 台 采 准 几 奸 机 叶 与; 与 is also the component of 與).
+tools/select_ext.py drops pool chars found in BAD_FORMS, so this set is kept unchanged.
+
+BAD_FORMS_EXT: the same rule (b) for the 1,200 확장 chars (every kSimplifiedVariant/kJapaneseNewVariant form of an ext char, e.g.
+戏 for 戲, 斋 for 齋), minus every char of the 3,000, the valid Korean hanja 仆 尸 辟 坂 覇, and the Kangxi radicals 厂 (for 廠) and
+网 (for 網), which writers legitimately use as component names in parts/structure (厂 엄호, 网 그물 망).
+
+The ban only ever applies to chars that are NOT one of the 3,000 book chars: validate_content.py removes the book's own chars (chars_base.json)
+from BAD_FORMS | BAD_FORMS_EXT before checking (currently no char of the 3,000 is in either set).
 """
 BAD_FORMS = frozenset(
     """
@@ -46,5 +54,12 @@ BAD_FORMS = frozenset(
 鲱鲲鲳鲴鲵鲶鲷鲸鲺鲻鲼鲽鳃鳄鳅鳆鳇鳊鳋鳌鳍鳎鳏鳐鳓鳔鳕鳖鳗鳘鳙鳜鳝鳞鳟鳢鶏鸟鸠鸡鸢鸣鸥鸦鸨鸩鸪鸫鸬鸭鸯鸱鸲鸳鸵鸶鸷鸸鸹鸺
 鸽鸾鸿鹁鹂鹃鹄鹅鹆鹇鹈鹉鹊鹋鹌鹎鹏鹑鹕鹗鹘鹚鹛鹜鹞鹣鹤鹦鹧鹨鹩鹪鹫鹬鹭鹰鹱鹳鹾麦麸麺黄黉黒黙黩黪鼋鼍齐齑齢齿龀龃龄龅龆龇
 龈龉龊龋龌龙龚龛龟𢧐𢪓𧹒𫔀𫔭𫖸𬞕𬤮
+    """.replace("\n", "").replace(" ", "")
+)
+
+BAD_FORMS_EXT = frozenset(
+    """
+乔佣侠兑凛凭删办厨叠壳娇尔帘弥弯戏扑掷撑斋旷柜栅栖椁殡毡汹浜涛淀渊渗滨滩烬猪痒痴碍祷禀秃稳篱胆脍腊芦虾蚕蛰蜡袜讬趋躯
+逊逻郑𬣣𬮴𮮄𰬩𰬫𰽭𰾗𰿆𰿾𱃗𲃫
     """.replace("\n", "").replace(" ", "")
 )

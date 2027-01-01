@@ -35,7 +35,9 @@ const DESKS = [
 const DESK_BY_ID = Object.fromEntries(DESKS.map((d) => [d.id, d]));
 const UNKNOWN_DESK = (id) => ({ id, name: id, short: id, color: "5A6078" });
 
-const LEVEL = { mid: { label: "중학", color: "2E6B43" }, high: { label: "고교", color: "2B5C9E" } };
+// ext = the 1,200 chars outside the Ministry of Education 1,800: vermilion seal colour (AA for white text), so the badge reads as
+// the book's "stamp" on any desk colour. Its 급수 chip (한국어문회) is the outlined variant of the same colour.
+const LEVEL = { mid: { label: "중학", color: "2E6B43" }, high: { label: "고교", color: "2B5C9E" }, ext: { label: "확장", color: "AE3620" } };
 const ROLE = { 뜻: "B03A26", 음: "1B2340", 모양: "5A6078" };   // part-role chip colours (white text, all AA)
 
 function tint(hex, f) {   // mix with white: f=0 -> hex, f=1 -> white
@@ -110,36 +112,56 @@ function textH(paras, w) {
 const P = (t, fsz = 12, o = {}) => ({ runs: [{ t, fsz, bold: !!o.bold }], after: o.after || 0, indent: o.indent || 0 });
 const simpleH = (text, fsz, w, bold) => textH([P(text, fsz, { bold })], w);
 
-// paras -> pptxgenjs run array (same structure the estimator used, so layout and estimate cannot drift)
+// Splits a run's text into [{t, link}] where every character the resolver accepts becomes its own run carrying `link`
+// ({slide, tip}); all other text stays in plain runs. The estimator never sees the split (it measures the unsplit paras).
+function splitLinks(text, linkOf) {
+  const out = [];
+  for (const ch of String(text)) {
+    const lk = linkOf(ch);
+    const prev = out[out.length - 1];
+    if (!lk) { if (prev && !prev.link) prev.t += ch; else out.push({ t: ch, link: null }); }
+    else out.push({ t: ch, link: lk });
+  }
+  return out.length ? out : [{ t: "", link: null }];
+}
+
+// paras -> pptxgenjs run array (same structure the estimator used, so layout and estimate cannot drift).
+// base.linkOf(char) -> {slide, tip} | null turns single hanja into internal slide links (run-level hyperlink, colour base.linkColor).
 function toRuns(paras, base = {}) {
   const out = [];
   paras.forEach((p, pi) => {
     const last = pi === paras.length - 1;
     p.runs.forEach((r, ri) => {
-      const o = { fontFace: r.font || FONT, fontSize: r.fsz, bold: !!r.bold, color: r.color || base.color || C.ink2, lineSpacingMultiple: LS };
-      if (p.after) o.paraSpaceAfter = p.after;
-      if (p.bullet) o.bullet = { characterCode: p.bullet, indent: p.indent || 14 };
-      if (r.br && ri > 0) o.softBreakBefore = true;
-      if (ri === p.runs.length - 1 && !last) o.breakLine = true;
-      out.push({ text: r.t, options: o });
+      const pieces = base.linkOf ? splitLinks(r.t, base.linkOf) : [{ t: String(r.t), link: null }];
+      pieces.forEach((pc, k) => {
+        const o = { fontFace: r.font || FONT, fontSize: r.fsz, bold: !!r.bold, color: r.color || base.color || C.ink2, lineSpacingMultiple: LS };
+        if (p.after) o.paraSpaceAfter = p.after;
+        if (p.bullet) o.bullet = { characterCode: p.bullet, indent: p.indent || 14 };
+        if (r.br && ri > 0 && k === 0) o.softBreakBefore = true;
+        if (ri === p.runs.length - 1 && !last && k === pieces.length - 1) o.breakLine = true;
+        // explicit run colour + pptxgenjs' hlinkClr="tx" extension make PowerPoint 365 keep this colour (theme hlink is patched too)
+        if (pc.link) { o.hyperlink = { slide: pc.link.slide, tooltip: pc.link.tip }; o.color = base.linkColor || o.color; }
+        out.push({ text: pc.t, options: o });
+      });
     });
   });
   return out;
 }
-function textBox(slide, paras, x, y, w, h, opt = {}) {
+function textBox(slide, paras, x, y, w, h, opt = {}) {   // opt: color, valign, align, wrap, fill, linkOf, linkColor
   slide.addText(toRuns(paras, opt), {
     x, y, w, h, margin: 0, valign: opt.valign || "top", align: opt.align || "left", fontFace: FONT, wrap: opt.wrap !== false,
     ...(opt.fill ? { fill: { color: opt.fill } } : {}),
   });
 }
 
-const chipW = (text, fsz = 12, bold = true) => runW(text, fsz, bold) + 0.26;
+const chipW = (text, fsz = 12, bold = true, pad = 0.26) => runW(text, fsz, bold) + pad;
 
 // ---------- elements ----------
+// runs: [{text, font, fsz, ul}] - ul underlines the run (used as the "this hanja is a link" cue inside part chips)
 function chip(slide, text, x, y, color, { fsz = 12, h = 0.26, solid = true, w, runs } = {}) {
   const ww = w || chipW(runs ? runs.map((r) => r.text).join("") : text, fsz);
   const col = solid ? "FFFFFF" : color;
-  const content = runs ? runs.map((r) => ({ text: r.text, options: { fontFace: r.font || FONT, fontSize: r.fsz || fsz, bold: true, color: col } })) : text;
+  const content = runs ? runs.map((r) => ({ text: r.text, options: { fontFace: r.font || FONT, fontSize: r.fsz || fsz, bold: true, color: col, ...(r.ul ? { underline: { style: "sng" } } : {}) } })) : text;
   slide.addText(content, {
     x, y, w: ww, h, shape: "roundRect", rectRadius: 0.08, fontFace: FONT, fontSize: fsz, bold: true, align: "center", valign: "middle", margin: 0, wrap: false,
     color: col, fill: solid ? { color } : { color: tint(color, 0.9) }, line: { color, width: solid ? 0 : 0.75 },
@@ -183,6 +205,29 @@ function gradient(slide, y0, y1, a0, a1, color = C.night) {   // a0/a1 = opacity
   slide.addImage({ data: gradientData(a0, a1, color), x: 0, y: y0, w: W, h: y1 - y0 });
 }
 
+// Flows [{key, items}] groups (each drawn as rows of `cols` cells) onto pages of height top..bottom. Returns pages as arrays of
+// {key, items (the slice on this page), y, cont (continuation of a group split across pages)}.
+function paginateGroups(groups, { cols, rowH, gap, top, bottom }) {
+  const fit = (from) => Math.floor((bottom - from) / rowH + 1e-9), rowsOnEmptyPage = fit(top);
+  const pages = [];
+  let cur = [], y = top;
+  const next = () => { pages.push(cur); cur = []; y = top; };
+  for (const g of groups) {
+    let items = g.items, cont = false;
+    while (items.length) {
+      const need = Math.ceil(items.length / cols), free = cur.length ? fit(y) : rowsOnEmptyPage;
+      if (need > free && cur.length && (need <= rowsOnEmptyPage || free < 2)) { next(); continue; }
+      const take = Math.min(need, cur.length ? free : rowsOnEmptyPage), part = items.slice(0, take * cols);
+      cur.push({ key: g.key, items: part, y, cont });
+      y += take * rowH + gap;
+      items = items.slice(part.length); cont = true;
+      if (items.length) next();
+    }
+  }
+  if (cur.length) pages.push(cur);
+  return pages;
+}
+
 const imgExists = (p) => fs.existsSync(p);
 
 // invisible click target that jumps to another slide (a shape-level hyperlink: no underline, no theme-colour change)
@@ -194,5 +239,5 @@ function link(slide, x, y, w, h, targetSlide, tooltip) {
 
 module.exports = {
   W, H, MX, CW, FONT, HANJA, LS, C, DESKS, DESK_BY_ID, UNKNOWN_DESK, LEVEL, ROLE, tint, cwidth, runW, layoutLines, textH, simpleH, P, toRuns, textBox,
-  chipW, PITCH, chip, footer, gradient, imgExists, link,
+  chipW, PITCH, chip, footer, gradient, imgExists, link, paginateGroups,
 };

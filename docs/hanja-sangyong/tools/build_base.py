@@ -8,7 +8,8 @@ Sources (all open data, kept in data/raw/, which is git-ignored; re-download if 
 
 Output record, keyed by char:
   eum        [음, ...]   every 음 listed in the table (polyphonic chars appear under several rows, e.g. 樂 악·락·요)
-  level      mid | high  중학교용 / 고등학교용
+  level      mid | high | ext  중학교용 / 고등학교용 / 확장(1,800 밖, data/ext_selection.json; tools/select_ext.py)
+  grade      (ext only) 한국어문회 급수;  hun_ref (ext only) 한국어문회 훈 후보
   strokes    int         Unihan kTotalStrokes (first value)
   radical    str         Kangxi radical character (from kRSUnicode)
   radical_no int
@@ -75,6 +76,13 @@ def main():
     args = ap.parse_args()
 
     eum, level = load_edu()
+    ext_sel = {}
+    ext_f = ROOT / "data" / "ext_selection.json"
+    if ext_f.exists():  # the 1,200 확장 chars chosen by tools/select_ext.py (level "ext")
+        ext_sel = json.loads(ext_f.read_text(encoding="utf8"))
+        for ch, v in ext_sel.items():
+            assert ch not in eum, f"{ch} is in both the 1,800 and the extension"
+            eum[ch], level[ch] = v["eum"], "ext"
     strokes = unihan("kTotalStrokes", lambda v: int(v.split()[0]))
     rs = unihan("kRSUnicode", lambda v: int(re.match(r"(\d+)", v.split()[0]).group(1)))
     en = unihan("kDefinition", lambda v: v.split(";")[0].strip())
@@ -86,6 +94,9 @@ def main():
     out, hints = {}, {}
     for ch in sorted(eum, key=lambda c: ord(c)):
         r = {"eum": eum[ch], "level": level[ch], "strokes": strokes.get(ch)}
+        if ch in ext_sel:
+            r["grade"] = ext_sel[ch]["grade"]  # 한국어문회 급수 (3급II 이하 / 2급 / 1급)
+            r["hun_ref"] = ext_sel[ch]["hun_ref"]  # 한국어문회 훈 candidates (writers pick one word)
         no = rs.get(ch)
         if no:
             r["radical_no"] = no
@@ -108,7 +119,8 @@ def main():
     if args.with_hints:
         HINTS_OUT.write_text(json.dumps(hints, ensure_ascii=False, indent=0), encoding="utf8")
     miss = [c for c, r in out.items() if "mmh" not in r]
-    print(f"chars: {len(out)} (mid {sum(r['level'] == 'mid' for r in out.values())}, high {sum(r['level'] == 'high' for r in out.values())})")
+    print(f"chars: {len(out)} (mid {sum(r['level'] == 'mid' for r in out.values())}, high {sum(r['level'] == 'high' for r in out.values())}, "
+          f"ext {sum(r['level'] == 'ext' for r in out.values())})")
     print(f"polyphonic (several 음 rows): {sum(len(r['eum']) > 1 for r in out.values())}")
     print(f"no stroke count: {[c for c, r in out.items() if not r['strokes']]}")
     print(f"no radical: {[c for c, r in out.items() if 'radical' not in r]}")

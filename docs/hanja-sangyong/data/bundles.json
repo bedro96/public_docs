@@ -4,1623 +4,3231 @@
   "desk": "pol",
   "name": "선거와 투표",
   "theme": "선거 기사에 매일 나오는 글자들",
-  "chars": "選擧投票黨候補與野派"
+  "chars": "選擧投票黨候補與野派",
+  "tier": "core"
  },
  {
   "id": "pol-02",
   "desk": "pol",
   "name": "정부와 관청",
   "theme": "정부 부처 이름에 붙는 글자들",
-  "chars": "政治府閣廳署局部"
+  "chars": "政治府閣廳署局部",
+  "tier": "core"
  },
  {
   "id": "pol-03",
   "desk": "pol",
   "name": "국회와 의안",
   "theme": "국회 소식에서 만나는 글자들",
-  "chars": "國會議院員案委提"
+  "chars": "國會議院員案委提",
+  "tier": "core"
  },
  {
   "id": "pol-04",
   "desk": "pol",
   "name": "헌법과 법률",
   "theme": "법을 만들고 따르는 글자들",
-  "chars": "憲法律令條項規則典"
+  "chars": "憲法律令條項規則典",
+  "tier": "core"
  },
  {
   "id": "pol-05",
   "desk": "pol",
   "name": "대통령과 권력",
   "theme": "정상의 자리와 힘을 나타내는 글자들",
-  "chars": "統領相總理權威勢"
+  "chars": "統領相總理權威勢",
+  "tier": "core"
  },
  {
   "id": "pol-06",
   "desk": "pol",
   "name": "관료와 공직",
   "theme": "공직 사회를 가리키는 글자들",
-  "chars": "官吏僚職務仕司"
+  "chars": "官吏僚職務仕司",
+  "tier": "core"
  },
  {
   "id": "pol-07",
   "desk": "pol",
   "name": "간부와 소속",
   "theme": "조직 안의 자리와 소속을 말하는 글자들",
-  "chars": "幹副佐宰屬召"
+  "chars": "幹副佐宰屬召",
+  "tier": "core"
  },
  {
   "id": "pol-08",
   "desk": "pol",
   "name": "인사와 승진",
   "theme": "인사 이동 기사에 쓰는 글자들",
-  "chars": "任免辭退進遷轉位薦赴"
+  "chars": "任免辭退進遷轉位薦赴",
+  "tier": "core"
  },
  {
   "id": "pol-09",
   "desk": "pol",
   "name": "지방자치",
   "theme": "광역·기초 자치단체를 나누는 글자들",
-  "chars": "地道區郡縣邑省畿"
+  "chars": "地道區郡縣邑省畿",
+  "tier": "core"
  },
  {
   "id": "pol-10",
   "desk": "pol",
   "name": "수도와 마을",
   "theme": "서울에서 고을·마을까지 지명 글자들",
-  "chars": "都京首洞村里鄕鎭州巷"
+  "chars": "都京首洞村里鄕鎭州巷",
+  "tier": "core"
  },
  {
   "id": "pol-11",
   "desk": "pol",
   "name": "정책과 계획",
   "theme": "정책을 세우는 글자들",
-  "chars": "策略計劃圖謀"
+  "chars": "策略計劃圖謀",
+  "tier": "core"
  },
  {
   "id": "pol-12",
   "desk": "pol",
   "name": "감사와 감독",
   "theme": "권력을 감시하는 글자들",
-  "chars": "監督査審檢糾"
+  "chars": "監督査審檢糾",
+  "tier": "core"
  },
  {
   "id": "pol-13",
   "desk": "pol",
   "name": "협상과 타결",
   "theme": "여야 협상 기사의 글자들",
-  "chars": "協合調停妥結涉"
+  "chars": "協合調停妥結涉",
+  "tier": "core"
  },
  {
   "id": "pol-14",
   "desk": "pol",
   "name": "약속과 승인",
   "theme": "약속에서 허가·인정까지 이어지는 글자들",
-  "chars": "約束誓諾契許可認"
+  "chars": "約束誓諾契許可認",
+  "tier": "core"
  },
  {
   "id": "pol-15",
   "desk": "pol",
   "name": "개혁과 변화",
   "theme": "개혁 구호에 늘 나오는 글자들",
-  "chars": "改革變更替維化訂"
+  "chars": "改革變更替維化訂",
+  "tier": "core"
  },
  {
   "id": "pol-16",
   "desk": "pol",
   "name": "민주와 자유",
   "theme": "주권자인 국민과 자유를 가리키는 글자들",
-  "chars": "民主自由衆庶共私"
+  "chars": "民主自由衆庶共私",
+  "tier": "core"
  },
  {
   "id": "pol-17",
   "desk": "pol",
   "name": "평등과 정의",
   "theme": "공정·정의 논쟁에 나오는 글자들",
-  "chars": "平等均齊公正義直"
+  "chars": "平等均齊公正義直",
+  "tier": "core"
  },
  {
   "id": "pol-18",
   "desk": "pol",
   "name": "비판과 토론",
   "theme": "토론·비판 기사의 글자들",
-  "chars": "批評討論抗斥贊輿"
+  "chars": "批評討論抗斥贊輿",
+  "tier": "core"
  },
  {
   "id": "pol-19",
   "desk": "pol",
   "name": "발표와 선언",
   "theme": "공식 발표·선언을 알리는 글자들",
-  "chars": "發表宣布告示"
+  "chars": "發表宣布告示",
+  "tier": "core"
  },
  {
   "id": "pol-20",
   "desk": "pol",
   "name": "청원과 상소",
   "theme": "민원·청원과 옛 상소의 글자들",
-  "chars": "請願陳求啓奉"
+  "chars": "請願陳求啓奉",
+  "tier": "core"
  },
  {
   "id": "pol-21",
   "desk": "pol",
   "name": "왕과 조정",
   "theme": "사극과 역사 기사 속 군주의 글자들",
-  "chars": "王君帝皇朝廷宮殿"
+  "chars": "王君帝皇朝廷宮殿",
+  "tier": "core"
  },
  {
   "id": "pol-22",
   "desk": "pol",
   "name": "신하와 벼슬",
   "theme": "옛 관직과 신분의 글자들",
-  "chars": "臣卿爵侯侍御祿賜"
+  "chars": "臣卿爵侯侍御祿賜",
+  "tier": "core"
  },
  {
   "id": "pol-23",
   "desk": "pol",
   "name": "옛 신분과 궁중",
   "theme": "사극 속 궁중 사람과 신분의 글자들",
-  "chars": "妃娘妾婢奴隷翁"
+  "chars": "妃娘妾婢奴隷翁",
+  "tier": "core"
  },
  {
   "id": "pol-24",
   "desk": "pol",
   "name": "공개와 비밀",
   "theme": "정보공개·기밀 기사의 글자들",
-  "chars": "開祕密隱藏蔽"
+  "chars": "開祕密隱藏蔽",
+  "tier": "core"
  },
  {
   "id": "pol-25",
   "desk": "pol",
   "name": "시행과 집행",
   "theme": "정책을 실행에 옮기는 글자들",
-  "chars": "施行執實踐遂履"
+  "chars": "施行執實踐遂履",
+  "tier": "core"
  },
  {
   "id": "pol-26",
   "desk": "pol",
   "name": "상징과 표지",
   "theme": "깃발·번호·증서에 붙는 글자들",
-  "chars": "旗章標號符狀"
+  "chars": "旗章標號符狀",
+  "tier": "core"
  },
  {
   "id": "eco-01",
   "desk": "eco",
   "name": "경제와 시장",
   "theme": "경제면 첫 줄에 나오는 글자들",
-  "chars": "經濟市場商業產"
+  "chars": "經濟市場商業產",
+  "tier": "core"
  },
  {
   "id": "eco-02",
   "desk": "eco",
   "name": "돈과 재물",
   "theme": "돈과 재산을 가리키는 글자들",
-  "chars": "金錢貨幣財富圓"
+  "chars": "金錢貨幣財富圓",
+  "tier": "core"
  },
  {
   "id": "eco-03",
   "desk": "eco",
   "name": "값과 가치",
   "theme": "가격 기사에 매일 나오는 글자들",
-  "chars": "價値格貴賤割"
+  "chars": "價値格貴賤割",
+  "tier": "core"
  },
  {
   "id": "eco-04",
   "desk": "eco",
   "name": "사고팔기",
   "theme": "거래를 나타내는 글자들",
-  "chars": "賣買販去來取引換"
+  "chars": "賣買販去來取引換",
+  "tier": "core"
  },
  {
   "id": "eco-05",
   "desk": "eco",
   "name": "늘고 줄고",
   "theme": "증감을 나타내는 글자들",
-  "chars": "增減加損差倍削"
+  "chars": "增減加損差倍削",
+  "tier": "core"
  },
  {
   "id": "eco-06",
   "desk": "eco",
   "name": "은행과 증시",
   "theme": "은행 창구와 증시 기사의 글자들",
-  "chars": "銀貯蓄帳座券株本當資"
+  "chars": "銀貯蓄帳座券株本當資",
+  "tier": "core"
  },
  {
   "id": "eco-07",
   "desk": "eco",
   "name": "빚과 담보",
   "theme": "대출·부채 기사의 글자들",
-  "chars": "債貸借負擔抵押償"
+  "chars": "債貸借負擔抵押償",
+  "tier": "core"
  },
  {
   "id": "eco-08",
   "desk": "eco",
   "name": "이자와 이윤",
   "theme": "금리·수익 기사의 글자들",
-  "chars": "利息益潤率元複"
+  "chars": "利息益潤率元複",
+  "tier": "core"
  },
  {
   "id": "eco-09",
   "desk": "eco",
   "name": "예산과 세금",
   "theme": "세수·예산 기사의 글자들",
-  "chars": "豫算稅租賦納徵付添簿"
+  "chars": "豫算稅租賦納徵付添簿",
+  "tier": "core"
  },
  {
   "id": "eco-10",
   "desk": "eco",
   "name": "소득과 소비",
   "theme": "벌고 쓰는 돈의 흐름을 나타내는 글자들",
-  "chars": "收得所消費支拂額"
+  "chars": "收得所消費支拂額",
+  "tier": "core"
  },
  {
   "id": "eco-11",
   "desk": "eco",
   "name": "임금과 채용",
   "theme": "월급과 일자리 기사의 글자들",
-  "chars": "賃勞動勤就採募集用聘"
+  "chars": "賃勞動勤就採募集用聘",
+  "tier": "core"
  },
  {
   "id": "eco-12",
   "desk": "eco",
   "name": "기업과 조직",
   "theme": "기업 소식에 나오는 글자들",
-  "chars": "企社團組織營運"
+  "chars": "企社團組織營運",
+  "tier": "core"
  },
  {
   "id": "eco-13",
   "desk": "eco",
   "name": "관리와 지휘",
   "theme": "책임과 리더십 기사의 글자들",
-  "chars": "管責役指導揮"
+  "chars": "管責役指導揮",
+  "tier": "core"
  },
  {
   "id": "eco-14",
   "desk": "eco",
   "name": "창업과 설립",
   "theme": "새 회사를 세우는 글자들",
-  "chars": "創立設建起始"
+  "chars": "創立設建起始",
+  "tier": "core"
  },
  {
   "id": "eco-15",
   "desk": "eco",
   "name": "생산과 성과",
   "theme": "공장·제조업과 실적 평가 기사의 글자들",
-  "chars": "工生製造作品成果績效"
+  "chars": "工生製造作品成果績效",
+  "tier": "core"
  },
  {
   "id": "eco-16",
   "desk": "eco",
   "name": "창고와 적재",
   "theme": "유통·물류 기사의 글자들",
-  "chars": "店庫倉物荷積載"
+  "chars": "店庫倉物荷積載",
+  "tier": "core"
  },
  {
   "id": "eco-17",
   "desk": "eco",
   "name": "택배와 우편",
   "theme": "배송·우편 기사의 글자들",
-  "chars": "宅配送遞達郵"
+  "chars": "宅配送遞達郵",
+  "tier": "core"
  },
  {
   "id": "eco-18",
   "desk": "eco",
   "name": "무역과 해운",
   "theme": "수출입·해운 기사의 글자들",
-  "chars": "貿易輸出入港船舟航"
+  "chars": "貿易輸出入港船舟航",
+  "tier": "core"
  },
  {
   "id": "eco-19",
   "desk": "eco",
   "name": "농사와 곡식",
   "theme": "농업 기사의 글자들",
-  "chars": "農耕穀稻麥米粟禾田畓"
+  "chars": "農耕穀稻麥米粟禾田畓",
+  "tier": "core"
  },
  {
   "id": "eco-20",
   "desk": "eco",
   "name": "축산과 수산",
   "theme": "축산·수산업 기사의 글자들",
-  "chars": "畜牧牛豚鷄羊乳漁魚鮮"
+  "chars": "畜牧牛豚鷄羊乳漁魚鮮",
+  "tier": "core"
  },
  {
   "id": "eco-21",
   "desk": "eco",
   "name": "철강과 광물",
   "theme": "철강·광업 기사의 글자들",
-  "chars": "鑛鐵鋼銅鉛鑄"
+  "chars": "鑛鐵鋼銅鉛鑄",
+  "tier": "core"
  },
  {
   "id": "eco-22",
   "desk": "eco",
   "name": "토지와 부동산",
   "theme": "부동산·등기 기사의 글자들",
-  "chars": "土登住居莊園"
+  "chars": "土登住居莊園",
+  "tier": "core"
  },
  {
   "id": "eco-23",
   "desk": "eco",
   "name": "번영과 호황",
   "theme": "호황·번영 기사의 글자들",
-  "chars": "榮繁盛豐隆昌興"
+  "chars": "榮繁盛豐隆昌興",
+  "tier": "core"
  },
  {
   "id": "eco-24",
   "desk": "eco",
   "name": "불황과 침체",
   "theme": "경기 침체 기사의 글자들",
-  "chars": "景氣沈滯𮕩迷"
+  "chars": "景氣沈滯𮕩迷",
+  "tier": "core"
  },
  {
   "id": "eco-25",
   "desk": "eco",
   "name": "등락과 급변",
   "theme": "물가·시세가 출렁이는 글자들",
-  "chars": "騰昇落急幅浮"
+  "chars": "騰昇落急幅浮",
+  "tier": "core"
  },
  {
   "id": "eco-26",
   "desk": "eco",
   "name": "파산과 폐업",
   "theme": "도산·폐업 기사의 글자들",
-  "chars": "破倒廢閉滅沒"
+  "chars": "破倒廢閉滅沒",
+  "tier": "core"
  },
  {
   "id": "eco-27",
   "desk": "eco",
   "name": "적자와 흑자",
   "theme": "재무제표 기사의 글자들",
-  "chars": "赤黑字餘裕缺"
+  "chars": "赤黑字餘裕缺",
+  "tier": "core"
  },
  {
   "id": "eco-28",
   "desk": "eco",
   "name": "수요와 공급",
   "theme": "시장 원리를 나타내는 글자들",
-  "chars": "需要供給衡量"
+  "chars": "需要供給衡量",
+  "tier": "core"
  },
  {
   "id": "eco-29",
   "desk": "eco",
   "name": "경쟁과 독점",
   "theme": "시장 경쟁 기사의 글자들",
-  "chars": "競獨占專優劣"
+  "chars": "競獨占專優劣",
+  "tier": "core"
  },
  {
   "id": "soc-01",
   "desk": "soc",
   "name": "사건과 사고",
   "theme": "사건·사고 기사의 첫머리 글자들",
-  "chars": "事件故慘禍殃突"
+  "chars": "事件故慘禍殃突",
+  "tier": "core"
  },
  {
   "id": "soc-02",
   "desk": "soc",
   "name": "재난과 재해",
   "theme": "자연재난 기사에 나오는 글자들",
-  "chars": "災火洪水旱震壞"
+  "chars": "災火洪水旱震壞",
+  "tier": "core"
  },
  {
   "id": "soc-03",
   "desk": "soc",
   "name": "화재와 폭발",
   "theme": "화재·폭발 기사의 글자들",
-  "chars": "燒燃爆炎煙毁"
+  "chars": "燒燃爆炎煙毁",
+  "tier": "core"
  },
  {
   "id": "soc-04",
   "desk": "soc",
   "name": "범죄와 도둑",
   "theme": "범죄 기사에 나오는 글자들",
-  "chars": "犯罪盜賊竊奪掠"
+  "chars": "犯罪盜賊竊奪掠",
+  "tier": "core"
  },
  {
   "id": "soc-05",
   "desk": "soc",
   "name": "폭력과 살상",
   "theme": "강력범죄 기사에 나오는 글자들",
-  "chars": "殺暴傷襲擊殘"
+  "chars": "殺暴傷襲擊殘",
+  "tier": "core"
  },
  {
   "id": "soc-06",
   "desk": "soc",
   "name": "흉기와 무기",
   "theme": "흉기·무기 사건의 글자들",
-  "chars": "凶刺刀劍銃武器"
+  "chars": "凶刺刀劍銃武器",
+  "tier": "core"
  },
  {
   "id": "soc-07",
   "desk": "soc",
   "name": "수사와 체포",
   "theme": "수사 기사의 글자들",
-  "chars": "搜索逮捕拘追跡"
+  "chars": "搜索逮捕拘追跡",
+  "tier": "core"
  },
  {
   "id": "soc-08",
   "desk": "soc",
   "name": "경찰과 치안",
   "theme": "경찰·치안 기사의 글자들",
-  "chars": "警察巡安嚴秩戒"
+  "chars": "警察巡安嚴秩戒",
+  "tier": "core"
  },
  {
   "id": "soc-09",
   "desk": "soc",
   "name": "재판과 증거",
   "theme": "재판·증거·진술 기사의 글자들",
-  "chars": "裁判決訴訟辯證據述"
+  "chars": "裁判決訴訟辯證據述",
+  "tier": "core"
  },
  {
   "id": "soc-10",
   "desk": "soc",
   "name": "형벌과 감옥",
   "theme": "형량·수감 기사의 글자들",
-  "chars": "刑罰懲獄囚禁處"
+  "chars": "刑罰懲獄囚禁處",
+  "tier": "core"
  },
  {
   "id": "soc-11",
   "desk": "soc",
   "name": "위반과 기각",
   "theme": "법 위반과 법원 판단에 쓰는 글자들",
-  "chars": "違反觸該例棄却"
+  "chars": "違反觸該例棄却",
+  "tier": "core"
  },
  {
   "id": "soc-12",
   "desk": "soc",
   "name": "충돌과 반란",
   "theme": "갈등·분쟁·소요 기사의 글자들",
-  "chars": "衝紛對叛逆騷"
+  "chars": "衝紛對叛逆騷",
+  "tier": "core"
  },
  {
   "id": "soc-13",
   "desk": "soc",
   "name": "세대와 계층",
   "theme": "사회 구조 기사의 글자들",
-  "chars": "世代輩族群層系徒"
+  "chars": "世代輩族群層系徒",
+  "tier": "core"
  },
  {
   "id": "soc-14",
   "desk": "soc",
   "name": "인구와 연령",
   "theme": "저출생·고령화 기사의 글자들",
-  "chars": "人口誕幼童老壽籍"
+  "chars": "人口誕幼童老壽籍",
+  "tier": "core"
  },
  {
   "id": "soc-15",
   "desk": "soc",
   "name": "복지와 구호",
   "theme": "복지·구호 기사의 글자들",
-  "chars": "福救援助護扶慈"
+  "chars": "福救援助護扶慈",
+  "tier": "core"
  },
  {
   "id": "soc-16",
   "desk": "soc",
   "name": "기부와 공헌",
   "theme": "나눔·후원·사회공헌 기사의 글자들",
-  "chars": "基寄附贈獻惠功貢"
+  "chars": "基寄附贈獻惠功貢",
+  "tier": "core"
  },
  {
   "id": "soc-17",
   "desk": "soc",
   "name": "빈곤과 소외",
   "theme": "빈곤·소외계층 기사의 글자들",
-  "chars": "貧窮困弱孤疏乞"
+  "chars": "貧窮困弱孤疏乞",
+  "tier": "core"
  },
  {
   "id": "soc-18",
   "desk": "soc",
   "name": "위험과 피해",
   "theme": "위험·안전 점검 기사의 글자들",
-  "chars": "危險殆厄害被"
+  "chars": "危險殆厄害被",
+  "tier": "core"
  },
  {
   "id": "soc-19",
   "desk": "soc",
   "name": "탈출과 대피",
   "theme": "대피·이주 기사의 글자들",
-  "chars": "逃避難脫離逸移"
+  "chars": "逃避難脫離逸移",
+  "tier": "core"
  },
  {
   "id": "soc-20",
   "desk": "soc",
   "name": "거짓과 속임",
   "theme": "사기·위조 사건의 글자들",
-  "chars": "僞假詐欺虛誇妄眞"
+  "chars": "僞假詐欺虛誇妄眞",
+  "tier": "core"
  },
  {
   "id": "soc-21",
   "desk": "soc",
   "name": "청렴과 부패",
   "theme": "비리·부패 기사의 글자들",
-  "chars": "廉淸腐濁淫邪弊姦"
+  "chars": "廉淸腐濁淫邪弊姦",
+  "tier": "core"
  },
  {
   "id": "soc-22",
   "desk": "soc",
   "name": "술과 마약",
   "theme": "음주·마약 사건의 글자들",
-  "chars": "毒麻酒醉酌狂"
+  "chars": "毒麻酒醉酌狂",
+  "tier": "core"
  },
  {
   "id": "soc-23",
   "desk": "soc",
   "name": "상속과 양도",
   "theme": "상속·증여 분쟁의 글자들",
-  "chars": "遺續讓渡承繼"
+  "chars": "遺續讓渡承繼",
+  "tier": "core"
  },
  {
   "id": "soc-24",
   "desk": "soc",
   "name": "죽음과 장례",
   "theme": "부고·장례 기사의 글자들",
-  "chars": "死亡逝殉喪葬弔墓墳冥"
+  "chars": "死亡逝殉喪葬弔墓墳冥",
+  "tier": "core"
  },
  {
   "id": "soc-25",
   "desk": "soc",
   "name": "교통과 차량",
   "theme": "교통사고 기사의 글자들",
-  "chars": "通車路徑途輪軌驛乘騎"
+  "chars": "通車路徑途輪軌驛乘騎",
+  "tier": "core"
  },
  {
   "id": "int-01",
   "desk": "int",
   "name": "외교와 친선",
   "theme": "외교·국제 관계 기사의 글자들",
-  "chars": "交際關係親善"
+  "chars": "交際關係親善",
+  "tier": "core"
  },
  {
   "id": "int-02",
   "desk": "int",
   "name": "동맹과 제휴",
   "theme": "동맹·제휴 기사의 글자들",
-  "chars": "盟聯邦友好携互"
+  "chars": "盟聯邦友好携互",
+  "tier": "core"
  },
  {
   "id": "int-03",
   "desk": "int",
   "name": "사절과 정상회담",
   "theme": "대사관·정상회담 기사의 글자들",
-  "chars": "使遣頂訪問談迎謁"
+  "chars": "使遣頂訪問談迎謁",
+  "tier": "core"
  },
  {
   "id": "int-04",
   "desk": "int",
   "name": "한반도와 주변",
   "theme": "한반도·분단·국경 기사의 글자들",
-  "chars": "半島分斷界域邊周"
+  "chars": "半島分斷界域邊周",
+  "tier": "core"
  },
  {
   "id": "int-05",
   "desk": "int",
   "name": "전쟁과 항복",
   "theme": "전쟁·휴전·항복 기사의 글자들",
-  "chars": "戰爭和降伏亂"
+  "chars": "戰爭和降伏亂",
+  "tier": "core"
  },
  {
   "id": "int-06",
   "desk": "int",
   "name": "군대와 병력",
   "theme": "군대·병력 기사의 글자들",
-  "chars": "軍隊兵將帥士屯"
+  "chars": "軍隊兵將帥士屯",
+  "tier": "core"
  },
  {
   "id": "int-07",
   "desk": "int",
   "name": "침략과 위협",
   "theme": "침공·위협 기사의 글자들",
-  "chars": "侵攻征伐敵脅迫夷胡"
+  "chars": "侵攻征伐敵脅迫夷胡",
+  "tier": "core"
  },
  {
   "id": "int-08",
   "desk": "int",
   "name": "방어와 훈련",
   "theme": "국방·안보·군사훈련 기사의 글자들",
-  "chars": "防衛守備保障訓練鍊陣"
+  "chars": "防衛守備保障訓練鍊陣",
+  "tier": "core"
  },
  {
   "id": "int-09",
   "desk": "int",
   "name": "핵과 제재",
   "theme": "핵·미사일과 제재 기사의 글자들",
-  "chars": "核原彈射制封鎖壓抑"
+  "chars": "核原彈射制封鎖壓抑",
+  "tier": "core"
  },
  {
   "id": "int-10",
   "desk": "int",
   "name": "제목 속 나라 이름",
   "theme": "제목에 쓰는 한 글자 나라 이름",
-  "chars": "韓中日美英露蘇"
+  "chars": "韓中日美英露蘇",
+  "tier": "core"
  },
  {
   "id": "int-11",
   "desk": "int",
   "name": "아시아와 대륙",
   "theme": "아시아 나라 이름과 대륙의 글자들",
-  "chars": "亞洲越泰希陸華"
+  "chars": "亞洲越泰希陸華",
+  "tier": "core"
  },
  {
   "id": "cul-01",
   "desk": "cul",
   "name": "학교와 교육",
   "theme": "학교·교육 기사의 글자들",
-  "chars": "學校敎育師習"
+  "chars": "學校敎育師習",
+  "tier": "core"
  },
  {
   "id": "cul-02",
   "desk": "cul",
   "name": "시험과 성적",
   "theme": "입시·시험 기사의 글자들",
-  "chars": "試驗課科考點題答"
+  "chars": "試驗課科考點題答",
+  "tier": "core"
  },
  {
   "id": "cul-03",
   "desk": "cul",
   "name": "수료와 강의",
   "theme": "졸업·수료·강의 기사의 글자들",
-  "chars": "卒修了畢授講"
+  "chars": "卒修了畢授講",
+  "tier": "core"
  },
  {
   "id": "cul-04",
   "desk": "cul",
   "name": "학문과 지식",
   "theme": "연구·학술 기사의 글자들",
-  "chars": "硏究文識知智哲閱"
+  "chars": "硏究文識知智哲閱",
+  "tier": "core"
  },
  {
   "id": "cul-05",
   "desk": "cul",
   "name": "책과 출판",
   "theme": "출판·독서 기사의 글자들",
-  "chars": "書冊卷刊版編刷印稿讀"
+  "chars": "書冊卷刊版編刷印稿讀",
+  "tier": "core"
  },
  {
   "id": "cul-06",
   "desk": "cul",
   "name": "신문과 기자",
   "theme": "신문·방송 기사에 나오는 글자들",
-  "chars": "報新聞記者誌欄"
+  "chars": "報新聞記者誌欄",
+  "tier": "core"
  },
  {
   "id": "cul-07",
   "desk": "cul",
   "name": "영화와 방송",
   "theme": "영화·방송 기사의 글자들",
-  "chars": "映畫像放劇視"
+  "chars": "映畫像放劇視",
+  "tier": "core"
  },
  {
   "id": "cul-08",
   "desk": "cul",
   "name": "공연과 무대",
   "theme": "공연·무대 기사의 글자들",
-  "chars": "演舞臺奏幕戱拍"
+  "chars": "演舞臺奏幕戱拍",
+  "tier": "core"
  },
  {
   "id": "cul-09",
   "desk": "cul",
   "name": "음악과 악기",
   "theme": "음악·가요·악기 기사의 글자들",
-  "chars": "音樂歌曲唱謠琴鼓絃譜"
+  "chars": "音樂歌曲唱謠琴鼓絃譜",
+  "tier": "core"
  },
  {
   "id": "cul-10",
   "desk": "cul",
   "name": "소리와 울림",
   "theme": "소리를 나타내는 글자들",
-  "chars": "聲響韻鳴聽吟吹"
+  "chars": "聲響韻鳴聽吟吹",
+  "tier": "core"
  },
  {
   "id": "cul-11",
   "desk": "cul",
   "name": "시와 찬송",
   "theme": "시·문학 기사의 글자들",
-  "chars": "詩詞詠誦篇句頌讚"
+  "chars": "詩詞詠誦篇句頌讚",
+  "tier": "core"
  },
  {
   "id": "cul-12",
   "desk": "cul",
   "name": "글쓰기와 기록",
   "theme": "글쓰기·기록 기사의 글자들",
-  "chars": "筆墨紙寫敍著錄紀銘"
+  "chars": "筆墨紙寫敍著錄紀銘",
+  "tier": "core"
  },
  {
   "id": "cul-13",
   "desk": "cul",
   "name": "말과 번역",
   "theme": "언어·번역 기사의 글자들",
-  "chars": "言語話說譯飜釋曰"
+  "chars": "言語話說譯飜釋曰",
+  "tier": "core"
  },
  {
   "id": "cul-14",
   "desk": "cul",
   "name": "예술과 미술",
   "theme": "미술·예술 기사의 글자들",
-  "chars": "藝彩色塗刻鑑"
+  "chars": "藝彩色塗刻鑑",
+  "tier": "core"
  },
  {
   "id": "cul-15",
   "desk": "cul",
   "name": "전시와 박물관",
   "theme": "전시·박물관 기사의 글자들",
-  "chars": "博展覽列館寶珍"
+  "chars": "博展覽列館寶珍",
+  "tier": "core"
  },
  {
   "id": "cul-16",
   "desk": "cul",
   "name": "종교와 신앙",
   "theme": "종교 기사의 글자들",
-  "chars": "宗神信仰聖靈魂鬼仙"
+  "chars": "宗神信仰聖靈魂鬼仙",
+  "tier": "core"
  },
  {
   "id": "cul-17",
   "desk": "cul",
   "name": "사찰과 유적",
   "theme": "사찰·유적 기사의 글자들",
-  "chars": "佛僧寺禪塔碑陵壇"
+  "chars": "佛僧寺禪塔碑陵壇",
+  "tier": "core"
  },
  {
   "id": "cul-18",
   "desk": "cul",
   "name": "제사와 의례",
   "theme": "제례·의식 기사의 글자들",
-  "chars": "祭祀廟禮儀式祈"
+  "chars": "祭祀廟禮儀式祈",
+  "tier": "core"
  },
  {
   "id": "cul-19",
   "desk": "cul",
   "name": "경사와 축하",
   "theme": "축제·기념 기사의 글자들",
-  "chars": "祝慶賀宴喜歡祥吉"
+  "chars": "祝慶賀宴喜歡祥吉",
+  "tier": "core"
  },
  {
   "id": "cul-20",
   "desk": "cul",
   "name": "역사와 전통",
   "theme": "역사·전통 기사의 글자들",
-  "chars": "歷史古舊俗慣傳唐漢"
+  "chars": "歷史古舊俗慣傳唐漢",
+  "tier": "core"
  },
  {
   "id": "cul-21",
   "desk": "cul",
   "name": "옛 그릇과 유물",
   "theme": "문화재·유물 기사의 글자들",
-  "chars": "珠玉陶瓦鏡鐘杯盤"
+  "chars": "珠玉陶瓦鏡鐘杯盤",
+  "tier": "core"
  },
  {
   "id": "cul-22",
   "desk": "cul",
   "name": "여행과 거리",
   "theme": "여행·관광·오락 기사의 글자들",
-  "chars": "旅遊觀宿泊娛弄趣街郊"
+  "chars": "旅遊觀宿泊娛弄趣街郊",
+  "tier": "core"
  },
  {
   "id": "cul-23",
   "desk": "cul",
   "name": "경기와 종목",
   "theme": "스포츠 기사의 글자들",
-  "chars": "技球鬪泳打弓矢"
+  "chars": "技球鬪泳打弓矢",
+  "tier": "core"
  },
  {
   "id": "cul-24",
   "desk": "cul",
   "name": "달리기와 도약",
   "theme": "육상·체조 기사의 글자들",
-  "chars": "走跳躍飛超踏步奔"
+  "chars": "走跳躍飛超踏步奔",
+  "tier": "core"
  },
  {
   "id": "cul-25",
   "desk": "cul",
   "name": "우승과 시상",
   "theme": "경기 결과·시상 기사의 글자들",
-  "chars": "勝敗奬賞冠秀傑獲"
+  "chars": "勝敗奬賞冠秀傑獲",
+  "tier": "core"
  },
  {
   "id": "cul-26",
   "desk": "cul",
   "name": "유교와 성현",
   "theme": "유교·고전 기사의 글자들",
-  "chars": "儒孔賢仁孝忠德倫"
+  "chars": "儒孔賢仁孝忠德倫",
+  "tier": "core"
  },
  {
   "id": "cul-27",
   "desk": "cul",
   "name": "음양과 주역",
   "theme": "동양 사상 기사의 글자들",
-  "chars": "陰陽乾坤象太卜"
+  "chars": "陰陽乾坤象太卜",
+  "tier": "core"
  },
  {
   "id": "sci-01",
   "desk": "sci",
   "name": "기계와 기술",
   "theme": "기술·산업 기사의 글자들",
-  "chars": "機械具精術置操"
+  "chars": "機械具精術置操",
+  "tier": "core"
  },
  {
   "id": "sci-02",
   "desk": "sci",
   "name": "빛과 불빛",
   "theme": "빛·조명을 나타내는 글자들",
-  "chars": "光明輝照燈燭影暗昭"
+  "chars": "光明輝照燈燭影暗昭",
+  "tier": "core"
  },
  {
   "id": "sci-03",
   "desk": "sci",
   "name": "전기와 에너지",
   "theme": "에너지·연료 기사의 글자들",
-  "chars": "電線源油炭熱爐"
+  "chars": "電線源油炭熱爐",
+  "tier": "core"
  },
  {
   "id": "sci-04",
   "desk": "sci",
   "name": "기온과 날씨",
   "theme": "날씨·기온 기사의 글자들",
-  "chars": "溫暖寒冷涼暑晴蒸"
+  "chars": "溫暖寒冷涼暑晴蒸",
+  "tier": "core"
  },
  {
   "id": "sci-05",
   "desk": "sci",
   "name": "비·구름·바람",
   "theme": "날씨 기사에 나오는 하늘의 글자들",
-  "chars": "雨雲風雷霧濕燥"
+  "chars": "雨雲風雷霧濕燥",
+  "tier": "core"
  },
  {
   "id": "sci-06",
   "desk": "sci",
   "name": "눈과 얼음",
   "theme": "겨울 날씨 기사의 글자들",
-  "chars": "雪霜氷凍凝滴"
+  "chars": "雪霜氷凍凝滴",
+  "tier": "core"
  },
  {
   "id": "sci-07",
   "desk": "sci",
   "name": "우주와 하늘",
   "theme": "광활한 우주와 하늘의 글자들",
-  "chars": "宇宙星天空浩茫"
+  "chars": "宇宙星天空浩茫",
+  "tier": "core"
  },
  {
   "id": "sci-08",
   "desk": "sci",
   "name": "환경과 오염",
   "theme": "환경·오염 기사의 글자들",
-  "chars": "環境態汚漏混浸"
+  "chars": "環境態汚漏混浸",
+  "tier": "core"
  },
  {
   "id": "sci-09",
   "desk": "sci",
   "name": "산과 바위",
   "theme": "산·지형 기사의 글자들",
-  "chars": "山岳峯嶺巖谷丘崩"
+  "chars": "山岳峯嶺巖谷丘崩",
+  "tier": "core"
  },
  {
   "id": "sci-10",
   "desk": "sci",
   "name": "강과 호수",
   "theme": "강·하천 기사의 글자들",
-  "chars": "江河川湖池泉溪井澤"
+  "chars": "江河川湖池泉溪井澤",
+  "tier": "core"
  },
  {
   "id": "sci-11",
   "desk": "sci",
   "name": "바다와 파도",
   "theme": "해양 기사의 글자들",
-  "chars": "海洋波浪潮漂流貝"
+  "chars": "海洋波浪潮漂流貝",
+  "tier": "core"
  },
  {
   "id": "sci-12",
   "desk": "sci",
   "name": "해안과 갯벌",
   "theme": "해안·갯벌 기사의 글자들",
-  "chars": "岸浦涯沿泥沙堤"
+  "chars": "岸浦涯沿泥沙堤",
+  "tier": "core"
  },
  {
   "id": "sci-13",
   "desk": "sci",
   "name": "흙과 돌",
   "theme": "토양·암석 기사의 글자들",
-  "chars": "壤塊埋石礎磨穴荒漠"
+  "chars": "壤塊埋石礎磨穴荒漠",
+  "tier": "core"
  },
  {
   "id": "sci-14",
   "desk": "sci",
   "name": "나무와 숲",
   "theme": "산림·식목 기사의 글자들",
-  "chars": "木林樹松桂桑柳楊檀枯"
+  "chars": "木林樹松桂桑柳楊檀枯",
+  "tier": "core"
  },
  {
   "id": "sci-15",
   "desk": "sci",
   "name": "뿌리와 열매",
   "theme": "식물·과수 기사의 글자들",
-  "chars": "根枝葉桃梨梅栗李"
+  "chars": "根枝葉桃梨梅栗李",
+  "tier": "core"
  },
  {
   "id": "sci-16",
   "desk": "sci",
   "name": "꽃과 풀",
   "theme": "꽃·화초 기사의 글자들",
-  "chars": "花草菊蘭蓮芳茂"
+  "chars": "花草菊蘭蓮芳茂",
+  "tier": "core"
  },
  {
   "id": "sci-17",
   "desk": "sci",
   "name": "싹과 재배",
   "theme": "재배·식목 기사의 글자들",
-  "chars": "芽苗種栽培植播穫"
+  "chars": "芽苗種栽培植播穫",
+  "tier": "core"
  },
  {
   "id": "sci-18",
   "desk": "sci",
   "name": "짐승",
   "theme": "야생동물 기사의 글자들",
-  "chars": "獸虎鹿犬狗馬猛獵牙角"
+  "chars": "獸虎鹿犬狗馬猛獵牙角",
+  "tier": "core"
  },
  {
   "id": "sci-19",
   "desk": "sci",
   "name": "새와 날개",
   "theme": "조류 기사의 글자들",
-  "chars": "鳥禽鳳鶴燕鴻雁烏羽翼"
+  "chars": "鳥禽鳳鶴燕鴻雁烏羽翼",
+  "tier": "core"
  },
  {
   "id": "sci-20",
   "desk": "sci",
   "name": "벌레와 파충류",
   "theme": "곤충·파충류 기사의 글자들",
-  "chars": "蟲蜂蝶螢蛇龍龜卵"
+  "chars": "蟲蜂蝶螢蛇龍龜卵",
+  "tier": "core"
  },
  {
   "id": "sci-21",
   "desk": "sci",
   "name": "물질과 성분",
   "theme": "물질·성분 기사의 글자들",
-  "chars": "質素粉漆含純"
+  "chars": "質素粉漆含純",
+  "tier": "core"
  },
  {
   "id": "sci-22",
   "desk": "sci",
   "name": "측정과 분석",
   "theme": "측정·분석 기사의 글자들",
-  "chars": "測定準析確的"
+  "chars": "測定準析確的",
+  "tier": "core"
  },
  {
   "id": "sci-23",
   "desk": "sci",
   "name": "건축과 구조물",
   "theme": "건축·토목 기사의 글자들",
-  "chars": "築橋梁樓壁城構郭"
+  "chars": "築橋梁樓壁城構郭",
+  "tier": "core"
  },
  {
   "id": "sci-24",
   "desk": "sci",
   "name": "건축 자재",
   "theme": "건축 자재 기사의 글자들",
-  "chars": "材料板柱架竹片"
+  "chars": "材料板柱架竹片",
+  "tier": "core"
  },
  {
   "id": "med-01",
   "desk": "med",
   "name": "병과 통증",
   "theme": "질병·증상 기사의 글자들",
-  "chars": "病疾症患痛疲汗"
+  "chars": "病疾症患痛疲汗",
+  "tier": "core"
  },
  {
   "id": "med-02",
   "desk": "med",
   "name": "의사와 치료",
   "theme": "의료·치료 기사의 글자들",
-  "chars": "醫藥針注復丸"
+  "chars": "醫藥針注復丸",
+  "tier": "core"
  },
  {
   "id": "med-03",
   "desk": "med",
   "name": "감염과 방역",
   "theme": "감염병·방역 기사의 글자들",
-  "chars": "疫菌染感隔胞"
+  "chars": "疫菌染感隔胞",
+  "tier": "core"
  },
  {
   "id": "med-04",
   "desk": "med",
   "name": "머리와 얼굴",
   "theme": "얼굴·감각기관을 가리키는 글자들",
-  "chars": "頭顔面眉眼耳鼻目"
+  "chars": "頭顔面眉眼耳鼻目",
+  "tier": "core"
  },
  {
   "id": "med-05",
   "desk": "med",
   "name": "입과 호흡",
   "theme": "입·치아·호흡의 글자들",
-  "chars": "舌脣齒吸吐呼"
+  "chars": "舌脣齒吸吐呼",
+  "tier": "core"
  },
  {
   "id": "med-06",
   "desk": "med",
   "name": "몸통과 체형",
   "theme": "몸통을 가리키는 글자들",
-  "chars": "身體胸背腹腰肩"
+  "chars": "身體胸背腹腰肩",
+  "tier": "core"
  },
  {
   "id": "med-07",
   "desk": "med",
   "name": "손과 발",
   "theme": "손·발의 글자들",
-  "chars": "手足脚拳掌"
+  "chars": "手足脚拳掌",
+  "tier": "core"
  },
  {
   "id": "med-08",
   "desk": "med",
   "name": "오장육부",
   "theme": "장기 이름 글자들",
-  "chars": "心肺胃肝腸臟腦"
+  "chars": "心肺胃肝腸臟腦",
+  "tier": "core"
  },
  {
   "id": "med-09",
   "desk": "med",
   "name": "피와 뼈",
   "theme": "혈액·뼈·피부의 글자들",
-  "chars": "血脈骨肉皮毛髮毫"
+  "chars": "血脈骨肉皮毛髮毫",
+  "tier": "core"
  },
  {
   "id": "med-10",
   "desk": "med",
   "name": "건강과 체력",
   "theme": "건강·체력 기사의 글자들",
-  "chars": "健康強壯肥命力活"
+  "chars": "健康強壯肥命力活",
+  "tier": "core"
  },
  {
   "id": "med-11",
   "desk": "med",
   "name": "잠과 휴식",
   "theme": "수면·휴식 기사의 글자들",
-  "chars": "睡眠寢臥休暇夢"
+  "chars": "睡眠寢臥休暇夢",
+  "tier": "core"
  },
  {
   "id": "med-12",
   "desk": "med",
   "name": "씻기와 청결",
   "theme": "위생·청결 기사의 글자들",
-  "chars": "洗浴濯掃除淨潔"
+  "chars": "洗浴濯掃除淨潔",
+  "tier": "core"
  },
  {
   "id": "med-13",
   "desk": "med",
   "name": "먹기와 영양",
   "theme": "식사·영양 기사의 글자들",
-  "chars": "食飮飯養飢餓飽渴"
+  "chars": "食飮飯養飢餓飽渴",
+  "tier": "core"
  },
  {
   "id": "liv-01",
   "desk": "liv",
   "name": "가족",
   "theme": "가족을 가리키는 글자들",
-  "chars": "父母兒女兄弟姊妹"
+  "chars": "父母兒女兄弟姊妹",
+  "tier": "core"
  },
  {
   "id": "liv-02",
   "desk": "liv",
   "name": "친척과 서열",
   "theme": "친척 호칭과 형제 서열 글자들",
-  "chars": "孟伯仲叔姪姑戚祖孫"
+  "chars": "孟伯仲叔姪姑戚祖孫",
+  "tier": "core"
  },
  {
   "id": "liv-03",
   "desk": "liv",
   "name": "부부와 혼인",
   "theme": "결혼·부부 이야기의 글자들",
-  "chars": "夫妻婚姻媒婦郞男"
+  "chars": "夫妻婚姻媒婦郞男",
+  "tier": "core"
  },
  {
   "id": "liv-04",
   "desk": "liv",
   "name": "나·너·이름",
   "theme": "사람을 가리키는 말의 글자들",
-  "chars": "我吾余予汝名姓氏朴"
+  "chars": "我吾余予汝名姓氏朴",
+  "tier": "core"
  },
  {
   "id": "liv-05",
   "desk": "liv",
   "name": "집과 정자",
   "theme": "주거 기사의 글자들",
-  "chars": "家屋舍室房庭堂亭軒廊"
+  "chars": "家屋舍室房庭堂亭軒廊",
+  "tier": "core"
  },
  {
   "id": "liv-06",
   "desk": "liv",
   "name": "방 안과 문",
   "theme": "방 안 살림과 출입구의 글자들",
-  "chars": "床席枕屛門戶窓墻"
+  "chars": "床席枕屛門戶窓墻",
+  "tier": "core"
  },
  {
   "id": "liv-07",
   "desk": "liv",
   "name": "옷과 치장",
   "theme": "의복·치장의 글자들",
-  "chars": "衣服裝裳帶飾粧"
+  "chars": "衣服裝裳帶飾粧",
+  "tier": "core"
  },
  {
   "id": "liv-08",
   "desk": "liv",
   "name": "실과 비단",
   "theme": "섬유·옷감의 글자들",
-  "chars": "絲綿絹錦緖緯羅"
+  "chars": "絲綿絹錦緖緯羅",
+  "tier": "core"
  },
  {
   "id": "liv-09",
   "desk": "liv",
   "name": "색깔",
   "theme": "색을 나타내는 글자들",
-  "chars": "紅靑黃白綠紫朱丹碧玄蒼"
+  "chars": "紅靑黃白綠紫朱丹碧玄蒼",
+  "tier": "core"
  },
  {
   "id": "liv-10",
   "desk": "liv",
   "name": "식탁 위의 재료",
   "theme": "식재료의 글자들",
-  "chars": "菜蔬茶糖鹽豆蜜糧"
+  "chars": "菜蔬茶糖鹽豆蜜糧",
+  "tier": "core"
  },
  {
   "id": "liv-11",
   "desk": "liv",
   "name": "맛과 향",
   "theme": "맛·냄새의 글자들",
-  "chars": "味甘苦淡熟湯嘗香臭"
+  "chars": "味甘苦淡熟湯嘗香臭",
+  "tier": "core"
  },
  {
   "id": "liv-12",
   "desk": "liv",
   "name": "벗과 이웃",
   "theme": "친구·이웃 이야기의 글자들",
-  "chars": "朋伴鄰睦介俱他"
+  "chars": "朋伴鄰睦介俱他",
+  "tier": "core"
  },
  {
   "id": "liv-13",
   "desk": "liv",
   "name": "손님과 접대",
   "theme": "손님맞이·인사의 글자들",
-  "chars": "客賓待接謝慰"
+  "chars": "客賓待接謝慰",
+  "tier": "core"
  },
  {
   "id": "num-01",
   "desk": "num",
   "name": "하나에서 열까지",
   "theme": "가장 기본이 되는 숫자 글자들",
-  "chars": "一二三四五六七八九十"
+  "chars": "一二三四五六七八九十",
+  "tier": "core"
  },
  {
   "id": "num-02",
   "desk": "num",
   "name": "큰 수",
   "theme": "큰 수를 세는 글자들",
-  "chars": "零百千萬億兆數"
+  "chars": "零百千萬億兆數",
+  "tier": "core"
  },
  {
   "id": "num-03",
   "desk": "num",
   "name": "길이·무게의 단위",
   "theme": "옛 단위와 세는 말의 글자들",
-  "chars": "尺寸丈斤斗匹個單"
+  "chars": "尺寸丈斤斗匹個單",
+  "tier": "core"
  },
  {
   "id": "num-04",
   "desk": "num",
   "name": "십간",
   "theme": "천간 열 글자",
-  "chars": "甲乙丙丁戊己庚辛壬癸"
+  "chars": "甲乙丙丁戊己庚辛壬癸",
+  "tier": "core"
  },
  {
   "id": "num-05",
   "desk": "num",
   "name": "십이지 (1)",
   "theme": "띠와 시각의 글자 여섯",
-  "chars": "子丑寅卯辰巳"
+  "chars": "子丑寅卯辰巳",
+  "tier": "core"
  },
  {
   "id": "num-06",
   "desk": "num",
   "name": "십이지 (2)",
   "theme": "띠와 시각의 글자 여섯",
-  "chars": "午未申酉戌亥"
+  "chars": "午未申酉戌亥",
+  "tier": "core"
  },
  {
   "id": "num-07",
   "desk": "num",
   "name": "시간의 단위",
   "theme": "날짜·시각을 세는 글자들",
-  "chars": "年月時間秒早晩遲"
+  "chars": "年月時間秒早晩遲",
+  "tier": "core"
  },
  {
   "id": "num-08",
   "desk": "num",
   "name": "사계절",
   "theme": "계절 이름과 철의 글자들",
-  "chars": "春夏秋冬季節"
+  "chars": "春夏秋冬季節",
+  "tier": "core"
  },
  {
   "id": "num-09",
   "desk": "num",
   "name": "새벽부터 밤까지",
   "theme": "하루의 시간대 글자들",
-  "chars": "旦晨晝夕暮昏夜曉"
+  "chars": "旦晨晝夕暮昏夜曉",
+  "tier": "core"
  },
  {
   "id": "num-10",
   "desk": "num",
   "name": "예전과 지금",
   "theme": "때의 앞뒤를 나타내는 글자들",
-  "chars": "今昔昨曾已旣現前"
+  "chars": "今昔昨曾已旣現前",
+  "tier": "core"
  },
  {
   "id": "num-11",
   "desk": "num",
   "name": "처음과 끝",
   "theme": "시작과 마무리의 글자들",
-  "chars": "初終末先後尾"
+  "chars": "初終末先後尾",
+  "tier": "core"
  },
  {
   "id": "num-12",
   "desk": "num",
   "name": "때와 기간",
   "theme": "오래·잠깐을 나타내는 글자들",
-  "chars": "期久永恒暫瞬頃延常"
+  "chars": "期久永恒暫瞬頃延常",
+  "tier": "core"
  },
  {
   "id": "num-13",
   "desk": "num",
   "name": "날짜와 달력",
   "theme": "달력 용어의 글자들",
-  "chars": "旬朔曆望閏歲"
+  "chars": "旬朔曆望閏歲",
+  "tier": "core"
  },
  {
   "id": "num-14",
   "desk": "num",
   "name": "동서남북",
   "theme": "방향의 글자들",
-  "chars": "東西南北方向橫縱斜"
+  "chars": "東西南北方向橫縱斜",
+  "tier": "core"
  },
  {
   "id": "num-15",
   "desk": "num",
   "name": "위·아래·안·밖",
   "theme": "위치를 나타내는 글자들",
-  "chars": "上下左右央內外"
+  "chars": "上下左右央內外",
+  "tier": "core"
  },
  {
   "id": "num-16",
   "desk": "num",
   "name": "곁·속·밑·끝",
   "theme": "위치의 세부 글자들",
-  "chars": "側傍裏底端偏圍"
+  "chars": "側傍裏底端偏圍",
+  "tier": "core"
  },
  {
   "id": "num-17",
   "desk": "num",
   "name": "가깝고 멀고 높고 낮고",
   "theme": "거리와 높이의 글자들",
-  "chars": "近遠距高低深淺遙"
+  "chars": "近遠距高低深淺遙",
+  "tier": "core"
  },
  {
   "id": "num-18",
   "desk": "num",
   "name": "크고 작고 길고 짧고",
   "theme": "크기를 나타내는 글자들",
-  "chars": "大小巨細微長短廣寬"
+  "chars": "大小巨細微長短廣寬",
+  "tier": "core"
  },
  {
   "id": "num-19",
   "desk": "num",
   "name": "무게와 속도",
   "theme": "무게·두께·부드러움과 빠르고 느림의 글자들",
-  "chars": "輕重厚薄軟柔緊緩速徐"
+  "chars": "輕重厚薄軟柔緊緩速徐",
+  "tier": "core"
  },
  {
   "id": "num-20",
   "desk": "num",
   "name": "수량과 횟수",
   "theme": "많고 적음과 거듭되는 횟수의 글자들",
-  "chars": "多少寡稀僅皆回屢頻再"
+  "chars": "多少寡稀僅皆回屢頻再",
+  "tier": "core"
  },
  {
   "id": "num-21",
   "desk": "num",
   "name": "전체와 짝",
   "theme": "전체·각각·짝의 글자들",
-  "chars": "全諸凡各每兩雙普遍咸"
+  "chars": "全諸凡各每兩雙普遍咸",
+  "tier": "core"
  },
  {
   "id": "num-22",
   "desk": "num",
   "name": "순서와 등급",
   "theme": "순서·등급의 글자들",
-  "chars": "第次序番級階順段班"
+  "chars": "第次序番級階順段班",
+  "tier": "core"
  },
  {
   "id": "num-23",
   "desk": "num",
   "name": "가장과 더욱",
   "theme": "정도를 나타내는 글자들",
-  "chars": "最極甚尤愈頗殊特"
+  "chars": "最極甚尤愈頗殊特",
+  "tier": "core"
  },
  {
   "id": "num-24",
   "desk": "num",
   "name": "부정과 한정",
   "theme": "부정·한정을 나타내는 글자들",
-  "chars": "無不非莫勿罔否只唯"
+  "chars": "無不非莫勿罔否只唯",
+  "tier": "core"
  },
  {
   "id": "num-25",
   "desk": "num",
   "name": "있다·이다",
   "theme": "존재를 나타내는 글자들",
-  "chars": "有在存是爲乃於于以"
+  "chars": "有在存是爲乃於于以",
+  "tier": "core"
  },
  {
   "id": "num-26",
   "desk": "num",
   "name": "같고 다르고 닮고",
   "theme": "같음·다름·닮음을 비교하는 글자들",
-  "chars": "同異別似類比較肖倣猶"
+  "chars": "同異別似類比較肖倣猶",
+  "tier": "core"
  },
  {
   "id": "num-27",
   "desk": "num",
   "name": "이어 주는 말",
   "theme": "접속·연결의 글자들",
-  "chars": "且又亦及而但惟雖若"
+  "chars": "且又亦及而但惟雖若",
+  "tier": "core"
  },
  {
   "id": "num-28",
   "desk": "num",
   "name": "접속과 가정",
   "theme": "원인·가정·겸함을 나타내는 글자들",
-  "chars": "然因或如況竝兼卽"
+  "chars": "然因或如況竝兼卽",
+  "tier": "core"
  },
  {
   "id": "num-29",
   "desk": "num",
   "name": "이것·저것·누구",
   "theme": "지시·의문 대명사의 글자들",
-  "chars": "此彼其某何誰孰那"
+  "chars": "此彼其某何誰孰那",
+  "tier": "core"
  },
  {
   "id": "num-30",
   "desk": "num",
   "name": "어찌·이에·마침내",
   "theme": "의문·지시 어조사와 부사 글자들",
-  "chars": "奚奈厥斯玆豈尙竟漸偶"
+  "chars": "奚奈厥斯玆豈尙竟漸偶",
+  "tier": "core"
  },
  {
   "id": "num-31",
   "desk": "num",
   "name": "문장 끝 어조사",
   "theme": "어조사로 쓰이는 글자들",
-  "chars": "之乎也矣焉哉兮耶云"
+  "chars": "之乎也矣焉哉兮耶云",
+  "tier": "core"
  },
  {
   "id": "num-32",
   "desk": "num",
   "name": "정도와 한도",
   "theme": "한도·범위의 글자들",
-  "chars": "限度程範般槪幾須滿"
+  "chars": "限度程範般槪幾須滿",
+  "tier": "core"
  },
  {
   "id": "act-01",
   "desk": "act",
   "name": "생각과 기억",
   "theme": "생각하고 기억하고 잊는 마음의 글자들",
-  "chars": "思想念意志憶慮懷忘"
+  "chars": "思想念意志憶慮懷忘",
+  "tier": "core"
  },
  {
   "id": "act-02",
   "desk": "act",
   "name": "깨달음과 의심",
   "theme": "알고 깨닫고 의심하는 글자들",
-  "chars": "悟覺惑疑解辨誤錯"
+  "chars": "悟覺惑疑解辨誤錯",
+  "tier": "core"
  },
  {
   "id": "act-03",
   "desk": "act",
   "name": "총명과 재능",
   "theme": "머리 좋고 재주 있는 사람을 말하는 글자들",
-  "chars": "聰慧敏俊才卓巧銳尖"
+  "chars": "聰慧敏俊才卓巧銳尖",
+  "tier": "core"
  },
  {
   "id": "act-04",
   "desk": "act",
   "name": "어리석음과 게으름",
   "theme": "어리석고 느리고 바쁘거나 한가한 모습의 글자들",
-  "chars": "愚鈍拙盲怠慢忽苟忙閑"
+  "chars": "愚鈍拙盲怠慢忽苟忙閑",
+  "tier": "core"
  },
  {
   "id": "act-05",
   "desk": "act",
   "name": "기쁨과 형통",
   "theme": "기쁘고 일이 술술 풀릴 때의 글자들",
-  "chars": "悅快笑幸亨享暢"
+  "chars": "悅快笑幸亨享暢",
+  "tier": "core"
  },
  {
   "id": "act-06",
   "desk": "act",
   "name": "슬픔과 눈물",
   "theme": "슬픔·애도 기사의 글자들",
-  "chars": "悲哀哭泣淚嗚愁歎憂慨"
+  "chars": "悲哀哭泣淚嗚愁歎憂慨",
+  "tier": "core"
  },
  {
   "id": "act-07",
   "desk": "act",
   "name": "분노와 원한",
   "theme": "분노·원한 기사의 글자들",
-  "chars": "怒怨恨憤憎惱煩忌嫌"
+  "chars": "怒怨恨憤憎惱煩忌嫌",
+  "tier": "core"
  },
  {
   "id": "act-08",
   "desk": "act",
   "name": "두려움과 놀람",
   "theme": "공포·충격 기사의 글자들",
-  "chars": "恐懼畏驚怪幽"
+  "chars": "恐懼畏驚怪幽",
+  "tier": "core"
  },
  {
   "id": "act-09",
   "desk": "act",
   "name": "사랑과 용서",
   "theme": "사랑·연민·용서의 글자들",
-  "chars": "愛慕戀憐憫情恕諒恩"
+  "chars": "愛慕戀憐憫情恕諒恩",
+  "tier": "core"
  },
  {
   "id": "act-10",
   "desk": "act",
   "name": "부끄러움과 후회",
   "theme": "사과·반성 기사의 글자들",
-  "chars": "恥愧慙悔惜辱侮卑"
+  "chars": "恥愧慙悔惜辱侮卑",
+  "tier": "core"
  },
  {
   "id": "act-11",
   "desk": "act",
   "name": "성품과 근검",
   "theme": "사람됨을 평가하는 글자들",
-  "chars": "性惡誠篤懇儉敦貞淑"
+  "chars": "性惡誠篤懇儉敦貞淑",
+  "tier": "core"
  },
  {
   "id": "act-12",
   "desk": "act",
   "name": "공경과 겸손",
   "theme": "예절·태도의 글자들",
-  "chars": "敬謙恭謹尊崇愼肅"
+  "chars": "敬謙恭謹尊崇愼肅",
+  "tier": "core"
  },
  {
   "id": "act-13",
   "desk": "act",
   "name": "용기와 노력",
   "theme": "도전과 분발을 말하는 글자들",
-  "chars": "勇敢冒奮勵勉努豪雄"
+  "chars": "勇敢冒奮勵勉努豪雄",
+  "tier": "core"
  },
  {
   "id": "act-14",
   "desk": "act",
   "name": "굳셈과 인내",
   "theme": "끝까지 버티는 힘의 글자들",
-  "chars": "忍耐堅固剛硬屈克徹貫"
+  "chars": "忍耐堅固剛硬屈克徹貫",
+  "tier": "core"
  },
  {
   "id": "act-15",
   "desk": "act",
   "name": "욕심과 과격",
   "theme": "지나친 욕심과 격한 행동의 글자들",
-  "chars": "慾欲貪傲濫恣漫盡激烈"
+  "chars": "慾欲貪傲濫恣漫盡激烈",
+  "tier": "core"
  },
  {
   "id": "act-16",
   "desk": "act",
   "name": "덮고 걸고 막고",
   "theme": "덮고 가리고 걸고 막는 글자들",
-  "chars": "覆蓋蒙塞包掛懸垂"
+  "chars": "覆蓋蒙塞包掛懸垂",
+  "tier": "core"
  },
  {
   "id": "act-17",
   "desk": "act",
   "name": "몸놀림",
   "theme": "앉고 숙이고 흔드는 몸짓의 글자들",
-  "chars": "坐伸傾拜搖振旋揚"
+  "chars": "坐伸傾拜搖振旋揚",
+  "tier": "core"
  },
  {
   "id": "act-18",
   "desk": "act",
   "name": "잡고 안고 끌고",
   "theme": "손으로 쥐고 품는 동작의 글자들",
-  "chars": "把捉持抱擁托攝牽"
+  "chars": "把捉持抱擁托攝牽",
+  "tier": "core"
  },
  {
   "id": "act-19",
   "desk": "act",
   "name": "뽑고 줍고 고르고",
   "theme": "손으로 골라내는 동작의 글자들",
-  "chars": "拔抽摘拾抄探擇挑招"
+  "chars": "拔抽摘拾抄探擇挑招",
+  "tier": "core"
  },
  {
   "id": "act-20",
   "desk": "act",
   "name": "밀치고 넓히고",
   "theme": "밀어내고 펼치고 줄이는 글자들",
-  "chars": "推排拒捨折擴拓縮散張"
+  "chars": "推排拒捨折擴拓縮散張",
+  "tier": "core"
  },
  {
   "id": "act-21",
   "desk": "act",
   "name": "잇고 끊고",
   "theme": "이음과 끊김을 나타내는 글자들",
-  "chars": "連絡繫緣累綱絕"
+  "chars": "連絡繫緣累綱絕",
+  "tier": "core"
  },
  {
   "id": "act-22",
   "desk": "act",
   "name": "가고 오고 만나고",
   "theme": "이동과 만남의 글자들",
-  "chars": "往歸返還到至致逢遇臨"
+  "chars": "往歸返還到至致逢遇臨",
+  "tier": "core"
  },
  {
   "id": "act-23",
   "desk": "act",
   "name": "따르고 기대고",
   "theme": "따르고 좇고 의지하는 글자들",
-  "chars": "從隨循遵逐驅依賴"
+  "chars": "從隨循遵逐驅依賴",
+  "tier": "core"
  },
  {
   "id": "act-24",
   "desk": "act",
   "name": "고요와 멈춤",
   "theme": "조용히 멈추고 머무는 글자들",
-  "chars": "止留着靜寂默寧"
+  "chars": "止留着靜寂默寧",
+  "tier": "core"
  },
  {
   "id": "act-25",
   "desk": "act",
   "name": "보고 찾고 드러나다",
   "theme": "눈으로 보고 드러나는 글자들",
-  "chars": "見看顧尋顯透"
+  "chars": "見看顧尋顯透",
+  "tier": "core"
  },
  {
   "id": "act-26",
   "desk": "act",
   "name": "권하고 기리다",
   "theme": "말로 권하고 부르고 칭찬하는 글자들",
-  "chars": "叫謂誘勸應譽稱"
+  "chars": "叫謂誘勸應譽稱",
+  "tier": "core"
  },
  {
   "id": "act-27",
   "desk": "act",
   "name": "마땅함과 가능",
   "theme": "꼭 해야 하고 할 수 있음을 말하는 글자들",
-  "chars": "必切能肯宜便良適"
+  "chars": "必切能肯宜便良適",
+  "tier": "core"
  },
  {
   "id": "act-28",
   "desk": "act",
   "name": "아름답고 크고 빼어나다",
   "theme": "아름답고 위대한 모습을 말하는 글자들",
-  "chars": "麗雅妙奇偉佳弘悠"
+  "chars": "麗雅妙奇偉佳弘悠",
+  "tier": "core"
  },
  {
   "id": "act-29",
   "desk": "act",
   "name": "모습과 맵시",
   "theme": "사람의 생김새를 말하는 글자들",
-  "chars": "容貌姿形樣模醜"
+  "chars": "容貌姿形樣模醜",
+  "tier": "core"
  },
  {
   "id": "act-30",
   "desk": "act",
   "name": "가지런함과 복잡함",
   "theme": "정돈과 복잡·간단을 말하는 글자들",
-  "chars": "整矯完充簡雜詳庸"
+  "chars": "整矯完充簡雜詳庸",
+  "tier": "core"
  },
  {
   "id": "act-31",
   "desk": "act",
   "name": "참여와 간섭",
   "theme": "끼어들고 재촉하고 막는 글자들",
-  "chars": "受參催促妨干"
+  "chars": "受參催促妨干",
+  "tier": "core"
  },
  {
   "id": "act-32",
   "desk": "act",
   "name": "추락과 상실",
   "theme": "떨어지고 빠지고 잃는 글자들",
-  "chars": "墮陷潛失過罷裂"
+  "chars": "墮陷潛失過罷裂",
+  "tier": "core"
+ },
+ {
+  "id": "pol-27",
+  "desk": "pol",
+  "name": "왕실과 궁궐",
+  "theme": "사극과 왕실 행사 기사에 나오는 글자들",
+  "chars": "后朕陛闕璽詔勅嗣祚",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-28",
+  "desk": "pol",
+  "name": "찬탈과 괴뢰",
+  "theme": "정권 찬탈·괴뢰 정부 기사에 나오는 글자들",
+  "chars": "弑篡霸寵扈儡",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-29",
+  "desk": "pol",
+  "name": "관청과 관직",
+  "theme": "관직 이름과 직함에 붙는 글자들",
+  "chars": "衙曹轄僕輔銜宦",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-30",
+  "desk": "pol",
+  "name": "탄핵과 문책",
+  "theme": "탄핵·징계 기사에 나오는 글자들",
+  "chars": "劾譴黜貶擢銓籤",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-31",
+  "desk": "pol",
+  "name": "결재와 건의",
+  "theme": "승인하고 건의하고 올리는 글자들",
+  "chars": "准允諮諫稟呈匡頓",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-32",
+  "desk": "pol",
+  "name": "지시와 하달",
+  "theme": "지시·위탁·공포 기사에 나오는 글자들",
+  "chars": "吩咐囑託勒頒",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-33",
+  "desk": "pol",
+  "name": "행정 문서",
+  "theme": "공문·등본·통첩에 나오는 글자들",
+  "chars": "謄牒函札貼旨",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-34",
+  "desk": "pol",
+  "name": "기치와 표방",
+  "theme": "정당·단체의 깃발과 상징에 쓰는 글자들",
+  "chars": "幟麾徽榜牌扁",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-35",
+  "desk": "pol",
+  "name": "훈장과 포상",
+  "theme": "공을 기려 상을 주는 글자들",
+  "chars": "勳彰獎褒嘉諡",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-36",
+  "desk": "pol",
+  "name": "권역과 지역",
+  "theme": "수도권·경기 등 지역 구분에 쓰는 글자들",
+  "chars": "圈甸坊藩疆僻",
+  "tier": "ext"
+ },
+ {
+  "id": "pol-37",
+  "desk": "pol",
+  "name": "복지와 돌봄",
+  "theme": "복지·구휼·돌봄 기사에 나오는 글자들",
+  "chars": "祉恤庇佑撫裨眷惻",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-30",
+  "desk": "eco",
+  "name": "금융과 구매",
+  "theme": "은행 거래·구매 용어에 나오는 글자들",
+  "chars": "預款兌弗購賠",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-31",
+  "desk": "eco",
+  "name": "결핍과 소모",
+  "theme": "자원 부족·소모 기사에 나오는 글자들",
+  "chars": "乏欠剩耗竭窘盈艱",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-32",
+  "desk": "eco",
+  "name": "낭비와 인색",
+  "theme": "소비·낭비·탕진 기사에 나오는 글자들",
+  "chars": "侈奢吝嗇贅蕩",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-33",
+  "desk": "eco",
+  "name": "경기 변동",
+  "theme": "경기 위축·팽창 기사에 나오는 글자들",
+  "chars": "漲膨脹萎衰凋頹弛旺",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-34",
+  "desk": "eco",
+  "name": "독점과 재벌",
+  "theme": "재벌·독점·유통망 기사에 나오는 글자들",
+  "chars": "壟閥傘綜鋪廠網",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-35",
+  "desk": "eco",
+  "name": "부동산과 집터",
+  "theme": "부동산·택지·평수 기사에 나오는 글자들",
+  "chars": "邸垈寓寮貰坪",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-36",
+  "desk": "eco",
+  "name": "고용과 기량",
+  "theme": "채용·임금·기량을 말하는 글자들",
+  "chars": "雇傭俸酬匠倆伎",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-37",
+  "desk": "eco",
+  "name": "논밭과 관개",
+  "theme": "농지·수리 사업 기사에 나오는 글자들",
+  "chars": "圃墾疇畔灌漑耘",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-38",
+  "desk": "eco",
+  "name": "모내기와 수확",
+  "theme": "작황·수확 기사에 나오는 글자들",
+  "chars": "秧穗稼稷沃饒",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-39",
+  "desk": "eco",
+  "name": "특용작물",
+  "theme": "인삼·목화·사탕수수 작물 기사의 글자들",
+  "chars": "蔘薯蔗棉藍蕉",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-40",
+  "desk": "eco",
+  "name": "과일과 과수원",
+  "theme": "과수 농사·과일 값 기사의 글자들",
+  "chars": "柑柚柿橘橙棗葡萄瓜",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-41",
+  "desk": "eco",
+  "name": "양식과 사육",
+  "theme": "양식·사육·양잠 업계 기사의 글자들",
+  "chars": "飼餌殖孵蠶繭牡雌",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-42",
+  "desk": "eco",
+  "name": "장·식초·발효",
+  "theme": "장류·식초·발효 식품 산업 기사의 글자들",
+  "chars": "醬醋鹹酸酵酪糟",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-43",
+  "desk": "eco",
+  "name": "섬유와 방직",
+  "theme": "섬유·방직업 기사에 나오는 글자들",
+  "chars": "紡紗緞絨綸纖繰",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-44",
+  "desk": "eco",
+  "name": "제철과 금속가공",
+  "theme": "철강·금속 산업 기사에 나오는 글자들",
+  "chars": "冶煉熔鍛鍍融銑",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-45",
+  "desk": "eco",
+  "name": "원소와 광물",
+  "theme": "광물 자원·원소 이름에 쓰는 글자들",
+  "chars": "硅硝硫錫鉀砒",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-46",
+  "desk": "eco",
+  "name": "공구와 철물",
+  "theme": "공사 현장의 도구 이름에 쓰는 글자들",
+  "chars": "錐釘鉤斧鍵栓",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-47",
+  "desk": "eco",
+  "name": "도자기와 옹기",
+  "theme": "도자기·옹기 공예 산업 기사에 나오는 글자들",
+  "chars": "窯瓷缸甕皿盆",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-48",
+  "desk": "eco",
+  "name": "항만과 운송",
+  "theme": "항만·선적·운송 기사에 나오는 글자들",
+  "chars": "埠漕搬搭輻軸轎",
+  "tier": "ext"
+ },
+ {
+  "id": "eco-49",
+  "desk": "eco",
+  "name": "포장과 보관",
+  "theme": "상자·용기·창고 기사에 나오는 글자들",
+  "chars": "箱袋籠櫃籃桶筒囊槽",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-26",
+  "desk": "soc",
+  "name": "폭행과 구타",
+  "theme": "폭행·가혹행위 사건에 나오는 글자들",
+  "chars": "毆撻拷虐凌撲",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-27",
+  "desk": "soc",
+  "name": "살해와 처형",
+  "theme": "살인·처형 기사에 나오는 글자들",
+  "chars": "誅屠斃絞縊戮煞",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-28",
+  "desk": "soc",
+  "name": "형구와 체포",
+  "theme": "체포·구금 기사에 나오는 글자들",
+  "chars": "桎梏錮牢擒繩拿",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-29",
+  "desk": "soc",
+  "name": "수사와 추적",
+  "theme": "수사·신문·추적 기사에 나오는 글자들",
+  "chars": "訊詰勘踪狙蹟",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-30",
+  "desk": "soc",
+  "name": "은폐와 도피",
+  "theme": "범죄 은폐·도피 기사에 나오는 글자들",
+  "chars": "匿遁諱掩遮闇",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-31",
+  "desk": "soc",
+  "name": "사기와 날조",
+  "theme": "사기·위조·표절 사건에 나오는 글자들",
+  "chars": "騙詭誣瞞訛捏剽",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-32",
+  "desk": "soc",
+  "name": "납치와 강도",
+  "theme": "강도·납치·흉악 범죄에 나오는 글자들",
+  "chars": "兇匪劫拐拉魁猖",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-33",
+  "desk": "soc",
+  "name": "비방과 조롱",
+  "theme": "명예훼손·조롱 기사에 나오는 글자들",
+  "chars": "誹謗譏嘲嗤蔑",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-34",
+  "desk": "soc",
+  "name": "뇌물과 도박",
+  "theme": "뇌물·도박·중독 사건에 나오는 글자들",
+  "chars": "賂賄賭僥嗜癖",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-35",
+  "desk": "soc",
+  "name": "재판과 사면",
+  "theme": "재판·배심·사면 기사에 나오는 글자들",
+  "chars": "仇辜贖赦宥陪",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-36",
+  "desk": "soc",
+  "name": "화재와 폭발",
+  "theme": "화재·폭발 사고 기사에 나오는 글자들",
+  "chars": "焚燼焦燎轟熏",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-37",
+  "desk": "soc",
+  "name": "추락과 충돌",
+  "theme": "추락·충돌·붕괴 사고 기사에 나오는 글자들",
+  "chars": "墜隕撞軋潰蹉跌滑顚",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-38",
+  "desk": "soc",
+  "name": "선동과 혼란",
+  "theme": "시위·선동·소요 기사에 나오는 글자들",
+  "chars": "唆嗾慫煽惹擾攪沌紊",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-39",
+  "desk": "soc",
+  "name": "재난과 조난",
+  "theme": "재난·조난·기근 피해 기사에 나오는 글자들",
+  "chars": "罹遭瀕溺淪饉",
+  "tier": "ext"
+ },
+ {
+  "id": "soc-40",
+  "desk": "soc",
+  "name": "몽둥이와 채찍",
+  "theme": "체벌·폭행에 쓰인 도구 기사의 글자들",
+  "chars": "棍棒杖杆柄鞭",
+  "tier": "ext"
+ },
+ {
+  "id": "int-12",
+  "desk": "int",
+  "name": "나라 이름 약칭",
+  "theme": "신문 제목에 나오는 나라 이름 약칭",
+  "chars": "伊俄墺濠歐倭巴阿台",
+  "tier": "ext"
+ },
+ {
+  "id": "int-13",
+  "desk": "int",
+  "name": "옛 나라와 이민족",
+  "theme": "역사·고대사 기사에 나오는 글자들",
+  "chars": "楚殷遼蠻匈酋",
+  "tier": "ext"
+ },
+ {
+  "id": "int-14",
+  "desk": "int",
+  "name": "군 계급과 장비",
+  "theme": "군 인사·부대 편제 기사에 나오는 글자들",
+  "chars": "尉伍什兜仗站",
+  "tier": "ext"
+ },
+ {
+  "id": "int-15",
+  "desk": "int",
+  "name": "요새와 방어",
+  "theme": "방어 체계·전선 기사에 나오는 글자들",
+  "chars": "壘堡壕禦閘堵",
+  "tier": "ext"
+ },
+ {
+  "id": "int-16",
+  "desk": "int",
+  "name": "병장기와 화기",
+  "theme": "창·칼·화기 이름에 쓰는 글자들",
+  "chars": "戈矛槍刃鋒弩箭砲盾",
+  "tier": "ext"
+ },
+ {
+  "id": "int-17",
+  "desk": "int",
+  "name": "군함과 해군",
+  "theme": "해군·함정 기사에 나오는 글자들",
+  "chars": "艦艇舵帆碇舶艙",
+  "tier": "ext"
+ },
+ {
+  "id": "int-18",
+  "desk": "int",
+  "name": "침략과 유린",
+  "theme": "전쟁 범죄·침략 기사에 나오는 글자들",
+  "chars": "擄虜蹂躪殲寇",
+  "tier": "ext"
+ },
+ {
+  "id": "int-19",
+  "desk": "int",
+  "name": "승전과 평정",
+  "theme": "전투 승패·평정 기사에 나오는 글자들",
+  "chars": "凱剋靖攘鞏撤",
+  "tier": "ext"
+ },
+ {
+  "id": "int-20",
+  "desk": "int",
+  "name": "첩보와 정찰",
+  "theme": "첩보·정찰·경계 기사에 나오는 글자들",
+  "chars": "偵諜哨邏覓烽",
+  "tier": "ext"
+ },
+ {
+  "id": "int-21",
+  "desk": "int",
+  "name": "교민과 외교",
+  "theme": "교민 보호·사절 주재·우호 기사의 글자들",
+  "chars": "僑駐邀詣洽誼隣",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-28",
+  "desk": "cul",
+  "name": "불교와 사찰",
+  "theme": "절과 스님 기사에 나오는 글자들",
+  "chars": "刹庵尼袈菩薩鉢彌涅",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-29",
+  "desk": "cul",
+  "name": "제사와 점술",
+  "theme": "제사·굿·점 풍속 기사에 나오는 글자들",
+  "chars": "祠禱齋奠卦牲犧蠟",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-30",
+  "desk": "cul",
+  "name": "악기와 음률",
+  "theme": "국악·음악 기사에 나오는 글자들",
+  "chars": "琵瑟簫笛弦唄鈴",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-31",
+  "desk": "cul",
+  "name": "광대와 연희",
+  "theme": "공연·전통 연희 기사에 나오는 글자들",
+  "chars": "俳倡妓姬娼戲扮俠",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-32",
+  "desk": "cul",
+  "name": "조각과 회화",
+  "theme": "미술·조각 기사에 나오는 글자들",
+  "chars": "彫塑描繪琢撮",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-33",
+  "desk": "cul",
+  "name": "서예와 문방",
+  "theme": "서예·문방사우 기사에 나오는 글자들",
+  "chars": "硯篆楷翰箋帖",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-34",
+  "desk": "cul",
+  "name": "편찬과 출판",
+  "theme": "책·사전 편찬·출판 기사에 나오는 글자들",
+  "chars": "撰纂輯彙叢註刪綴",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-35",
+  "desk": "cul",
+  "name": "비유와 풍자",
+  "theme": "칼럼·비평 표현에 나오는 글자들",
+  "chars": "喩譬諷諺諧揶駁",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-36",
+  "desk": "cul",
+  "name": "해석과 설명",
+  "theme": "논설·해설 기사에 나오는 글자들",
+  "chars": "闡繹紹揭蘊奧",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-37",
+  "desk": "cul",
+  "name": "교육과 훈계",
+  "theme": "학원·유아교육·훈육 기사에 나오는 글자들",
+  "chars": "塾誨諭傅稚齡",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-38",
+  "desk": "cul",
+  "name": "우리식 한자",
+  "theme": "지명·성씨에 쓰는 우리식 글자들",
+  "chars": "倻串媤呂鞠鄭鍾甫",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-39",
+  "desk": "cul",
+  "name": "아름다움",
+  "theme": "미인·미술·풍광을 표현하는 글자들",
+  "chars": "艶綺嬌絢郁薰",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-40",
+  "desk": "cul",
+  "name": "유적과 고분",
+  "theme": "문화재·발굴·고궁 기사에 나오는 글자들",
+  "chars": "墟塚槨廓窟址苑",
+  "tier": "ext"
+ },
+ {
+  "id": "cul-41",
+  "desk": "cul",
+  "name": "요괴와 혼령",
+  "theme": "무속·민담·요괴 기사에 나오는 글자들",
+  "chars": "巫妖魅魔魄幻",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-25",
+  "desk": "sci",
+  "name": "나무와 숲",
+  "theme": "나무 이름·산림 기사에 나오는 글자들",
+  "chars": "柏桐梧槐楓樺櫻藤",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-26",
+  "desk": "sci",
+  "name": "숲과 땔감",
+  "theme": "삼림·산불·땔감 기사에 나오는 글자들",
+  "chars": "森蔭薪柴棘梢",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-27",
+  "desk": "sci",
+  "name": "풀과 줄기",
+  "theme": "풀과 덩굴 식물 이름에 나오는 글자들",
+  "chars": "萌莖蔓葛茅茸蓬簇",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-28",
+  "desk": "sci",
+  "name": "들풀과 수초",
+  "theme": "들풀·이끼·수초 이름에 나오는 글자들",
+  "chars": "苔蘆藻芒芝芥葵蕪",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-29",
+  "desk": "sci",
+  "name": "야생 동물",
+  "theme": "동물원·생태 기사에 나오는 글자들",
+  "chars": "熊狼豹豺獅狐犀猿",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-30",
+  "desk": "sci",
+  "name": "집짐승과 쥐",
+  "theme": "가축·반려동물 기사에 나오는 글자들",
+  "chars": "兔猫豬鼠駝駱",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-31",
+  "desk": "sci",
+  "name": "말과 마구",
+  "theme": "말·승마 기사에 나오는 글자들",
+  "chars": "馳駒駑駕馴鞍蹄",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-32",
+  "desk": "sci",
+  "name": "새와 둥지",
+  "theme": "새·철새·둥지 기사에 나오는 글자들",
+  "chars": "雀鳩鴨鵑鵲鶯巢棲",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-33",
+  "desk": "sci",
+  "name": "맹금과 바닷새",
+  "theme": "맹금·바닷새 기사에 나오는 글자들",
+  "chars": "鷗鷹鵠凰翡翔",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-34",
+  "desk": "sci",
+  "name": "벌레와 곤충",
+  "theme": "벌레·곤충 기사에 나오는 글자들",
+  "chars": "蚊蚓蝸蟄蠢蝕昆",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-35",
+  "desk": "sci",
+  "name": "물속 생물",
+  "theme": "바다·갯벌 생물 기사에 나오는 글자들",
+  "chars": "蛤螺蝦鯨鱗鰥殼",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-36",
+  "desk": "sci",
+  "name": "보석과 옥",
+  "theme": "보석·옥 공예 기사에 나오는 글자들",
+  "chars": "玲琉珊瑚瑕瑩璧瓏",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-37",
+  "desk": "sci",
+  "name": "돌과 암초",
+  "theme": "암석·암초 기사에 나오는 글자들",
+  "chars": "礁磊礫碎礪碌磁碩",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-38",
+  "desk": "sci",
+  "name": "못과 물길",
+  "theme": "하천·호수·수로 기사에 나오는 글자들",
+  "chars": "沼潭淵渠溝津",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-39",
+  "desk": "sci",
+  "name": "해안과 갯벌",
+  "theme": "해안·만·갯벌 기사에 나오는 글자들",
+  "chars": "灣濱灘潟岬嶼沖",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-40",
+  "desk": "sci",
+  "name": "파도와 소용돌이",
+  "theme": "바다 파도·해일 기사에 나오는 글자들",
+  "chars": "濤漣湃澎瀾滄渦",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-41",
+  "desk": "sci",
+  "name": "범람과 폭우",
+  "theme": "홍수·범람 기사에 나오는 글자들",
+  "chars": "氾溢滔洶涌沛瀑泛",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-42",
+  "desk": "sci",
+  "name": "수질과 정화",
+  "theme": "수질 오염·정수 기사에 나오는 글자들",
+  "chars": "濾澄澈滌渾澱滓",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-43",
+  "desk": "sci",
+  "name": "스미고 새는 물",
+  "theme": "누수·침투 기사에 나오는 글자들",
+  "chars": "滲瀝溜泄洩涵",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-44",
+  "desk": "sci",
+  "name": "액체와 증기",
+  "theme": "액체·기체 상태 변화에 나오는 글자들",
+  "chars": "液汁漿沫泡汽溶沸噴",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-45",
+  "desk": "sci",
+  "name": "불꽃과 열기",
+  "theme": "불꽃·열기·소화 기사에 나오는 글자들",
+  "chars": "焰熾灼烙熄灰",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-46",
+  "desk": "sci",
+  "name": "밝고 환함",
+  "theme": "밝고 환한 빛을 나타내는 글자들",
+  "chars": "亮朗晃炯晶瞭",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-47",
+  "desk": "sci",
+  "name": "눈부신 광채",
+  "theme": "눈부시게 빛나는 것을 나타내는 글자들",
+  "chars": "煌燦煥耀曜赫爛",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-48",
+  "desk": "sci",
+  "name": "하늘의 현상",
+  "theme": "날씨·천문 기사에 나오는 글자들",
+  "chars": "彗曇霞虹颱飄雰暈",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-49",
+  "desk": "sci",
+  "name": "험한 산세",
+  "theme": "산악·절벽 지형 기사에 나오는 글자들",
+  "chars": "峙峻峽崎崖嶇聳",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-50",
+  "desk": "sci",
+  "name": "언덕과 기슭",
+  "theme": "구릉·산기슭 지형 기사에 나오는 글자들",
+  "chars": "岡崗阜阪坡麓",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-51",
+  "desk": "sci",
+  "name": "미세먼지와 분진",
+  "theme": "미세먼지·분진 기사에 나오는 글자들",
+  "chars": "埃塵屑堆煤曝",
+  "tier": "ext"
+ },
+ {
+  "id": "sci-52",
+  "desk": "sci",
+  "name": "토목과 준공",
+  "theme": "둑·구덩이 공사와 준공 기사의 글자들",
+  "chars": "堰塘坑塡坦竣",
+  "tier": "ext"
+ },
+ {
+  "id": "med-14",
+  "desk": "med",
+  "name": "머리와 목",
+  "theme": "눈·턱·목구멍에 관한 글자들",
+  "chars": "顎頰頸睛瞳喉咽髓",
+  "tier": "ext"
+ },
+ {
+  "id": "med-15",
+  "desk": "med",
+  "name": "팔다리와 관절",
+  "theme": "팔·다리·관절 부위 이름에 쓰는 글자들",
+  "chars": "肢臂腕膊膝股腿脛腱",
+  "tier": "ext"
+ },
+ {
+  "id": "med-16",
+  "desk": "med",
+  "name": "몸통과 뼈대",
+  "theme": "몸통·뼈 이름에 쓰는 글자들",
+  "chars": "胴脊肋腔膈臆骸軀躬椎",
+  "tier": "ext"
+ },
+ {
+  "id": "med-17",
+  "desk": "med",
+  "name": "내장과 분비샘",
+  "theme": "장기·분비샘 이름에 쓰는 글자들",
+  "chars": "腎脾膽膵膀胱肛腑腺",
+  "tier": "ext"
+ },
+ {
+  "id": "med-18",
+  "desk": "med",
+  "name": "근육과 피부",
+  "theme": "근육·피부 구조 이름에 쓰는 글자들",
+  "chars": "肌筋脂肪膏膜膚蛋膠",
+  "tier": "ext"
+ },
+ {
+  "id": "med-19",
+  "desk": "med",
+  "name": "피부 질환",
+  "theme": "피부 질환·종기 기사에 나오는 글자들",
+  "chars": "疹痘瘡瘍痕疵癢痍膿腫",
+  "tier": "ext"
+ },
+ {
+  "id": "med-20",
+  "desk": "med",
+  "name": "통증과 마비",
+  "theme": "신경통·마비 증상 기사에 나오는 글자들",
+  "chars": "疼痙痲痺痼眩",
+  "tier": "ext"
+ },
+ {
+  "id": "med-21",
+  "desk": "med",
+  "name": "소화기·호흡기 병",
+  "theme": "소화기·호흡기 질환 기사에 나오는 글자들",
+  "chars": "痢痔痰咳疳疸嘔喘瀉",
+  "tier": "ext"
+ },
+ {
+  "id": "med-22",
+  "desk": "med",
+  "name": "진단과 치료",
+  "theme": "진단·치료·한방 기사에 나오는 글자들",
+  "chars": "診療癒癌劑灸鍼",
+  "tier": "ext"
+ },
+ {
+  "id": "med-23",
+  "desk": "med",
+  "name": "배설과 분비",
+  "theme": "배설·체액 기사에 나오는 글자들",
+  "chars": "尿泌糞涕唾淋",
+  "tier": "ext"
+ },
+ {
+  "id": "med-24",
+  "desk": "med",
+  "name": "마음의 병",
+  "theme": "우울·불안·치매 기사에 나오는 글자들",
+  "chars": "鬱躁癡呆憔悴悶",
+  "tier": "ext"
+ },
+ {
+  "id": "med-25",
+  "desk": "med",
+  "name": "쇠약과 노화",
+  "theme": "노쇠·허약 기사에 나오는 글자들",
+  "chars": "朽瘠瘦禿脆夭",
+  "tier": "ext"
+ },
+ {
+  "id": "med-26",
+  "desk": "med",
+  "name": "감각과 장애",
+  "theme": "청각·언어·보행 장애 기사에 나오는 글자들",
+  "chars": "聾啞訥跛嗅矮畸",
+  "tier": "ext"
+ },
+ {
+  "id": "med-27",
+  "desk": "med",
+  "name": "치아와 흡연",
+  "theme": "치아 건강·연하·흡연 기사에 나오는 글자들",
+  "chars": "咬臼咀嚼呑喫",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-14",
+  "desk": "liv",
+  "name": "가족 호칭",
+  "theme": "집안 어른·친척 호칭에 쓰는 글자들",
+  "chars": "姉姨嫂舅爺婆孃甥裔",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-15",
+  "desk": "liv",
+  "name": "혼인과 배우자",
+  "theme": "결혼·배우자 기사에 나오는 글자들",
+  "chars": "嫁娶嫡侶偕媛閨",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-16",
+  "desk": "liv",
+  "name": "임신과 출산",
+  "theme": "임신·출산·육아 기사에 나오는 글자들",
+  "chars": "妊娠娩孕胎胚嬰産哺",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-17",
+  "desk": "liv",
+  "name": "옷과 이불",
+  "theme": "한복·의복·침구에 쓰는 글자들",
+  "chars": "袍袖袴襟襪裡衾氈裸褪",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-18",
+  "desk": "liv",
+  "name": "모자와 옷차림",
+  "theme": "모자·장신구·차림새 기사에 나오는 글자들",
+  "chars": "帽巾靴佩紳戴扇套",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-19",
+  "desk": "liv",
+  "name": "부엌과 식기",
+  "theme": "부엌·식기 이름에 쓰는 글자들",
+  "chars": "匙箸釜盒廚盞",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-20",
+  "desk": "liv",
+  "name": "식사와 밥상",
+  "theme": "밥상·반찬·영양 기사에 나오는 글자들",
+  "chars": "膳餐饌羹膾脯滋",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-21",
+  "desk": "liv",
+  "name": "분식과 간식",
+  "theme": "분식·간식 기사에 나오는 글자들",
+  "chars": "麪餠饅菓粘糊",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-22",
+  "desk": "liv",
+  "name": "술과 잔치",
+  "theme": "술·연회 기사에 나오는 글자들",
+  "chars": "酩醒醇釀筵樽",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-23",
+  "desk": "liv",
+  "name": "굽고 볶고 삶다",
+  "theme": "요리 동작에 쓰는 글자들",
+  "chars": "炊炒炙煎煮炸",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-24",
+  "desk": "liv",
+  "name": "집의 구조",
+  "theme": "전통 주택·건축 기사에 나오는 글자들",
+  "chars": "棟樑樞扉檻柵籬簾",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-25",
+  "desk": "liv",
+  "name": "가구와 집기",
+  "theme": "가구·집기 이름에 쓰는 글자들",
+  "chars": "椅几机梯棚棧梳",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-26",
+  "desk": "liv",
+  "name": "부고와 장례",
+  "theme": "부고·장례 기사에 나오는 글자들",
+  "chars": "訃賻殯柩棺屍歿訣",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-27",
+  "desk": "liv",
+  "name": "여가와 낚시",
+  "theme": "취미·여가 기사에 나오는 글자들",
+  "chars": "釣竿狩游憩棋",
+  "tier": "ext"
+ },
+ {
+  "id": "liv-28",
+  "desk": "liv",
+  "name": "색과 무늬",
+  "theme": "옷감 색·무늬를 말하는 글자들",
+  "chars": "翠紺緋褐紋繡斑",
+  "tier": "ext"
+ },
+ {
+  "id": "num-33",
+  "desk": "num",
+  "name": "세는 단위",
+  "theme": "개수·분량 단위에 쓰는 글자들",
+  "chars": "輛隻箇枚粒顆",
+  "tier": "ext"
+ },
+ {
+  "id": "num-34",
+  "desk": "num",
+  "name": "도량형과 무게",
+  "theme": "부피·넓이·무게 단위에 쓰는 글자들",
+  "chars": "升秤畝町錘錠",
+  "tier": "ext"
+ },
+ {
+  "id": "num-35",
+  "desk": "num",
+  "name": "새벽과 밤",
+  "theme": "시간대를 나타내는 글자들",
+  "chars": "曙黎夙宵翌週臘",
+  "tier": "ext"
+ },
+ {
+  "id": "num-36",
+  "desk": "num",
+  "name": "갑작스러움",
+  "theme": "순식간·갑작스러움을 나타내는 글자들",
+  "chars": "猝奄瞥閃迅捷",
+  "tier": "ext"
+ },
+ {
+  "id": "num-37",
+  "desk": "num",
+  "name": "위치와 방향",
+  "theme": "위치·방향·틈을 나타내는 글자들",
+  "chars": "旁隅嚮岐叉隙疊",
+  "tier": "ext"
+ },
+ {
+  "id": "num-38",
+  "desk": "num",
+  "name": "넓고 좁음",
+  "theme": "공간의 넓이를 나타내는 글자들",
+  "chars": "狹窄隘闊曠敞汎汪",
+  "tier": "ext"
+ },
+ {
+  "id": "num-39",
+  "desk": "num",
+  "name": "짙고 촘촘함",
+  "theme": "농도·밀도를 나타내는 글자들",
+  "chars": "濃稠緻粗疎粹",
+  "tier": "ext"
+ },
+ {
+  "id": "num-40",
+  "desk": "num",
+  "name": "정도와 어림",
+  "theme": "정도·어림을 나타내는 글자들",
+  "chars": "些稍聊恰悉爾仔",
+  "tier": "ext"
+ },
+ {
+  "id": "num-41",
+  "desk": "num",
+  "name": "모양과 도형",
+  "theme": "도형·곡선·모양을 나타내는 글자들",
+  "chars": "凸凹彎弧楕矩型",
+  "tier": "ext"
+ },
+ {
+  "id": "num-42",
+  "desk": "num",
+  "name": "높고 큼",
+  "theme": "높이와 규모를 나타내는 글자들",
+  "chars": "昂喬巍穹龐宏",
+  "tier": "ext"
+ },
+ {
+  "id": "act-33",
+  "desk": "act",
+  "name": "던지고 흩뿌리다",
+  "theme": "던지고 흩뿌리는 동작에 쓰는 글자들",
+  "chars": "抛擲撒潑捐掉撥",
+  "tier": "ext"
+ },
+ {
+  "id": "act-34",
+  "desk": "act",
+  "name": "손끝과 손가락",
+  "theme": "긁고 두드리는 손끝 동작에 쓰는 글자들",
+  "chars": "爬搔撓叩敲爪拇擘",
+  "tier": "ext"
+ },
+ {
+  "id": "act-35",
+  "desk": "act",
+  "name": "누르고 문지르다",
+  "theme": "누르고 비비고 닦는 동작에 쓰는 글자들",
+  "chars": "按捺抹摩擦撚摸拭挫",
+  "tier": "ext"
+ },
+ {
+  "id": "act-36",
+  "desk": "act",
+  "name": "짜고 거르고 섞다",
+  "theme": "가공·혼합 동작에 쓰는 글자들",
+  "chars": "搗搾撈汲淘汰拌",
+  "tier": "ext"
+ },
+ {
+  "id": "act-37",
+  "desk": "act",
+  "name": "끌고 버티다",
+  "theme": "끌고 당기고 버티는 동작의 글자들",
+  "chars": "挽曳撐攀挺堪",
+  "tier": "ext"
+ },
+ {
+  "id": "act-38",
+  "desk": "act",
+  "name": "자르고 쪼개다",
+  "theme": "자르고 가르는 동작에 쓰는 글자들",
+  "chars": "剖劈截斬剪剝刮絶",
+  "tier": "ext"
+ },
+ {
+  "id": "act-39",
+  "desk": "act",
+  "name": "파고 뚫다",
+  "theme": "파고 뚫는 동작에 쓰는 글자들",
+  "chars": "掘穿鑿鑽穽揷",
+  "tier": "ext"
+ },
+ {
+  "id": "act-40",
+  "desk": "act",
+  "name": "처리와 조치",
+  "theme": "처리·조치·포괄 표현에 나오는 글자들",
+  "chars": "措做括擬挾辦",
+  "tier": "ext"
+ },
+ {
+  "id": "act-41",
+  "desk": "act",
+  "name": "펴고 퍼지다",
+  "theme": "펼치고 공개하고 번지는 동작의 글자들",
+  "chars": "披敷舒闢衍抒靡",
+  "tier": "ext"
+ },
+ {
+  "id": "act-42",
+  "desk": "act",
+  "name": "거두고 모으다",
+  "theme": "거두고 모으는 동작에 쓰는 글자들",
+  "chars": "斂聚蒐萃捲扱",
+  "tier": "ext"
+ },
+ {
+  "id": "act-43",
+  "desk": "act",
+  "name": "묶고 꿰매다",
+  "theme": "묶고 엮고 꿰매는 동작에 쓰는 글자들",
+  "chars": "絆縛繃紐締纏緘縫繕綻",
+  "tier": "ext"
+ },
+ {
+  "id": "act-44",
+  "desk": "act",
+  "name": "쥐고 붙잡다",
+  "theme": "쥐고 받들고 붙잡는 동작의 글자들",
+  "chars": "握扼捧拱摯搏",
+  "tier": "ext"
+ },
+ {
+  "id": "act-45",
+  "desk": "act",
+  "name": "밟고 뛰다",
+  "theme": "발로 밟고 뛰는 동작에 쓰는 글자들",
+  "chars": "踊蹈蹴跆踰跋",
+  "tier": "ext"
+ },
+ {
+  "id": "act-46",
+  "desk": "act",
+  "name": "서두르고 옮기다",
+  "theme": "걷고 나아가고 옮기는 동작의 글자들",
+  "chars": "趨邁遡逼迭逞徙輾",
+  "tier": "ext"
+ },
+ {
+  "id": "act-47",
+  "desk": "act",
+  "name": "막고 가로막다",
+  "theme": "막고 방해하는 동작에 쓰는 글자들",
+  "chars": "阻杜窒礙沮梗",
+  "tier": "ext"
+ },
+ {
+  "id": "act-48",
+  "desk": "act",
+  "name": "바라보다",
+  "theme": "눈으로 바라보고 엿보는 동작의 글자들",
+  "chars": "眺瞰瞻眈俯窺",
+  "tier": "ext"
+ },
+ {
+  "id": "act-49",
+  "desk": "act",
+  "name": "소리치고 울다",
+  "theme": "소리치고 울부짖는 동작의 글자들",
+  "chars": "喊吼喚啼哄呻咆哮喧",
+  "tier": "ext"
+ },
+ {
+  "id": "act-50",
+  "desk": "act",
+  "name": "꾸짖고 저주하다",
+  "theme": "꾸짖고 나무라는 말에 쓰는 글자들",
+  "chars": "叱呵喝詛呪罵",
+  "tier": "ext"
+ },
+ {
+  "id": "act-51",
+  "desk": "act",
+  "name": "두려움과 떨림",
+  "theme": "두려움과 떨림을 나타내는 글자들",
+  "chars": "怖怯兢顫凜悸虞",
+  "tier": "ext"
+ },
+ {
+  "id": "act-52",
+  "desk": "act",
+  "name": "놀람과 당황",
+  "theme": "놀람과 당황을 나타내는 글자들",
+  "chars": "愕駭慌訝惶慄",
+  "tier": "ext"
+ },
+ {
+  "id": "act-53",
+  "desk": "act",
+  "name": "머뭇거리다",
+  "theme": "머뭇거리고 배회하는 모양의 글자들",
+  "chars": "躊躇徘徊逍憚",
+  "tier": "ext"
+ },
+ {
+  "id": "act-54",
+  "desk": "act",
+  "name": "슬픔과 쓸쓸함",
+  "theme": "슬퍼하고 애도하는 마음의 글자들",
+  "chars": "悼凄寞蕭慷懺噓",
+  "tier": "ext"
+ },
+ {
+  "id": "act-55",
+  "desk": "act",
+  "name": "분노와 원통",
+  "theme": "화내고 원통해하는 마음의 글자들",
+  "chars": "忿懊憾悖勃冤",
+  "tier": "ext"
+ },
+ {
+  "id": "act-56",
+  "desk": "act",
+  "name": "기쁨과 즐김",
+  "theme": "기쁘고 즐거운 마음의 글자들",
+  "chars": "欣愉怡嬉玩耽爽采莞",
+  "tier": "ext"
+ },
+ {
+  "id": "act-57",
+  "desk": "act",
+  "name": "동경과 흠모",
+  "theme": "황홀하고 동경하는 마음의 글자들",
+  "chars": "恍惚憧憬冀欽",
+  "tier": "ext"
+ },
+ {
+  "id": "act-58",
+  "desk": "act",
+  "name": "게으름과 피로",
+  "theme": "게으르고 지친 상태의 글자들",
+  "chars": "倦懈惰懶憊歇",
+  "tier": "ext"
+ },
+ {
+  "id": "act-59",
+  "desk": "act",
+  "name": "시기와 선망",
+  "theme": "시기하고 부러워하는 마음의 글자들",
+  "chars": "厭嫉妬猜羞羨",
+  "tier": "ext"
+ },
+ {
+  "id": "act-60",
+  "desk": "act",
+  "name": "교만과 겸손",
+  "theme": "교만·겸손·공손을 나타내는 글자들",
+  "chars": "矜驕僭擅遜恪悌",
+  "tier": "ext"
+ },
+ {
+  "id": "act-61",
+  "desk": "act",
+  "name": "굳세고 나약함",
+  "theme": "굳센 성품과 나약한 성품의 글자들",
+  "chars": "勁毅彊悍頑懦",
+  "tier": "ext"
+ },
+ {
+  "id": "act-62",
+  "desk": "act",
+  "name": "순박하고 온화함",
+  "theme": "순박하고 온화한 성품의 글자들",
+  "chars": "淳樸穆穩恢婉",
+  "tier": "ext"
+ },
+ {
+  "id": "act-63",
+  "desk": "act",
+  "name": "아첨과 교활",
+  "theme": "아첨하고 교활한 태도의 글자들",
+  "chars": "狡猾諂諛媚奸",
+  "tier": "ext"
+ },
+ {
+  "id": "act-64",
+  "desk": "act",
+  "name": "천박하고 모진 말",
+  "theme": "천박하고 모진 말씨를 나타내는 글자들",
+  "chars": "猥鄙陋苛酷辣",
+  "tier": "ext"
+ },
+ {
+  "id": "act-65",
+  "desk": "act",
+  "name": "희미하고 어렴풋함",
+  "theme": "어렴풋하고 흐릿한 모양을 나타내는 글자들",
+  "chars": "曖昧晦渺彷彿宛",
+  "tier": "ext"
+ },
+ {
+  "id": "act-66",
+  "desk": "act",
+  "name": "굽고 어긋남",
+  "theme": "왜곡·오류·에두른 표현에 나오는 글자들",
+  "chars": "迂廻枉乖謬歪",
+  "tier": "ext"
+ },
+ {
+  "id": "act-67",
+  "desk": "act",
+  "name": "헤아리고 살피다",
+  "theme": "짐작하고 살피고 근거를 대는 글자들",
+  "chars": "忖斟諦憑藉揀衷",
+  "tier": "ext"
  }
 ]

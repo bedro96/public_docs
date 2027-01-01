@@ -13,6 +13,10 @@
 // Every slide keeps the first <a:pPr> of each paragraph, moved to the front, and drops the rest.
 // It also moves <p:notesMasterIdLst> to its schema position (right after <p:sldMasterIdLst>).
 //
+// Finally it re-colours the theme's hyperlink / followed-hyperlink colours (pptxgenjs hard-codes the Office blue and purple)
+// to the deck's seal red. Card links carry an explicit run colour (plus the hlinkClr extension, which PowerPoint 365 honours);
+// the theme colour is only what older viewers fall back to, so it must not be the default blue/purple.
+//
 // Usage: node fix-portrait.js deck.pptx [more.pptx ...]
 const fs = require("fs");
 const path = require("path");
@@ -20,6 +24,7 @@ const JSZip = require("jszip");
 
 const NOTES_W = 6858000;
 const NOTES_H = 9144000;
+const LINK_CLR = "AE3620";
 
 function slideRatio(presXml) {
   const m = presXml.match(/<p:sldSz[^>]*\bcx="(\d+)"[^>]*\bcy="(\d+)"/);
@@ -60,6 +65,12 @@ function dedupePPr(xml) {
   });
 }
 
+function fixTheme(xml) {
+  return xml
+    .replace(/<a:hlink>\s*<a:srgbClr val="[0-9A-Fa-f]{6}"\s*\/>\s*<\/a:hlink>/, `<a:hlink><a:srgbClr val="${LINK_CLR}"/></a:hlink>`)
+    .replace(/<a:folHlink>\s*<a:srgbClr val="[0-9A-Fa-f]{6}"\s*\/>\s*<\/a:folHlink>/, `<a:folHlink><a:srgbClr val="${LINK_CLR}"/></a:folHlink>`);
+}
+
 async function fix(file) {
   const zip = await JSZip.loadAsync(fs.readFileSync(file));
   const presPath = "ppt/presentation.xml";
@@ -75,6 +86,12 @@ async function fix(file) {
   const geo = geometry(sld);
   const masters = Object.keys(zip.files).filter((n) => /^ppt\/notesMasters\/notesMaster\d+\.xml$/.test(n));
   for (const n of masters) zip.file(n, fixNotesMaster(await zip.file(n).async("string"), geo));
+  const themes = Object.keys(zip.files).filter((n) => /^ppt\/theme\/theme\d+\.xml$/.test(n));
+  for (const n of themes) {
+    const xml = await zip.file(n).async("string");
+    const fixed = fixTheme(xml);
+    if (fixed !== xml) zip.file(n, fixed);
+  }
   const slides = Object.keys(zip.files).filter((n) => /^ppt\/slides\/slide\d+\.xml$/.test(n));
   for (const n of slides) {
     const xml = await zip.file(n).async("string");
@@ -83,7 +100,7 @@ async function fix(file) {
   }
   const out = await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE", compressionOptions: { level: 6 } });
   fs.writeFileSync(file, out);
-  console.log(`portrait notes page applied: ${path.basename(file)} (slide ${sld.cx}x${sld.cy}, notes ${NOTES_W}x${NOTES_H}, ${masters.length} notes master, ${slides.length} slides checked)`);
+  console.log(`portrait notes page applied: ${path.basename(file)} (slide ${sld.cx}x${sld.cy}, notes ${NOTES_W}x${NOTES_H}, ${masters.length} notes master, ${themes.length} theme link colours, ${slides.length} slides checked)`);
 }
 
 module.exports = { fix };

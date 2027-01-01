@@ -5,15 +5,18 @@ Exit status is non-zero on any violation. Run from anywhere:
     python3 tools/check_bundles.py
 
 Rules (see CONTENT_SPEC.md):
+  * chars_base.json: exactly 3,000 chars = 1,800 core (level mid/high) + 1,200 ext (level ext).
   * bundles: every char of chars_base.json exactly once, nothing else;
     `chars` is a plain string; 6-10 chars per bundle (5 or 11 tolerated for a
-    few themes, never <5 or >11); ids `<desk>-NN` sequential per desk in file
-    order; desks are exactly pol eco soc int cul sci med liv num act, grouped in
-    that order; name <= 14 and theme <= 40 characters, non-empty, Korean.
-  * batches: ids W01.. in desk order; each batch is consecutive bundles of ONE
-    desk; every bundle in exactly one batch; `chars` equals the real sum;
-    non-last batches of a desk have 80-110 chars, the last one 50-110 (a desk
-    that fits in a single batch of <= 110 chars is always fine).
+    few themes per tier, never <5 or >11); name <= 14 and theme <= 40 characters, non-empty, Korean.
+    Optional `tier` "core" | "ext" (absent = core). The file holds the core section first, then the ext section;
+    inside each section the desks are exactly pol eco soc int cul sci med liv num act, grouped in that order (a desk may be
+    missing from the ext section, with a warning). A core bundle holds only level mid/high chars, an ext bundle only ext chars.
+    ids `<desk>-NN` sequential per desk across both sections in file order (core pol-01..pol-26, ext pol-27..).
+  * batches: ids W01.. consecutive in file order; optional `tier` (absent = core), never mixing tiers; each batch is
+    consecutive bundles of ONE desk and ONE tier; every bundle in exactly one batch; `chars` equals the real sum;
+    per (desk, tier) group the non-last batches have 80-110 chars, the last one 50-110 (a group that fits in a single
+    batch of <= 110 chars is always fine).
 """
 import json
 import re
@@ -27,14 +30,21 @@ DESK_LABEL = {
     "pol": "정치", "eco": "경제", "soc": "사회", "int": "국제", "cul": "문화",
     "sci": "과학", "med": "의료", "liv": "생활", "num": "수·시간", "act": "행위",
 }
-BUNDLE_KEYS = {"id", "desk", "name", "theme", "chars"}
-BATCH_KEYS = {"id", "desk", "bundles", "chars"}
+TIERS = ("core", "ext")
+LEVELS_OF = {"core": {"mid", "high"}, "ext": {"ext"}}
+ALL_LEVELS = {"mid", "high", "ext"}
+CORE_TOTAL, EXT_TOTAL = 1800, 1200
+BOOK_TOTAL = CORE_TOTAL + EXT_TOTAL
+BUNDLE_KEYS = {"id", "desk", "name", "theme", "chars", "tier"}
+BUNDLE_REQUIRED = BUNDLE_KEYS - {"tier"}
+BATCH_KEYS = {"id", "desk", "bundles", "chars", "tier"}
+BATCH_REQUIRED = BATCH_KEYS - {"tier"}
 MIN_OK, MAX_OK = 6, 10          # normal bundle size
 MIN_HARD, MAX_HARD = 5, 11      # tolerated only for a few themes
-MAX_EXCEPTIONS = 4              # how many 5/11-char bundles count as "a few"
+MAX_EXCEPTIONS = 4              # how many 5/11-char bundles count as "a few" (per tier)
 NAME_MAX, THEME_MAX = 14, 40
 BATCH_MIN, BATCH_MAX, BATCH_LAST_MIN = 80, 110, 50
-SOFT_TOTAL = (180, 240)         # advisory range for the number of bundles
+SOFT_TOTAL = (350, 420)         # advisory range for the number of bundles (core + ext)
 HANGUL = re.compile(r"[\uac00-\ud7a3]")
 ID_RE = re.compile(r"^(pol|eco|soc|int|cul|sci|med|liv|num|act)-(\d{2})$")
 BATCH_ID_RE = re.compile(r"^W(\d{2,})$")
@@ -52,13 +62,36 @@ def warn(msg):
 
 def load(path):
     try:
+        shown = path.relative_to(ROOT)
+    except ValueError:
+        shown = path
+    try:
         with open(path, encoding="utf8") as fh:
             return json.load(fh)
     except FileNotFoundError:
-        err(f"missing file: {path.relative_to(ROOT)}")
+        err(f"missing file: {shown}")
     except json.JSONDecodeError as exc:
-        err(f"invalid JSON in {path.relative_to(ROOT)}: {exc}")
+        err(f"invalid JSON in {shown}: {exc}")
     return None
+
+
+def check_base(base):
+    """The book is exactly 1,800 core + 1,200 ext chars; every record carries a known level."""
+    if not isinstance(base, dict) or not base:
+        err("chars_base.json must be a non-empty JSON object")
+        return
+    unknown = [c for c, r in base.items() if not isinstance(r, dict) or r.get("level") not in ALL_LEVELS]
+    if unknown:
+        err(f"chars_base.json: {len(unknown)} chars without level mid|high|ext: {''.join(unknown[:30])}")
+    core = sum(1 for r in base.values() if isinstance(r, dict) and r.get("level") in LEVELS_OF["core"])
+    ext = sum(1 for r in base.values() if isinstance(r, dict) and r.get("level") == "ext")
+    if len(base) != BOOK_TOTAL or core != CORE_TOTAL or ext != EXT_TOTAL:
+        err(f"chars_base.json has {len(base)} chars (core {core}, ext {ext}); expected {BOOK_TOTAL:,} "
+            f"(core {CORE_TOTAL:,}, ext {EXT_TOTAL:,})")
+
+
+def tier_of(rec):
+    return rec.get("tier", "core") if isinstance(rec, dict) else "core"
 
 
 def check_bundles(bundles, base):
@@ -69,9 +102,11 @@ def check_bundles(bundles, base):
 
     seen_ids = set()
     owner = {}                      # char -> bundle id
-    per_desk_n = Counter()
-    desk_order_pos = -1
-    exceptions = []
+    per_desk_n = Counter()          # continues across the core and the ext section
+    desk_order_pos = -1             # reset when the ext section starts
+    in_ext = False
+    exceptions = {t: [] for t in TIERS}
+    desks_in = {t: set() for t in TIERS}
 
     for idx, b in enumerate(bundles):
         where = f"bundles[{idx}]"
@@ -81,20 +116,37 @@ def check_bundles(bundles, base):
         bid = b.get("id", f"<{idx}>")
         where = f"bundle {bid}"
         keys = set(b)
-        if keys != BUNDLE_KEYS:
-            err(f"{where}: keys must be exactly {sorted(BUNDLE_KEYS)}, got {sorted(keys)}")
-        if not all(isinstance(b.get(k), str) for k in BUNDLE_KEYS):
-            err(f"{where}: id/desk/name/theme/chars must all be strings (chars is a plain string)")
+        if not BUNDLE_REQUIRED <= keys or not keys <= BUNDLE_KEYS:
+            err(f"{where}: keys must be {sorted(BUNDLE_REQUIRED)} plus optional 'tier', got {sorted(keys)}")
+        if not BUNDLE_REQUIRED <= keys:
+            continue
+        if not all(isinstance(b[k], str) for k in keys & BUNDLE_KEYS):
+            err(f"{where}: id/desk/name/theme/chars/tier must all be strings (chars is a plain string)")
             continue
 
         desk, name, theme, chars = b["desk"], b["name"], b["theme"], b["chars"]
+        tier = tier_of(b)
+        stray = False               # a core bundle after the ext section started
+        if tier not in TIERS:
+            err(f"{where}: tier must be 'core' or 'ext', got {tier!r}")
+            tier = "core"
+        elif tier == "ext":
+            if not in_ext:
+                desk_order_pos = -1     # the desk order restarts in the ext section
+            in_ext = True
+        elif in_ext:
+            stray = True
+            err(f"{where}: core bundle after the ext section started (core bundles come first, then ext)")
         if desk not in DESKS:
             err(f"{where}: unknown desk {desk!r}")
         else:
+            desks_in[tier].add(desk)
             pos = DESKS.index(desk)
-            if pos < desk_order_pos:
-                err(f"{where}: desk {desk} appears after a later desk (desks must be grouped {' '.join(DESKS)})")
-            desk_order_pos = max(desk_order_pos, pos)
+            if pos < desk_order_pos and not stray:
+                err(f"{where}: desk {desk} appears after a later desk "
+                    f"(desks must be grouped {' '.join(DESKS)} within the {tier} section)")
+            if not stray:
+                desk_order_pos = max(desk_order_pos, pos)
 
         m = ID_RE.match(bid)
         if not m:
@@ -126,14 +178,19 @@ def check_bundles(bundles, base):
         if n < MIN_HARD or n > MAX_HARD:
             err(f"{where}: {n} chars (hard limit {MIN_HARD}-{MAX_HARD})")
         elif n < MIN_OK or n > MAX_OK:
-            exceptions.append((bid, name, n))
+            exceptions[tier].append((bid, name, n))
         if len(set(chars)) != n:
             dup = sorted(c for c, k in Counter(chars).items() if k > 1)
             err(f"{where}: repeated chars inside bundle: {''.join(dup)}")
         for c in chars:
             if c not in base:
                 err(f"{where}: {c!r} (U+{ord(c):04X}) is not in chars_base.json")
-            elif c in owner and owner[c] != bid:
+                continue
+            level = base[c].get("level") if isinstance(base[c], dict) else None
+            if level not in LEVELS_OF[tier]:
+                err(f"{where}: {c} has level {level!r}, not allowed in a {tier} bundle "
+                    f"(core: mid/high, ext: ext)")
+            if c in owner and owner[c] != bid:
                 err(f"{where}: {c} already in bundle {owner[c]}")
             else:
                 owner[c] = bid
@@ -149,12 +206,20 @@ def check_bundles(bundles, base):
     for d in DESKS:
         if per_desk_n[d] == 0:
             err(f"desk {d} has no bundles")
+        elif d not in desks_in["core"]:
+            err(f"desk {d} has no core bundles")
+    if in_ext:
+        for d in DESKS:
+            if d not in desks_in["ext"]:
+                warn(f"desk {d} has no ext bundles")
 
-    if len(exceptions) > MAX_EXCEPTIONS:
-        err(f"{len(exceptions)} bundles are outside 6-10 chars (only a few 5/11 allowed): "
-            + ", ".join(f"{i}({n})" for i, _, n in exceptions))
-    elif exceptions:
-        warn("tolerated 5/11-char bundles: " + ", ".join(f"{i} {nm}({n})" for i, nm, n in exceptions))
+    for t in TIERS:
+        ex = exceptions[t]
+        if len(ex) > MAX_EXCEPTIONS:
+            err(f"{len(ex)} {t} bundles are outside 6-10 chars (only a few 5/11 allowed): "
+                + ", ".join(f"{i}({n})" for i, _, n in ex))
+        elif ex:
+            warn(f"tolerated 5/11-char {t} bundles: " + ", ".join(f"{i} {nm}({n})" for i, nm, n in ex))
     if not SOFT_TOTAL[0] <= len(ok_bundles) <= SOFT_TOTAL[1]:
         warn(f"{len(ok_bundles)} bundles (advisory range {SOFT_TOTAL[0]}-{SOFT_TOTAL[1]})")
     return ok_bundles
@@ -166,11 +231,12 @@ def check_batches(batches, bundles):
         return []
     size = {b["id"]: len(b["chars"]) for b in bundles}
     desk_of = {b["id"]: b["desk"] for b in bundles}
+    tier_map = {b["id"]: tier_of(b) for b in bundles}
     order = [b["id"] for b in bundles]
     pos = {bid: i for i, bid in enumerate(order)}
     used = Counter()
     good = []
-    desk_batches = OrderedDict((d, []) for d in DESKS)
+    groups = OrderedDict(((t, d), []) for t in TIERS for d in DESKS)   # (tier, desk) -> [(batch id, chars, members)]
 
     for idx, bt in enumerate(batches):
         want = f"W{idx + 1:02d}"
@@ -179,13 +245,18 @@ def check_batches(batches, bundles):
             continue
         bid = bt.get("id", f"<{idx}>")
         where = f"batch {bid}"
-        if set(bt) != BATCH_KEYS:
-            err(f"{where}: keys must be exactly {sorted(BATCH_KEYS)}, got {sorted(bt)}")
+        keys = set(bt)
+        if not BATCH_REQUIRED <= keys or not keys <= BATCH_KEYS:
+            err(f"{where}: keys must be {sorted(BATCH_REQUIRED)} plus optional 'tier', got {sorted(keys)}")
         if bid != want:
-            err(f"{where}: expected id {want} (W01.. sequential in desk order)")
+            err(f"{where}: expected id {want} (W01.. consecutive in file order)")
         desk, members, claimed = bt.get("desk"), bt.get("bundles"), bt.get("chars")
+        tier = tier_of(bt)
         if desk not in DESKS:
             err(f"{where}: unknown desk {desk!r}")
+            continue
+        if tier not in TIERS:
+            err(f"{where}: tier must be 'core' or 'ext', got {tier!r}")
             continue
         if not isinstance(members, list) or not members or not all(isinstance(x, str) for x in members):
             err(f"{where}: bundles must be a non-empty list of bundle ids")
@@ -194,6 +265,11 @@ def check_batches(batches, bundles):
         if unknown:
             err(f"{where}: unknown bundle ids {unknown}")
             continue
+        member_tiers = {tier_map[x] for x in members}
+        if len(member_tiers) > 1:
+            err(f"{where}: mixes tiers {sorted(member_tiers)} (a batch is all core or all ext)")
+        elif member_tiers != {tier}:
+            err(f"{where}: tier {tier!r} but its bundles are {next(iter(member_tiers))!r}")
         for x in members:
             used[x] += 1
             if desk_of[x] != desk:
@@ -204,86 +280,109 @@ def check_batches(batches, bundles):
         actual = sum(size[x] for x in members)
         if claimed != actual:
             err(f"{where}: chars={claimed!r} but its bundles hold {actual}")
-        desk_batches[desk].append((bid, actual, members))
-        good.append((bid, desk, actual, members))
+        groups[(tier, desk)].append((bid, actual, members))
+        good.append((bid, tier, desk, actual, members))
 
-    desk_seq = [d for _, d, _, _ in good]
-    if desk_seq != sorted(desk_seq, key=DESKS.index):
-        err("batches are not in desk order " + " ".join(DESKS))
+    seq = [(TIERS.index(t), DESKS.index(d)) for _, t, d, _, _ in good]
+    if seq != sorted(seq):
+        err("batches are not in order: core " + " ".join(DESKS) + ", then ext " + " ".join(DESKS))
 
     for x in order:
         if used[x] != 1:
             err(f"bundle {x} appears in {used[x]} batches (must be exactly 1)")
 
-    for d, lst in desk_batches.items():
+    for (t, d), lst in groups.items():
+        expect = [b["id"] for b in bundles if tier_map[b["id"]] == t and b["desk"] == d]
         if not lst:
-            err(f"desk {d} has no batch")
+            if expect:
+                err(f"desk {d} ({t}) has no batch")
             continue
         flat = [m for _, _, ms in lst for m in ms]
-        expect = [b["id"] for b in bundles if b["desk"] == d]
         if flat != expect:
-            err(f"desk {d}: batches do not cover the desk's bundles in order")
+            err(f"desk {d} ({t}): batches do not cover the group's bundles in order")
         total = sum(n for _, n, _ in lst)
         for i, (bid, n, _) in enumerate(lst):
             last = i == len(lst) - 1
             if len(lst) == 1:
                 if n > BATCH_MAX:
-                    err(f"batch {bid}: {n} chars exceeds {BATCH_MAX} (desk {d} needs more than one batch)")
+                    err(f"batch {bid}: {n} chars exceeds {BATCH_MAX} (desk {d} {t} needs more than one batch)")
             elif last:
                 if not BATCH_LAST_MIN <= n <= BATCH_MAX:
-                    err(f"batch {bid}: last batch of {d} has {n} chars (need {BATCH_LAST_MIN}-{BATCH_MAX})")
+                    err(f"batch {bid}: last batch of {d} {t} has {n} chars (need {BATCH_LAST_MIN}-{BATCH_MAX})")
             elif not BATCH_MIN <= n <= BATCH_MAX:
                 err(f"batch {bid}: {n} chars (need {BATCH_MIN}-{BATCH_MAX})")
         if len(lst) == 1 and total < BATCH_MIN:
-            warn(f"desk {d} is small ({total} chars): single batch below {BATCH_MIN}")
+            warn(f"desk {d} ({t}) is small ({total} chars): single batch below {BATCH_MIN}")
     return good
 
 
 def print_tables(bundles, batches):
-    per = OrderedDict((d, [0, 0]) for d in DESKS)
+    per = OrderedDict(((t, d), [0, 0]) for t in TIERS for d in DESKS)
     for b in bundles:
-        if b["desk"] in per:
-            per[b["desk"]][0] += 1
-            per[b["desk"]][1] += len(b["chars"])
-    print("desk  label      #bundles  #chars  avg")
-    print("----  ---------  --------  ------  ----")
+        key = (tier_of(b), b["desk"])
+        if key in per:
+            per[key][0] += 1
+            per[key][1] += len(b["chars"])
+    print("tier  desk  label      #bundles  #chars  avg")
+    print("----  ----  ---------  --------  ------  ----")
     tb = tc = 0
-    for d, (nb, nc) in per.items():
-        avg = f"{nc / nb:.1f}" if nb else "-"
-        print(f"{d:<4}  {DESK_LABEL[d]:<7}  {nb:>8}  {nc:>6}  {avg:>4}")
-        tb += nb
-        tc += nc
-    print("----  ---------  --------  ------  ----")
-    print(f"ALL   {'':<7}  {tb:>8}  {tc:>6}")
+    for t in TIERS:
+        sb = sc = 0
+        for d in DESKS:
+            nb, nc = per[(t, d)]
+            if not nb:
+                continue
+            avg = f"{nc / nb:.1f}" if nb else "-"
+            print(f"{t:<4}  {d:<4}  {DESK_LABEL[d]:<7}  {nb:>8}  {nc:>6}  {avg:>4}")
+            sb += nb
+            sc += nc
+        if sb:
+            print(f"{t:<4}  {'sum':<4}  {'':<7}  {sb:>8}  {sc:>6}  {sc / sb:>4.1f}")
+        tb += sb
+        tc += sc
+    print("----  ----  ---------  --------  ------  ----")
+    print(f"ALL         {'':<7}  {tb:>8}  {tc:>6}")
     print()
-    print("batch  desk  #bundles  #chars  first .. last")
-    print("-----  ----  --------  ------  -------------")
-    for bid, desk, n, members in batches:
-        print(f"{bid:<5}  {desk:<4}  {len(members):>8}  {n:>6}  {members[0]} .. {members[-1]}")
+    print("batch  tier  desk  #bundles  #chars  first .. last")
+    print("-----  ----  ----  --------  ------  -------------")
+    for bid, tier, desk, n, members in batches:
+        print(f"{bid:<5}  {tier:<4}  {desk:<4}  {len(members):>8}  {n:>6}  {members[0]} .. {members[-1]}")
     print(f"batches: {len(batches)}")
 
 
-def main():
-    base = load(ROOT / "data" / "chars_base.json")
-    bundles = load(ROOT / "data" / "bundles.json")
-    batches = load(ROOT / "data" / "batches.json")
-    if base is None:
-        print("FAIL: cannot read chars_base.json")
-        return 1
+def run(base, bundles, batches, whole_book=True):
+    """Check loaded data; returns (errors, warnings, good_bundles, good_batches). whole_book=False skips the 3,000-char size check."""
+    del errors[:], warnings[:]
+    if whole_book:
+        check_base(base)
     good_bundles, good_batches = [], []
     if bundles is not None:
         good_bundles = check_bundles(bundles, base)
     if batches is not None and good_bundles:
         good_batches = check_batches(batches, good_bundles)
+    return list(errors), list(warnings), good_bundles, good_batches
+
+
+def main(data_dir=ROOT / "data"):
+    del errors[:], warnings[:]
+    base = load(data_dir / "chars_base.json")
+    bundles = load(data_dir / "bundles.json")
+    batches = load(data_dir / "batches.json")
+    if base is None:
+        print("FAIL: cannot read chars_base.json")
+        return 1
+    load_errors = list(errors)
+    errs, warns, good_bundles, good_batches = run(base, bundles, batches)
+    errs = load_errors + errs
     if good_bundles:
         print_tables(good_bundles, good_batches)
         print()
-    for w in warnings:
+    for w in warns:
         print(f"WARN  {w}")
-    for e in errors:
+    for e in errs:
         print(f"ERROR {e}")
-    if errors:
-        print(f"\nFAILED: {len(errors)} violation(s)")
+    if errs:
+        print(f"\nFAILED: {len(errs)} violation(s)")
         return 1
     print(f"OK: {len(good_bundles)} bundles, {sum(len(b['chars']) for b in good_bundles)} chars, "
           f"{len(good_batches)} batches")

@@ -6,8 +6,9 @@ usage:
   python3 tools/validate_content.py --all [--complete]
 
 --all       validate every data/content/*.json (plus any listed files): global duplicate checks, bundles.json
-            sanity and a coverage report (how many of the 1,800 chars / bundles are still missing).
---complete  with --all: missing chars/bundles become errors (final gate).
+            sanity and a coverage report (how many of the 3,000 chars / bundles are still missing, split core/ext).
+--complete  with --all: missing chars/bundles become errors, and chars_base.json must hold all 3,000 chars
+            (1,800 core mid/high + 1,200 ext) (final gate).
 --bundles   bundles.json to check ids/char order against (default data/bundles.json). --batches / --base /
             --content-dir override the other inputs; --allow-latin adds abbreviations to the Latin allowlist.
 Messages read `LEVEL file bundle/char path: text`. Exit 1 on any ERROR, 2 on unusable inputs. WARN lines are advisory.
@@ -21,10 +22,16 @@ from collections import defaultdict, namedtuple
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from bad_forms import BAD_FORMS  # noqa: E402
+from bad_forms import BAD_FORMS, BAD_FORMS_EXT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+
+BANNED_FORMS = BAD_FORMS | BAD_FORMS_EXT
+LEVELS = {"mid", "high", "ext"}             # chars_base level: 중학교용 / 고등학교용 (core 1,800) / 확장 (ext 1,200)
+CORE_LEVELS = {"mid", "high"}
+TIERS = ("core", "ext")
+BOOK_CHARS, CORE_CHARS, EXT_CHARS = 3000, 1800, 1200
 
 DESKS = {"pol": "정치·행정", "eco": "경제·산업·금융", "soc": "사회·법·사건사고", "int": "국제·외교·안보",
          "cul": "문화·교육·종교·예술", "sci": "과학·기술·자연·환경", "med": "건강·인체·의료",
@@ -91,12 +98,36 @@ def classify(ch):
     return "unexpected symbol"
 
 
-def forms_problem(s):
-    bad = sorted(BAD_FORMS & set(s))
+def forms_problem(s, book=frozenset()):
+    """Banned simplified/shinjitai forms in s; a char that belongs to the book (`book` = chars_base keys) is never banned."""
+    bad = sorted(c for c in set(s) if c in BANNED_FORMS and c not in book)
     return f"simplified-Chinese/Japanese character forms {''.join(bad)!r} (use the traditional Korean form)" if bad else None
 
 
-def text_problems(s, allow_latin):
+def hun_ref_heads(refs):
+    """한국어문회 훈 candidates reduced to their hangul head: '의장(儀仗)' -> '의장', '고함지를[咆哮]' -> '고함지를'."""
+    heads = []
+    for r in refs if isinstance(refs, list) else []:
+        m = re.match(r"[가-힣 ]+", r) if isinstance(r, str) else None
+        if m and m.group().replace(" ", ""):
+            heads.append(m.group().replace(" ", ""))
+    return heads
+
+
+def hun_matches(hun, heads):
+    """Loose consistency of a writer's 훈 with the hun_ref heads: equal, one a prefix of the other, or 2+ leading syllables shared."""
+    for h in heads:
+        common = 0
+        for a, b in zip(h, hun):
+            if a != b:
+                break
+            common += 1
+        if h == hun or h.startswith(hun) or hun.startswith(h) or common >= 2:
+            return True
+    return False
+
+
+def text_problems(s, allow_latin, book=frozenset()):
     """(errors, warnings) for a free-text field."""
     errs, warns, seen = [], [], set()
     for m in re.finditer(r"[A-Za-z0-9]+", s):
@@ -106,7 +137,7 @@ def text_problems(s, allow_latin):
             errs.append(f"latin text {tok!r} not allowed (allowlist: {'|'.join(sorted(allow_latin))})")
     if not_nfc(s):
         errs.append("not NFC-normalised (compatibility ideograph or decomposed hangul)")
-    fp = forms_problem(s)
+    fp = forms_problem(s, book)
     if fp:
         errs.append(fp)
     bad, jamo = {}, set()
@@ -125,8 +156,9 @@ def text_problems(s, allow_latin):
 
 class Context:
     def __init__(self, base, bundles, batches=None, allow_latin=LATIN_ALLOW):
-        self.base = base              # char -> chars_base record
-        self.bundles = bundles        # bundle id -> bundles.json record
+        self.base = base              # char -> chars_base record (level mid|high|ext; ext also grade, hun_ref)
+        self.book = frozenset(base)   # the book's own chars are never "simplified forms", whatever BAD_FORMS says
+        self.bundles = bundles        # bundle id -> bundles.json record (tier core|ext, absent = core)
         self.batches = batches or {}  # batch id -> {id, desk, bundles}
         self.allow_latin = set(allow_latin)
 
@@ -164,7 +196,7 @@ class Validator:
             self.err(f"{prefix}{k}", "unknown field (typo? the schema is fixed)")
 
     def text(self, path, s):
-        errs, warns = text_problems(s, self.ctx.allow_latin)
+        errs, warns = text_problems(s, self.ctx.allow_latin, self.ctx.book)
         for e in errs:
             self.err(path, e)
         for w in warns:
@@ -194,7 +226,7 @@ class Validator:
         else:
             if not_nfc(v):
                 self.err(path, "not NFC-normalised (compatibility ideograph?); use the unified form")
-            fp = forms_problem(v)
+            fp = forms_problem(v, self.ctx.book)
             if fp:
                 self.err(path, fp)
         return v
@@ -305,7 +337,9 @@ class Validator:
             else:
                 info = self.ctx.base.get(ch)
                 if info is None:
-                    self.err("char", "not in chars_base.json (outside the 1,800)")
+                    self.err("char", f"not in chars_base.json (outside the {BOOK_CHARS:,})")
+                elif info.get("level") not in LEVELS:
+                    self.err("char", f"chars_base level {info.get('level')!r} not in {'|'.join(sorted(LEVELS))}")
                 if not_nfc(ch):
                     self.err("char", "compatibility ideograph code point; use the unified form")
                 if ch in self.seen_chars:
@@ -319,6 +353,11 @@ class Validator:
                 self.err("hun_eum", f"must be '<훈> <음>' (hangul, exactly one space, one-syllable 음): {he!r}")
             elif info and he[-1] != info["eum"][0]:
                 self.err("hun_eum", f"음 {he[-1]!r} != chars_base eum {info['eum'][0]!r}")
+            elif info and info.get("level") == "ext":
+                heads = hun_ref_heads(info.get("hun_ref"))
+                if heads and not hun_matches(he.split(" ")[0], heads):
+                    self.warn("hun_eum", f"훈 {he.split(' ')[0]!r} matches none of hun_ref {info['hun_ref']} "
+                              f"(한국어문회 {info.get('grade', '?')}); fine for a close synonym, else use one of them")
         form = c.get("formation")
         if "formation" in c and (not isinstance(form, str) or form not in FORMATIONS):
             self.err("formation", f"{form!r} not in {'|'.join(sorted(FORMATIONS))}")
@@ -462,22 +501,33 @@ class Validator:
 
 
 def check_bundles_file(ctx, path):
-    """Sanity of bundles.json itself (--all): every char of the 1,800 in exactly one bundle, valid desks."""
+    """Sanity of bundles.json itself (--all): every char of the book in exactly one bundle, valid desks, tier/level match."""
     issues, owner = [], {}
     name = Path(path).name
     for bid, b in ctx.bundles.items():
         if not isinstance(b.get("desk"), str) or b["desk"] not in DESKS:
             issues.append(Issue("ERROR", name, bid, "", "desk", f"unknown desk {b.get('desk')!r}"))
+        tier = b.get("tier", "core")
+        if tier not in TIERS:
+            issues.append(Issue("ERROR", name, bid, "", "tier", f"{tier!r} not in {'|'.join(TIERS)}"))
         for ch in b.get("chars", ""):
             if ch not in ctx.base:
                 issues.append(Issue("ERROR", name, bid, ch, "chars", "not in chars_base.json"))
+            else:
+                level = ctx.base[ch].get("level")
+                if level not in LEVELS:
+                    issues.append(Issue("ERROR", name, bid, ch, "chars",
+                                        f"chars_base level {level!r} not in {'|'.join(sorted(LEVELS))}"))
+                elif tier in TIERS and (level in CORE_LEVELS) != (tier == "core"):
+                    issues.append(Issue("ERROR", name, bid, ch, "tier",
+                                        f"level {level!r} char in a {tier} bundle (core: mid/high, ext: ext)"))
             if ch in owner:
                 issues.append(Issue("ERROR", name, bid, ch, "chars", f"also in bundle {owner[ch]}"))
             owner[ch] = bid
     missing = [c for c in ctx.base if c not in owner]
     if missing:
         issues.append(Issue("ERROR", name, "", "", "chars",
-                            f"{len(missing)} of the 1,800 chars are in no bundle: {''.join(missing[:60])}"))
+                            f"{len(missing)} of the {len(ctx.base):,} chars are in no bundle: {''.join(missing[:60])}"))
     return issues
 
 
@@ -488,7 +538,19 @@ def coverage(ctx, v):
     todo = [b for b in ctx.bundles if b not in v.seen_bundles]
     lines = [f"coverage: {total - len(miss)}/{total} chars written ({(total - len(miss)) * 100 / total:.1f}%), "
              f"{len(ctx.bundles) - len(todo)}/{len(ctx.bundles)} bundles; {len(miss)} chars still missing"]
-    per = defaultdict(lambda: [0, 0, 0, 0])  # chars done, chars total, bundles done, bundles total
+    tiers = {t: [0, 0, 0, 0] for t in TIERS}  # chars done, chars total, bundles done, bundles total
+    for ch, rec in ctx.base.items():
+        row = tiers["core" if rec.get("level") in CORE_LEVELS else "ext"]
+        row[1] += 1
+        row[0] += ch in covered
+    for bid, b in ctx.bundles.items():
+        t = b.get("tier", "core")
+        row = tiers.get(t) if isinstance(t, str) else None
+        if row:
+            row[3] += 1
+            row[2] += bid in v.seen_bundles
+    lines.append("  " + "; ".join(f"{t} chars {r[0]}/{r[1]} bundles {r[2]}/{r[3]}" for t, r in tiers.items()))
+    per = defaultdict(lambda: [0, 0, 0, 0])
     for bid, b in ctx.bundles.items():
         row = per[str(b.get("desk", "?"))]
         row[1] += len(b.get("chars", ""))
@@ -571,8 +633,14 @@ def main(argv=None):
     if run_all:
         issues += check_bundles_file(ctx, args.bundles)
         lines, miss, todo = coverage(ctx, v)
-        if args.complete and (miss or todo):
-            issues.append(Issue("ERROR", "", "", "", "coverage", f"{len(miss)} chars / {len(todo)} bundles still missing"))
+        if args.complete:
+            if len(ctx.base) != BOOK_CHARS:
+                issues.append(Issue("ERROR", "", "", "", "coverage",
+                                    f"chars_base.json has {len(ctx.base)} chars; the complete book has {BOOK_CHARS:,} "
+                                    f"({CORE_CHARS:,} core + {EXT_CHARS:,} ext)"))
+            if miss or todo:
+                issues.append(Issue("ERROR", "", "", "", "coverage",
+                                    f"{len(miss)} chars / {len(todo)} bundles still missing (of {BOOK_CHARS:,} chars)"))
     errs = [i for i in issues if i.level == "ERROR"]
     warns = [i for i in issues if i.level == "WARN"]
     for i in issues:

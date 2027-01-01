@@ -1,0 +1,13293 @@
+{
+"串": {
+"grade": "2급",
+"eum": [
+"관",
+"곶"
+],
+"hun_ref": [
+"꿸",
+"땅이름"
+],
+"score": 5.51,
+"joyo": true
+},
+"乏": {
+"grade": "1급",
+"eum": [
+"핍"
+],
+"hun_ref": [
+"모자랄"
+],
+"score": 5.5,
+"joyo": true
+},
+"乖": {
+"grade": "1급",
+"eum": [
+"괴"
+],
+"hun_ref": [
+"어그러질"
+],
+"score": 2.33,
+"joyo": false
+},
+"些": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"적을"
+],
+"score": 2.89,
+"joyo": false
+},
+"亮": {
+"grade": "2급",
+"eum": [
+"량"
+],
+"hun_ref": [
+"밝을"
+],
+"score": 2.69,
+"joyo": false
+},
+"什": {
+"grade": "1급",
+"eum": [
+"십",
+"집"
+],
+"hun_ref": [
+"열사람",
+"세간"
+],
+"score": 2.9,
+"joyo": false
+},
+"仇": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"원수"
+],
+"score": 2.46,
+"joyo": false
+},
+"仔": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"자세할"
+],
+"score": 2.53,
+"joyo": false
+},
+"仗": {
+"grade": "1급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"의장(儀仗)"
+],
+"score": 2.53,
+"joyo": false
+},
+"伊": {
+"grade": "2급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"저[彼]"
+],
+"score": 0.29,
+"joyo": false
+},
+"伍": {
+"grade": "1급",
+"eum": [
+"오"
+],
+"hun_ref": [
+"다섯사람"
+],
+"score": 2.58,
+"joyo": false
+},
+"伎": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"재간"
+],
+"score": 3.0,
+"joyo": true
+},
+"佑": {
+"grade": "2급",
+"eum": [
+"우"
+],
+"hun_ref": [
+"도울"
+],
+"score": 0.27,
+"joyo": false
+},
+"佩": {
+"grade": "1급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"찰[帶]"
+],
+"score": 2.37,
+"joyo": false
+},
+"侈": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"사치할"
+],
+"score": 2.0,
+"joyo": false
+},
+"侶": {
+"grade": "1급",
+"eum": [
+"려"
+],
+"hun_ref": [
+"짝"
+],
+"score": 3.0,
+"joyo": true
+},
+"俄": {
+"grade": "1급",
+"eum": [
+"아"
+],
+"hun_ref": [
+"아까"
+],
+"score": 0.28,
+"joyo": false
+},
+"俠": {
+"grade": "1급",
+"eum": [
+"협"
+],
+"hun_ref": [
+"의기로울"
+],
+"score": 2.0,
+"joyo": false
+},
+"俯": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"구부릴"
+],
+"score": 2.34,
+"joyo": false
+},
+"俳": {
+"grade": "2급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"배우"
+],
+"score": 3.0,
+"joyo": true
+},
+"俸": {
+"grade": "2급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"녹(祿)"
+],
+"score": 3.0,
+"joyo": true
+},
+"倆": {
+"grade": "1급",
+"eum": [
+"량"
+],
+"hun_ref": [
+"재주"
+],
+"score": 2.57,
+"joyo": false
+},
+"倡": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"광대"
+],
+"score": 2.44,
+"joyo": false
+},
+"倦": {
+"grade": "1급",
+"eum": [
+"권"
+],
+"hun_ref": [
+"게으를"
+],
+"score": 2.37,
+"joyo": false
+},
+"倭": {
+"grade": "2급",
+"eum": [
+"왜"
+],
+"hun_ref": [
+"왜나라"
+],
+"score": 0.3,
+"joyo": false
+},
+"倻": {
+"grade": "2급",
+"eum": [
+"야"
+],
+"hun_ref": [
+"가야"
+],
+"score": 0.3,
+"joyo": false
+},
+"偕": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"함께"
+],
+"score": 0.3,
+"joyo": false
+},
+"做": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"지을"
+],
+"score": 2.83,
+"joyo": false
+},
+"偵": {
+"grade": "2급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"염탐할"
+],
+"score": 3.43,
+"joyo": true
+},
+"傅": {
+"grade": "2급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"스승"
+],
+"score": 2.58,
+"joyo": false
+},
+"傘": {
+"grade": "2급",
+"eum": [
+"산"
+],
+"hun_ref": [
+"우산"
+],
+"score": 5.44,
+"joyo": true
+},
+"傭": {
+"grade": "2급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"품팔"
+],
+"score": 2.0,
+"joyo": false
+},
+"僑": {
+"grade": "2급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"더부살이"
+],
+"score": 2.0,
+"joyo": false
+},
+"僕": {
+"grade": "1급",
+"eum": [
+"복"
+],
+"hun_ref": [
+"종"
+],
+"score": 5.0,
+"joyo": true
+},
+"僥": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"요행"
+],
+"score": 2.0,
+"joyo": false
+},
+"僭": {
+"grade": "1급",
+"eum": [
+"참"
+],
+"hun_ref": [
+"주제넘을"
+],
+"score": 0.3,
+"joyo": false
+},
+"僻": {
+"grade": "2급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"궁벽할"
+],
+"score": 2.0,
+"joyo": false
+},
+"儡": {
+"grade": "1급",
+"eum": [
+"뢰"
+],
+"hun_ref": [
+"꼭두각시"
+],
+"score": 2.0,
+"joyo": false
+},
+"允": {
+"grade": "2급",
+"eum": [
+"윤"
+],
+"hun_ref": [
+"맏[伯]"
+],
+"score": 2.5,
+"joyo": false
+},
+"兇": {
+"grade": "1급",
+"eum": [
+"흉"
+],
+"hun_ref": [
+"흉악할"
+],
+"score": 2.0,
+"joyo": false
+},
+"兌": {
+"grade": "2급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"바꿀",
+"기쁠"
+],
+"score": 2.0,
+"joyo": false
+},
+"兔": {
+"grade": "3급Ⅱ",
+"eum": [
+"토"
+],
+"hun_ref": [
+"토끼"
+],
+"score": 2.5,
+"joyo": false
+},
+"兜": {
+"grade": "1급",
+"eum": [
+"두",
+"도"
+],
+"hun_ref": [
+"투구",
+"도솔천(兜率天)"
+],
+"score": 2.41,
+"joyo": false
+},
+"兢": {
+"grade": "2급",
+"eum": [
+"긍"
+],
+"hun_ref": [
+"떨릴"
+],
+"score": 2.0,
+"joyo": false
+},
+"冀": {
+"grade": "2급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"바랄"
+],
+"score": 2.0,
+"joyo": false
+},
+"冤": {
+"grade": "1급",
+"eum": [
+"원"
+],
+"hun_ref": [
+"원통할"
+],
+"score": 2.42,
+"joyo": false
+},
+"冶": {
+"grade": "1급",
+"eum": [
+"야"
+],
+"hun_ref": [
+"풀무"
+],
+"score": 5.45,
+"joyo": true
+},
+"凄": {
+"grade": "1급",
+"eum": [
+"처"
+],
+"hun_ref": [
+"쓸쓸할"
+],
+"score": 3.31,
+"joyo": true
+},
+"准": {
+"grade": "2급",
+"eum": [
+"준"
+],
+"hun_ref": [
+"비준"
+],
+"score": 5.74,
+"joyo": true
+},
+"凋": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"시들"
+],
+"score": 2.0,
+"joyo": false
+},
+"凌": {
+"grade": "1급",
+"eum": [
+"릉"
+],
+"hun_ref": [
+"업신여길"
+],
+"score": 2.0,
+"joyo": false
+},
+"凜": {
+"grade": "1급",
+"eum": [
+"름"
+],
+"hun_ref": [
+"찰"
+],
+"score": 2.0,
+"joyo": false
+},
+"几": {
+"grade": "1급",
+"eum": [
+"궤"
+],
+"hun_ref": [
+"안석"
+],
+"score": 2.86,
+"joyo": false
+},
+"凰": {
+"grade": "1급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"봉황"
+],
+"score": 2.31,
+"joyo": false
+},
+"凱": {
+"grade": "1급",
+"eum": [
+"개"
+],
+"hun_ref": [
+"개선할"
+],
+"score": 2.0,
+"joyo": false
+},
+"凸": {
+"grade": "1급",
+"eum": [
+"철"
+],
+"hun_ref": [
+"볼록할"
+],
+"score": 5.38,
+"joyo": true
+},
+"凹": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"오목할"
+],
+"score": 5.38,
+"joyo": true
+},
+"函": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"함(函)"
+],
+"score": 2.0,
+"joyo": false
+},
+"刃": {
+"grade": "2급",
+"eum": [
+"인"
+],
+"hun_ref": [
+"칼날"
+],
+"score": 3.0,
+"joyo": true
+},
+"刪": {
+"grade": "1급",
+"eum": [
+"산"
+],
+"hun_ref": [
+"깎을"
+],
+"score": 2.0,
+"joyo": false
+},
+"刮": {
+"grade": "1급",
+"eum": [
+"괄"
+],
+"hun_ref": [
+"긁을"
+],
+"score": 2.51,
+"joyo": false
+},
+"刹": {
+"grade": "2급",
+"eum": [
+"찰"
+],
+"hun_ref": [
+"절"
+],
+"score": 3.38,
+"joyo": true
+},
+"剋": {
+"grade": "1급",
+"eum": [
+"극"
+],
+"hun_ref": [
+"이길"
+],
+"score": 0.3,
+"joyo": false
+},
+"剖": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"쪼갤"
+],
+"score": 5.35,
+"joyo": true
+},
+"剝": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"벗길"
+],
+"score": 5.58,
+"joyo": true
+},
+"剩": {
+"grade": "1급",
+"eum": [
+"잉"
+],
+"hun_ref": [
+"남을"
+],
+"score": 2.58,
+"joyo": false
+},
+"剪": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"가위"
+],
+"score": 2.4,
+"joyo": false
+},
+"剽": {
+"grade": "1급",
+"eum": [
+"표"
+],
+"hun_ref": [
+"겁박할"
+],
+"score": 0.3,
+"joyo": false
+},
+"劈": {
+"grade": "1급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"쪼갤"
+],
+"score": 2.31,
+"joyo": false
+},
+"劑": {
+"grade": "2급",
+"eum": [
+"제"
+],
+"hun_ref": [
+"약제"
+],
+"score": 2.48,
+"joyo": false
+},
+"劫": {
+"grade": "1급",
+"eum": [
+"겁"
+],
+"hun_ref": [
+"위협할"
+],
+"score": 2.0,
+"joyo": false
+},
+"劾": {
+"grade": "1급",
+"eum": [
+"핵"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 3.0,
+"joyo": true
+},
+"勁": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"굳셀"
+],
+"score": 2.62,
+"joyo": false
+},
+"勃": {
+"grade": "1급",
+"eum": [
+"발"
+],
+"hun_ref": [
+"노할"
+],
+"score": 5.44,
+"joyo": true
+},
+"勅": {
+"grade": "1급",
+"eum": [
+"칙"
+],
+"hun_ref": [
+"칙서"
+],
+"score": 3.0,
+"joyo": true
+},
+"勒": {
+"grade": "1급",
+"eum": [
+"륵"
+],
+"hun_ref": [
+"굴레"
+],
+"score": 2.29,
+"joyo": false
+},
+"勘": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"헤아릴"
+],
+"score": 3.29,
+"joyo": true
+},
+"勳": {
+"grade": "2급",
+"eum": [
+"훈"
+],
+"hun_ref": [
+"공(功)"
+],
+"score": 0.3,
+"joyo": false
+},
+"匈": {
+"grade": "2급",
+"eum": [
+"흉"
+],
+"hun_ref": [
+"오랑캐"
+],
+"score": 0.3,
+"joyo": false
+},
+"匙": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"숟가락"
+],
+"score": 2.29,
+"joyo": false
+},
+"匠": {
+"grade": "1급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"장인"
+],
+"score": 5.48,
+"joyo": true
+},
+"匡": {
+"grade": "1급",
+"eum": [
+"광"
+],
+"hun_ref": [
+"바룰"
+],
+"score": 0.3,
+"joyo": false
+},
+"匪": {
+"grade": "2급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"비적"
+],
+"score": 2.52,
+"joyo": false
+},
+"匿": {
+"grade": "1급",
+"eum": [
+"닉"
+],
+"hun_ref": [
+"숨길"
+],
+"score": 5.0,
+"joyo": true
+},
+"升": {
+"grade": "2급",
+"eum": [
+"승"
+],
+"hun_ref": [
+"되"
+],
+"score": 5.57,
+"joyo": true
+},
+"卦": {
+"grade": "1급",
+"eum": [
+"괘"
+],
+"hun_ref": [
+"점괘"
+],
+"score": 0.3,
+"joyo": false
+},
+"厭": {
+"grade": "2급",
+"eum": [
+"염"
+],
+"hun_ref": [
+"싫어할"
+],
+"score": 2.46,
+"joyo": false
+},
+"叉": {
+"grade": "1급",
+"eum": [
+"차"
+],
+"hun_ref": [
+"갈래"
+],
+"score": 0.3,
+"joyo": false
+},
+"叢": {
+"grade": "1급",
+"eum": [
+"총"
+],
+"hun_ref": [
+"떨기",
+"모일"
+],
+"score": 2.46,
+"joyo": false
+},
+"叩": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"두드릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"台": {
+"grade": "2급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"별"
+],
+"score": 5.68,
+"joyo": true
+},
+"叱": {
+"grade": "1급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 3.0,
+"joyo": true
+},
+"后": {
+"grade": "2급",
+"eum": [
+"후"
+],
+"hun_ref": [
+"임금",
+"왕후"
+],
+"score": 5.91,
+"joyo": true
+},
+"吝": {
+"grade": "1급",
+"eum": [
+"린"
+],
+"hun_ref": [
+"아낄"
+],
+"score": 2.0,
+"joyo": false
+},
+"吩": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"분부할"
+],
+"score": 2.42,
+"joyo": false
+},
+"吼": {
+"grade": "1급",
+"eum": [
+"후"
+],
+"hun_ref": [
+"울부짖을"
+],
+"score": 2.45,
+"joyo": false
+},
+"呂": {
+"grade": "2급",
+"eum": [
+"려"
+],
+"hun_ref": [
+"성(姓)",
+"법칙"
+],
+"score": 3.0,
+"joyo": true
+},
+"呆": {
+"grade": "1급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"어리석을"
+],
+"score": 2.53,
+"joyo": false
+},
+"呈": {
+"grade": "2급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"드릴"
+],
+"score": 5.4,
+"joyo": true
+},
+"呑": {
+"grade": "1급",
+"eum": [
+"탄"
+],
+"hun_ref": [
+"삼킬"
+],
+"score": 0.3,
+"joyo": false
+},
+"呪": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"빌"
+],
+"score": 3.0,
+"joyo": true
+},
+"呵": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 2.66,
+"joyo": false
+},
+"呻": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"읊조릴"
+],
+"score": 2.29,
+"joyo": false
+},
+"咀": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"씹을"
+],
+"score": 2.3,
+"joyo": false
+},
+"咆": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"고함지를[咆哮]"
+],
+"score": 0.33,
+"joyo": false
+},
+"咐": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"분부할",
+"불[吹]"
+],
+"score": 2.47,
+"joyo": false
+},
+"咬": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"물[齧]",
+"새소리"
+],
+"score": 2.56,
+"joyo": false
+},
+"咳": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"기침"
+],
+"score": 2.48,
+"joyo": false
+},
+"咽": {
+"grade": "1급",
+"eum": [
+"인",
+"열",
+"연"
+],
+"hun_ref": [
+"목구멍",
+"목멜",
+"삼킬"
+],
+"score": 5.45,
+"joyo": true
+},
+"哄": {
+"grade": "1급",
+"eum": [
+"홍"
+],
+"hun_ref": [
+"떠들썩할"
+],
+"score": 2.4,
+"joyo": false
+},
+"哨": {
+"grade": "2급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"망볼"
+],
+"score": 2.43,
+"joyo": false
+},
+"哮": {
+"grade": "1급",
+"eum": [
+"효"
+],
+"hun_ref": [
+"성낼"
+],
+"score": 0.33,
+"joyo": false
+},
+"哺": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"먹일"
+],
+"score": 5.29,
+"joyo": true
+},
+"唄": {
+"grade": "1급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"염불소리"
+],
+"score": 3.34,
+"joyo": true
+},
+"唆": {
+"grade": "2급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"부추길"
+],
+"score": 3.0,
+"joyo": true
+},
+"唾": {
+"grade": "1급",
+"eum": [
+"타"
+],
+"hun_ref": [
+"침[涎]"
+],
+"score": 3.29,
+"joyo": true
+},
+"啞": {
+"grade": "1급",
+"eum": [
+"아"
+],
+"hun_ref": [
+"벙어리"
+],
+"score": 2.29,
+"joyo": false
+},
+"啼": {
+"grade": "1급",
+"eum": [
+"제"
+],
+"hun_ref": [
+"울"
+],
+"score": 2.28,
+"joyo": false
+},
+"喉": {
+"grade": "2급",
+"eum": [
+"후"
+],
+"hun_ref": [
+"목구멍"
+],
+"score": 5.43,
+"joyo": true
+},
+"喊": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"소리칠"
+],
+"score": 2.67,
+"joyo": false
+},
+"喘": {
+"grade": "1급",
+"eum": [
+"천"
+],
+"hun_ref": [
+"숨찰"
+],
+"score": 2.47,
+"joyo": false
+},
+"喚": {
+"grade": "1급",
+"eum": [
+"환"
+],
+"hun_ref": [
+"부를"
+],
+"score": 5.49,
+"joyo": true
+},
+"喝": {
+"grade": "1급",
+"eum": [
+"갈"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 5.65,
+"joyo": true
+},
+"喧": {
+"grade": "1급",
+"eum": [
+"훤"
+],
+"hun_ref": [
+"지껄일"
+],
+"score": 2.0,
+"joyo": false
+},
+"喩": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"깨우칠"
+],
+"score": 3.0,
+"joyo": true
+},
+"喫": {
+"grade": "1급",
+"eum": [
+"끽"
+],
+"hun_ref": [
+"먹을"
+],
+"score": 3.0,
+"joyo": true
+},
+"喬": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"높을"
+],
+"score": 2.0,
+"joyo": false
+},
+"嗅": {
+"grade": "1급",
+"eum": [
+"후"
+],
+"hun_ref": [
+"맡을"
+],
+"score": 5.29,
+"joyo": true
+},
+"嗇": {
+"grade": "1급",
+"eum": [
+"색"
+],
+"hun_ref": [
+"아낄"
+],
+"score": 2.0,
+"joyo": false
+},
+"嗜": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"즐길"
+],
+"score": 2.0,
+"joyo": false
+},
+"嗣": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"이을"
+],
+"score": 3.0,
+"joyo": true
+},
+"嗤": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"비웃을"
+],
+"score": 0.3,
+"joyo": false
+},
+"嗾": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"부추길"
+],
+"score": 0.3,
+"joyo": false
+},
+"嘉": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"아름다울"
+],
+"score": 0.3,
+"joyo": false
+},
+"嘔": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"게울"
+],
+"score": 2.0,
+"joyo": false
+},
+"嘲": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"비웃을"
+],
+"score": 3.37,
+"joyo": true
+},
+"噓": {
+"grade": "1급",
+"eum": [
+"허"
+],
+"hun_ref": [
+"불[吹]"
+],
+"score": 0.26,
+"joyo": false
+},
+"噴": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"뿜을"
+],
+"score": 5.51,
+"joyo": true
+},
+"嚮": {
+"grade": "1급",
+"eum": [
+"향"
+],
+"hun_ref": [
+"길잡을"
+],
+"score": 2.0,
+"joyo": false
+},
+"嚼": {
+"grade": "1급",
+"eum": [
+"작"
+],
+"hun_ref": [
+"씹을"
+],
+"score": 2.3,
+"joyo": false
+},
+"囊": {
+"grade": "1급",
+"eum": [
+"낭"
+],
+"hun_ref": [
+"주머니"
+],
+"score": 2.0,
+"joyo": false
+},
+"囑": {
+"grade": "1급",
+"eum": [
+"촉"
+],
+"hun_ref": [
+"부탁할"
+],
+"score": 2.39,
+"joyo": false
+},
+"圃": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"채마밭"
+],
+"score": 2.0,
+"joyo": false
+},
+"圈": {
+"grade": "2급",
+"eum": [
+"권"
+],
+"hun_ref": [
+"우리[牢]"
+],
+"score": 2.57,
+"joyo": false
+},
+"址": {
+"grade": "2급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"터"
+],
+"score": 0.35,
+"joyo": false
+},
+"坊": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"동네"
+],
+"score": 5.27,
+"joyo": true
+},
+"坑": {
+"grade": "2급",
+"eum": [
+"갱"
+],
+"hun_ref": [
+"구덩이"
+],
+"score": 5.49,
+"joyo": true
+},
+"坡": {
+"grade": "2급",
+"eum": [
+"파"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 2.5,
+"joyo": false
+},
+"坦": {
+"grade": "1급",
+"eum": [
+"탄"
+],
+"hun_ref": [
+"평탄할"
+],
+"score": 2.47,
+"joyo": false
+},
+"坪": {
+"grade": "2급",
+"eum": [
+"평"
+],
+"hun_ref": [
+"들[野]"
+],
+"score": 3.0,
+"joyo": true
+},
+"垈": {
+"grade": "2급",
+"eum": [
+"대"
+],
+"hun_ref": [
+"집터"
+],
+"score": 0.3,
+"joyo": false
+},
+"型": {
+"grade": "2급",
+"eum": [
+"형"
+],
+"hun_ref": [
+"모형"
+],
+"score": 5.63,
+"joyo": true
+},
+"埃": {
+"grade": "2급",
+"eum": [
+"애"
+],
+"hun_ref": [
+"티끌"
+],
+"score": 2.38,
+"joyo": false
+},
+"埠": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"부두"
+],
+"score": 2.28,
+"joyo": false
+},
+"堆": {
+"grade": "1급",
+"eum": [
+"퇴"
+],
+"hun_ref": [
+"쌓을"
+],
+"score": 5.59,
+"joyo": true
+},
+"堡": {
+"grade": "1급",
+"eum": [
+"보"
+],
+"hun_ref": [
+"작은성"
+],
+"score": 2.35,
+"joyo": false
+},
+"堪": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"견딜"
+],
+"score": 5.37,
+"joyo": true
+},
+"堰": {
+"grade": "1급",
+"eum": [
+"언"
+],
+"hun_ref": [
+"둑"
+],
+"score": 2.28,
+"joyo": false
+},
+"堵": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"담"
+],
+"score": 0.47,
+"joyo": false
+},
+"塑": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"흙빚을"
+],
+"score": 5.51,
+"joyo": true
+},
+"塘": {
+"grade": "2급",
+"eum": [
+"당"
+],
+"hun_ref": [
+"못[池]"
+],
+"score": 2.48,
+"joyo": false
+},
+"塚": {
+"grade": "1급",
+"eum": [
+"총"
+],
+"hun_ref": [
+"무덤"
+],
+"score": 3.0,
+"joyo": true
+},
+"塡": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"메울"
+],
+"score": 3.0,
+"joyo": true
+},
+"塵": {
+"grade": "2급",
+"eum": [
+"진"
+],
+"hun_ref": [
+"티끌"
+],
+"score": 2.48,
+"joyo": false
+},
+"塾": {
+"grade": "1급",
+"eum": [
+"숙"
+],
+"hun_ref": [
+"글방"
+],
+"score": 3.0,
+"joyo": true
+},
+"墜": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"떨어질"
+],
+"score": 3.29,
+"joyo": true
+},
+"墟": {
+"grade": "1급",
+"eum": [
+"허"
+],
+"hun_ref": [
+"터"
+],
+"score": 2.0,
+"joyo": false
+},
+"墺": {
+"grade": "2급",
+"eum": [
+"오"
+],
+"hun_ref": [
+"물가"
+],
+"score": 0.3,
+"joyo": false
+},
+"墾": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"개간할"
+],
+"score": 5.26,
+"joyo": true
+},
+"壕": {
+"grade": "2급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"해자"
+],
+"score": 0.37,
+"joyo": false
+},
+"壘": {
+"grade": "1급",
+"eum": [
+"루"
+],
+"hun_ref": [
+"보루"
+],
+"score": 2.37,
+"joyo": false
+},
+"壟": {
+"grade": "1급",
+"eum": [
+"롱"
+],
+"hun_ref": [
+"밭두둑"
+],
+"score": 0.37,
+"joyo": false
+},
+"夙": {
+"grade": "1급",
+"eum": [
+"숙"
+],
+"hun_ref": [
+"이를"
+],
+"score": 0.3,
+"joyo": false
+},
+"夭": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"일찍죽을"
+],
+"score": 0.3,
+"joyo": false
+},
+"奄": {
+"grade": "1급",
+"eum": [
+"엄"
+],
+"hun_ref": [
+"문득"
+],
+"score": 0.3,
+"joyo": false
+},
+"套": {
+"grade": "1급",
+"eum": [
+"투"
+],
+"hun_ref": [
+"씌울"
+],
+"score": 2.59,
+"joyo": false
+},
+"奠": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"정할",
+"제사"
+],
+"score": 0.36,
+"joyo": false
+},
+"奢": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"사치할"
+],
+"score": 2.0,
+"joyo": false
+},
+"奧": {
+"grade": "1급",
+"eum": [
+"오"
+],
+"hun_ref": [
+"깊을"
+],
+"score": 0.3,
+"joyo": false
+},
+"奸": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"간사할"
+],
+"score": 2.33,
+"joyo": false
+},
+"妊": {
+"grade": "2급",
+"eum": [
+"임"
+],
+"hun_ref": [
+"아이밸"
+],
+"score": 3.0,
+"joyo": true
+},
+"妓": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"기생"
+],
+"score": 0.3,
+"joyo": false
+},
+"妖": {
+"grade": "2급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"요사할"
+],
+"score": 3.0,
+"joyo": true
+},
+"妬": {
+"grade": "1급",
+"eum": [
+"투"
+],
+"hun_ref": [
+"샘낼"
+],
+"score": 3.0,
+"joyo": true
+},
+"姉": {
+"grade": "4급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"손윗누이"
+],
+"score": 3.0,
+"joyo": true
+},
+"姨": {
+"grade": "1급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"이모"
+],
+"score": 2.44,
+"joyo": false
+},
+"姬": {
+"grade": "2급",
+"eum": [
+"희"
+],
+"hun_ref": [
+"계집"
+],
+"score": 0.3,
+"joyo": false
+},
+"娠": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"아이밸"
+],
+"score": 3.0,
+"joyo": true
+},
+"娩": {
+"grade": "2급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"낳을"
+],
+"score": 0.3,
+"joyo": false
+},
+"娶": {
+"grade": "1급",
+"eum": [
+"취"
+],
+"hun_ref": [
+"장가들"
+],
+"score": 2.4,
+"joyo": false
+},
+"娼": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"창녀"
+],
+"score": 0.3,
+"joyo": false
+},
+"婆": {
+"grade": "1급",
+"eum": [
+"파"
+],
+"hun_ref": [
+"할미"
+],
+"score": 5.54,
+"joyo": true
+},
+"婉": {
+"grade": "1급",
+"eum": [
+"완"
+],
+"hun_ref": [
+"순할",
+"아름다울"
+],
+"score": 2.0,
+"joyo": false
+},
+"媚": {
+"grade": "1급",
+"eum": [
+"미"
+],
+"hun_ref": [
+"아첨할",
+"예쁠"
+],
+"score": 2.0,
+"joyo": false
+},
+"媛": {
+"grade": "2급",
+"eum": [
+"원"
+],
+"hun_ref": [
+"계집"
+],
+"score": 3.0,
+"joyo": true
+},
+"媤": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"시집"
+],
+"score": 0.3,
+"joyo": false
+},
+"嫁": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"시집갈"
+],
+"score": 5.44,
+"joyo": true
+},
+"嫂": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"형수"
+],
+"score": 2.63,
+"joyo": false
+},
+"嫉": {
+"grade": "1급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"미워할"
+],
+"score": 5.0,
+"joyo": true
+},
+"嫡": {
+"grade": "1급",
+"eum": [
+"적"
+],
+"hun_ref": [
+"정실"
+],
+"score": 3.0,
+"joyo": true
+},
+"嬉": {
+"grade": "2급",
+"eum": [
+"희"
+],
+"hun_ref": [
+"아름다울"
+],
+"score": 2.0,
+"joyo": false
+},
+"嬌": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"아리따울"
+],
+"score": 2.28,
+"joyo": false
+},
+"嬰": {
+"grade": "1급",
+"eum": [
+"영"
+],
+"hun_ref": [
+"어린아이"
+],
+"score": 2.39,
+"joyo": false
+},
+"孃": {
+"grade": "2급",
+"eum": [
+"양"
+],
+"hun_ref": [
+"아가씨"
+],
+"score": 0.3,
+"joyo": false
+},
+"孕": {
+"grade": "1급",
+"eum": [
+"잉"
+],
+"hun_ref": [
+"아이밸"
+],
+"score": 0.3,
+"joyo": false
+},
+"孵": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"알깔"
+],
+"score": 0.34,
+"joyo": false
+},
+"宏": {
+"grade": "1급",
+"eum": [
+"굉"
+],
+"hun_ref": [
+"클"
+],
+"score": 0.38,
+"joyo": false
+},
+"宛": {
+"grade": "1급",
+"eum": [
+"완"
+],
+"hun_ref": [
+"완연할"
+],
+"score": 3.0,
+"joyo": true
+},
+"宥": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"너그러울"
+],
+"score": 0.3,
+"joyo": false
+},
+"宦": {
+"grade": "1급",
+"eum": [
+"환"
+],
+"hun_ref": [
+"벼슬"
+],
+"score": 0.3,
+"joyo": false
+},
+"宵": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"밤[夜]"
+],
+"score": 5.39,
+"joyo": true
+},
+"寇": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"도적"
+],
+"score": 0.33,
+"joyo": false
+},
+"寓": {
+"grade": "1급",
+"eum": [
+"우"
+],
+"hun_ref": [
+"부칠[寄]"
+],
+"score": 2.27,
+"joyo": false
+},
+"寞": {
+"grade": "1급",
+"eum": [
+"막"
+],
+"hun_ref": [
+"고요할"
+],
+"score": 2.39,
+"joyo": false
+},
+"寮": {
+"grade": "1급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"동관(同官)"
+],
+"score": 3.0,
+"joyo": true
+},
+"寵": {
+"grade": "1급",
+"eum": [
+"총"
+],
+"hun_ref": [
+"사랑할"
+],
+"score": 2.0,
+"joyo": false
+},
+"尉": {
+"grade": "2급",
+"eum": [
+"위"
+],
+"hun_ref": [
+"벼슬"
+],
+"score": 3.0,
+"joyo": true
+},
+"尼": {
+"grade": "2급",
+"eum": [
+"니"
+],
+"hun_ref": [
+"여승"
+],
+"score": 3.0,
+"joyo": true
+},
+"尿": {
+"grade": "2급",
+"eum": [
+"뇨"
+],
+"hun_ref": [
+"오줌"
+],
+"score": 3.31,
+"joyo": true
+},
+"屍": {
+"grade": "2급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"주검"
+],
+"score": 2.0,
+"joyo": false
+},
+"屑": {
+"grade": "1급",
+"eum": [
+"설"
+],
+"hun_ref": [
+"가루"
+],
+"score": 2.26,
+"joyo": false
+},
+"屠": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"죽일"
+],
+"score": 2.3,
+"joyo": false
+},
+"岐": {
+"grade": "2급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"갈림길"
+],
+"score": 3.0,
+"joyo": true
+},
+"岡": {
+"grade": "2급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"산등성이"
+],
+"score": 5.39,
+"joyo": true
+},
+"岬": {
+"grade": "2급",
+"eum": [
+"갑"
+],
+"hun_ref": [
+"곶(串)"
+],
+"score": 3.0,
+"joyo": true
+},
+"峙": {
+"grade": "2급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 0.3,
+"joyo": false
+},
+"峻": {
+"grade": "2급",
+"eum": [
+"준"
+],
+"hun_ref": [
+"높을",
+"준엄할"
+],
+"score": 0.28,
+"joyo": false
+},
+"峽": {
+"grade": "2급",
+"eum": [
+"협"
+],
+"hun_ref": [
+"골짜기"
+],
+"score": 0.5,
+"joyo": false
+},
+"崎": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"험할"
+],
+"score": 3.29,
+"joyo": true
+},
+"崖": {
+"grade": "1급",
+"eum": [
+"애"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 3.41,
+"joyo": true
+},
+"崗": {
+"grade": "2급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 0.46,
+"joyo": false
+},
+"嶇": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"험할"
+],
+"score": 0.29,
+"joyo": false
+},
+"嶼": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"섬"
+],
+"score": 2.37,
+"joyo": false
+},
+"巍": {
+"grade": "1급",
+"eum": [
+"외"
+],
+"hun_ref": [
+"높고클"
+],
+"score": 0.28,
+"joyo": false
+},
+"巢": {
+"grade": "2급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"새집"
+],
+"score": 2.37,
+"joyo": false
+},
+"巫": {
+"grade": "1급",
+"eum": [
+"무"
+],
+"hun_ref": [
+"무당"
+],
+"score": 0.3,
+"joyo": false
+},
+"巴": {
+"grade": "1급",
+"eum": [
+"파"
+],
+"hun_ref": [
+"꼬리"
+],
+"score": 2.59,
+"joyo": false
+},
+"巾": {
+"grade": "1급",
+"eum": [
+"건"
+],
+"hun_ref": [
+"수건"
+],
+"score": 5.48,
+"joyo": true
+},
+"帆": {
+"grade": "1급",
+"eum": [
+"범"
+],
+"hun_ref": [
+"돛"
+],
+"score": 5.34,
+"joyo": true
+},
+"帖": {
+"grade": "1급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"문서"
+],
+"score": 2.0,
+"joyo": false
+},
+"帽": {
+"grade": "2급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"모자"
+],
+"score": 5.57,
+"joyo": true
+},
+"幟": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"기(旗)"
+],
+"score": 0.43,
+"joyo": false
+},
+"幻": {
+"grade": "2급",
+"eum": [
+"환"
+],
+"hun_ref": [
+"헛보일"
+],
+"score": 5.45,
+"joyo": true
+},
+"庇": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"덮을"
+],
+"score": 2.0,
+"joyo": false
+},
+"庵": {
+"grade": "1급",
+"eum": [
+"암"
+],
+"hun_ref": [
+"암자"
+],
+"score": 0.3,
+"joyo": false
+},
+"廓": {
+"grade": "1급",
+"eum": [
+"곽",
+"확"
+],
+"hun_ref": [
+"둘레",
+"클"
+],
+"score": 0.34,
+"joyo": false
+},
+"廚": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"부엌"
+],
+"score": 2.42,
+"joyo": false
+},
+"廠": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"공장"
+],
+"score": 2.72,
+"joyo": false
+},
+"廻": {
+"grade": "2급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"돌[旋]"
+],
+"score": 0.3,
+"joyo": false
+},
+"弑": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"윗사람죽일"
+],
+"score": 0.3,
+"joyo": false
+},
+"弗": {
+"grade": "2급",
+"eum": [
+"불"
+],
+"hun_ref": [
+"아닐",
+"말[勿]"
+],
+"score": 0.3,
+"joyo": false
+},
+"弛": {
+"grade": "1급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"늦출"
+],
+"score": 0.3,
+"joyo": false
+},
+"弦": {
+"grade": "2급",
+"eum": [
+"현"
+],
+"hun_ref": [
+"시위"
+],
+"score": 3.31,
+"joyo": true
+},
+"弧": {
+"grade": "1급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"활"
+],
+"score": 5.0,
+"joyo": true
+},
+"弩": {
+"grade": "1급",
+"eum": [
+"노"
+],
+"hun_ref": [
+"쇠뇌"
+],
+"score": 0.3,
+"joyo": false
+},
+"彊": {
+"grade": "2급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"굳셀"
+],
+"score": 0.3,
+"joyo": false
+},
+"彌": {
+"grade": "2급",
+"eum": [
+"미"
+],
+"hun_ref": [
+"미륵",
+"오랠"
+],
+"score": 0.35,
+"joyo": false
+},
+"彎": {
+"grade": "1급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"굽을"
+],
+"score": 2.55,
+"joyo": false
+},
+"彗": {
+"grade": "1급",
+"eum": [
+"혜"
+],
+"hun_ref": [
+"살별"
+],
+"score": 0.3,
+"joyo": false
+},
+"彙": {
+"grade": "1급",
+"eum": [
+"휘"
+],
+"hun_ref": [
+"무리"
+],
+"score": 3.0,
+"joyo": true
+},
+"彫": {
+"grade": "2급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"새길"
+],
+"score": 3.0,
+"joyo": true
+},
+"彰": {
+"grade": "2급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"드러날"
+],
+"score": 3.0,
+"joyo": true
+},
+"彷": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"헤맬"
+],
+"score": 2.0,
+"joyo": false
+},
+"彿": {
+"grade": "1급",
+"eum": [
+"불"
+],
+"hun_ref": [
+"비슷할"
+],
+"score": 2.0,
+"joyo": false
+},
+"徊": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"머뭇거릴"
+],
+"score": 0.31,
+"joyo": false
+},
+"徘": {
+"grade": "1급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"어정거릴"
+],
+"score": 2.31,
+"joyo": false
+},
+"徙": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"옮길"
+],
+"score": 2.0,
+"joyo": false
+},
+"徽": {
+"grade": "2급",
+"eum": [
+"휘"
+],
+"hun_ref": [
+"아름다울"
+],
+"score": 2.0,
+"joyo": false
+},
+"忖": {
+"grade": "1급",
+"eum": [
+"촌"
+],
+"hun_ref": [
+"헤아릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"忿": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"성낼"
+],
+"score": 2.5,
+"joyo": false
+},
+"怖": {
+"grade": "2급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"두려워할"
+],
+"score": 5.38,
+"joyo": true
+},
+"怡": {
+"grade": "2급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"기쁠"
+],
+"score": 2.0,
+"joyo": false
+},
+"怯": {
+"grade": "1급",
+"eum": [
+"겁"
+],
+"hun_ref": [
+"겁낼"
+],
+"score": 2.32,
+"joyo": false
+},
+"恍": {
+"grade": "1급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"황홀할"
+],
+"score": 2.35,
+"joyo": false
+},
+"恢": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"넓을"
+],
+"score": 2.51,
+"joyo": false
+},
+"恤": {
+"grade": "1급",
+"eum": [
+"휼"
+],
+"hun_ref": [
+"불쌍할"
+],
+"score": 2.0,
+"joyo": false
+},
+"恪": {
+"grade": "1급",
+"eum": [
+"각"
+],
+"hun_ref": [
+"삼갈"
+],
+"score": 0.3,
+"joyo": false
+},
+"恰": {
+"grade": "1급",
+"eum": [
+"흡"
+],
+"hun_ref": [
+"흡사할"
+],
+"score": 2.52,
+"joyo": false
+},
+"悉": {
+"grade": "1급",
+"eum": [
+"실"
+],
+"hun_ref": [
+"다"
+],
+"score": 0.51,
+"joyo": false
+},
+"悌": {
+"grade": "1급",
+"eum": [
+"제"
+],
+"hun_ref": [
+"공손할"
+],
+"score": 0.3,
+"joyo": false
+},
+"悍": {
+"grade": "1급",
+"eum": [
+"한"
+],
+"hun_ref": [
+"사나울"
+],
+"score": 0.3,
+"joyo": false
+},
+"悖": {
+"grade": "1급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"거스를"
+],
+"score": 0.3,
+"joyo": false
+},
+"悴": {
+"grade": "1급",
+"eum": [
+"췌"
+],
+"hun_ref": [
+"파리할"
+],
+"score": 2.0,
+"joyo": false
+},
+"悶": {
+"grade": "1급",
+"eum": [
+"민"
+],
+"hun_ref": [
+"답답할"
+],
+"score": 2.47,
+"joyo": false
+},
+"悸": {
+"grade": "1급",
+"eum": [
+"계"
+],
+"hun_ref": [
+"두근거릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"悼": {
+"grade": "2급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"슬퍼할"
+],
+"score": 5.27,
+"joyo": true
+},
+"惚": {
+"grade": "1급",
+"eum": [
+"홀"
+],
+"hun_ref": [
+"황홀할"
+],
+"score": 0.28,
+"joyo": false
+},
+"惰": {
+"grade": "1급",
+"eum": [
+"타"
+],
+"hun_ref": [
+"게으를"
+],
+"score": 5.0,
+"joyo": true
+},
+"惶": {
+"grade": "1급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"두려울"
+],
+"score": 2.29,
+"joyo": false
+},
+"惹": {
+"grade": "2급",
+"eum": [
+"야"
+],
+"hun_ref": [
+"이끌"
+],
+"score": 2.42,
+"joyo": false
+},
+"惻": {
+"grade": "1급",
+"eum": [
+"측"
+],
+"hun_ref": [
+"슬플"
+],
+"score": 0.3,
+"joyo": false
+},
+"愉": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"즐거울"
+],
+"score": 5.47,
+"joyo": true
+},
+"愕": {
+"grade": "1급",
+"eum": [
+"악"
+],
+"hun_ref": [
+"놀랄"
+],
+"score": 0.29,
+"joyo": false
+},
+"慄": {
+"grade": "1급",
+"eum": [
+"률"
+],
+"hun_ref": [
+"떨릴"
+],
+"score": 5.0,
+"joyo": true
+},
+"慌": {
+"grade": "1급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"어리둥절할"
+],
+"score": 5.56,
+"joyo": true
+},
+"慫": {
+"grade": "1급",
+"eum": [
+"종"
+],
+"hun_ref": [
+"권할"
+],
+"score": 2.0,
+"joyo": false
+},
+"慷": {
+"grade": "1급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"슬플"
+],
+"score": 2.29,
+"joyo": false
+},
+"憊": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"고단할"
+],
+"score": 0.3,
+"joyo": false
+},
+"憑": {
+"grade": "1급",
+"eum": [
+"빙"
+],
+"hun_ref": [
+"비길[依]"
+],
+"score": 2.53,
+"joyo": false
+},
+"憔": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"파리할"
+],
+"score": 2.0,
+"joyo": false
+},
+"憚": {
+"grade": "1급",
+"eum": [
+"탄"
+],
+"hun_ref": [
+"꺼릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"憧": {
+"grade": "1급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"동경할"
+],
+"score": 3.26,
+"joyo": true
+},
+"憩": {
+"grade": "2급",
+"eum": [
+"게"
+],
+"hun_ref": [
+"쉴"
+],
+"score": 3.0,
+"joyo": true
+},
+"憬": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"깨달을",
+"동경할"
+],
+"score": 3.26,
+"joyo": true
+},
+"憾": {
+"grade": "2급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"섭섭할"
+],
+"score": 5.34,
+"joyo": true
+},
+"懈": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"게으를"
+],
+"score": 2.0,
+"joyo": false
+},
+"懊": {
+"grade": "1급",
+"eum": [
+"오"
+],
+"hun_ref": [
+"한할"
+],
+"score": 2.0,
+"joyo": false
+},
+"懦": {
+"grade": "1급",
+"eum": [
+"나"
+],
+"hun_ref": [
+"나약할"
+],
+"score": 2.0,
+"joyo": false
+},
+"懶": {
+"grade": "1급",
+"eum": [
+"라"
+],
+"hun_ref": [
+"게으를"
+],
+"score": 2.38,
+"joyo": false
+},
+"懺": {
+"grade": "1급",
+"eum": [
+"참"
+],
+"hun_ref": [
+"뉘우칠"
+],
+"score": 0.3,
+"joyo": false
+},
+"戈": {
+"grade": "2급",
+"eum": [
+"과"
+],
+"hun_ref": [
+"창"
+],
+"score": 0.3,
+"joyo": false
+},
+"截": {
+"grade": "1급",
+"eum": [
+"절"
+],
+"hun_ref": [
+"끊을"
+],
+"score": 2.43,
+"joyo": false
+},
+"戮": {
+"grade": "1급",
+"eum": [
+"륙"
+],
+"hun_ref": [
+"죽일"
+],
+"score": 0.3,
+"joyo": false
+},
+"戲": {
+"grade": "3급Ⅱ",
+"eum": [
+"희"
+],
+"hun_ref": [
+"놀이"
+],
+"score": 0.58,
+"joyo": false
+},
+"戴": {
+"grade": "2급",
+"eum": [
+"대"
+],
+"hun_ref": [
+"일[首荷]"
+],
+"score": 5.53,
+"joyo": true
+},
+"扁": {
+"grade": "2급",
+"eum": [
+"편"
+],
+"hun_ref": [
+"작을"
+],
+"score": 2.45,
+"joyo": false
+},
+"扇": {
+"grade": "1급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"부채"
+],
+"score": 5.39,
+"joyo": true
+},
+"扈": {
+"grade": "2급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"따를"
+],
+"score": 0.3,
+"joyo": false
+},
+"扉": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"사립문"
+],
+"score": 3.0,
+"joyo": true
+},
+"扮": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"꾸밀"
+],
+"score": 2.42,
+"joyo": false
+},
+"扱": {
+"grade": "1급",
+"eum": [
+"급",
+"삽"
+],
+"hun_ref": [
+"거둘",
+"꽂을"
+],
+"score": 3.0,
+"joyo": true
+},
+"扼": {
+"grade": "1급",
+"eum": [
+"액"
+],
+"hun_ref": [
+"잡을"
+],
+"score": 0.3,
+"joyo": false
+},
+"抒": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"풀"
+],
+"score": 2.0,
+"joyo": false
+},
+"抛": {
+"grade": "2급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"던질"
+],
+"score": 0.43,
+"joyo": false
+},
+"披": {
+"grade": "1급",
+"eum": [
+"피"
+],
+"hun_ref": [
+"헤칠"
+],
+"score": 5.49,
+"joyo": true
+},
+"抹": {
+"grade": "1급",
+"eum": [
+"말"
+],
+"hun_ref": [
+"지울"
+],
+"score": 5.45,
+"joyo": true
+},
+"拇": {
+"grade": "1급",
+"eum": [
+"무"
+],
+"hun_ref": [
+"엄지손가락"
+],
+"score": 2.27,
+"joyo": false
+},
+"拉": {
+"grade": "2급",
+"eum": [
+"랍"
+],
+"hun_ref": [
+"끌"
+],
+"score": 5.71,
+"joyo": true
+},
+"拌": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"버릴"
+],
+"score": 2.39,
+"joyo": false
+},
+"拐": {
+"grade": "1급",
+"eum": [
+"괴"
+],
+"hun_ref": [
+"후릴"
+],
+"score": 3.35,
+"joyo": true
+},
+"括": {
+"grade": "1급",
+"eum": [
+"괄"
+],
+"hun_ref": [
+"묶을"
+],
+"score": 5.56,
+"joyo": true
+},
+"拭": {
+"grade": "1급",
+"eum": [
+"식"
+],
+"hun_ref": [
+"씻을"
+],
+"score": 3.29,
+"joyo": true
+},
+"拱": {
+"grade": "1급",
+"eum": [
+"공"
+],
+"hun_ref": [
+"팔짱낄"
+],
+"score": 2.47,
+"joyo": false
+},
+"拷": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"칠"
+],
+"score": 3.0,
+"joyo": true
+},
+"拿": {
+"grade": "1급",
+"eum": [
+"나"
+],
+"hun_ref": [
+"잡을[拏同]"
+],
+"score": 2.76,
+"joyo": false
+},
+"按": {
+"grade": "1급",
+"eum": [
+"안"
+],
+"hun_ref": [
+"누를"
+],
+"score": 2.66,
+"joyo": false
+},
+"挫": {
+"grade": "1급",
+"eum": [
+"좌"
+],
+"hun_ref": [
+"꺾을"
+],
+"score": 5.38,
+"joyo": true
+},
+"挺": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"빼어날"
+],
+"score": 2.6,
+"joyo": false
+},
+"挽": {
+"grade": "1급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"당길"
+],
+"score": 2.46,
+"joyo": false
+},
+"挾": {
+"grade": "1급",
+"eum": [
+"협"
+],
+"hun_ref": [
+"낄"
+],
+"score": 2.27,
+"joyo": false
+},
+"捏": {
+"grade": "1급",
+"eum": [
+"날"
+],
+"hun_ref": [
+"꾸밀"
+],
+"score": 2.47,
+"joyo": false
+},
+"捐": {
+"grade": "1급",
+"eum": [
+"연"
+],
+"hun_ref": [
+"버릴"
+],
+"score": 2.3,
+"joyo": false
+},
+"捧": {
+"grade": "1급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"받들"
+],
+"score": 2.52,
+"joyo": false
+},
+"捲": {
+"grade": "1급",
+"eum": [
+"권"
+],
+"hun_ref": [
+"거둘",
+"말"
+],
+"score": 2.0,
+"joyo": false
+},
+"捷": {
+"grade": "1급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"빠를"
+],
+"score": 2.33,
+"joyo": false
+},
+"捺": {
+"grade": "1급",
+"eum": [
+"날"
+],
+"hun_ref": [
+"누를"
+],
+"score": 0.3,
+"joyo": false
+},
+"掉": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"흔들"
+],
+"score": 2.67,
+"joyo": false
+},
+"掘": {
+"grade": "2급",
+"eum": [
+"굴"
+],
+"hun_ref": [
+"팔"
+],
+"score": 5.27,
+"joyo": true
+},
+"掩": {
+"grade": "1급",
+"eum": [
+"엄"
+],
+"hun_ref": [
+"가릴"
+],
+"score": 2.48,
+"joyo": false
+},
+"措": {
+"grade": "2급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"둘[置]"
+],
+"score": 5.5,
+"joyo": true
+},
+"揀": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"가릴"
+],
+"score": 0.48,
+"joyo": false
+},
+"描": {
+"grade": "1급",
+"eum": [
+"묘"
+],
+"hun_ref": [
+"그릴"
+],
+"score": 5.44,
+"joyo": true
+},
+"握": {
+"grade": "2급",
+"eum": [
+"악"
+],
+"hun_ref": [
+"쥘"
+],
+"score": 5.63,
+"joyo": true
+},
+"揭": {
+"grade": "2급",
+"eum": [
+"게"
+],
+"hun_ref": [
+"높이들[擧]",
+"걸[掛]"
+],
+"score": 2.52,
+"joyo": false
+},
+"揶": {
+"grade": "1급",
+"eum": [
+"야"
+],
+"hun_ref": [
+"야유할"
+],
+"score": 0.3,
+"joyo": false
+},
+"揷": {
+"grade": "2급",
+"eum": [
+"삽"
+],
+"hun_ref": [
+"꽂을"
+],
+"score": 0.3,
+"joyo": false
+},
+"搏": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"두드릴"
+],
+"score": 0.36,
+"joyo": false
+},
+"搔": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"긁을"
+],
+"score": 0.29,
+"joyo": false
+},
+"搗": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"찧을"
+],
+"score": 2.35,
+"joyo": false
+},
+"搬": {
+"grade": "2급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"옮길"
+],
+"score": 5.54,
+"joyo": true
+},
+"搭": {
+"grade": "1급",
+"eum": [
+"탑"
+],
+"hun_ref": [
+"탈[乘]"
+],
+"score": 5.48,
+"joyo": true
+},
+"搾": {
+"grade": "1급",
+"eum": [
+"착"
+],
+"hun_ref": [
+"짤"
+],
+"score": 3.0,
+"joyo": true
+},
+"摩": {
+"grade": "2급",
+"eum": [
+"마"
+],
+"hun_ref": [
+"문지를"
+],
+"score": 5.32,
+"joyo": true
+},
+"摯": {
+"grade": "1급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"잡을"
+],
+"score": 3.0,
+"joyo": true
+},
+"摸": {
+"grade": "1급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"더듬을"
+],
+"score": 2.61,
+"joyo": false
+},
+"撈": {
+"grade": "1급",
+"eum": [
+"로"
+],
+"hun_ref": [
+"건질"
+],
+"score": 0.46,
+"joyo": false
+},
+"撐": {
+"grade": "1급",
+"eum": [
+"탱"
+],
+"hun_ref": [
+"버틸"
+],
+"score": 0.41,
+"joyo": false
+},
+"撒": {
+"grade": "1급",
+"eum": [
+"살"
+],
+"hun_ref": [
+"뿌릴"
+],
+"score": 2.46,
+"joyo": false
+},
+"撓": {
+"grade": "1급",
+"eum": [
+"뇨"
+],
+"hun_ref": [
+"휠"
+],
+"score": 2.0,
+"joyo": false
+},
+"撚": {
+"grade": "1급",
+"eum": [
+"년"
+],
+"hun_ref": [
+"비빌"
+],
+"score": 0.3,
+"joyo": false
+},
+"撞": {
+"grade": "1급",
+"eum": [
+"당"
+],
+"hun_ref": [
+"칠"
+],
+"score": 2.5,
+"joyo": false
+},
+"撤": {
+"grade": "2급",
+"eum": [
+"철"
+],
+"hun_ref": [
+"거둘"
+],
+"score": 3.48,
+"joyo": true
+},
+"撥": {
+"grade": "1급",
+"eum": [
+"발"
+],
+"hun_ref": [
+"다스릴"
+],
+"score": 2.46,
+"joyo": false
+},
+"撫": {
+"grade": "1급",
+"eum": [
+"무"
+],
+"hun_ref": [
+"어루만질"
+],
+"score": 2.29,
+"joyo": false
+},
+"撮": {
+"grade": "1급",
+"eum": [
+"촬"
+],
+"hun_ref": [
+"모을",
+"사진찍을"
+],
+"score": 3.0,
+"joyo": true
+},
+"撰": {
+"grade": "1급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"지을"
+],
+"score": 0.3,
+"joyo": false
+},
+"撲": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"칠[擊]"
+],
+"score": 5.54,
+"joyo": true
+},
+"撻": {
+"grade": "1급",
+"eum": [
+"달"
+],
+"hun_ref": [
+"때릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"擄": {
+"grade": "1급",
+"eum": [
+"로"
+],
+"hun_ref": [
+"노략질할"
+],
+"score": 2.0,
+"joyo": false
+},
+"擅": {
+"grade": "1급",
+"eum": [
+"천"
+],
+"hun_ref": [
+"멋대로할"
+],
+"score": 2.0,
+"joyo": false
+},
+"擒": {
+"grade": "1급",
+"eum": [
+"금"
+],
+"hun_ref": [
+"사로잡을"
+],
+"score": 2.0,
+"joyo": false
+},
+"擘": {
+"grade": "1급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"엄지손가락"
+],
+"score": 0.3,
+"joyo": false
+},
+"擢": {
+"grade": "1급",
+"eum": [
+"탁"
+],
+"hun_ref": [
+"뽑을"
+],
+"score": 0.3,
+"joyo": false
+},
+"擦": {
+"grade": "1급",
+"eum": [
+"찰"
+],
+"hun_ref": [
+"문지를"
+],
+"score": 5.57,
+"joyo": true
+},
+"擬": {
+"grade": "1급",
+"eum": [
+"의"
+],
+"hun_ref": [
+"비길"
+],
+"score": 5.34,
+"joyo": true
+},
+"擲": {
+"grade": "1급",
+"eum": [
+"척"
+],
+"hun_ref": [
+"던질"
+],
+"score": 2.29,
+"joyo": false
+},
+"擾": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"시끄러울"
+],
+"score": 2.38,
+"joyo": false
+},
+"攀": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"더위잡을"
+],
+"score": 2.43,
+"joyo": false
+},
+"攘": {
+"grade": "1급",
+"eum": [
+"양"
+],
+"hun_ref": [
+"물리칠"
+],
+"score": 2.0,
+"joyo": false
+},
+"攪": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"흔들"
+],
+"score": 2.41,
+"joyo": false
+},
+"敞": {
+"grade": "2급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"시원할"
+],
+"score": 0.33,
+"joyo": false
+},
+"敲": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"두드릴"
+],
+"score": 2.51,
+"joyo": false
+},
+"敷": {
+"grade": "2급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"펼"
+],
+"score": 5.34,
+"joyo": true
+},
+"斂": {
+"grade": "1급",
+"eum": [
+"렴"
+],
+"hun_ref": [
+"거둘"
+],
+"score": 0.3,
+"joyo": false
+},
+"斃": {
+"grade": "1급",
+"eum": [
+"폐"
+],
+"hun_ref": [
+"죽을"
+],
+"score": 2.31,
+"joyo": false
+},
+"斑": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"아롱질"
+],
+"score": 5.0,
+"joyo": true
+},
+"斟": {
+"grade": "1급",
+"eum": [
+"짐"
+],
+"hun_ref": [
+"짐작할"
+],
+"score": 2.0,
+"joyo": false
+},
+"斧": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"도끼"
+],
+"score": 2.41,
+"joyo": false
+},
+"斬": {
+"grade": "2급",
+"eum": [
+"참"
+],
+"hun_ref": [
+"벨"
+],
+"score": 5.0,
+"joyo": true
+},
+"旁": {
+"grade": "2급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"곁"
+],
+"score": 2.67,
+"joyo": false
+},
+"旨": {
+"grade": "2급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"뜻"
+],
+"score": 5.0,
+"joyo": true
+},
+"旺": {
+"grade": "2급",
+"eum": [
+"왕"
+],
+"hun_ref": [
+"왕성할"
+],
+"score": 5.36,
+"joyo": true
+},
+"昂": {
+"grade": "1급",
+"eum": [
+"앙"
+],
+"hun_ref": [
+"높을"
+],
+"score": 2.41,
+"joyo": false
+},
+"昆": {
+"grade": "1급",
+"eum": [
+"곤"
+],
+"hun_ref": [
+"맏"
+],
+"score": 3.47,
+"joyo": true
+},
+"昧": {
+"grade": "1급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"어두울"
+],
+"score": 3.36,
+"joyo": true
+},
+"晃": {
+"grade": "2급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"밝을"
+],
+"score": 0.45,
+"joyo": false
+},
+"晦": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"그믐"
+],
+"score": 2.0,
+"joyo": false
+},
+"晶": {
+"grade": "2급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"맑을"
+],
+"score": 5.44,
+"joyo": true
+},
+"暈": {
+"grade": "1급",
+"eum": [
+"훈"
+],
+"hun_ref": [
+"무리[光環]"
+],
+"score": 2.33,
+"joyo": false
+},
+"曇": {
+"grade": "1급",
+"eum": [
+"담"
+],
+"hun_ref": [
+"흐릴"
+],
+"score": 3.0,
+"joyo": true
+},
+"曖": {
+"grade": "1급",
+"eum": [
+"애"
+],
+"hun_ref": [
+"희미할"
+],
+"score": 3.0,
+"joyo": true
+},
+"曙": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"새벽"
+],
+"score": 2.0,
+"joyo": false
+},
+"曜": {
+"grade": "5급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 3.0,
+"joyo": true
+},
+"曝": {
+"grade": "1급",
+"eum": [
+"폭",
+"포"
+],
+"hun_ref": [
+"쪼일"
+],
+"score": 2.0,
+"joyo": false
+},
+"曠": {
+"grade": "1급",
+"eum": [
+"광"
+],
+"hun_ref": [
+"빌"
+],
+"score": 0.29,
+"joyo": false
+},
+"曳": {
+"grade": "1급",
+"eum": [
+"예"
+],
+"hun_ref": [
+"끌"
+],
+"score": 0.3,
+"joyo": false
+},
+"曹": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"무리"
+],
+"score": 3.0,
+"joyo": true
+},
+"朕": {
+"grade": "1급",
+"eum": [
+"짐"
+],
+"hun_ref": [
+"나"
+],
+"score": 3.0,
+"joyo": true
+},
+"朗": {
+"grade": "5급Ⅱ",
+"eum": [
+"랑"
+],
+"hun_ref": [
+"밝을"
+],
+"score": 5.44,
+"joyo": true
+},
+"札": {
+"grade": "2급",
+"eum": [
+"찰"
+],
+"hun_ref": [
+"편지"
+],
+"score": 3.0,
+"joyo": true
+},
+"机": {
+"grade": "1급",
+"eum": [
+"궤"
+],
+"hun_ref": [
+"책상"
+],
+"score": 3.85,
+"joyo": true
+},
+"朽": {
+"grade": "1급",
+"eum": [
+"후"
+],
+"hun_ref": [
+"썩을"
+],
+"score": 3.41,
+"joyo": true
+},
+"杆": {
+"grade": "2급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"몽둥이"
+],
+"score": 0.53,
+"joyo": false
+},
+"杖": {
+"grade": "1급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"지팡이"
+],
+"score": 2.0,
+"joyo": false
+},
+"杜": {
+"grade": "2급",
+"eum": [
+"두"
+],
+"hun_ref": [
+"막을"
+],
+"score": 2.31,
+"joyo": false
+},
+"枉": {
+"grade": "1급",
+"eum": [
+"왕"
+],
+"hun_ref": [
+"굽을"
+],
+"score": 2.36,
+"joyo": false
+},
+"枚": {
+"grade": "2급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"낱"
+],
+"score": 3.3,
+"joyo": true
+},
+"柄": {
+"grade": "2급",
+"eum": [
+"병"
+],
+"hun_ref": [
+"자루"
+],
+"score": 5.37,
+"joyo": true
+},
+"柏": {
+"grade": "2급",
+"eum": [
+"백"
+],
+"hun_ref": [
+"측백"
+],
+"score": 2.33,
+"joyo": false
+},
+"柑": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"귤"
+],
+"score": 0.3,
+"joyo": false
+},
+"柚": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"유자"
+],
+"score": 2.0,
+"joyo": false
+},
+"柩": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"널[棺]"
+],
+"score": 0.3,
+"joyo": false
+},
+"柴": {
+"grade": "2급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"섶[薪]"
+],
+"score": 2.55,
+"joyo": false
+},
+"柵": {
+"grade": "1급",
+"eum": [
+"책"
+],
+"hun_ref": [
+"울타리"
+],
+"score": 5.0,
+"joyo": true
+},
+"柿": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"감"
+],
+"score": 3.0,
+"joyo": true
+},
+"栓": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"마개"
+],
+"score": 3.0,
+"joyo": true
+},
+"桎": {
+"grade": "1급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"차꼬"
+],
+"score": 0.3,
+"joyo": false
+},
+"桐": {
+"grade": "2급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"오동나무"
+],
+"score": 0.3,
+"joyo": false
+},
+"桶": {
+"grade": "1급",
+"eum": [
+"통"
+],
+"hun_ref": [
+"통(桶)"
+],
+"score": 2.47,
+"joyo": false
+},
+"梏": {
+"grade": "1급",
+"eum": [
+"곡"
+],
+"hun_ref": [
+"수갑"
+],
+"score": 0.3,
+"joyo": false
+},
+"梗": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"줄기",
+"막힐"
+],
+"score": 3.32,
+"joyo": true
+},
+"梢": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"나무끝"
+],
+"score": 2.38,
+"joyo": false
+},
+"梧": {
+"grade": "2급",
+"eum": [
+"오"
+],
+"hun_ref": [
+"오동나무"
+],
+"score": 0.3,
+"joyo": false
+},
+"梯": {
+"grade": "1급",
+"eum": [
+"제"
+],
+"hun_ref": [
+"사다리"
+],
+"score": 2.4,
+"joyo": false
+},
+"梳": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"얼레빗"
+],
+"score": 2.37,
+"joyo": false
+},
+"棉": {
+"grade": "1급",
+"eum": [
+"면"
+],
+"hun_ref": [
+"목화"
+],
+"score": 2.65,
+"joyo": false
+},
+"棋": {
+"grade": "2급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"바둑"
+],
+"score": 5.34,
+"joyo": true
+},
+"棍": {
+"grade": "1급",
+"eum": [
+"곤"
+],
+"hun_ref": [
+"몽둥이"
+],
+"score": 2.47,
+"joyo": false
+},
+"棒": {
+"grade": "1급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"막대"
+],
+"score": 5.5,
+"joyo": true
+},
+"棗": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"대추"
+],
+"score": 0.33,
+"joyo": false
+},
+"棘": {
+"grade": "1급",
+"eum": [
+"극"
+],
+"hun_ref": [
+"가시"
+],
+"score": 0.3,
+"joyo": false
+},
+"棚": {
+"grade": "1급",
+"eum": [
+"붕"
+],
+"hun_ref": [
+"사다리"
+],
+"score": 5.47,
+"joyo": true
+},
+"棟": {
+"grade": "2급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"마룻대"
+],
+"score": 3.0,
+"joyo": true
+},
+"棧": {
+"grade": "1급",
+"eum": [
+"잔"
+],
+"hun_ref": [
+"사다리"
+],
+"score": 0.3,
+"joyo": false
+},
+"森": {
+"grade": "3급Ⅱ",
+"eum": [
+"삼"
+],
+"hun_ref": [
+"수풀"
+],
+"score": 5.48,
+"joyo": true
+},
+"棲": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"깃들일"
+],
+"score": 2.0,
+"joyo": false
+},
+"棺": {
+"grade": "1급",
+"eum": [
+"관"
+],
+"hun_ref": [
+"널"
+],
+"score": 3.25,
+"joyo": true
+},
+"椅": {
+"grade": "1급",
+"eum": [
+"의"
+],
+"hun_ref": [
+"의자"
+],
+"score": 5.51,
+"joyo": true
+},
+"椎": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"쇠몽치",
+"등골"
+],
+"score": 3.0,
+"joyo": true
+},
+"楓": {
+"grade": "3급Ⅱ",
+"eum": [
+"풍"
+],
+"hun_ref": [
+"단풍"
+],
+"score": 0.3,
+"joyo": false
+},
+"楕": {
+"grade": "1급",
+"eum": [
+"타"
+],
+"hun_ref": [
+"길고둥글"
+],
+"score": 0.3,
+"joyo": false
+},
+"楚": {
+"grade": "2급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"초나라"
+],
+"score": 2.61,
+"joyo": false
+},
+"楷": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"본보기"
+],
+"score": 5.0,
+"joyo": true
+},
+"榜": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"방(榜)붙일"
+],
+"score": 2.33,
+"joyo": false
+},
+"槍": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"창"
+],
+"score": 2.65,
+"joyo": false
+},
+"槐": {
+"grade": "2급",
+"eum": [
+"괴"
+],
+"hun_ref": [
+"회화나무",
+"느티나무"
+],
+"score": 0.28,
+"joyo": false
+},
+"槨": {
+"grade": "1급",
+"eum": [
+"곽"
+],
+"hun_ref": [
+"외관(外棺)"
+],
+"score": 0.3,
+"joyo": false
+},
+"槽": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"구유"
+],
+"score": 3.4,
+"joyo": true
+},
+"樑": {
+"grade": "2급",
+"eum": [
+"량"
+],
+"hun_ref": [
+"들보"
+],
+"score": 2.0,
+"joyo": false
+},
+"樞": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"지도리"
+],
+"score": 0.3,
+"joyo": false
+},
+"樸": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"순박할"
+],
+"score": 2.0,
+"joyo": false
+},
+"樺": {
+"grade": "2급",
+"eum": [
+"화"
+],
+"hun_ref": [
+"벚나무",
+"자작나무"
+],
+"score": 0.28,
+"joyo": false
+},
+"樽": {
+"grade": "1급",
+"eum": [
+"준"
+],
+"hun_ref": [
+"술통"
+],
+"score": 2.0,
+"joyo": false
+},
+"橘": {
+"grade": "1급",
+"eum": [
+"귤"
+],
+"hun_ref": [
+"귤"
+],
+"score": 2.44,
+"joyo": false
+},
+"橙": {
+"grade": "1급",
+"eum": [
+"등"
+],
+"hun_ref": [
+"귤",
+"걸상"
+],
+"score": 2.0,
+"joyo": false
+},
+"檻": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"난간"
+],
+"score": 0.3,
+"joyo": false
+},
+"櫃": {
+"grade": "1급",
+"eum": [
+"궤"
+],
+"hun_ref": [
+"궤짝"
+],
+"score": 2.0,
+"joyo": false
+},
+"櫻": {
+"grade": "1급",
+"eum": [
+"앵"
+],
+"hun_ref": [
+"앵두"
+],
+"score": 0.3,
+"joyo": false
+},
+"欠": {
+"grade": "1급",
+"eum": [
+"흠"
+],
+"hun_ref": [
+"하품"
+],
+"score": 5.46,
+"joyo": true
+},
+"欣": {
+"grade": "1급",
+"eum": [
+"흔"
+],
+"hun_ref": [
+"기쁠"
+],
+"score": 2.45,
+"joyo": false
+},
+"欽": {
+"grade": "2급",
+"eum": [
+"흠"
+],
+"hun_ref": [
+"공경할"
+],
+"score": 2.26,
+"joyo": false
+},
+"款": {
+"grade": "2급",
+"eum": [
+"관"
+],
+"hun_ref": [
+"항목"
+],
+"score": 5.45,
+"joyo": true
+},
+"歇": {
+"grade": "1급",
+"eum": [
+"헐"
+],
+"hun_ref": [
+"쉴"
+],
+"score": 2.48,
+"joyo": false
+},
+"歐": {
+"grade": "2급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"구라파",
+"칠"
+],
+"score": 2.31,
+"joyo": false
+},
+"歪": {
+"grade": "2급",
+"eum": [
+"왜",
+"외"
+],
+"hun_ref": [
+"기울"
+],
+"score": 2.45,
+"joyo": false
+},
+"歿": {
+"grade": "1급",
+"eum": [
+"몰"
+],
+"hun_ref": [
+"죽을"
+],
+"score": 0.3,
+"joyo": false
+},
+"殖": {
+"grade": "2급",
+"eum": [
+"식"
+],
+"hun_ref": [
+"불릴"
+],
+"score": 5.55,
+"joyo": true
+},
+"殯": {
+"grade": "1급",
+"eum": [
+"빈"
+],
+"hun_ref": [
+"빈소"
+],
+"score": 0.3,
+"joyo": false
+},
+"殲": {
+"grade": "1급",
+"eum": [
+"섬"
+],
+"hun_ref": [
+"다죽일"
+],
+"score": 0.5,
+"joyo": false
+},
+"殷": {
+"grade": "2급",
+"eum": [
+"은"
+],
+"hun_ref": [
+"은나라"
+],
+"score": 2.0,
+"joyo": false
+},
+"殼": {
+"grade": "1급",
+"eum": [
+"각"
+],
+"hun_ref": [
+"껍질"
+],
+"score": 2.5,
+"joyo": false
+},
+"毅": {
+"grade": "1급",
+"eum": [
+"의"
+],
+"hun_ref": [
+"굳셀"
+],
+"score": 2.35,
+"joyo": false
+},
+"毆": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"때릴"
+],
+"score": 2.0,
+"joyo": false
+},
+"氈": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"담(毯)"
+],
+"score": 0.33,
+"joyo": false
+},
+"氾": {
+"grade": "1급",
+"eum": [
+"범"
+],
+"hun_ref": [
+"넘칠"
+],
+"score": 3.0,
+"joyo": true
+},
+"汁": {
+"grade": "1급",
+"eum": [
+"즙"
+],
+"hun_ref": [
+"즙"
+],
+"score": 5.25,
+"joyo": true
+},
+"汎": {
+"grade": "2급",
+"eum": [
+"범"
+],
+"hun_ref": [
+"넓을"
+],
+"score": 3.0,
+"joyo": true
+},
+"汪": {
+"grade": "2급",
+"eum": [
+"왕"
+],
+"hun_ref": [
+"넓을"
+],
+"score": 2.33,
+"joyo": false
+},
+"汰": {
+"grade": "1급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"일[淘]"
+],
+"score": 3.25,
+"joyo": true
+},
+"汲": {
+"grade": "1급",
+"eum": [
+"급"
+],
+"hun_ref": [
+"물길을"
+],
+"score": 0.3,
+"joyo": false
+},
+"汽": {
+"grade": "5급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"물끓는김"
+],
+"score": 5.71,
+"joyo": true
+},
+"沃": {
+"grade": "2급",
+"eum": [
+"옥"
+],
+"hun_ref": [
+"기름질"
+],
+"score": 3.32,
+"joyo": true
+},
+"沌": {
+"grade": "1급",
+"eum": [
+"돈"
+],
+"hun_ref": [
+"엉길"
+],
+"score": 0.3,
+"joyo": false
+},
+"沖": {
+"grade": "2급",
+"eum": [
+"충"
+],
+"hun_ref": [
+"화(和)할"
+],
+"score": 5.67,
+"joyo": true
+},
+"沛": {
+"grade": "1급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"비쏟아질"
+],
+"score": 0.24,
+"joyo": false
+},
+"沫": {
+"grade": "1급",
+"eum": [
+"말"
+],
+"hun_ref": [
+"물거품"
+],
+"score": 2.41,
+"joyo": false
+},
+"沮": {
+"grade": "2급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"막을[遮]"
+],
+"score": 0.3,
+"joyo": false
+},
+"沸": {
+"grade": "1급",
+"eum": [
+"비",
+"불"
+],
+"hun_ref": [
+"끓을",
+"용솟음할"
+],
+"score": 5.35,
+"joyo": true
+},
+"沼": {
+"grade": "2급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"못"
+],
+"score": 3.0,
+"joyo": true
+},
+"泄": {
+"grade": "1급",
+"eum": [
+"설"
+],
+"hun_ref": [
+"샐"
+],
+"score": 2.26,
+"joyo": false
+},
+"泌": {
+"grade": "2급",
+"eum": [
+"비",
+"필"
+],
+"hun_ref": [
+"분비할",
+"스며흐를"
+],
+"score": 3.35,
+"joyo": true
+},
+"泛": {
+"grade": "1급",
+"eum": [
+"범"
+],
+"hun_ref": [
+"뜰"
+],
+"score": 2.54,
+"joyo": false
+},
+"泡": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"거품"
+],
+"score": 5.47,
+"joyo": true
+},
+"津": {
+"grade": "2급",
+"eum": [
+"진"
+],
+"hun_ref": [
+"나루"
+],
+"score": 3.33,
+"joyo": true
+},
+"洩": {
+"grade": "1급",
+"eum": [
+"설",
+"예"
+],
+"hun_ref": [
+"샐",
+"퍼질"
+],
+"score": 2.0,
+"joyo": false
+},
+"洶": {
+"grade": "1급",
+"eum": [
+"흉"
+],
+"hun_ref": [
+"용솟음칠"
+],
+"score": 2.37,
+"joyo": false
+},
+"洽": {
+"grade": "1급",
+"eum": [
+"흡"
+],
+"hun_ref": [
+"흡족할"
+],
+"score": 2.0,
+"joyo": false
+},
+"涅": {
+"grade": "1급",
+"eum": [
+"녈"
+],
+"hun_ref": [
+"열반(涅槃)"
+],
+"score": 0.3,
+"joyo": false
+},
+"涌": {
+"grade": "1급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"물 솟을"
+],
+"score": 0.56,
+"joyo": false
+},
+"涕": {
+"grade": "1급",
+"eum": [
+"체"
+],
+"hun_ref": [
+"눈물"
+],
+"score": 2.29,
+"joyo": false
+},
+"液": {
+"grade": "4급Ⅱ",
+"eum": [
+"액"
+],
+"hun_ref": [
+"진"
+],
+"score": 5.57,
+"joyo": true
+},
+"涵": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"젖을"
+],
+"score": 0.3,
+"joyo": false
+},
+"淋": {
+"grade": "1급",
+"eum": [
+"림"
+],
+"hun_ref": [
+"임질"
+],
+"score": 2.4,
+"joyo": false
+},
+"淘": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"쌀일"
+],
+"score": 2.38,
+"joyo": false
+},
+"淪": {
+"grade": "1급",
+"eum": [
+"륜"
+],
+"hun_ref": [
+"빠질"
+],
+"score": 2.0,
+"joyo": false
+},
+"淳": {
+"grade": "2급",
+"eum": [
+"순"
+],
+"hun_ref": [
+"순박할"
+],
+"score": 0.31,
+"joyo": false
+},
+"淵": {
+"grade": "2급",
+"eum": [
+"연"
+],
+"hun_ref": [
+"못"
+],
+"score": 0.3,
+"joyo": false
+},
+"渠": {
+"grade": "1급",
+"eum": [
+"거"
+],
+"hun_ref": [
+"개천"
+],
+"score": 2.49,
+"joyo": false
+},
+"渦": {
+"grade": "1급",
+"eum": [
+"와"
+],
+"hun_ref": [
+"소용돌이"
+],
+"score": 3.41,
+"joyo": true
+},
+"游": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"헤엄칠"
+],
+"score": 2.64,
+"joyo": false
+},
+"渺": {
+"grade": "1급",
+"eum": [
+"묘"
+],
+"hun_ref": [
+"아득할",
+"물질펀할"
+],
+"score": 2.31,
+"joyo": false
+},
+"渾": {
+"grade": "1급",
+"eum": [
+"혼"
+],
+"hun_ref": [
+"흐릴"
+],
+"score": 0.5,
+"joyo": false
+},
+"湃": {
+"grade": "1급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"물결칠"
+],
+"score": 0.27,
+"joyo": false
+},
+"溜": {
+"grade": "1급",
+"eum": [
+"류"
+],
+"hun_ref": [
+"처마물"
+],
+"score": 2.42,
+"joyo": false
+},
+"溝": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"도랑"
+],
+"score": 5.53,
+"joyo": true
+},
+"溢": {
+"grade": "1급",
+"eum": [
+"일"
+],
+"hun_ref": [
+"넘칠"
+],
+"score": 2.0,
+"joyo": false
+},
+"溶": {
+"grade": "2급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"녹을"
+],
+"score": 3.45,
+"joyo": true
+},
+"溺": {
+"grade": "2급",
+"eum": [
+"닉"
+],
+"hun_ref": [
+"빠질"
+],
+"score": 5.0,
+"joyo": true
+},
+"滄": {
+"grade": "2급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"큰바다"
+],
+"score": 0.3,
+"joyo": false
+},
+"滋": {
+"grade": "2급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"불을[益]"
+],
+"score": 5.36,
+"joyo": true
+},
+"滌": {
+"grade": "1급",
+"eum": [
+"척"
+],
+"hun_ref": [
+"씻을"
+],
+"score": 0.35,
+"joyo": false
+},
+"滑": {
+"grade": "2급",
+"eum": [
+"활",
+"골"
+],
+"hun_ref": [
+"미끄러울",
+"익살스러울"
+],
+"score": 3.5,
+"joyo": true
+},
+"滓": {
+"grade": "1급",
+"eum": [
+"재"
+],
+"hun_ref": [
+"찌끼"
+],
+"score": 2.0,
+"joyo": false
+},
+"滔": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"물넘칠"
+],
+"score": 2.33,
+"joyo": false
+},
+"滲": {
+"grade": "1급",
+"eum": [
+"삼"
+],
+"hun_ref": [
+"스밀"
+],
+"score": 2.39,
+"joyo": false
+},
+"漑": {
+"grade": "1급",
+"eum": [
+"개"
+],
+"hun_ref": [
+"물댈"
+],
+"score": 0.3,
+"joyo": false
+},
+"漕": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"배로실어나를"
+],
+"score": 0.3,
+"joyo": false
+},
+"漣": {
+"grade": "2급",
+"eum": [
+"련"
+],
+"hun_ref": [
+"잔물결"
+],
+"score": 0.3,
+"joyo": false
+},
+"漲": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"넘칠"
+],
+"score": 2.48,
+"joyo": false
+},
+"漿": {
+"grade": "1급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"즙"
+],
+"score": 2.31,
+"joyo": false
+},
+"潑": {
+"grade": "1급",
+"eum": [
+"발"
+],
+"hun_ref": [
+"물뿌릴"
+],
+"score": 2.47,
+"joyo": false
+},
+"潟": {
+"grade": "1급",
+"eum": [
+"석"
+],
+"hun_ref": [
+"개펄"
+],
+"score": 3.0,
+"joyo": true
+},
+"潭": {
+"grade": "2급",
+"eum": [
+"담"
+],
+"hun_ref": [
+"못[池]"
+],
+"score": 0.37,
+"joyo": false
+},
+"潰": {
+"grade": "1급",
+"eum": [
+"궤"
+],
+"hun_ref": [
+"무너질"
+],
+"score": 5.26,
+"joyo": true
+},
+"澄": {
+"grade": "1급",
+"eum": [
+"징"
+],
+"hun_ref": [
+"맑을"
+],
+"score": 5.0,
+"joyo": true
+},
+"澈": {
+"grade": "2급",
+"eum": [
+"철"
+],
+"hun_ref": [
+"맑을"
+],
+"score": 2.0,
+"joyo": false
+},
+"澎": {
+"grade": "1급",
+"eum": [
+"팽"
+],
+"hun_ref": [
+"물소리"
+],
+"score": 0.27,
+"joyo": false
+},
+"澱": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"앙금"
+],
+"score": 0.37,
+"joyo": false
+},
+"濃": {
+"grade": "2급",
+"eum": [
+"농"
+],
+"hun_ref": [
+"짙을"
+],
+"score": 5.52,
+"joyo": true
+},
+"濠": {
+"grade": "2급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"호주"
+],
+"score": 0.3,
+"joyo": false
+},
+"濤": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"물결"
+],
+"score": 2.34,
+"joyo": false
+},
+"濱": {
+"grade": "1급",
+"eum": [
+"빈"
+],
+"hun_ref": [
+"물가"
+],
+"score": 2.27,
+"joyo": false
+},
+"濾": {
+"grade": "1급",
+"eum": [
+"려"
+],
+"hun_ref": [
+"거를"
+],
+"score": 2.0,
+"joyo": false
+},
+"瀉": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"쏟을"
+],
+"score": 2.0,
+"joyo": false
+},
+"瀑": {
+"grade": "1급",
+"eum": [
+"폭",
+"포"
+],
+"hun_ref": [
+"폭포",
+"소나기"
+],
+"score": 2.33,
+"joyo": false
+},
+"瀕": {
+"grade": "1급",
+"eum": [
+"빈"
+],
+"hun_ref": [
+"물가",
+"가까울"
+],
+"score": 0.3,
+"joyo": false
+},
+"瀝": {
+"grade": "1급",
+"eum": [
+"력"
+],
+"hun_ref": [
+"스밀"
+],
+"score": 0.37,
+"joyo": false
+},
+"瀾": {
+"grade": "1급",
+"eum": [
+"란"
+],
+"hun_ref": [
+"물결"
+],
+"score": 0.3,
+"joyo": false
+},
+"灌": {
+"grade": "1급",
+"eum": [
+"관"
+],
+"hun_ref": [
+"물댈"
+],
+"score": 2.54,
+"joyo": false
+},
+"灘": {
+"grade": "2급",
+"eum": [
+"탄"
+],
+"hun_ref": [
+"여울"
+],
+"score": 2.45,
+"joyo": false
+},
+"灣": {
+"grade": "2급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"물굽이"
+],
+"score": 2.31,
+"joyo": false
+},
+"灰": {
+"grade": "4급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"재"
+],
+"score": 5.57,
+"joyo": true
+},
+"灸": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"뜸"
+],
+"score": 0.3,
+"joyo": false
+},
+"灼": {
+"grade": "1급",
+"eum": [
+"작"
+],
+"hun_ref": [
+"불사를"
+],
+"score": 0.3,
+"joyo": false
+},
+"炊": {
+"grade": "2급",
+"eum": [
+"취"
+],
+"hun_ref": [
+"불땔"
+],
+"score": 3.28,
+"joyo": true
+},
+"炒": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"볶을"
+],
+"score": 2.34,
+"joyo": false
+},
+"炙": {
+"grade": "1급",
+"eum": [
+"자",
+"적"
+],
+"hun_ref": [
+"구울"
+],
+"score": 0.3,
+"joyo": false
+},
+"炯": {
+"grade": "2급",
+"eum": [
+"형"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 0.37,
+"joyo": false
+},
+"炸": {
+"grade": "1급",
+"eum": [
+"작"
+],
+"hun_ref": [
+"터질"
+],
+"score": 2.52,
+"joyo": false
+},
+"烙": {
+"grade": "1급",
+"eum": [
+"락"
+],
+"hun_ref": [
+"지질"
+],
+"score": 0.3,
+"joyo": false
+},
+"烽": {
+"grade": "1급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"봉화"
+],
+"score": 0.3,
+"joyo": false
+},
+"焚": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"불사를"
+],
+"score": 2.0,
+"joyo": false
+},
+"焦": {
+"grade": "2급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"탈[燥]"
+],
+"score": 5.48,
+"joyo": true
+},
+"焰": {
+"grade": "1급",
+"eum": [
+"염"
+],
+"hun_ref": [
+"불꽃"
+],
+"score": 2.39,
+"joyo": false
+},
+"煉": {
+"grade": "2급",
+"eum": [
+"련"
+],
+"hun_ref": [
+"달굴"
+],
+"score": 0.6,
+"joyo": false
+},
+"煌": {
+"grade": "1급",
+"eum": [
+"황"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 0.36,
+"joyo": false
+},
+"煎": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"달일"
+],
+"score": 5.34,
+"joyo": true
+},
+"煞": {
+"grade": "1급",
+"eum": [
+"살"
+],
+"hun_ref": [
+"죽일"
+],
+"score": 0.31,
+"joyo": false
+},
+"煤": {
+"grade": "1급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"그을음"
+],
+"score": 0.6,
+"joyo": false
+},
+"煥": {
+"grade": "2급",
+"eum": [
+"환"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 2.0,
+"joyo": false
+},
+"煮": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"삶을"
+],
+"score": 5.43,
+"joyo": true
+},
+"煽": {
+"grade": "1급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"부채질할"
+],
+"score": 0.3,
+"joyo": false
+},
+"熄": {
+"grade": "1급",
+"eum": [
+"식"
+],
+"hun_ref": [
+"불꺼질"
+],
+"score": 2.39,
+"joyo": false
+},
+"熊": {
+"grade": "2급",
+"eum": [
+"웅"
+],
+"hun_ref": [
+"곰"
+],
+"score": 5.41,
+"joyo": true
+},
+"熏": {
+"grade": "2급",
+"eum": [
+"훈"
+],
+"hun_ref": [
+"불길"
+],
+"score": 0.33,
+"joyo": false
+},
+"熔": {
+"grade": "2급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"녹을"
+],
+"score": 0.34,
+"joyo": false
+},
+"熾": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"성할"
+],
+"score": 0.3,
+"joyo": false
+},
+"燎": {
+"grade": "1급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"횃불"
+],
+"score": 0.3,
+"joyo": false
+},
+"燦": {
+"grade": "2급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 2.39,
+"joyo": false
+},
+"燼": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"불탄끝"
+],
+"score": 0.3,
+"joyo": false
+},
+"爛": {
+"grade": "2급",
+"eum": [
+"란"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 2.53,
+"joyo": false
+},
+"爪": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"손톱"
+],
+"score": 5.37,
+"joyo": true
+},
+"爬": {
+"grade": "1급",
+"eum": [
+"파"
+],
+"hun_ref": [
+"긁을"
+],
+"score": 2.63,
+"joyo": false
+},
+"爺": {
+"grade": "1급",
+"eum": [
+"야"
+],
+"hun_ref": [
+"아비"
+],
+"score": 2.74,
+"joyo": false
+},
+"爽": {
+"grade": "1급",
+"eum": [
+"상"
+],
+"hun_ref": [
+"시원할"
+],
+"score": 5.39,
+"joyo": true
+},
+"爾": {
+"grade": "1급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"너"
+],
+"score": 0.36,
+"joyo": false
+},
+"牌": {
+"grade": "1급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"패(牌)"
+],
+"score": 2.47,
+"joyo": false
+},
+"牒": {
+"grade": "1급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"편지"
+],
+"score": 0.3,
+"joyo": false
+},
+"牡": {
+"grade": "1급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"수컷"
+],
+"score": 0.27,
+"joyo": false
+},
+"牢": {
+"grade": "1급",
+"eum": [
+"뢰"
+],
+"hun_ref": [
+"우리[畜舍]"
+],
+"score": 2.45,
+"joyo": false
+},
+"牲": {
+"grade": "1급",
+"eum": [
+"생"
+],
+"hun_ref": [
+"희생"
+],
+"score": 5.57,
+"joyo": true
+},
+"犀": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"무소"
+],
+"score": 0.29,
+"joyo": false
+},
+"犧": {
+"grade": "1급",
+"eum": [
+"희"
+],
+"hun_ref": [
+"희생"
+],
+"score": 2.5,
+"joyo": false
+},
+"狐": {
+"grade": "1급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"여우"
+],
+"score": 2.32,
+"joyo": false
+},
+"狙": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"원숭이",
+"엿볼"
+],
+"score": 3.0,
+"joyo": true
+},
+"狡": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"교활할"
+],
+"score": 2.33,
+"joyo": false
+},
+"狩": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"사냥할"
+],
+"score": 3.0,
+"joyo": true
+},
+"狹": {
+"grade": "1급",
+"eum": [
+"협"
+],
+"hun_ref": [
+"좁을"
+],
+"score": 2.38,
+"joyo": false
+},
+"狼": {
+"grade": "1급",
+"eum": [
+"랑"
+],
+"hun_ref": [
+"이리"
+],
+"score": 2.49,
+"joyo": false
+},
+"猖": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"미쳐날뛸"
+],
+"score": 0.3,
+"joyo": false
+},
+"猜": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"시기할"
+],
+"score": 2.5,
+"joyo": false
+},
+"猝": {
+"grade": "1급",
+"eum": [
+"졸"
+],
+"hun_ref": [
+"갑자기"
+],
+"score": 0.3,
+"joyo": false
+},
+"猥": {
+"grade": "1급",
+"eum": [
+"외"
+],
+"hun_ref": [
+"외람할"
+],
+"score": 0.3,
+"joyo": false
+},
+"猫": {
+"grade": "1급",
+"eum": [
+"묘"
+],
+"hun_ref": [
+"고양이"
+],
+"score": 3.45,
+"joyo": true
+},
+"猾": {
+"grade": "1급",
+"eum": [
+"활"
+],
+"hun_ref": [
+"교활할"
+],
+"score": 2.33,
+"joyo": false
+},
+"猿": {
+"grade": "1급",
+"eum": [
+"원"
+],
+"hun_ref": [
+"원숭이"
+],
+"score": 3.53,
+"joyo": true
+},
+"獅": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"사자"
+],
+"score": 2.34,
+"joyo": false
+},
+"獎": {
+"grade": "4급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"장려할"
+],
+"score": 2.46,
+"joyo": false
+},
+"玩": {
+"grade": "1급",
+"eum": [
+"완"
+],
+"hun_ref": [
+"즐길"
+],
+"score": 5.59,
+"joyo": true
+},
+"玲": {
+"grade": "2급",
+"eum": [
+"령"
+],
+"hun_ref": [
+"옥소리"
+],
+"score": 0.26,
+"joyo": false
+},
+"珊": {
+"grade": "1급",
+"eum": [
+"산"
+],
+"hun_ref": [
+"산호"
+],
+"score": 0.31,
+"joyo": false
+},
+"琉": {
+"grade": "1급",
+"eum": [
+"류"
+],
+"hun_ref": [
+"유리"
+],
+"score": 0.3,
+"joyo": false
+},
+"琢": {
+"grade": "2급",
+"eum": [
+"탁"
+],
+"hun_ref": [
+"다듬을"
+],
+"score": 0.32,
+"joyo": false
+},
+"琵": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"비파"
+],
+"score": 0.3,
+"joyo": false
+},
+"瑕": {
+"grade": "1급",
+"eum": [
+"하"
+],
+"hun_ref": [
+"허물"
+],
+"score": 0.3,
+"joyo": false
+},
+"瑚": {
+"grade": "1급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"산호"
+],
+"score": 0.31,
+"joyo": false
+},
+"瑟": {
+"grade": "2급",
+"eum": [
+"슬"
+],
+"hun_ref": [
+"큰거문고"
+],
+"score": 0.3,
+"joyo": false
+},
+"瑩": {
+"grade": "2급",
+"eum": [
+"형",
+"영"
+],
+"hun_ref": [
+"밝을",
+"옥돌"
+],
+"score": 0.29,
+"joyo": false
+},
+"璧": {
+"grade": "1급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"구슬"
+],
+"score": 3.0,
+"joyo": true
+},
+"璽": {
+"grade": "1급",
+"eum": [
+"새"
+],
+"hun_ref": [
+"옥새(玉璽)"
+],
+"score": 3.0,
+"joyo": true
+},
+"瓏": {
+"grade": "1급",
+"eum": [
+"롱"
+],
+"hun_ref": [
+"옥소리"
+],
+"score": 0.26,
+"joyo": false
+},
+"瓜": {
+"grade": "2급",
+"eum": [
+"과"
+],
+"hun_ref": [
+"외"
+],
+"score": 2.53,
+"joyo": false
+},
+"瓷": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"사기그릇"
+],
+"score": 2.46,
+"joyo": false
+},
+"甕": {
+"grade": "2급",
+"eum": [
+"옹"
+],
+"hun_ref": [
+"독"
+],
+"score": 0.3,
+"joyo": false
+},
+"産": {
+"grade": "5급Ⅱ",
+"eum": [
+"산"
+],
+"hun_ref": [
+"낳을"
+],
+"score": 3.0,
+"joyo": true
+},
+"甥": {
+"grade": "1급",
+"eum": [
+"생"
+],
+"hun_ref": [
+"생질"
+],
+"score": 2.0,
+"joyo": false
+},
+"甫": {
+"grade": "2급",
+"eum": [
+"보"
+],
+"hun_ref": [
+"클"
+],
+"score": 0.28,
+"joyo": false
+},
+"甸": {
+"grade": "2급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"경기"
+],
+"score": 0.37,
+"joyo": false
+},
+"町": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"밭두둑"
+],
+"score": 3.0,
+"joyo": true
+},
+"畔": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"밭두둑"
+],
+"score": 5.34,
+"joyo": true
+},
+"畝": {
+"grade": "1급",
+"eum": [
+"무",
+"묘"
+],
+"hun_ref": [
+"이랑"
+],
+"score": 3.51,
+"joyo": true
+},
+"畸": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"뙈기밭",
+"불구(不具)"
+],
+"score": 2.0,
+"joyo": false
+},
+"疆": {
+"grade": "2급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"지경"
+],
+"score": 0.29,
+"joyo": false
+},
+"疇": {
+"grade": "2급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"이랑"
+],
+"score": 0.3,
+"joyo": false
+},
+"疊": {
+"grade": "1급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"거듭"
+],
+"score": 2.4,
+"joyo": false
+},
+"疎": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"성길"
+],
+"score": 3.0,
+"joyo": true
+},
+"疳": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"감질"
+],
+"score": 0.3,
+"joyo": false
+},
+"疵": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"허물"
+],
+"score": 0.3,
+"joyo": false
+},
+"疸": {
+"grade": "1급",
+"eum": [
+"달"
+],
+"hun_ref": [
+"황달"
+],
+"score": 0.3,
+"joyo": false
+},
+"疹": {
+"grade": "1급",
+"eum": [
+"진"
+],
+"hun_ref": [
+"마마"
+],
+"score": 0.3,
+"joyo": false
+},
+"疼": {
+"grade": "1급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"아플"
+],
+"score": 2.53,
+"joyo": false
+},
+"痍": {
+"grade": "1급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"상처"
+],
+"score": 0.3,
+"joyo": false
+},
+"痔": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"치질"
+],
+"score": 0.3,
+"joyo": false
+},
+"痕": {
+"grade": "1급",
+"eum": [
+"흔"
+],
+"hun_ref": [
+"흔적"
+],
+"score": 5.41,
+"joyo": true
+},
+"痘": {
+"grade": "1급",
+"eum": [
+"두"
+],
+"hun_ref": [
+"역질"
+],
+"score": 5.0,
+"joyo": true
+},
+"痙": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"경련(痙攣)"
+],
+"score": 0.3,
+"joyo": false
+},
+"痢": {
+"grade": "1급",
+"eum": [
+"리"
+],
+"hun_ref": [
+"이질"
+],
+"score": 3.0,
+"joyo": true
+},
+"痰": {
+"grade": "1급",
+"eum": [
+"담"
+],
+"hun_ref": [
+"가래"
+],
+"score": 2.27,
+"joyo": false
+},
+"痲": {
+"grade": "2급",
+"eum": [
+"마"
+],
+"hun_ref": [
+"저릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"痺": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"저릴"
+],
+"score": 0.26,
+"joyo": false
+},
+"痼": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"고질"
+],
+"score": 0.3,
+"joyo": false
+},
+"瘍": {
+"grade": "1급",
+"eum": [
+"양"
+],
+"hun_ref": [
+"헐"
+],
+"score": 3.0,
+"joyo": true
+},
+"瘠": {
+"grade": "1급",
+"eum": [
+"척"
+],
+"hun_ref": [
+"여윌"
+],
+"score": 0.3,
+"joyo": false
+},
+"瘡": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"부스럼"
+],
+"score": 2.0,
+"joyo": false
+},
+"瘦": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"여윌"
+],
+"score": 2.48,
+"joyo": false
+},
+"療": {
+"grade": "2급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"병고칠"
+],
+"score": 5.48,
+"joyo": true
+},
+"癌": {
+"grade": "2급",
+"eum": [
+"암"
+],
+"hun_ref": [
+"암"
+],
+"score": 0.39,
+"joyo": false
+},
+"癒": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"병나을"
+],
+"score": 5.0,
+"joyo": true
+},
+"癖": {
+"grade": "1급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"버릇"
+],
+"score": 3.0,
+"joyo": true
+},
+"癡": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"어리석을"
+],
+"score": 2.0,
+"joyo": false
+},
+"癢": {
+"grade": "1급",
+"eum": [
+"양"
+],
+"hun_ref": [
+"가려울"
+],
+"score": 2.0,
+"joyo": false
+},
+"皿": {
+"grade": "1급",
+"eum": [
+"명"
+],
+"hun_ref": [
+"그릇"
+],
+"score": 3.0,
+"joyo": true
+},
+"盆": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"동이"
+],
+"score": 5.56,
+"joyo": true
+},
+"盈": {
+"grade": "2급",
+"eum": [
+"영"
+],
+"hun_ref": [
+"찰[滿]"
+],
+"score": 2.0,
+"joyo": false
+},
+"盒": {
+"grade": "1급",
+"eum": [
+"합"
+],
+"hun_ref": [
+"합(盒)"
+],
+"score": 2.47,
+"joyo": false
+},
+"盞": {
+"grade": "1급",
+"eum": [
+"잔"
+],
+"hun_ref": [
+"잔"
+],
+"score": 0.43,
+"joyo": false
+},
+"盾": {
+"grade": "2급",
+"eum": [
+"순"
+],
+"hun_ref": [
+"방패"
+],
+"score": 3.61,
+"joyo": true
+},
+"眈": {
+"grade": "1급",
+"eum": [
+"탐"
+],
+"hun_ref": [
+"노려볼"
+],
+"score": 0.3,
+"joyo": false
+},
+"眩": {
+"grade": "1급",
+"eum": [
+"현"
+],
+"hun_ref": [
+"어지러울"
+],
+"score": 0.3,
+"joyo": false
+},
+"眷": {
+"grade": "1급",
+"eum": [
+"권"
+],
+"hun_ref": [
+"돌볼"
+],
+"score": 0.3,
+"joyo": false
+},
+"眺": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"볼"
+],
+"score": 5.27,
+"joyo": true
+},
+"睛": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"눈동자"
+],
+"score": 2.71,
+"joyo": false
+},
+"瞞": {
+"grade": "1급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"속일"
+],
+"score": 2.38,
+"joyo": false
+},
+"瞥": {
+"grade": "1급",
+"eum": [
+"별"
+],
+"hun_ref": [
+"눈깜짝할"
+],
+"score": 0.31,
+"joyo": false
+},
+"瞭": {
+"grade": "1급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"밝을"
+],
+"score": 5.63,
+"joyo": true
+},
+"瞰": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"굽어볼"
+],
+"score": 0.3,
+"joyo": false
+},
+"瞳": {
+"grade": "1급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"눈동자"
+],
+"score": 3.0,
+"joyo": true
+},
+"瞻": {
+"grade": "2급",
+"eum": [
+"첨"
+],
+"hun_ref": [
+"볼"
+],
+"score": 0.28,
+"joyo": false
+},
+"矛": {
+"grade": "2급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"창"
+],
+"score": 5.61,
+"joyo": true
+},
+"矜": {
+"grade": "1급",
+"eum": [
+"긍"
+],
+"hun_ref": [
+"자랑할"
+],
+"score": 0.3,
+"joyo": false
+},
+"矩": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"모날",
+"법"
+],
+"score": 2.37,
+"joyo": false
+},
+"矮": {
+"grade": "1급",
+"eum": [
+"왜"
+],
+"hun_ref": [
+"난쟁이"
+],
+"score": 2.42,
+"joyo": false
+},
+"砒": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"비상"
+],
+"score": 0.3,
+"joyo": false
+},
+"砲": {
+"grade": "4급Ⅱ",
+"eum": [
+"포"
+],
+"hun_ref": [
+"대포"
+],
+"score": 5.0,
+"joyo": true
+},
+"硅": {
+"grade": "1급",
+"eum": [
+"규"
+],
+"hun_ref": [
+"규소"
+],
+"score": 0.29,
+"joyo": false
+},
+"硝": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"화약"
+],
+"score": 3.31,
+"joyo": true
+},
+"硫": {
+"grade": "2급",
+"eum": [
+"류"
+],
+"hun_ref": [
+"유황"
+],
+"score": 3.39,
+"joyo": true
+},
+"硯": {
+"grade": "2급",
+"eum": [
+"연"
+],
+"hun_ref": [
+"벼루"
+],
+"score": 0.3,
+"joyo": false
+},
+"碇": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"닻"
+],
+"score": 0.3,
+"joyo": false
+},
+"碌": {
+"grade": "1급",
+"eum": [
+"록"
+],
+"hun_ref": [
+"푸른돌"
+],
+"score": 2.31,
+"joyo": false
+},
+"碎": {
+"grade": "1급",
+"eum": [
+"쇄"
+],
+"hun_ref": [
+"부술"
+],
+"score": 2.6,
+"joyo": false
+},
+"碩": {
+"grade": "2급",
+"eum": [
+"석"
+],
+"hun_ref": [
+"클"
+],
+"score": 0.3,
+"joyo": false
+},
+"磁": {
+"grade": "2급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"자석"
+],
+"score": 5.51,
+"joyo": true
+},
+"磊": {
+"grade": "1급",
+"eum": [
+"뢰"
+],
+"hun_ref": [
+"돌무더기"
+],
+"score": 0.25,
+"joyo": false
+},
+"礁": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"암초"
+],
+"score": 3.0,
+"joyo": true
+},
+"礙": {
+"grade": "2급",
+"eum": [
+"애"
+],
+"hun_ref": [
+"거리낄"
+],
+"score": 2.47,
+"joyo": false
+},
+"礪": {
+"grade": "2급",
+"eum": [
+"려"
+],
+"hun_ref": [
+"숫돌"
+],
+"score": 0.3,
+"joyo": false
+},
+"礫": {
+"grade": "1급",
+"eum": [
+"력"
+],
+"hun_ref": [
+"조약돌"
+],
+"score": 0.26,
+"joyo": false
+},
+"祉": {
+"grade": "1급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"복(福)"
+],
+"score": 3.0,
+"joyo": true
+},
+"祚": {
+"grade": "2급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"복(福)"
+],
+"score": 2.0,
+"joyo": false
+},
+"祠": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"사당"
+],
+"score": 0.3,
+"joyo": false
+},
+"禦": {
+"grade": "1급",
+"eum": [
+"어"
+],
+"hun_ref": [
+"막을"
+],
+"score": 2.0,
+"joyo": false
+},
+"禱": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"빌"
+],
+"score": 2.0,
+"joyo": false
+},
+"禿": {
+"grade": "1급",
+"eum": [
+"독"
+],
+"hun_ref": [
+"대머리"
+],
+"score": 0.29,
+"joyo": false
+},
+"秤": {
+"grade": "1급",
+"eum": [
+"칭"
+],
+"hun_ref": [
+"저울"
+],
+"score": 0.3,
+"joyo": false
+},
+"秧": {
+"grade": "1급",
+"eum": [
+"앙"
+],
+"hun_ref": [
+"모"
+],
+"score": 0.45,
+"joyo": false
+},
+"稍": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"점점"
+],
+"score": 2.52,
+"joyo": false
+},
+"稚": {
+"grade": "3급Ⅱ",
+"eum": [
+"치"
+],
+"hun_ref": [
+"어릴"
+],
+"score": 5.31,
+"joyo": true
+},
+"稟": {
+"grade": "1급",
+"eum": [
+"품"
+],
+"hun_ref": [
+"여쭐"
+],
+"score": 2.0,
+"joyo": false
+},
+"稠": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"빽빽할"
+],
+"score": 0.24,
+"joyo": false
+},
+"稷": {
+"grade": "2급",
+"eum": [
+"직"
+],
+"hun_ref": [
+"피[穀名]"
+],
+"score": 0.3,
+"joyo": false
+},
+"稼": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"심을"
+],
+"score": 3.52,
+"joyo": true
+},
+"穆": {
+"grade": "2급",
+"eum": [
+"목"
+],
+"hun_ref": [
+"화목할"
+],
+"score": 0.26,
+"joyo": false
+},
+"穗": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"이삭"
+],
+"score": 0.33,
+"joyo": false
+},
+"穩": {
+"grade": "2급",
+"eum": [
+"온"
+],
+"hun_ref": [
+"편안할"
+],
+"score": 2.55,
+"joyo": false
+},
+"穹": {
+"grade": "1급",
+"eum": [
+"궁"
+],
+"hun_ref": [
+"하늘"
+],
+"score": 0.3,
+"joyo": false
+},
+"穽": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"함정"
+],
+"score": 0.3,
+"joyo": false
+},
+"穿": {
+"grade": "1급",
+"eum": [
+"천"
+],
+"hun_ref": [
+"뚫을"
+],
+"score": 2.69,
+"joyo": false
+},
+"窄": {
+"grade": "1급",
+"eum": [
+"착"
+],
+"hun_ref": [
+"좁을"
+],
+"score": 2.42,
+"joyo": false
+},
+"窒": {
+"grade": "2급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"막힐"
+],
+"score": 3.0,
+"joyo": true
+},
+"窘": {
+"grade": "1급",
+"eum": [
+"군"
+],
+"hun_ref": [
+"군색할"
+],
+"score": 0.3,
+"joyo": false
+},
+"窟": {
+"grade": "2급",
+"eum": [
+"굴"
+],
+"hun_ref": [
+"굴"
+],
+"score": 5.36,
+"joyo": true
+},
+"窯": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"기와가마"
+],
+"score": 3.47,
+"joyo": true
+},
+"窺": {
+"grade": "1급",
+"eum": [
+"규"
+],
+"hun_ref": [
+"엿볼"
+],
+"score": 0.3,
+"joyo": false
+},
+"站": {
+"grade": "1급",
+"eum": [
+"참"
+],
+"hun_ref": [
+"역(驛)마을"
+],
+"score": 2.76,
+"joyo": false
+},
+"竣": {
+"grade": "1급",
+"eum": [
+"준"
+],
+"hun_ref": [
+"마칠"
+],
+"score": 0.3,
+"joyo": false
+},
+"竭": {
+"grade": "1급",
+"eum": [
+"갈"
+],
+"hun_ref": [
+"다할"
+],
+"score": 0.36,
+"joyo": false
+},
+"竿": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"낚싯대"
+],
+"score": 2.37,
+"joyo": false
+},
+"笛": {
+"grade": "3급Ⅱ",
+"eum": [
+"적"
+],
+"hun_ref": [
+"피리"
+],
+"score": 5.27,
+"joyo": true
+},
+"筋": {
+"grade": "4급",
+"eum": [
+"근"
+],
+"hun_ref": [
+"힘줄"
+],
+"score": 5.45,
+"joyo": true
+},
+"筒": {
+"grade": "1급",
+"eum": [
+"통"
+],
+"hun_ref": [
+"통(筒)"
+],
+"score": 5.42,
+"joyo": true
+},
+"筵": {
+"grade": "1급",
+"eum": [
+"연"
+],
+"hun_ref": [
+"대자리"
+],
+"score": 2.0,
+"joyo": false
+},
+"箇": {
+"grade": "1급",
+"eum": [
+"개"
+],
+"hun_ref": [
+"낱"
+],
+"score": 3.0,
+"joyo": true
+},
+"箋": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"기록할"
+],
+"score": 3.0,
+"joyo": true
+},
+"箭": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"살[矢]"
+],
+"score": 2.49,
+"joyo": false
+},
+"箱": {
+"grade": "2급",
+"eum": [
+"상"
+],
+"hun_ref": [
+"상자"
+],
+"score": 5.53,
+"joyo": true
+},
+"箸": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"젓가락"
+],
+"score": 3.0,
+"joyo": true
+},
+"篆": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"전자(篆字)"
+],
+"score": 0.3,
+"joyo": false
+},
+"篡": {
+"grade": "1급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"빼앗을"
+],
+"score": 0.3,
+"joyo": false
+},
+"簇": {
+"grade": "1급",
+"eum": [
+"족"
+],
+"hun_ref": [
+"가는대[小竹]"
+],
+"score": 2.33,
+"joyo": false
+},
+"簫": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"퉁소"
+],
+"score": 0.27,
+"joyo": false
+},
+"簾": {
+"grade": "1급",
+"eum": [
+"렴"
+],
+"hun_ref": [
+"발"
+],
+"score": 2.0,
+"joyo": false
+},
+"籃": {
+"grade": "1급",
+"eum": [
+"람"
+],
+"hun_ref": [
+"대바구니"
+],
+"score": 2.47,
+"joyo": false
+},
+"籠": {
+"grade": "2급",
+"eum": [
+"롱"
+],
+"hun_ref": [
+"대바구니"
+],
+"score": 5.5,
+"joyo": true
+},
+"籤": {
+"grade": "1급",
+"eum": [
+"첨"
+],
+"hun_ref": [
+"제비(점대)"
+],
+"score": 0.3,
+"joyo": false
+},
+"籬": {
+"grade": "1급",
+"eum": [
+"리"
+],
+"hun_ref": [
+"울타리"
+],
+"score": 2.3,
+"joyo": false
+},
+"粒": {
+"grade": "1급",
+"eum": [
+"립"
+],
+"hun_ref": [
+"낟알"
+],
+"score": 5.5,
+"joyo": true
+},
+"粗": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"거칠"
+],
+"score": 5.57,
+"joyo": true
+},
+"粘": {
+"grade": "1급",
+"eum": [
+"점"
+],
+"hun_ref": [
+"붙을"
+],
+"score": 5.36,
+"joyo": true
+},
+"粹": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"순수할"
+],
+"score": 0.31,
+"joyo": false
+},
+"糊": {
+"grade": "1급",
+"eum": [
+"호"
+],
+"hun_ref": [
+"풀칠할"
+],
+"score": 2.55,
+"joyo": false
+},
+"糞": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"똥"
+],
+"score": 0.39,
+"joyo": false
+},
+"糟": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"지게미"
+],
+"score": 2.5,
+"joyo": false
+},
+"紊": {
+"grade": "2급",
+"eum": [
+"문"
+],
+"hun_ref": [
+"어지러울",
+"문란할"
+],
+"score": 2.0,
+"joyo": false
+},
+"紋": {
+"grade": "3급Ⅱ",
+"eum": [
+"문"
+],
+"hun_ref": [
+"무늬"
+],
+"score": 5.42,
+"joyo": true
+},
+"紐": {
+"grade": "1급",
+"eum": [
+"뉴"
+],
+"hun_ref": [
+"맺을"
+],
+"score": 2.36,
+"joyo": false
+},
+"紗": {
+"grade": "1급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"비단"
+],
+"score": 2.47,
+"joyo": false
+},
+"紡": {
+"grade": "2급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"길쌈"
+],
+"score": 5.56,
+"joyo": true
+},
+"紳": {
+"grade": "2급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"띠[帶]"
+],
+"score": 5.31,
+"joyo": true
+},
+"紹": {
+"grade": "2급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"이을"
+],
+"score": 5.55,
+"joyo": true
+},
+"紺": {
+"grade": "1급",
+"eum": [
+"감"
+],
+"hun_ref": [
+"감색",
+"연보라"
+],
+"score": 3.0,
+"joyo": true
+},
+"絆": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"얽어맬"
+],
+"score": 2.0,
+"joyo": false
+},
+"絞": {
+"grade": "2급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"목맬"
+],
+"score": 3.0,
+"joyo": true
+},
+"絢": {
+"grade": "1급",
+"eum": [
+"현"
+],
+"hun_ref": [
+"무늬"
+],
+"score": 0.29,
+"joyo": false
+},
+"絨": {
+"grade": "1급",
+"eum": [
+"융"
+],
+"hun_ref": [
+"가는베"
+],
+"score": 2.36,
+"joyo": false
+},
+"絶": {
+"grade": "4급Ⅱ",
+"eum": [
+"절"
+],
+"hun_ref": [
+"끊을"
+],
+"score": 3.0,
+"joyo": true
+},
+"綜": {
+"grade": "2급",
+"eum": [
+"종"
+],
+"hun_ref": [
+"모을"
+],
+"score": 2.45,
+"joyo": false
+},
+"網": {
+"grade": "2급",
+"eum": [
+"망"
+],
+"hun_ref": [
+"그물"
+],
+"score": 5.52,
+"joyo": true
+},
+"綴": {
+"grade": "1급",
+"eum": [
+"철"
+],
+"hun_ref": [
+"엮을"
+],
+"score": 2.29,
+"joyo": false
+},
+"綸": {
+"grade": "1급",
+"eum": [
+"륜"
+],
+"hun_ref": [
+"벼리"
+],
+"score": 0.42,
+"joyo": false
+},
+"綺": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"비단"
+],
+"score": 0.3,
+"joyo": false
+},
+"綻": {
+"grade": "1급",
+"eum": [
+"탄"
+],
+"hun_ref": [
+"터질"
+],
+"score": 3.0,
+"joyo": true
+},
+"緋": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"비단"
+],
+"score": 0.3,
+"joyo": false
+},
+"緘": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"봉할"
+],
+"score": 0.3,
+"joyo": false
+},
+"緞": {
+"grade": "1급",
+"eum": [
+"단"
+],
+"hun_ref": [
+"비단"
+],
+"score": 0.25,
+"joyo": false
+},
+"締": {
+"grade": "2급",
+"eum": [
+"체"
+],
+"hun_ref": [
+"맺을"
+],
+"score": 3.28,
+"joyo": true
+},
+"緻": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"빽빽할"
+],
+"score": 5.0,
+"joyo": true
+},
+"縊": {
+"grade": "1급",
+"eum": [
+"액"
+],
+"hun_ref": [
+"목맬"
+],
+"score": 0.3,
+"joyo": false
+},
+"縛": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"얽을"
+],
+"score": 5.39,
+"joyo": true
+},
+"縫": {
+"grade": "2급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"꿰맬"
+],
+"score": 5.51,
+"joyo": true
+},
+"繃": {
+"grade": "1급",
+"eum": [
+"붕"
+],
+"hun_ref": [
+"묶을"
+],
+"score": 0.37,
+"joyo": false
+},
+"繕": {
+"grade": "2급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"기울"
+],
+"score": 3.0,
+"joyo": true
+},
+"繡": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"수놓을"
+],
+"score": 2.34,
+"joyo": false
+},
+"繩": {
+"grade": "2급",
+"eum": [
+"승"
+],
+"hun_ref": [
+"노끈"
+],
+"score": 2.53,
+"joyo": false
+},
+"繪": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"그림"
+],
+"score": 2.4,
+"joyo": false
+},
+"繭": {
+"grade": "1급",
+"eum": [
+"견"
+],
+"hun_ref": [
+"고치"
+],
+"score": 3.29,
+"joyo": true
+},
+"繰": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"고치켤"
+],
+"score": 3.0,
+"joyo": true
+},
+"繹": {
+"grade": "1급",
+"eum": [
+"역"
+],
+"hun_ref": [
+"풀[解]"
+],
+"score": 0.3,
+"joyo": false
+},
+"纂": {
+"grade": "1급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"모을"
+],
+"score": 0.3,
+"joyo": false
+},
+"纏": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"얽을"
+],
+"score": 2.38,
+"joyo": false
+},
+"纖": {
+"grade": "2급",
+"eum": [
+"섬"
+],
+"hun_ref": [
+"가늘"
+],
+"score": 2.57,
+"joyo": false
+},
+"缸": {
+"grade": "1급",
+"eum": [
+"항"
+],
+"hun_ref": [
+"항아리"
+],
+"score": 2.4,
+"joyo": false
+},
+"罵": {
+"grade": "1급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 5.57,
+"joyo": true
+},
+"罹": {
+"grade": "1급",
+"eum": [
+"리"
+],
+"hun_ref": [
+"걸릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"羞": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"부끄러울"
+],
+"score": 5.0,
+"joyo": true
+},
+"羨": {
+"grade": "1급",
+"eum": [
+"선",
+"연"
+],
+"hun_ref": [
+"부러워할",
+"무덤길"
+],
+"score": 5.35,
+"joyo": true
+},
+"羹": {
+"grade": "1급",
+"eum": [
+"갱"
+],
+"hun_ref": [
+"국"
+],
+"score": 0.3,
+"joyo": false
+},
+"翌": {
+"grade": "1급",
+"eum": [
+"익"
+],
+"hun_ref": [
+"다음날"
+],
+"score": 3.0,
+"joyo": true
+},
+"翔": {
+"grade": "1급",
+"eum": [
+"상"
+],
+"hun_ref": [
+"날[飛]"
+],
+"score": 2.25,
+"joyo": false
+},
+"翠": {
+"grade": "1급",
+"eum": [
+"취"
+],
+"hun_ref": [
+"푸를",
+"물총새"
+],
+"score": 2.0,
+"joyo": false
+},
+"翡": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"물총새"
+],
+"score": 0.3,
+"joyo": false
+},
+"翰": {
+"grade": "2급",
+"eum": [
+"한"
+],
+"hun_ref": [
+"편지"
+],
+"score": 0.3,
+"joyo": false
+},
+"耀": {
+"grade": "2급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 2.44,
+"joyo": false
+},
+"耗": {
+"grade": "1급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"소모할"
+],
+"score": 5.48,
+"joyo": true
+},
+"耘": {
+"grade": "1급",
+"eum": [
+"운"
+],
+"hun_ref": [
+"김맬"
+],
+"score": 0.3,
+"joyo": false
+},
+"耽": {
+"grade": "2급",
+"eum": [
+"탐"
+],
+"hun_ref": [
+"즐길"
+],
+"score": 2.38,
+"joyo": false
+},
+"聊": {
+"grade": "1급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"애오라지"
+],
+"score": 2.37,
+"joyo": false
+},
+"聚": {
+"grade": "2급",
+"eum": [
+"취"
+],
+"hun_ref": [
+"모을"
+],
+"score": 2.47,
+"joyo": false
+},
+"聳": {
+"grade": "1급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"솟을"
+],
+"score": 2.4,
+"joyo": false
+},
+"聾": {
+"grade": "1급",
+"eum": [
+"롱"
+],
+"hun_ref": [
+"귀먹을"
+],
+"score": 2.0,
+"joyo": false
+},
+"肋": {
+"grade": "1급",
+"eum": [
+"륵"
+],
+"hun_ref": [
+"갈빗대"
+],
+"score": 0.3,
+"joyo": false
+},
+"肌": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"살[膚肉]"
+],
+"score": 5.41,
+"joyo": true
+},
+"肛": {
+"grade": "1급",
+"eum": [
+"항"
+],
+"hun_ref": [
+"항문"
+],
+"score": 0.3,
+"joyo": false
+},
+"股": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"넓적다리"
+],
+"score": 5.59,
+"joyo": true
+},
+"肢": {
+"grade": "1급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"팔다리"
+],
+"score": 5.4,
+"joyo": true
+},
+"肪": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"기름"
+],
+"score": 5.26,
+"joyo": true
+},
+"胎": {
+"grade": "2급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"아이밸"
+],
+"score": 3.4,
+"joyo": true
+},
+"胚": {
+"grade": "1급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"아기밸"
+],
+"score": 0.3,
+"joyo": false
+},
+"胱": {
+"grade": "1급",
+"eum": [
+"광"
+],
+"hun_ref": [
+"오줌통"
+],
+"score": 0.3,
+"joyo": false
+},
+"胴": {
+"grade": "1급",
+"eum": [
+"동"
+],
+"hun_ref": [
+"큰창자",
+"몸통"
+],
+"score": 3.0,
+"joyo": true
+},
+"脂": {
+"grade": "2급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"기름"
+],
+"score": 5.42,
+"joyo": true
+},
+"脆": {
+"grade": "1급",
+"eum": [
+"취"
+],
+"hun_ref": [
+"연할"
+],
+"score": 2.49,
+"joyo": false
+},
+"脊": {
+"grade": "1급",
+"eum": [
+"척"
+],
+"hun_ref": [
+"등마루"
+],
+"score": 5.4,
+"joyo": true
+},
+"脛": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"정강이"
+],
+"score": 0.3,
+"joyo": false
+},
+"脯": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"포(脯)"
+],
+"score": 0.36,
+"joyo": false
+},
+"脹": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"부을"
+],
+"score": 2.44,
+"joyo": false
+},
+"脾": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"지라"
+],
+"score": 2.48,
+"joyo": false
+},
+"腎": {
+"grade": "2급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"콩팥"
+],
+"score": 3.0,
+"joyo": true
+},
+"腑": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"육부(六腑)"
+],
+"score": 0.3,
+"joyo": false
+},
+"腔": {
+"grade": "1급",
+"eum": [
+"강"
+],
+"hun_ref": [
+"속빌"
+],
+"score": 2.45,
+"joyo": false
+},
+"腕": {
+"grade": "1급",
+"eum": [
+"완"
+],
+"hun_ref": [
+"팔뚝"
+],
+"score": 3.0,
+"joyo": true
+},
+"腫": {
+"grade": "1급",
+"eum": [
+"종"
+],
+"hun_ref": [
+"종기"
+],
+"score": 5.35,
+"joyo": true
+},
+"腱": {
+"grade": "1급",
+"eum": [
+"건"
+],
+"hun_ref": [
+"힘줄"
+],
+"score": 0.3,
+"joyo": false
+},
+"腺": {
+"grade": "1급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"샘"
+],
+"score": 3.0,
+"joyo": true
+},
+"腿": {
+"grade": "1급",
+"eum": [
+"퇴"
+],
+"hun_ref": [
+"넓적다리"
+],
+"score": 2.61,
+"joyo": false
+},
+"膀": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"오줌통"
+],
+"score": 2.57,
+"joyo": false
+},
+"膈": {
+"grade": "1급",
+"eum": [
+"격"
+],
+"hun_ref": [
+"가슴"
+],
+"score": 0.3,
+"joyo": false
+},
+"膊": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"팔뚝"
+],
+"score": 0.42,
+"joyo": false
+},
+"膏": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"기름"
+],
+"score": 2.34,
+"joyo": false
+},
+"膚": {
+"grade": "2급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"살갗"
+],
+"score": 5.49,
+"joyo": true
+},
+"膜": {
+"grade": "2급",
+"eum": [
+"막"
+],
+"hun_ref": [
+"꺼풀",
+"막"
+],
+"score": 3.44,
+"joyo": true
+},
+"膝": {
+"grade": "1급",
+"eum": [
+"슬"
+],
+"hun_ref": [
+"무릎"
+],
+"score": 5.4,
+"joyo": true
+},
+"膠": {
+"grade": "2급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"아교"
+],
+"score": 2.39,
+"joyo": false
+},
+"膨": {
+"grade": "1급",
+"eum": [
+"팽"
+],
+"hun_ref": [
+"불을"
+],
+"score": 5.41,
+"joyo": true
+},
+"膳": {
+"grade": "1급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"선물",
+"반찬"
+],
+"score": 3.0,
+"joyo": true
+},
+"膵": {
+"grade": "1급",
+"eum": [
+"췌"
+],
+"hun_ref": [
+"췌장"
+],
+"score": 0.3,
+"joyo": false
+},
+"膽": {
+"grade": "2급",
+"eum": [
+"담"
+],
+"hun_ref": [
+"쓸개"
+],
+"score": 2.51,
+"joyo": false
+},
+"膾": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"회(膾)"
+],
+"score": 0.3,
+"joyo": false
+},
+"膿": {
+"grade": "1급",
+"eum": [
+"농"
+],
+"hun_ref": [
+"고름"
+],
+"score": 0.3,
+"joyo": false
+},
+"臂": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"팔"
+],
+"score": 2.48,
+"joyo": false
+},
+"臆": {
+"grade": "1급",
+"eum": [
+"억"
+],
+"hun_ref": [
+"가슴"
+],
+"score": 3.0,
+"joyo": true
+},
+"臘": {
+"grade": "1급",
+"eum": [
+"랍"
+],
+"hun_ref": [
+"섣달"
+],
+"score": 2.0,
+"joyo": false
+},
+"臼": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"절구"
+],
+"score": 3.0,
+"joyo": true
+},
+"舅": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"시아비",
+"외삼촌"
+],
+"score": 2.48,
+"joyo": false
+},
+"舒": {
+"grade": "2급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"펼"
+],
+"score": 2.54,
+"joyo": false
+},
+"舵": {
+"grade": "1급",
+"eum": [
+"타"
+],
+"hun_ref": [
+"키[正船木]"
+],
+"score": 2.0,
+"joyo": false
+},
+"舶": {
+"grade": "2급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"배"
+],
+"score": 3.31,
+"joyo": true
+},
+"艇": {
+"grade": "2급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"배"
+],
+"score": 5.34,
+"joyo": true
+},
+"艙": {
+"grade": "1급",
+"eum": [
+"창"
+],
+"hun_ref": [
+"부두"
+],
+"score": 2.47,
+"joyo": false
+},
+"艦": {
+"grade": "2급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"큰 배"
+],
+"score": 5.34,
+"joyo": true
+},
+"艱": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"어려울"
+],
+"score": 2.58,
+"joyo": false
+},
+"艶": {
+"grade": "1급",
+"eum": [
+"염"
+],
+"hun_ref": [
+"고울"
+],
+"score": 5.0,
+"joyo": true
+},
+"芒": {
+"grade": "1급",
+"eum": [
+"망"
+],
+"hun_ref": [
+"까끄라기"
+],
+"score": 2.39,
+"joyo": false
+},
+"芝": {
+"grade": "2급",
+"eum": [
+"지"
+],
+"hun_ref": [
+"지초"
+],
+"score": 3.27,
+"joyo": true
+},
+"芥": {
+"grade": "1급",
+"eum": [
+"개"
+],
+"hun_ref": [
+"겨자"
+],
+"score": 0.3,
+"joyo": false
+},
+"苑": {
+"grade": "2급",
+"eum": [
+"원"
+],
+"hun_ref": [
+"나라동산"
+],
+"score": 0.3,
+"joyo": false
+},
+"苔": {
+"grade": "1급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"이끼"
+],
+"score": 0.3,
+"joyo": false
+},
+"苛": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"가혹할"
+],
+"score": 5.0,
+"joyo": true
+},
+"茅": {
+"grade": "2급",
+"eum": [
+"모"
+],
+"hun_ref": [
+"띠[草名]"
+],
+"score": 2.31,
+"joyo": false
+},
+"茸": {
+"grade": "1급",
+"eum": [
+"용",
+"이"
+],
+"hun_ref": [
+"풀날",
+"버섯"
+],
+"score": 0.33,
+"joyo": false
+},
+"莖": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"줄기"
+],
+"score": 2.3,
+"joyo": false
+},
+"莞": {
+"grade": "2급",
+"eum": [
+"완",
+"관"
+],
+"hun_ref": [
+"빙그레할",
+"왕골"
+],
+"score": 0.3,
+"joyo": false
+},
+"菓": {
+"grade": "2급",
+"eum": [
+"과"
+],
+"hun_ref": [
+"과자 과",
+"실과"
+],
+"score": 5.0,
+"joyo": true
+},
+"菩": {
+"grade": "1급",
+"eum": [
+"보"
+],
+"hun_ref": [
+"보살"
+],
+"score": 0.32,
+"joyo": false
+},
+"萃": {
+"grade": "1급",
+"eum": [
+"췌"
+],
+"hun_ref": [
+"모을"
+],
+"score": 0.3,
+"joyo": false
+},
+"萄": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"포도"
+],
+"score": 2.42,
+"joyo": false
+},
+"萌": {
+"grade": "1급",
+"eum": [
+"맹"
+],
+"hun_ref": [
+"움[芽]"
+],
+"score": 2.0,
+"joyo": false
+},
+"萎": {
+"grade": "1급",
+"eum": [
+"위"
+],
+"hun_ref": [
+"시들"
+],
+"score": 5.0,
+"joyo": true
+},
+"葛": {
+"grade": "2급",
+"eum": [
+"갈"
+],
+"hun_ref": [
+"칡"
+],
+"score": 3.0,
+"joyo": true
+},
+"葡": {
+"grade": "2급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"포도"
+],
+"score": 2.42,
+"joyo": false
+},
+"葵": {
+"grade": "1급",
+"eum": [
+"규"
+],
+"hun_ref": [
+"아욱",
+"해바라기"
+],
+"score": 0.31,
+"joyo": false
+},
+"蒐": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"모을"
+],
+"score": 0.3,
+"joyo": false
+},
+"蓬": {
+"grade": "2급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"쑥"
+],
+"score": 0.35,
+"joyo": false
+},
+"蔑": {
+"grade": "2급",
+"eum": [
+"멸"
+],
+"hun_ref": [
+"업신여길"
+],
+"score": 3.28,
+"joyo": true
+},
+"蔓": {
+"grade": "1급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"덩굴"
+],
+"score": 0.3,
+"joyo": false
+},
+"蔗": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"사탕수수"
+],
+"score": 2.26,
+"joyo": false
+},
+"蔘": {
+"grade": "2급",
+"eum": [
+"삼"
+],
+"hun_ref": [
+"삼"
+],
+"score": 0.3,
+"joyo": false
+},
+"蔭": {
+"grade": "1급",
+"eum": [
+"음"
+],
+"hun_ref": [
+"그늘"
+],
+"score": 2.0,
+"joyo": false
+},
+"蕉": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"파초"
+],
+"score": 2.29,
+"joyo": false
+},
+"蕩": {
+"grade": "1급",
+"eum": [
+"탕"
+],
+"hun_ref": [
+"방탕할"
+],
+"score": 2.46,
+"joyo": false
+},
+"蕪": {
+"grade": "1급",
+"eum": [
+"무"
+],
+"hun_ref": [
+"거칠"
+],
+"score": 2.0,
+"joyo": false
+},
+"蕭": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"쓸쓸할"
+],
+"score": 0.3,
+"joyo": false
+},
+"薩": {
+"grade": "1급",
+"eum": [
+"살"
+],
+"hun_ref": [
+"보살"
+],
+"score": 0.32,
+"joyo": false
+},
+"薪": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"섶"
+],
+"score": 5.31,
+"joyo": true
+},
+"薯": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"감자"
+],
+"score": 0.29,
+"joyo": false
+},
+"薰": {
+"grade": "2급",
+"eum": [
+"훈"
+],
+"hun_ref": [
+"향풀"
+],
+"score": 0.3,
+"joyo": false
+},
+"藉": {
+"grade": "1급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"깔",
+"핑계할"
+],
+"score": 2.0,
+"joyo": false
+},
+"藍": {
+"grade": "2급",
+"eum": [
+"람"
+],
+"hun_ref": [
+"쪽"
+],
+"score": 5.53,
+"joyo": true
+},
+"藤": {
+"grade": "2급",
+"eum": [
+"등"
+],
+"hun_ref": [
+"등나무"
+],
+"score": 3.29,
+"joyo": true
+},
+"藩": {
+"grade": "1급",
+"eum": [
+"번"
+],
+"hun_ref": [
+"울타리"
+],
+"score": 3.0,
+"joyo": true
+},
+"藻": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"마름"
+],
+"score": 3.0,
+"joyo": true
+},
+"蘆": {
+"grade": "2급",
+"eum": [
+"로"
+],
+"hun_ref": [
+"갈대"
+],
+"score": 0.47,
+"joyo": false
+},
+"蘊": {
+"grade": "1급",
+"eum": [
+"온"
+],
+"hun_ref": [
+"쌓을"
+],
+"score": 0.29,
+"joyo": false
+},
+"虐": {
+"grade": "2급",
+"eum": [
+"학"
+],
+"hun_ref": [
+"모질"
+],
+"score": 5.0,
+"joyo": true
+},
+"虜": {
+"grade": "1급",
+"eum": [
+"로"
+],
+"hun_ref": [
+"사로잡을"
+],
+"score": 5.38,
+"joyo": true
+},
+"虞": {
+"grade": "1급",
+"eum": [
+"우"
+],
+"hun_ref": [
+"염려할",
+"나라이름"
+],
+"score": 3.0,
+"joyo": true
+},
+"虹": {
+"grade": "1급",
+"eum": [
+"홍"
+],
+"hun_ref": [
+"무지개"
+],
+"score": 5.0,
+"joyo": true
+},
+"蚊": {
+"grade": "1급",
+"eum": [
+"문"
+],
+"hun_ref": [
+"모기"
+],
+"score": 5.37,
+"joyo": true
+},
+"蚓": {
+"grade": "1급",
+"eum": [
+"인"
+],
+"hun_ref": [
+"지렁이"
+],
+"score": 0.31,
+"joyo": false
+},
+"蛋": {
+"grade": "1급",
+"eum": [
+"단"
+],
+"hun_ref": [
+"새알"
+],
+"score": 2.56,
+"joyo": false
+},
+"蛤": {
+"grade": "1급",
+"eum": [
+"합"
+],
+"hun_ref": [
+"조개"
+],
+"score": 2.28,
+"joyo": false
+},
+"蝕": {
+"grade": "1급",
+"eum": [
+"식"
+],
+"hun_ref": [
+"좀먹을"
+],
+"score": 2.46,
+"joyo": false
+},
+"蝦": {
+"grade": "1급",
+"eum": [
+"하"
+],
+"hun_ref": [
+"두꺼비",
+"새우"
+],
+"score": 0.42,
+"joyo": false
+},
+"蝸": {
+"grade": "1급",
+"eum": [
+"와"
+],
+"hun_ref": [
+"달팽이"
+],
+"score": 2.27,
+"joyo": false
+},
+"融": {
+"grade": "2급",
+"eum": [
+"융"
+],
+"hun_ref": [
+"녹을"
+],
+"score": 5.35,
+"joyo": true
+},
+"螺": {
+"grade": "1급",
+"eum": [
+"라"
+],
+"hun_ref": [
+"소라"
+],
+"score": 0.3,
+"joyo": false
+},
+"蟄": {
+"grade": "1급",
+"eum": [
+"칩"
+],
+"hun_ref": [
+"숨을"
+],
+"score": 0.3,
+"joyo": false
+},
+"蠟": {
+"grade": "1급",
+"eum": [
+"랍"
+],
+"hun_ref": [
+"밀"
+],
+"score": 2.4,
+"joyo": false
+},
+"蠢": {
+"grade": "1급",
+"eum": [
+"준"
+],
+"hun_ref": [
+"꾸물거릴"
+],
+"score": 2.0,
+"joyo": false
+},
+"蠶": {
+"grade": "2급",
+"eum": [
+"잠"
+],
+"hun_ref": [
+"누에"
+],
+"score": 0.45,
+"joyo": false
+},
+"蠻": {
+"grade": "2급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"오랑캐"
+],
+"score": 2.0,
+"joyo": false
+},
+"衍": {
+"grade": "2급",
+"eum": [
+"연"
+],
+"hun_ref": [
+"넓을"
+],
+"score": 0.27,
+"joyo": false
+},
+"衙": {
+"grade": "1급",
+"eum": [
+"아"
+],
+"hun_ref": [
+"마을[官廳]"
+],
+"score": 0.33,
+"joyo": false
+},
+"衰": {
+"grade": "3급Ⅱ",
+"eum": [
+"쇠"
+],
+"hun_ref": [
+"쇠할"
+],
+"score": 5.33,
+"joyo": true
+},
+"衷": {
+"grade": "2급",
+"eum": [
+"충"
+],
+"hun_ref": [
+"속마음"
+],
+"score": 5.0,
+"joyo": true
+},
+"衾": {
+"grade": "1급",
+"eum": [
+"금"
+],
+"hun_ref": [
+"이불"
+],
+"score": 0.3,
+"joyo": false
+},
+"袈": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"가사(袈裟)"
+],
+"score": 0.3,
+"joyo": false
+},
+"袋": {
+"grade": "1급",
+"eum": [
+"대"
+],
+"hun_ref": [
+"자루"
+],
+"score": 5.61,
+"joyo": true
+},
+"袍": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"도포"
+],
+"score": 2.39,
+"joyo": false
+},
+"袖": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"소매"
+],
+"score": 5.54,
+"joyo": true
+},
+"袴": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"바지"
+],
+"score": 0.3,
+"joyo": false
+},
+"裔": {
+"grade": "1급",
+"eum": [
+"예"
+],
+"hun_ref": [
+"후손"
+],
+"score": 0.3,
+"joyo": false
+},
+"裡": {
+"grade": "1급",
+"eum": [
+"리"
+],
+"hun_ref": [
+"속"
+],
+"score": 0.73,
+"joyo": false
+},
+"裨": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"도울"
+],
+"score": 0.3,
+"joyo": false
+},
+"裸": {
+"grade": "2급",
+"eum": [
+"라"
+],
+"hun_ref": [
+"벗을"
+],
+"score": 5.0,
+"joyo": true
+},
+"褐": {
+"grade": "1급",
+"eum": [
+"갈"
+],
+"hun_ref": [
+"갈색",
+"굵은베"
+],
+"score": 3.28,
+"joyo": true
+},
+"褒": {
+"grade": "1급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"기릴"
+],
+"score": 3.0,
+"joyo": true
+},
+"褪": {
+"grade": "1급",
+"eum": [
+"퇴"
+],
+"hun_ref": [
+"바랠[褪色]"
+],
+"score": 0.3,
+"joyo": false
+},
+"襟": {
+"grade": "1급",
+"eum": [
+"금"
+],
+"hun_ref": [
+"옷깃"
+],
+"score": 5.29,
+"joyo": true
+},
+"襪": {
+"grade": "1급",
+"eum": [
+"말"
+],
+"hun_ref": [
+"버선"
+],
+"score": 2.41,
+"joyo": false
+},
+"覓": {
+"grade": "2급",
+"eum": [
+"멱"
+],
+"hun_ref": [
+"찾을"
+],
+"score": 2.0,
+"joyo": false
+},
+"訃": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"부고"
+],
+"score": 3.0,
+"joyo": true
+},
+"訊": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"물을"
+],
+"score": 2.53,
+"joyo": false
+},
+"託": {
+"grade": "2급",
+"eum": [
+"탁"
+],
+"hun_ref": [
+"부탁할"
+],
+"score": 5.0,
+"joyo": true
+},
+"訛": {
+"grade": "1급",
+"eum": [
+"와"
+],
+"hun_ref": [
+"그릇될"
+],
+"score": 0.3,
+"joyo": false
+},
+"訝": {
+"grade": "1급",
+"eum": [
+"아"
+],
+"hun_ref": [
+"의심할"
+],
+"score": 0.38,
+"joyo": false
+},
+"訣": {
+"grade": "3급Ⅱ",
+"eum": [
+"결"
+],
+"hun_ref": [
+"이별할"
+],
+"score": 2.0,
+"joyo": false
+},
+"訥": {
+"grade": "1급",
+"eum": [
+"눌"
+],
+"hun_ref": [
+"말더듬거릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"診": {
+"grade": "2급",
+"eum": [
+"진"
+],
+"hun_ref": [
+"진찰할"
+],
+"score": 5.38,
+"joyo": true
+},
+"註": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"글뜻풀"
+],
+"score": 2.0,
+"joyo": false
+},
+"詔": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"조서"
+],
+"score": 3.0,
+"joyo": true
+},
+"詛": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"저주할"
+],
+"score": 0.3,
+"joyo": false
+},
+"詣": {
+"grade": "1급",
+"eum": [
+"예"
+],
+"hun_ref": [
+"이를[至]"
+],
+"score": 3.0,
+"joyo": true
+},
+"詭": {
+"grade": "1급",
+"eum": [
+"궤"
+],
+"hun_ref": [
+"속일"
+],
+"score": 2.3,
+"joyo": false
+},
+"詰": {
+"grade": "1급",
+"eum": [
+"힐"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 3.0,
+"joyo": true
+},
+"誅": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"벨"
+],
+"score": 0.3,
+"joyo": false
+},
+"誣": {
+"grade": "1급",
+"eum": [
+"무"
+],
+"hun_ref": [
+"속일"
+],
+"score": 2.29,
+"joyo": false
+},
+"誨": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"가르칠"
+],
+"score": 0.3,
+"joyo": false
+},
+"誹": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"헐뜯을"
+],
+"score": 0.3,
+"joyo": false
+},
+"誼": {
+"grade": "1급",
+"eum": [
+"의"
+],
+"hun_ref": [
+"정(情)"
+],
+"score": 2.37,
+"joyo": false
+},
+"諂": {
+"grade": "1급",
+"eum": [
+"첨"
+],
+"hun_ref": [
+"아첨할"
+],
+"score": 0.3,
+"joyo": false
+},
+"諛": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"아첨할"
+],
+"score": 0.3,
+"joyo": false
+},
+"諜": {
+"grade": "2급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"염탐할"
+],
+"score": 0.3,
+"joyo": false
+},
+"諡": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"시호"
+],
+"score": 0.3,
+"joyo": false
+},
+"諦": {
+"grade": "1급",
+"eum": [
+"체"
+],
+"hun_ref": [
+"살필"
+],
+"score": 3.0,
+"joyo": true
+},
+"諧": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"화할"
+],
+"score": 5.0,
+"joyo": true
+},
+"諫": {
+"grade": "1급",
+"eum": [
+"간"
+],
+"hun_ref": [
+"간할"
+],
+"score": 0.3,
+"joyo": false
+},
+"諭": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"타이를"
+],
+"score": 3.0,
+"joyo": true
+},
+"諮": {
+"grade": "2급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"물을"
+],
+"score": 3.0,
+"joyo": true
+},
+"諱": {
+"grade": "1급",
+"eum": [
+"휘"
+],
+"hun_ref": [
+"숨길",
+"꺼릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"諷": {
+"grade": "1급",
+"eum": [
+"풍"
+],
+"hun_ref": [
+"풍자할"
+],
+"score": 0.29,
+"joyo": false
+},
+"諺": {
+"grade": "1급",
+"eum": [
+"언"
+],
+"hun_ref": [
+"언문",
+"속담"
+],
+"score": 0.3,
+"joyo": false
+},
+"謄": {
+"grade": "2급",
+"eum": [
+"등"
+],
+"hun_ref": [
+"베낄"
+],
+"score": 3.0,
+"joyo": true
+},
+"謗": {
+"grade": "1급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"헐뜯을"
+],
+"score": 0.3,
+"joyo": false
+},
+"謬": {
+"grade": "2급",
+"eum": [
+"류"
+],
+"hun_ref": [
+"그르칠"
+],
+"score": 0.36,
+"joyo": false
+},
+"譏": {
+"grade": "1급",
+"eum": [
+"기"
+],
+"hun_ref": [
+"비웃을"
+],
+"score": 0.33,
+"joyo": false
+},
+"譬": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"비유할"
+],
+"score": 2.41,
+"joyo": false
+},
+"譴": {
+"grade": "1급",
+"eum": [
+"견"
+],
+"hun_ref": [
+"꾸짖을"
+],
+"score": 0.29,
+"joyo": false
+},
+"豬": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"돼지"
+],
+"score": 2.48,
+"joyo": false
+},
+"豹": {
+"grade": "1급",
+"eum": [
+"표"
+],
+"hun_ref": [
+"표범"
+],
+"score": 0.3,
+"joyo": false
+},
+"豺": {
+"grade": "1급",
+"eum": [
+"시"
+],
+"hun_ref": [
+"승냥이"
+],
+"score": 0.31,
+"joyo": false
+},
+"貰": {
+"grade": "2급",
+"eum": [
+"세"
+],
+"hun_ref": [
+"세놓을"
+],
+"score": 0.3,
+"joyo": false
+},
+"貶": {
+"grade": "1급",
+"eum": [
+"폄"
+],
+"hun_ref": [
+"낮출"
+],
+"score": 0.3,
+"joyo": false
+},
+"貼": {
+"grade": "1급",
+"eum": [
+"첩"
+],
+"hun_ref": [
+"붙일"
+],
+"score": 5.52,
+"joyo": true
+},
+"賂": {
+"grade": "1급",
+"eum": [
+"뢰"
+],
+"hun_ref": [
+"뇌물"
+],
+"score": 5.0,
+"joyo": true
+},
+"賄": {
+"grade": "1급",
+"eum": [
+"회"
+],
+"hun_ref": [
+"재물",
+"뇌물"
+],
+"score": 5.0,
+"joyo": true
+},
+"賠": {
+"grade": "2급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"물어줄"
+],
+"score": 5.35,
+"joyo": true
+},
+"賭": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"내기"
+],
+"score": 5.26,
+"joyo": true
+},
+"賻": {
+"grade": "1급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"부의"
+],
+"score": 0.3,
+"joyo": false
+},
+"購": {
+"grade": "2급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"살"
+],
+"score": 5.41,
+"joyo": true
+},
+"贅": {
+"grade": "1급",
+"eum": [
+"췌"
+],
+"hun_ref": [
+"혹"
+],
+"score": 0.3,
+"joyo": false
+},
+"贖": {
+"grade": "1급",
+"eum": [
+"속"
+],
+"hun_ref": [
+"속죄할"
+],
+"score": 2.0,
+"joyo": false
+},
+"赦": {
+"grade": "2급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"용서할"
+],
+"score": 3.0,
+"joyo": true
+},
+"赫": {
+"grade": "2급",
+"eum": [
+"혁"
+],
+"hun_ref": [
+"빛날"
+],
+"score": 0.3,
+"joyo": false
+},
+"趨": {
+"grade": "2급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"달아날"
+],
+"score": 2.34,
+"joyo": false
+},
+"跆": {
+"grade": "1급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"밟을"
+],
+"score": 0.3,
+"joyo": false
+},
+"跋": {
+"grade": "1급",
+"eum": [
+"발"
+],
+"hun_ref": [
+"밟을"
+],
+"score": 2.0,
+"joyo": false
+},
+"跌": {
+"grade": "1급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"거꾸러질"
+],
+"score": 2.42,
+"joyo": false
+},
+"跛": {
+"grade": "1급",
+"eum": [
+"파",
+"피"
+],
+"hun_ref": [
+"절름발이",
+"비스듬히설"
+],
+"score": 2.27,
+"joyo": false
+},
+"踊": {
+"grade": "1급",
+"eum": [
+"용"
+],
+"hun_ref": [
+"뛸"
+],
+"score": 3.0,
+"joyo": true
+},
+"踪": {
+"grade": "1급",
+"eum": [
+"종"
+],
+"hun_ref": [
+"자취"
+],
+"score": 5.28,
+"joyo": true
+},
+"踰": {
+"grade": "2급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"넘을"
+],
+"score": 0.3,
+"joyo": false
+},
+"蹂": {
+"grade": "1급",
+"eum": [
+"유"
+],
+"hun_ref": [
+"밟을"
+],
+"score": 0.3,
+"joyo": false
+},
+"蹄": {
+"grade": "1급",
+"eum": [
+"제"
+],
+"hun_ref": [
+"굽"
+],
+"score": 2.3,
+"joyo": false
+},
+"蹈": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"밟을"
+],
+"score": 2.25,
+"joyo": false
+},
+"蹉": {
+"grade": "1급",
+"eum": [
+"차"
+],
+"hun_ref": [
+"미끄러질"
+],
+"score": 0.3,
+"joyo": false
+},
+"蹟": {
+"grade": "3급Ⅱ",
+"eum": [
+"적"
+],
+"hun_ref": [
+"자취"
+],
+"score": 2.0,
+"joyo": false
+},
+"蹴": {
+"grade": "2급",
+"eum": [
+"축"
+],
+"hun_ref": [
+"찰"
+],
+"score": 3.0,
+"joyo": true
+},
+"躁": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"조급할"
+],
+"score": 2.38,
+"joyo": false
+},
+"躇": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"머뭇거릴"
+],
+"score": 2.35,
+"joyo": false
+},
+"躊": {
+"grade": "1급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"머뭇거릴"
+],
+"score": 2.35,
+"joyo": false
+},
+"躪": {
+"grade": "1급",
+"eum": [
+"린"
+],
+"hun_ref": [
+"짓밟을"
+],
+"score": 0.3,
+"joyo": false
+},
+"躬": {
+"grade": "1급",
+"eum": [
+"궁"
+],
+"hun_ref": [
+"몸"
+],
+"score": 2.34,
+"joyo": false
+},
+"軀": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"몸"
+],
+"score": 2.26,
+"joyo": false
+},
+"軋": {
+"grade": "1급",
+"eum": [
+"알"
+],
+"hun_ref": [
+"삐걱거릴"
+],
+"score": 0.34,
+"joyo": false
+},
+"軸": {
+"grade": "2급",
+"eum": [
+"축"
+],
+"hun_ref": [
+"굴대"
+],
+"score": 3.4,
+"joyo": true
+},
+"輔": {
+"grade": "2급",
+"eum": [
+"보"
+],
+"hun_ref": [
+"도울"
+],
+"score": 2.38,
+"joyo": false
+},
+"輛": {
+"grade": "2급",
+"eum": [
+"량"
+],
+"hun_ref": [
+"수레"
+],
+"score": 2.56,
+"joyo": false
+},
+"輯": {
+"grade": "2급",
+"eum": [
+"집"
+],
+"hun_ref": [
+"모을"
+],
+"score": 2.46,
+"joyo": false
+},
+"輻": {
+"grade": "1급",
+"eum": [
+"복",
+"폭"
+],
+"hun_ref": [
+"바퀴살"
+],
+"score": 2.38,
+"joyo": false
+},
+"輾": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"돌아누울"
+],
+"score": 2.0,
+"joyo": false
+},
+"轄": {
+"grade": "1급",
+"eum": [
+"할"
+],
+"hun_ref": [
+"다스릴"
+],
+"score": 3.0,
+"joyo": true
+},
+"轎": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"가마"
+],
+"score": 0.36,
+"joyo": false
+},
+"轟": {
+"grade": "1급",
+"eum": [
+"굉"
+],
+"hun_ref": [
+"울릴",
+"수레소리"
+],
+"score": 2.47,
+"joyo": false
+},
+"辜": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"허물"
+],
+"score": 2.25,
+"joyo": false
+},
+"辣": {
+"grade": "1급",
+"eum": [
+"랄"
+],
+"hun_ref": [
+"매울"
+],
+"score": 3.35,
+"joyo": true
+},
+"辦": {
+"grade": "1급",
+"eum": [
+"판"
+],
+"hun_ref": [
+"힘들일"
+],
+"score": 2.77,
+"joyo": false
+},
+"迂": {
+"grade": "1급",
+"eum": [
+"우"
+],
+"hun_ref": [
+"에돌"
+],
+"score": 0.3,
+"joyo": false
+},
+"迅": {
+"grade": "1급",
+"eum": [
+"신"
+],
+"hun_ref": [
+"빠를"
+],
+"score": 5.57,
+"joyo": true
+},
+"迭": {
+"grade": "1급",
+"eum": [
+"질"
+],
+"hun_ref": [
+"갈마들"
+],
+"score": 3.0,
+"joyo": true
+},
+"逍": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"노닐"
+],
+"score": 0.3,
+"joyo": false
+},
+"逞": {
+"grade": "1급",
+"eum": [
+"령"
+],
+"hun_ref": [
+"쾌할"
+],
+"score": 2.0,
+"joyo": false
+},
+"週": {
+"grade": "5급Ⅱ",
+"eum": [
+"주"
+],
+"hun_ref": [
+"주일"
+],
+"score": 5.0,
+"joyo": true
+},
+"逼": {
+"grade": "1급",
+"eum": [
+"핍"
+],
+"hun_ref": [
+"핍박할"
+],
+"score": 2.49,
+"joyo": false
+},
+"遁": {
+"grade": "1급",
+"eum": [
+"둔"
+],
+"hun_ref": [
+"숨을"
+],
+"score": 0.3,
+"joyo": false
+},
+"遜": {
+"grade": "1급",
+"eum": [
+"손"
+],
+"hun_ref": [
+"겸손할"
+],
+"score": 3.25,
+"joyo": true
+},
+"遡": {
+"grade": "1급",
+"eum": [
+"소"
+],
+"hun_ref": [
+"거스를"
+],
+"score": 3.0,
+"joyo": true
+},
+"遭": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"만날"
+],
+"score": 5.57,
+"joyo": true
+},
+"遮": {
+"grade": "2급",
+"eum": [
+"차"
+],
+"hun_ref": [
+"가릴"
+],
+"score": 5.45,
+"joyo": true
+},
+"遼": {
+"grade": "2급",
+"eum": [
+"료"
+],
+"hun_ref": [
+"멀"
+],
+"score": 0.38,
+"joyo": false
+},
+"邀": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"맞을"
+],
+"score": 2.37,
+"joyo": false
+},
+"邁": {
+"grade": "1급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"갈[行]"
+],
+"score": 0.48,
+"joyo": false
+},
+"邏": {
+"grade": "1급",
+"eum": [
+"라"
+],
+"hun_ref": [
+"순라"
+],
+"score": 2.35,
+"joyo": false
+},
+"邸": {
+"grade": "1급",
+"eum": [
+"저"
+],
+"hun_ref": [
+"집"
+],
+"score": 3.0,
+"joyo": true
+},
+"郁": {
+"grade": "2급",
+"eum": [
+"욱"
+],
+"hun_ref": [
+"성할"
+],
+"score": 0.29,
+"joyo": false
+},
+"鄙": {
+"grade": "1급",
+"eum": [
+"비"
+],
+"hun_ref": [
+"더러울"
+],
+"score": 0.29,
+"joyo": false
+},
+"鄭": {
+"grade": "2급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"나라"
+],
+"score": 2.31,
+"joyo": false
+},
+"酋": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"우두머리"
+],
+"score": 0.3,
+"joyo": false
+},
+"酩": {
+"grade": "1급",
+"eum": [
+"명"
+],
+"hun_ref": [
+"술취할"
+],
+"score": 0.3,
+"joyo": false
+},
+"酪": {
+"grade": "1급",
+"eum": [
+"락"
+],
+"hun_ref": [
+"쇠젖"
+],
+"score": 3.0,
+"joyo": true
+},
+"酬": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"갚을"
+],
+"score": 5.34,
+"joyo": true
+},
+"酵": {
+"grade": "1급",
+"eum": [
+"효"
+],
+"hun_ref": [
+"삭힐"
+],
+"score": 3.25,
+"joyo": true
+},
+"酷": {
+"grade": "2급",
+"eum": [
+"혹"
+],
+"hun_ref": [
+"심할"
+],
+"score": 5.4,
+"joyo": true
+},
+"酸": {
+"grade": "2급",
+"eum": [
+"산"
+],
+"hun_ref": [
+"실[味覺]"
+],
+"score": 5.5,
+"joyo": true
+},
+"醇": {
+"grade": "1급",
+"eum": [
+"순"
+],
+"hun_ref": [
+"전국술"
+],
+"score": 0.3,
+"joyo": false
+},
+"醋": {
+"grade": "1급",
+"eum": [
+"초"
+],
+"hun_ref": [
+"초"
+],
+"score": 0.34,
+"joyo": false
+},
+"醒": {
+"grade": "1급",
+"eum": [
+"성"
+],
+"hun_ref": [
+"깰"
+],
+"score": 3.58,
+"joyo": true
+},
+"醬": {
+"grade": "1급",
+"eum": [
+"장"
+],
+"hun_ref": [
+"장"
+],
+"score": 2.39,
+"joyo": false
+},
+"釀": {
+"grade": "1급",
+"eum": [
+"양"
+],
+"hun_ref": [
+"술빚을"
+],
+"score": 2.26,
+"joyo": false
+},
+"采": {
+"grade": "2급",
+"eum": [
+"채"
+],
+"hun_ref": [
+"풍채"
+],
+"score": 5.66,
+"joyo": true
+},
+"釘": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"못"
+],
+"score": 2.44,
+"joyo": false
+},
+"釜": {
+"grade": "2급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"가마[鬴]"
+],
+"score": 3.0,
+"joyo": true
+},
+"釣": {
+"grade": "2급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"낚을",
+"낚시"
+],
+"score": 5.47,
+"joyo": true
+},
+"鈴": {
+"grade": "1급",
+"eum": [
+"령"
+],
+"hun_ref": [
+"방울"
+],
+"score": 5.48,
+"joyo": true
+},
+"鉀": {
+"grade": "2급",
+"eum": [
+"갑"
+],
+"hun_ref": [
+"갑옷"
+],
+"score": 0.3,
+"joyo": false
+},
+"鉢": {
+"grade": "2급",
+"eum": [
+"발"
+],
+"hun_ref": [
+"바리때"
+],
+"score": 3.0,
+"joyo": true
+},
+"鉤": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"갈고리"
+],
+"score": 0.41,
+"joyo": false
+},
+"銑": {
+"grade": "1급",
+"eum": [
+"선"
+],
+"hun_ref": [
+"무쇠"
+],
+"score": 0.3,
+"joyo": false
+},
+"銓": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"사람가릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"銜": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"재갈"
+],
+"score": 2.29,
+"joyo": false
+},
+"鋒": {
+"grade": "1급",
+"eum": [
+"봉"
+],
+"hun_ref": [
+"칼날"
+],
+"score": 2.46,
+"joyo": false
+},
+"鋪": {
+"grade": "2급",
+"eum": [
+"포"
+],
+"hun_ref": [
+"펼",
+"가게"
+],
+"score": 2.59,
+"joyo": false
+},
+"錐": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"송곳"
+],
+"score": 0.3,
+"joyo": false
+},
+"錘": {
+"grade": "1급",
+"eum": [
+"추"
+],
+"hun_ref": [
+"저울추"
+],
+"score": 0.3,
+"joyo": false
+},
+"錠": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"덩이"
+],
+"score": 3.29,
+"joyo": true
+},
+"錫": {
+"grade": "2급",
+"eum": [
+"석"
+],
+"hun_ref": [
+"주석"
+],
+"score": 0.35,
+"joyo": false
+},
+"錮": {
+"grade": "1급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"막을"
+],
+"score": 3.0,
+"joyo": true
+},
+"鍍": {
+"grade": "1급",
+"eum": [
+"도"
+],
+"hun_ref": [
+"도금할"
+],
+"score": 0.32,
+"joyo": false
+},
+"鍛": {
+"grade": "2급",
+"eum": [
+"단"
+],
+"hun_ref": [
+"쇠불릴"
+],
+"score": 3.49,
+"joyo": true
+},
+"鍵": {
+"grade": "2급",
+"eum": [
+"건"
+],
+"hun_ref": [
+"자물쇠",
+"열쇠"
+],
+"score": 3.45,
+"joyo": true
+},
+"鍼": {
+"grade": "1급",
+"eum": [
+"침"
+],
+"hun_ref": [
+"침(鍼)"
+],
+"score": 0.3,
+"joyo": false
+},
+"鍾": {
+"grade": "4급",
+"eum": [
+"종"
+],
+"hun_ref": [
+"쇠북"
+],
+"score": 0.3,
+"joyo": false
+},
+"鑽": {
+"grade": "2급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"뚫을"
+],
+"score": 2.58,
+"joyo": false
+},
+"鑿": {
+"grade": "1급",
+"eum": [
+"착"
+],
+"hun_ref": [
+"뚫을"
+],
+"score": 2.39,
+"joyo": false
+},
+"閃": {
+"grade": "1급",
+"eum": [
+"섬"
+],
+"hun_ref": [
+"번쩍일"
+],
+"score": 2.6,
+"joyo": false
+},
+"閘": {
+"grade": "1급",
+"eum": [
+"갑"
+],
+"hun_ref": [
+"수문"
+],
+"score": 2.33,
+"joyo": false
+},
+"閥": {
+"grade": "2급",
+"eum": [
+"벌"
+],
+"hun_ref": [
+"문벌"
+],
+"score": 3.42,
+"joyo": true
+},
+"閨": {
+"grade": "2급",
+"eum": [
+"규"
+],
+"hun_ref": [
+"안방"
+],
+"score": 2.39,
+"joyo": false
+},
+"闇": {
+"grade": "1급",
+"eum": [
+"암"
+],
+"hun_ref": [
+"숨을"
+],
+"score": 3.0,
+"joyo": true
+},
+"闊": {
+"grade": "1급",
+"eum": [
+"활"
+],
+"hun_ref": [
+"넓을"
+],
+"score": 2.54,
+"joyo": false
+},
+"闕": {
+"grade": "2급",
+"eum": [
+"궐"
+],
+"hun_ref": [
+"대궐"
+],
+"score": 0.3,
+"joyo": false
+},
+"闡": {
+"grade": "1급",
+"eum": [
+"천"
+],
+"hun_ref": [
+"밝힐"
+],
+"score": 0.35,
+"joyo": false
+},
+"闢": {
+"grade": "1급",
+"eum": [
+"벽"
+],
+"hun_ref": [
+"열"
+],
+"score": 2.0,
+"joyo": false
+},
+"阜": {
+"grade": "2급",
+"eum": [
+"부"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 3.0,
+"joyo": true
+},
+"阪": {
+"grade": "2급",
+"eum": [
+"판"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 3.0,
+"joyo": true
+},
+"阻": {
+"grade": "1급",
+"eum": [
+"조"
+],
+"hun_ref": [
+"막힐"
+],
+"score": 5.55,
+"joyo": true
+},
+"阿": {
+"grade": "3급Ⅱ",
+"eum": [
+"아"
+],
+"hun_ref": [
+"언덕"
+],
+"score": 2.56,
+"joyo": false
+},
+"陋": {
+"grade": "1급",
+"eum": [
+"루"
+],
+"hun_ref": [
+"더러울"
+],
+"score": 0.25,
+"joyo": false
+},
+"陛": {
+"grade": "1급",
+"eum": [
+"폐"
+],
+"hun_ref": [
+"대궐섬돌"
+],
+"score": 3.0,
+"joyo": true
+},
+"陪": {
+"grade": "1급",
+"eum": [
+"배"
+],
+"hun_ref": [
+"모실"
+],
+"score": 5.46,
+"joyo": true
+},
+"隅": {
+"grade": "1급",
+"eum": [
+"우"
+],
+"hun_ref": [
+"모퉁이"
+],
+"score": 3.0,
+"joyo": true
+},
+"隕": {
+"grade": "1급",
+"eum": [
+"운"
+],
+"hun_ref": [
+"떨어질"
+],
+"score": 0.3,
+"joyo": false
+},
+"隘": {
+"grade": "1급",
+"eum": [
+"애"
+],
+"hun_ref": [
+"좁을"
+],
+"score": 0.29,
+"joyo": false
+},
+"隙": {
+"grade": "1급",
+"eum": [
+"극"
+],
+"hun_ref": [
+"틈"
+],
+"score": 5.39,
+"joyo": true
+},
+"隣": {
+"grade": "3급",
+"eum": [
+"린"
+],
+"hun_ref": [
+"이웃"
+],
+"score": 3.0,
+"joyo": true
+},
+"隻": {
+"grade": "2급",
+"eum": [
+"척"
+],
+"hun_ref": [
+"외짝"
+],
+"score": 5.0,
+"joyo": true
+},
+"雀": {
+"grade": "1급",
+"eum": [
+"작"
+],
+"hun_ref": [
+"참새"
+],
+"score": 2.38,
+"joyo": false
+},
+"雇": {
+"grade": "2급",
+"eum": [
+"고"
+],
+"hun_ref": [
+"품팔"
+],
+"score": 5.35,
+"joyo": true
+},
+"雌": {
+"grade": "2급",
+"eum": [
+"자"
+],
+"hun_ref": [
+"암컷"
+],
+"score": 5.34,
+"joyo": true
+},
+"雰": {
+"grade": "1급",
+"eum": [
+"분"
+],
+"hun_ref": [
+"눈날릴"
+],
+"score": 3.0,
+"joyo": true
+},
+"霞": {
+"grade": "1급",
+"eum": [
+"하"
+],
+"hun_ref": [
+"노을"
+],
+"score": 2.3,
+"joyo": false
+},
+"霸": {
+"grade": "2급",
+"eum": [
+"패"
+],
+"hun_ref": [
+"으뜸"
+],
+"score": 2.36,
+"joyo": false
+},
+"靖": {
+"grade": "1급",
+"eum": [
+"정"
+],
+"hun_ref": [
+"편안할"
+],
+"score": 0.3,
+"joyo": false
+},
+"靡": {
+"grade": "1급",
+"eum": [
+"미"
+],
+"hun_ref": [
+"쓰러질"
+],
+"score": 0.3,
+"joyo": false
+},
+"靴": {
+"grade": "2급",
+"eum": [
+"화"
+],
+"hun_ref": [
+"신[履, 鞋]"
+],
+"score": 3.27,
+"joyo": true
+},
+"鞍": {
+"grade": "1급",
+"eum": [
+"안"
+],
+"hun_ref": [
+"안장"
+],
+"score": 0.3,
+"joyo": false
+},
+"鞏": {
+"grade": "1급",
+"eum": [
+"공"
+],
+"hun_ref": [
+"굳을"
+],
+"score": 2.53,
+"joyo": false
+},
+"鞠": {
+"grade": "2급",
+"eum": [
+"국"
+],
+"hun_ref": [
+"성(姓)",
+"국문할"
+],
+"score": 2.34,
+"joyo": false
+},
+"鞭": {
+"grade": "1급",
+"eum": [
+"편"
+],
+"hun_ref": [
+"채찍"
+],
+"score": 2.42,
+"joyo": false
+},
+"預": {
+"grade": "2급",
+"eum": [
+"예"
+],
+"hun_ref": [
+"맡길",
+"미리"
+],
+"score": 5.59,
+"joyo": true
+},
+"頑": {
+"grade": "1급",
+"eum": [
+"완"
+],
+"hun_ref": [
+"완고할"
+],
+"score": 5.44,
+"joyo": true
+},
+"頒": {
+"grade": "1급",
+"eum": [
+"반"
+],
+"hun_ref": [
+"나눌"
+],
+"score": 5.34,
+"joyo": true
+},
+"頓": {
+"grade": "2급",
+"eum": [
+"돈"
+],
+"hun_ref": [
+"조아릴"
+],
+"score": 5.58,
+"joyo": true
+},
+"頰": {
+"grade": "1급",
+"eum": [
+"협"
+],
+"hun_ref": [
+"뺨"
+],
+"score": 5.26,
+"joyo": true
+},
+"頸": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"목"
+],
+"score": 2.29,
+"joyo": false
+},
+"頹": {
+"grade": "1급",
+"eum": [
+"퇴"
+],
+"hun_ref": [
+"무너질"
+],
+"score": 2.0,
+"joyo": false
+},
+"顆": {
+"grade": "1급",
+"eum": [
+"과"
+],
+"hun_ref": [
+"낱알"
+],
+"score": 2.58,
+"joyo": false
+},
+"顎": {
+"grade": "1급",
+"eum": [
+"악"
+],
+"hun_ref": [
+"턱"
+],
+"score": 3.0,
+"joyo": true
+},
+"顚": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"엎드러질",
+"이마"
+],
+"score": 0.3,
+"joyo": false
+},
+"顫": {
+"grade": "1급",
+"eum": [
+"전"
+],
+"hun_ref": [
+"떨"
+],
+"score": 0.47,
+"joyo": false
+},
+"颱": {
+"grade": "2급",
+"eum": [
+"태"
+],
+"hun_ref": [
+"태풍"
+],
+"score": 2.0,
+"joyo": false
+},
+"飄": {
+"grade": "1급",
+"eum": [
+"표"
+],
+"hun_ref": [
+"나부낄"
+],
+"score": 2.49,
+"joyo": false
+},
+"飼": {
+"grade": "2급",
+"eum": [
+"사"
+],
+"hun_ref": [
+"기를"
+],
+"score": 5.39,
+"joyo": true
+},
+"餌": {
+"grade": "1급",
+"eum": [
+"이"
+],
+"hun_ref": [
+"미끼"
+],
+"score": 5.0,
+"joyo": true
+},
+"餐": {
+"grade": "2급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"밥"
+],
+"score": 2.41,
+"joyo": false
+},
+"餠": {
+"grade": "1급",
+"eum": [
+"병"
+],
+"hun_ref": [
+"떡"
+],
+"score": 0.3,
+"joyo": false
+},
+"饅": {
+"grade": "1급",
+"eum": [
+"만"
+],
+"hun_ref": [
+"만두"
+],
+"score": 0.39,
+"joyo": false
+},
+"饉": {
+"grade": "1급",
+"eum": [
+"근"
+],
+"hun_ref": [
+"주릴"
+],
+"score": 0.3,
+"joyo": false
+},
+"饌": {
+"grade": "1급",
+"eum": [
+"찬"
+],
+"hun_ref": [
+"반찬"
+],
+"score": 0.3,
+"joyo": false
+},
+"饒": {
+"grade": "1급",
+"eum": [
+"요"
+],
+"hun_ref": [
+"넉넉할"
+],
+"score": 2.35,
+"joyo": false
+},
+"馳": {
+"grade": "1급",
+"eum": [
+"치"
+],
+"hun_ref": [
+"달릴"
+],
+"score": 2.39,
+"joyo": false
+},
+"馴": {
+"grade": "1급",
+"eum": [
+"순"
+],
+"hun_ref": [
+"길들일"
+],
+"score": 2.0,
+"joyo": false
+},
+"駁": {
+"grade": "1급",
+"eum": [
+"박"
+],
+"hun_ref": [
+"논박할"
+],
+"score": 2.36,
+"joyo": false
+},
+"駐": {
+"grade": "2급",
+"eum": [
+"주"
+],
+"hun_ref": [
+"머무를"
+],
+"score": 5.38,
+"joyo": true
+},
+"駑": {
+"grade": "1급",
+"eum": [
+"노"
+],
+"hun_ref": [
+"둔한말"
+],
+"score": 0.3,
+"joyo": false
+},
+"駒": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"망아지"
+],
+"score": 3.26,
+"joyo": true
+},
+"駕": {
+"grade": "1급",
+"eum": [
+"가"
+],
+"hun_ref": [
+"멍에"
+],
+"score": 2.44,
+"joyo": false
+},
+"駝": {
+"grade": "1급",
+"eum": [
+"타"
+],
+"hun_ref": [
+"낙타"
+],
+"score": 2.54,
+"joyo": false
+},
+"駭": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"놀랄"
+],
+"score": 2.0,
+"joyo": false
+},
+"駱": {
+"grade": "1급",
+"eum": [
+"락"
+],
+"hun_ref": [
+"낙타"
+],
+"score": 2.52,
+"joyo": false
+},
+"騙": {
+"grade": "1급",
+"eum": [
+"편"
+],
+"hun_ref": [
+"속일"
+],
+"score": 2.5,
+"joyo": false
+},
+"驕": {
+"grade": "1급",
+"eum": [
+"교"
+],
+"hun_ref": [
+"교만할"
+],
+"score": 2.46,
+"joyo": false
+},
+"骸": {
+"grade": "1급",
+"eum": [
+"해"
+],
+"hun_ref": [
+"뼈"
+],
+"score": 5.0,
+"joyo": true
+},
+"髓": {
+"grade": "1급",
+"eum": [
+"수"
+],
+"hun_ref": [
+"뼛골"
+],
+"score": 0.3,
+"joyo": false
+},
+"鬱": {
+"grade": "2급",
+"eum": [
+"울"
+],
+"hun_ref": [
+"답답할"
+],
+"score": 3.0,
+"joyo": true
+},
+"魁": {
+"grade": "1급",
+"eum": [
+"괴"
+],
+"hun_ref": [
+"괴수"
+],
+"score": 0.3,
+"joyo": false
+},
+"魄": {
+"grade": "1급",
+"eum": [
+"백"
+],
+"hun_ref": [
+"넋"
+],
+"score": 2.27,
+"joyo": false
+},
+"魅": {
+"grade": "2급",
+"eum": [
+"매"
+],
+"hun_ref": [
+"매혹할"
+],
+"score": 3.0,
+"joyo": true
+},
+"魔": {
+"grade": "2급",
+"eum": [
+"마"
+],
+"hun_ref": [
+"마귀"
+],
+"score": 5.43,
+"joyo": true
+},
+"鯨": {
+"grade": "1급",
+"eum": [
+"경"
+],
+"hun_ref": [
+"고래"
+],
+"score": 3.45,
+"joyo": true
+},
+"鰥": {
+"grade": "1급",
+"eum": [
+"환"
+],
+"hun_ref": [
+"홀아비"
+],
+"score": 0.3,
+"joyo": false
+},
+"鱗": {
+"grade": "1급",
+"eum": [
+"린"
+],
+"hun_ref": [
+"비늘"
+],
+"score": 2.0,
+"joyo": false
+},
+"鳩": {
+"grade": "1급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"비둘기"
+],
+"score": 0.3,
+"joyo": false
+},
+"鴨": {
+"grade": "2급",
+"eum": [
+"압"
+],
+"hun_ref": [
+"오리"
+],
+"score": 2.41,
+"joyo": false
+},
+"鵑": {
+"grade": "1급",
+"eum": [
+"견"
+],
+"hun_ref": [
+"두견새"
+],
+"score": 0.31,
+"joyo": false
+},
+"鵠": {
+"grade": "1급",
+"eum": [
+"곡"
+],
+"hun_ref": [
+"고니",
+"과녁"
+],
+"score": 0.3,
+"joyo": false
+},
+"鵲": {
+"grade": "1급",
+"eum": [
+"작"
+],
+"hun_ref": [
+"까치"
+],
+"score": 0.37,
+"joyo": false
+},
+"鶯": {
+"grade": "1급",
+"eum": [
+"앵"
+],
+"hun_ref": [
+"꾀꼬리"
+],
+"score": 2.0,
+"joyo": false
+},
+"鷗": {
+"grade": "2급",
+"eum": [
+"구"
+],
+"hun_ref": [
+"갈매기"
+],
+"score": 0.29,
+"joyo": false
+},
+"鷹": {
+"grade": "2급",
+"eum": [
+"응"
+],
+"hun_ref": [
+"매"
+],
+"score": 2.33,
+"joyo": false
+},
+"鹹": {
+"grade": "1급",
+"eum": [
+"함"
+],
+"hun_ref": [
+"짤[鹽味]"
+],
+"score": 2.0,
+"joyo": false
+},
+"麓": {
+"grade": "1급",
+"eum": [
+"록"
+],
+"hun_ref": [
+"산기슭"
+],
+"score": 3.0,
+"joyo": true
+},
+"麪": {
+"grade": "1급",
+"eum": [
+"면"
+],
+"hun_ref": [
+"국수"
+],
+"score": 2.0,
+"joyo": false
+},
+"麾": {
+"grade": "1급",
+"eum": [
+"휘"
+],
+"hun_ref": [
+"기(旗)"
+],
+"score": 0.3,
+"joyo": false
+},
+"黎": {
+"grade": "1급",
+"eum": [
+"려"
+],
+"hun_ref": [
+"검을"
+],
+"score": 0.37,
+"joyo": false
+},
+"黜": {
+"grade": "1급",
+"eum": [
+"출"
+],
+"hun_ref": [
+"내칠"
+],
+"score": 0.3,
+"joyo": false
+},
+"鼠": {
+"grade": "1급",
+"eum": [
+"서"
+],
+"hun_ref": [
+"쥐"
+],
+"score": 2.41,
+"joyo": false
+},
+"齋": {
+"grade": "1급",
+"eum": [
+"재"
+],
+"hun_ref": [
+"재계할",
+"집"
+],
+"score": 0.3,
+"joyo": false
+},
+"齡": {
+"grade": "1급",
+"eum": [
+"령"
+],
+"hun_ref": [
+"나이"
+],
+"score": 2.41,
+"joyo": false
+},
+"龐": {
+"grade": "2급",
+"eum": [
+"방"
+],
+"hun_ref": [
+"높은집"
+],
+"score": 2.33,
+"joyo": false
+}
+}
